@@ -1,0 +1,57 @@
+---
+title: "Pregunta 42 · PAES M1 Invierno — Admisión 2027"
+paes-question: 42
+knowledge-tag: "00BP"
+---
+
+Las diagonales de un rombo miden $24\,\mathrm{cm}$ y $30\,\mathrm{cm}$. ¿Cuál es su área?
+
+
+::: {.answer-options}
+1. $180\,\mathrm{cm^2}$
+1. $360\,\mathrm{cm^2}$
+1. $720\,\mathrm{cm^2}$
+1. $1440\,\mathrm{cm^2}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+El área de un rombo es el semiproducto de sus diagonales: $\frac{24\cdot30}{2}=360\,\mathrm{cm^2}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Las diagonales son perpendiculares y se cortan en sus puntos medios. Forman cuatro triángulos rectángulos de catetos $12$ y $15\,\mathrm{cm}$. Cada uno tiene área $\frac{12\cdot15}{2}=90\,\mathrm{cm^2}$, y los cuatro suman $360\,\mathrm{cm^2}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Multiplica las semidiagonales, $12\cdot15$, y obtiene la mitad del área.
+- **C:** Multiplica las diagonales sin dividir por $2$.
+- **D:** Duplica el producto en vez de dividirlo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** no; DEMRE la excluyó del cálculo.
+
+C recoge un recuerdo parcial de la fórmula o la confusión con el área de un rectángulo. Se espera que compita con la clave hasta habilidades medias.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

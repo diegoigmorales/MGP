@@ -1,0 +1,298 @@
+---
+title: Números reales
+description: Irracionales, recta real, orden, densidad, intervalos, aproximaciones y errores.
+format:
+  html:
+    format-links: false
+    title: Capítulo 5. Números reales
+    number-offset:
+    - 4
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  pdf: default
+number-sections: true
+number-depth: 6
+mgp-number-prefix: '5'
+---
+
+## Propósito y alcance
+
+Los reales amplían los racionales para representar longitudes y límites que no admiten escritura fraccionaria. El capítulo trabaja con propiedades y representaciones necesarias para enseñar, distinguiendo valor exacto de aproximación. La completitud se explica intuitivamente; su formalización se desarrolla en Sistemas numéricos y Análisis real, en la parte universitaria.
+
+## Irracionales y números reales
+
+:::: {.knowledge-object #tag-00F9 tag="00F9" type="definicion" title="Números irracionales" requiere="00F1"}
+::: {#def-00F9 .theorem-style-definition data-environment-tag="00F9"}
+## Números irracionales
+
+Un **número irracional** es un número real que no puede expresarse como $a/b$ con $a,b\in\mathbb Z$ y $b\ne0$. Su expansión decimal es infinita y no eventualmente periódica.
+:::
+
+Una expansión infinita no basta para identificar un irracional: los decimales periódicos son racionales. Una pantalla con un número finito de cifras no permite demostrar irracionalidad. Una raíz de un cuadrado perfecto es racional; no todo radical representa un irracional.
+
+::: {#exm-00F9 .theorem-style-remark data-environment-tag="00FA"}
+## Números irracionales
+
+(a) $\sqrt2$ es irracional: no puede escribirse como cociente de enteros con denominador no nulo.
+
+(b) $\pi$ es irracional y $3.14$ es una aproximación racional de él.
+
+(c) $0.101001000100001\ldots$, con bloques crecientes de ceros entre unos, no es eventualmente periódico y representa un irracional.
+:::
+::::
+
+:::: {.knowledge-object #tag-00FB tag="00FB" type="definicion" title="El conjunto de los números reales" requiere="00F9,00EH"}
+::: {#def-00FB .theorem-style-definition data-environment-tag="00FB"}
+## El conjunto de los números reales
+
+El conjunto de los **números reales** es la unión disjunta de los racionales y los irracionales. Se tienen las inclusiones
+$$\mathbb N\subset\mathbb Z\subset\mathbb Q\subset\mathbb R.$$
+Los números reales están en correspondencia con los puntos de la recta real.
+:::
+
+En la enseñanza escolar, esta correspondencia conecta número y medida orientada. Un racional puede escribirse con radicales y un irracional puede tener una expresión exacta breve. Los complejos no pertenecen a esta recta y se tratan en la parte universitaria.
+
+::: {#exm-00FB .theorem-style-remark data-environment-tag="00FC"}
+## El conjunto de los números reales
+
+(a) $-4\in\mathbb Z\subset\mathbb Q\subset\mathbb R$: un mismo número pertenece a conjuntos incluidos unos en otros.
+
+(b) $3/5$ es real y racional, mientras que $\sqrt5$ es real e irracional.
+
+(c) La ecuación $x^2=2$ tiene soluciones reales $\pm\sqrt2$; $x^2=-1$ no tiene soluciones en $\mathbb R$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00FD tag="00FD" type="observacion" title="Inconmensurabilidad y raíz de dos" requiere="00DT,00FB"}
+::: {#concept-00FD .editorial-text}
+### Inconmensurabilidad y raíz de dos
+
+Dos longitudes positivas $\ell_1,\ell_2$ son **conmensurables** si existen una longitud $u>0$ y naturales $m,n$ tales que $\ell_1=mu$ y $\ell_2=nu$. Son **inconmensurables** si no existe esa unidad común. Son conmensurables si y solo si $\ell_1/\ell_2$ es racional.
+:::
+
+La observación histórica muestra una necesidad geométrica de ampliar los racionales. Una justificación breve de irracionalidad parte de suponer $\sqrt2=a/b$ con $a,b$ coprimos: $a^2=2b^2$ obliga a que $a$ sea par y después a que $b$ también lo sea, contradiciendo que fueran coprimos.
+
+::: {#exm-00FD .theorem-style-remark data-environment-tag="00FE"}
+## Inconmensurabilidad y raíz de dos
+
+(a) Un cuadrado de lado $1\,\mathrm{cm}$ tiene diagonal $\sqrt2\,\mathrm{cm}$ por Pitágoras.
+
+(b) Si una longitud $u$ midiera un número entero de veces tanto el lado $1$ como la diagonal, su razón sería racional. Como esa razón es $\sqrt2$, tal unidad común no existe.
+
+(c) La diagonal de un cuadrado de lado $3\,\mathrm{cm}$ es $3\sqrt2\,\mathrm{cm}$ y conserva la razón irracional $\sqrt2$ con el lado.
+:::
+::::
+
+## Orden, recta y valor absoluto
+
+:::: {.knowledge-object #tag-00FF tag="00FF" type="propiedad" title="Orden y operaciones en los reales" requiere="00FB,00ED"}
+::: {#prp-00FF .theorem-style-plain data-environment-tag="00FF"}
+## Orden y operaciones en los reales
+
+Para $a,b,c\in\mathbb R$:
+
+(a) **Adición y orden**
+
+    Si $a<b$, entonces:
+
+    $$
+    a+c<b+c.
+    $$
+
+(b) **Multiplicación y orden**
+
+    Si $a<b$:
+
+    $$
+    \begin{aligned} ac&<bc &&\text{si }c>0,\\ ac&>bc &&\text{si }c<0.\end{aligned}
+    $$
+
+(c) **Cuadrado no negativo**
+
+    La igualdad se cumple solo si $a=0$.
+
+    $$
+    a^2\ge0.
+    $$
+
+(d) **Cuadrados y raíces en números no negativos**
+
+    Si $0\le a<b$, entonces:
+
+    $$
+    a^2<b^2,\qquad \sqrt a<\sqrt b.
+    $$
+:::
+
+Las propiedades de adición, multiplicación y distributividad se conservan; la división requiere divisor no nulo. Elevar al cuadrado no conserva el orden en todo el dominio real. Para comparar raíces cuadradas no negativas puede compararse el radicando.
+
+::: {#exm-00FF .theorem-style-remark data-environment-tag="00FG"}
+## Orden y operaciones en los reales
+
+(a) De $-3<2$, al sumar $5$ se obtiene $2<7$; sumar la misma cantidad conserva el orden.
+
+(b) De $2<5$, al multiplicar por $-3$ se obtiene $-6>-15$; un factor negativo invierte el orden.
+
+(c) Como $0\le5<6$, se tiene $\sqrt5<\sqrt6$ por monotonía de la raíz cuadrada en los no negativos.
+:::
+::::
+
+:::: {.knowledge-object #tag-00FH tag="00FH" type="definicion" title="Valor absoluto y distancia real" requiere="00E3,00FB"}
+::: {#def-00FH .theorem-style-definition data-environment-tag="00FH"}
+## Valor absoluto y distancia real
+
+Para $x\in\mathbb R$, el **valor absoluto** se define por
+$$|x|=\begin{cases}x,&x\ge0,\\-x,&x<0.\end{cases}$$
+La **distancia** entre $a,b\in\mathbb R$ es $d(a,b)=|a-b|$.
+:::
+
+El valor absoluto extiende la idea trabajada con enteros. Expresar una tolerancia como distancia permite relacionar medida, aproximación e intervalos. El radio de una tolerancia debe ser no negativo.
+
+::: {#exm-00FH .theorem-style-remark data-environment-tag="00FI"}
+## Valor absoluto y distancia real
+
+(a) $|-3|=3$: el valor absoluto mide la distancia al cero.
+
+(b) La distancia entre $-1.5$ y $2$ es $|2-(-1.5)|=3.5$.
+
+(c) $|x-2|<0.1$ equivale a $1.9<x<2.1$, los puntos situados a menos de $0.1$ de $2$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00FJ tag="00FJ" type="definicion" title="Intervalos y extremos" requiere="00FF"}
+::: {#def-00FJ .theorem-style-definition data-environment-tag="00FJ"}
+## Intervalos y extremos
+
+Para $a<b$:
+
+(a) $(a,b)=\{x\in\mathbb R:a<x<b\}$ es un **intervalo abierto**.
+(b) $[a,b]=\{x\in\mathbb R:a\le x\le b\}$ es un **intervalo cerrado**.
+(c) $[a,b)$ y $(a,b]$ incluyen solo el extremo indicado por corchete.
+(d) Los intervalos no acotados usan $-\infty$ o $+\infty$ con paréntesis: estos símbolos no son números reales.
+:::
+
+Se acepta también la notación escolar $]a,b[$ para un intervalo abierto si se declara su equivalencia. Un intervalo describe un conjunto continuo, no solo sus extremos. El intervalo cerrado $[a,a]$ es el conjunto de un único número.
+
+::: {#exm-00FJ .theorem-style-remark data-environment-tag="00FK"}
+## Intervalos y extremos
+
+(a) $x\ge3$ describe el intervalo $[3,+\infty)$: incluye $3$ y no tiene extremo superior real.
+
+(b) $[1,4]\cap(3,6)=(3,4]$ porque deben cumplirse ambas condiciones de pertenencia.
+
+(c) $(-2,1]\cup[1,5)=(-2,5)$: ambos intervalos se encuentran en $1$ y cubren todos los puntos intermedios.
+:::
+::::
+
+## Densidad y continuidad intuitiva
+
+:::: {.knowledge-object #tag-00FL tag="00FL" type="propiedad" title="Densidad de racionales e irracionales" requiere="00F7,00FB"}
+::: {#prp-00FL .theorem-style-plain data-environment-tag="00FL"}
+## Densidad de racionales e irracionales
+
+Entre dos reales distintos hay infinitos racionales e infinitos irracionales. En particular, no existe un real inmediatamente siguiente a otro real en el orden usual.
+:::
+
+La densidad no distingue por sí sola a los reales de los racionales: ambos son densos en la recta. La diferencia estructural es la completitud. Una lista de marcas o una representación decimal finita no agota los puntos de un intervalo.
+
+::: {#exm-00FL .theorem-style-remark data-environment-tag="00FM"}
+## Densidad de racionales e irracionales
+
+(a) Entre $1$ y $2$ están el racional $3/2$ y el irracional $\sqrt2$.
+
+(b) Entre $0$ y $0.1$ están $1/20=0.05$ y $\sqrt2/100$, aproximadamente $0.01414$.
+
+(c) Entre $2$ y $2.01$ están $2.005$ y $2+\sqrt2/1000$, aproximadamente $2.001414$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00FN tag="00FN" type="observacion" title="Completitud y ausencia de huecos" requiere="00FL,00FJ"}
+::: {#concept-00FN .editorial-text}
+### Completitud y ausencia de huecos
+
+La **completitud de $\mathbb R$** es la propiedad de que todo subconjunto no vacío de $\mathbb R$ acotado superiormente tiene **supremo** en $\mathbb R$. El supremo es la menor de sus cotas superiores.
+:::
+
+Esta propiedad se formaliza en Análisis real mediante resultados equivalentes y sus hipótesis. La densidad de los racionales no elimina sus huecos: sucesiones racionales pueden aproximarse a un irracional. No se identifica aquí completitud de los reales con continuidad de una función.
+
+::: {#exm-00FN .theorem-style-remark data-environment-tag="00FO"}
+## Completitud y ausencia de huecos
+
+(a) El conjunto $A=\{x\in\mathbb R:x^2<2\}$ está acotado superiormente y tiene supremo $\sqrt2$, aunque $\sqrt2\notin A$.
+
+(b) Para $B=(0,1)$, el supremo es $1$ y el ínfimo es $0$; ninguno pertenece a $B$.
+
+(c) Los intervalos cerrados encajados $[0,1/n]$ tienen un único punto común, $0$, al tender sus longitudes a cero.
+:::
+::::
+
+## Aproximación, error y notación científica
+
+:::: {.knowledge-object #tag-00FP tag="00FP" type="tecnica" title="Truncamiento, redondeo y cotas" requiere="00FF"}
+::: {#concept-00FP .editorial-text}
+### Truncamiento, redondeo y cotas
+
+**Truncar** una expansión decimal conserva las primeras posiciones y descarta las restantes. **Redondear** a una posición consiste en elegir el múltiplo de esa unidad decimal más cercano; los empates requieren una convención. Al redondear a $k$ decimales, el error absoluto no supera $\tfrac12 10^{-k}$.
+:::
+
+Para negativos, truncar la expansión hacia cero no es tomar la parte entera inferior. Aquí, en empates exactos, se redondea alejándose de cero. Una cota ofrece información controlada: para raíces no negativas se comparan cuadrados. La relación de aproximación debe escribirse con un símbolo distinto de igualdad.
+
+::: {#exm-00FP .theorem-style-remark data-environment-tag="00FQ"}
+## Truncamiento, redondeo y cotas
+
+(a) $1.41^2<2<1.42^2$ implica $1.41<\sqrt2<1.42$: se obtiene una cota inferior y otra superior.
+
+(b) Truncar $-1.239$ a dos decimales da $-1.23$; redondearlo da $-1.24$.
+
+(c) Al redondear $7.846$ a centésimas se obtiene $7.85$, con error absoluto no mayor que $0.005$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00FR tag="00FR" type="definicion" title="Error absoluto y relativo de una aproximación" requiere="00FP,00D1"}
+::: {#def-00FR .theorem-style-definition data-environment-tag="00FR"}
+## Error absoluto y relativo de una aproximación
+
+Para un valor exacto o de referencia $x$ y una aproximación $\widetilde x$, el **error absoluto** es $E_a=|\widetilde x-x|$. Si $x\ne0$, el **error relativo** es $E_r=E_a/|x|$; su expresión porcentual es $100E_r\,\%$.
+:::
+
+Un mismo error absoluto puede ser pequeño en una escala y grande en otra. Si la referencia no se conoce exactamente, se usan cotas en lugar de un error exacto. El error relativo no está definido para referencia cero.
+
+::: {#exm-00FR .theorem-style-remark data-environment-tag="00FS"}
+## Error absoluto y relativo de una aproximación
+
+(a) Aproximar $1/3$ por $0.33$ da $E_a=1/300$ y $E_r=(1/300)/(1/3)=1\,\%$.
+
+(b) Para $x=200$ y aproximación $198$, $E_a=2$ y $E_r=2/200=1\,\%$.
+
+(c) Si $x=\sqrt2$ se aproxima por $1.414$, las cotas $1.4142<x<1.4143$ permiten concluir $0.0002<E_a<0.0003$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00FT tag="00FT" type="tecnica" title="Notación científica y escala de un real" requiere="00FB,00D3,0059"}
+::: {#concept-00FT .editorial-text}
+### Notación científica y escala de un real
+
+La **notación científica** de un real $x\ne0$ es
+$$x=c\cdot10^k,\qquad k\in\mathbb Z,\quad1\le|c|<10.$$
+El coeficiente $c$ conserva el signo de $x$.
+:::
+
+La definición y las leyes de exponentes se desarrollan en [Potencias, raíces y logaritmos](../algebra/potencias-raices-logaritmos.qmd#tag-0059). Aquí se utiliza para aproximaciones y control de resultados. Cuando se habla de orden de magnitud se debe declarar si se usa la década o la potencia de diez más cercana.
+
+::: {#exm-00FT .theorem-style-remark data-environment-tag="00FU"}
+## Notación científica y escala de un real
+
+(a) $0.000072=7.2\cdot10^{-5}$: la mantisa está entre $1$ y $10$.
+
+(b) $4.60\cdot10^6$ representa $4\,600\,000$ y comunica tres cifras significativas.
+
+(c) Comparar $8.2\cdot10^4$ con $1.3\cdot10^5$ equivale a comparar $0.82\cdot10^5$ con $1.3\cdot10^5$; el segundo es mayor.
+:::
+::::
+
+## Conexiones y procedencia
+
+Desarrolla el capítulo 30 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). Se conecta con [Racionales](numeros-racionales.qmd), [Magnitudes y medición](magnitudes-medicion-unidades.qmd), [Ecuaciones e inecuaciones](../algebra/ecuaciones-inecuaciones.qmd) y [Funciones](../algebra/funciones.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).

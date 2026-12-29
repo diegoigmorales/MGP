@@ -1,0 +1,71 @@
+---
+title: "Pregunta 8 · PAES M1 Invierno — Admisión 2027"
+paes-question: 8
+knowledge-tag: "00AR"
+---
+
+Considera las siguientes botellas de agua y sus respectivas capacidades en L.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Cuál de las siguientes expresiones representa la diferencia de capacidad entre ambas botellas, en litros?
+
+
+::: {.answer-options}
+1. $(2 - 1) - \left(\frac{1}{4} + \frac{1}{8}\right)$
+1. $(2 - 1) + \left(\frac{1}{4} - \frac{1}{8}\right)$
+1. $(2 - 1) + \left(\frac{1}{8} - \frac{1}{4}\right)$
+1. $(2 + 1) - \left(\frac{1}{8} + \frac{1}{4}\right)$
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La botella mayor tiene capacidad $2\frac18\,\mathrm{L}$ y la menor, $1\frac14\,\mathrm{L}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+Se resta parte entera con parte entera y fracción con fracción, conservando el orden: $\left(2+\frac18\right)-\left(1+\frac14\right)=(2-1)+\left(\frac18-\frac14\right)$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se calcula la diferencia y se comparan valores. $2\frac18-1\frac14=\frac{17}{8}-\frac{10}{8}=\frac78$. Las alternativas valen, en orden, $\frac58$, $\frac98$, $\frac78$ y $\frac{21}{8}$. Solo C coincide.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Resta ambas fracciones, aunque la primera pertenece a la botella mayor y debe sumarse.
+- **B:** Resta la fracción menor de la mayor, sin respetar el orden de las botellas.
+- **D:** Suma las partes enteras en vez de restarlas.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B recoge la creencia de que siempre se resta lo menor de lo mayor. Es una concepción estable, así que se espera como distractor dominante hasta habilidades medias.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

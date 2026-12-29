@@ -1,0 +1,158 @@
+---
+title: "Lectura IRT de las 65 preguntas"
+description: "Cómo leer el análisis psicométrico de la PAES M1 de Invierno, Admisión 2027, y cuáles son sus límites."
+toc: true
+---
+
+La teoría de respuesta al ítem (IRT, por su sigla en inglés) relaciona la habilidad de una persona con la probabilidad de que responda bien una pregunta. Esta página explica cómo se usa esa idea en el análisis de cada ejercicio y reúne los resultados.
+
+::: {.callout-important}
+### Qué es oficial y qué es una estimación
+
+- **Oficial:** la clave, las preguntas excluidas del puntaje y el modelo psicométrico que DEMRE declara usar.
+- **Juicio de MGP:** la dificultad estimada, el error probable detrás de cada alternativa, el distractor más competitivo y la clasificación por contenido y habilidad.
+
+No encontramos publicadas las dificultades ni la distribución de respuestas de cada pregunta de esta forma. Por eso ninguna estimación de esta página es un parámetro calibrado.
+:::
+
+## El modelo de la PAES
+
+El [informe técnico de DEMRE](https://portaldemre.demre.cl/investigacion/documentos/informes/informe-tecnico-paes-capitulo-04.pdf) señala que la PAES usa el modelo de Rasch:
+
+$$
+P(\theta)=\frac{e^{\theta-\delta}}{1+e^{\theta-\delta}}
+$$
+
+Aquí $\theta$ es la habilidad de la persona y $\delta$ es la dificultad de la pregunta. Ambas se expresan en la misma escala.
+
+| $\theta-\delta$ | Situación | Probabilidad de acertar |
+|-----------:|--------------------------------|---------------:|
+| $-2$ | La pregunta es muy difícil para la persona | $0.12$ |
+| $-1$ | La pregunta es algo difícil | $0.27$ |
+| $0$ | Habilidad y dificultad coinciden | $0.50$ |
+| $1$ | La pregunta es algo fácil | $0.73$ |
+| $2$ | La pregunta es muy fácil | $0.88$ |
+
+Tres consecuencias ayudan a leer el análisis:
+
+- El modelo estima solo la dificultad de cada pregunta. No estima una discriminación propia ni un parámetro de azar.
+- Una pregunta informa más sobre las personas cuya habilidad es cercana a su dificultad, porque $P(1-P)$ es máximo cuando $P=0.5$.
+- Todas las preguntas consideradas valen lo mismo en el puntaje, aunque su dificultad sea distinta.
+
+## Cómo se analizan los errores
+
+El modelo de Rasch distingue solo entre respuesta correcta e incorrecta. No dice qué alternativa incorrecta se elige. Para estudiar eso se observa cuántas personas marcan cada alternativa en distintos niveles de habilidad. En una pregunta que funciona bien, la clave se elige más a medida que aumenta la habilidad y los distractores se eligen menos.
+
+En cada ejercicio, el análisis propone qué error lleva a cada distractor y en qué niveles se espera que atraiga respuestas. Son hipótesis que se pueden comprobar con datos. Cuando no se reconoce una ruta clara hacia una alternativa, se dice expresamente.
+
+La dificultad estimada considera la cantidad de pasos, la carga de lectura, la presencia de distractores que contienen razonamiento parcialmente correcto y la posibilidad de resolver probando alternativas. Se resume en tres niveles:
+
+- **Baja**, 26 preguntas: uno o dos pasos directos y distractores fáciles de descartar.
+- **Media**, 34 preguntas: hay que elegir los datos, coordinar pasos o superar un error frecuente.
+- **Alta**, 5 preguntas: hay que coordinar varias condiciones o razonar de manera inversa.
+
+## Errores que se repiten
+
+Algunos distractores de preguntas distintas parecen responder al mismo error. Estos grupos sirven para diagnosticar mejor que una pregunta aislada.
+
+| Error probable | Alternativas donde aparece |
+|---|---|
+| Aplicar el porcentaje a una base equivocada | [18 C](pregunta-18.qmd), [20 B y C](pregunta-20.qmd), [21 C](pregunta-21.qmd) |
+| Tratar el porcentaje como una cantidad absoluta | [15 A](pregunta-15.qmd), [43 D](pregunta-43.qmd) |
+| Confundir la razón entre partes con la razón entre parte y total | [14 B](pregunta-14.qmd), [63 C](pregunta-63.qmd) |
+| Razonar de manera aditiva donde la relación es multiplicativa | [25 C](pregunta-25.qmd), [27 D](pregunta-27.qmd) |
+| Incluir o excluir mal el valor extremo | [31 A](pregunta-31.qmd), [52 A](pregunta-52.qmd), [54 A](pregunta-54.qmd) |
+| Entregar un resultado intermedio | [11 B](pregunta-11.qmd), [23 B](pregunta-23.qmd), [30 D](pregunta-30.qmd), [36 A y C](pregunta-36.qmd) |
+| Notar un resultado erróneo sin ubicar su origen | [9 D](pregunta-09.qmd), [24 D](pregunta-24.qmd), [28 D](pregunta-28.qmd), [41 D](pregunta-41.qmd), [62 D](pregunta-62.qmd) |
+| Reemplazar una transformación isométrica por otra | [47 C](pregunta-47.qmd), [48 C y D](pregunta-48.qmd), [49 D](pregunta-49.qmd) |
+
+Las preguntas 52 y 54 piden casi lo mismo: interpretar “como mínimo” y “o más” en una tabla de frecuencias. El modelo supone que, para una misma habilidad, las respuestas a preguntas distintas son independientes. En este par convendría comprobarlo.
+
+## Resumen por pregunta
+
+El asterisco indica que la pregunta no se considera en el cálculo del puntaje. DEMRE incluye preguntas de este tipo en la prueba, y su exclusión no permite concluir que tengan un defecto.
+
+| Pregunta | Clave | Eje | Contenido | Habilidad | Dificultad estimada | Distractor más competitivo |
+|---:|:---:|---|---|---|---|:---:|
+| [1](pregunta-01.qmd) | D | Números | Enteros y racionales | Resolver problemas | Baja | A |
+| [2](pregunta-02.qmd) | C | Números | Enteros y racionales | Resolver problemas | Baja | B |
+| [3](pregunta-03.qmd) | B | Números | Enteros y racionales | Resolver problemas | Baja | D |
+| [4](pregunta-04.qmd) | C | Álgebra y funciones | Expresiones algebraicas | Modelar | Baja | B |
+| [5](pregunta-05.qmd) | A | Números | Enteros y racionales | Resolver problemas | Media | B |
+| [6](pregunta-06.qmd) | C | Números | Enteros y racionales | Argumentar | Media | B |
+| [7](pregunta-07.qmd) | A* | Números | Potencias y raíces enésimas | Resolver problemas | Media | C |
+| [8](pregunta-08.qmd) | C | Números | Enteros y racionales | Representar | Media | B |
+| [9](pregunta-09.qmd) | B | Números | Enteros y racionales | Argumentar | Media | D |
+| [10](pregunta-10.qmd) | D | Números | Porcentaje | Modelar | Baja | C |
+| [11](pregunta-11.qmd) | C | Números | Enteros y racionales | Resolver problemas | Alta | B |
+| [12](pregunta-12.qmd) | A | Álgebra y funciones | Proporcionalidad | Modelar | Baja | B |
+| [13](pregunta-13.qmd) | D | Números | Porcentaje | Resolver problemas | Baja | C |
+| [14](pregunta-14.qmd) | A | Números | Enteros y racionales | Resolver problemas | Media | B |
+| [15](pregunta-15.qmd) | C | Números | Porcentaje | Resolver problemas | Baja | A |
+| [16](pregunta-16.qmd) | A | Probabilidad y estadística | Tablas, gráficos y promedio | Representar | Baja | D |
+| [17](pregunta-17.qmd) | D | Números | Porcentaje | Resolver problemas | Media | C |
+| [18](pregunta-18.qmd) | A | Números | Porcentaje | Representar | Media | C |
+| [19](pregunta-19.qmd) | C | Números | Porcentaje | Representar | Baja | D |
+| [20](pregunta-20.qmd) | A | Números | Porcentaje | Resolver problemas | Media | B |
+| [21](pregunta-21.qmd) | D | Números | Porcentaje | Resolver problemas | Alta | C |
+| [22](pregunta-22.qmd) | A* | Números | Potencias y raíces enésimas | Representar | Media | B |
+| [23](pregunta-23.qmd) | D | Números | Potencias y raíces enésimas | Resolver problemas | Media | B |
+| [24](pregunta-24.qmd) | C | Números | Potencias y raíces enésimas | Argumentar | Media | D |
+| [25](pregunta-25.qmd) | D | Números | Potencias y raíces enésimas | Modelar | Media | B |
+| [26](pregunta-26.qmd) | B | Álgebra y funciones | Proporcionalidad | Resolver problemas | Baja | C |
+| [27](pregunta-27.qmd) | C | Álgebra y funciones | Proporcionalidad | Resolver problemas | Media | D |
+| [28](pregunta-28.qmd) | B | Álgebra y funciones | Proporcionalidad | Argumentar | Media | D |
+| [29](pregunta-29.qmd) | A | Álgebra y funciones | Proporcionalidad | Resolver problemas | Media | B |
+| [30](pregunta-30.qmd) | A | Álgebra y funciones | Ecuaciones e inecuaciones de primer grado | Modelar | Media | D |
+| [31](pregunta-31.qmd) | B | Álgebra y funciones | Ecuaciones e inecuaciones de primer grado | Representar | Baja | A |
+| [32](pregunta-32.qmd) | A | Álgebra y funciones | Ecuaciones e inecuaciones de primer grado | Modelar | Media | C |
+| [33](pregunta-33.qmd) | D | Álgebra y funciones | Sistemas de ecuaciones lineales | Resolver problemas | Media | C |
+| [34](pregunta-34.qmd) | C | Álgebra y funciones | Función cuadrática y ecuaciones de segundo grado | Resolver problemas | Media | D |
+| [35](pregunta-35.qmd) | B | Álgebra y funciones | Función lineal y afín | Modelar | Baja | A |
+| [36](pregunta-36.qmd) | D | Álgebra y funciones | Expresiones algebraicas | Resolver problemas | Media | B |
+| [37](pregunta-37.qmd) | B | Álgebra y funciones | Función lineal y afín | Representar | Baja | A |
+| [38](pregunta-38.qmd) | B | Álgebra y funciones | Función lineal y afín | Representar | Baja | D |
+| [39](pregunta-39.qmd) | C | Álgebra y funciones | Función cuadrática y ecuaciones de segundo grado | Resolver problemas | Media | B |
+| [40](pregunta-40.qmd) | B | Álgebra y funciones | Función cuadrática y ecuaciones de segundo grado | Modelar | Baja | C |
+| [41](pregunta-41.qmd) | C | Geometría | Figuras geométricas | Argumentar | Baja | D |
+| [42](pregunta-42.qmd) | B* | Geometría | Figuras geométricas | Resolver problemas | Media | C |
+| [43](pregunta-43.qmd) | B | Geometría | Cuerpos geométricos | Resolver problemas | Media | D |
+| [44](pregunta-44.qmd) | A | Geometría | Cuerpos geométricos | Modelar | Baja | D |
+| [45](pregunta-45.qmd) | B* | Geometría | Cuerpos geométricos | Modelar | Media | A |
+| [46](pregunta-46.qmd) | D | Geometría | Transformaciones isométricas y plano cartesiano | Representar | Baja | A |
+| [47](pregunta-47.qmd) | D | Geometría | Transformaciones isométricas y plano cartesiano | Representar | Media | A |
+| [48](pregunta-48.qmd) | A | Geometría | Transformaciones isométricas y plano cartesiano | Representar | Media | B |
+| [49](pregunta-49.qmd) | B | Geometría | Transformaciones isométricas y plano cartesiano | Representar | Baja | D |
+| [50](pregunta-50.qmd) | D | Geometría | Transformaciones isométricas y plano cartesiano | Argumentar | Alta | C |
+| [51](pregunta-51.qmd) | D* | Geometría | Figuras geométricas | Resolver problemas | Media | C |
+| [52](pregunta-52.qmd) | C | Probabilidad y estadística | Tablas, gráficos y promedio | Resolver problemas | Baja | A |
+| [53](pregunta-53.qmd) | D | Probabilidad y estadística | Tablas, gráficos y promedio | Argumentar | Baja | A |
+| [54](pregunta-54.qmd) | B | Probabilidad y estadística | Tablas, gráficos y promedio | Representar | Baja | A |
+| [55](pregunta-55.qmd) | D | Probabilidad y estadística | Tablas, gráficos y promedio | Representar | Media | B |
+| [56](pregunta-56.qmd) | B | Probabilidad y estadística | Tablas, gráficos y promedio | Argumentar | Media | D |
+| [57](pregunta-57.qmd) | C | Probabilidad y estadística | Tablas, gráficos y promedio | Resolver problemas | Media | B |
+| [58](pregunta-58.qmd) | B | Probabilidad y estadística | Tablas, gráficos y promedio | Argumentar | Alta | A |
+| [59](pregunta-59.qmd) | C | Probabilidad y estadística | Tablas, gráficos y promedio | Resolver problemas | Baja | B |
+| [60](pregunta-60.qmd) | B | Probabilidad y estadística | Tablas, gráficos y promedio | Representar | Media | C |
+| [61](pregunta-61.qmd) | A | Probabilidad y estadística | Medidas de posición | Representar | Media | B |
+| [62](pregunta-62.qmd) | C | Probabilidad y estadística | Medidas de posición | Argumentar | Alta | D |
+| [63](pregunta-63.qmd) | D | Probabilidad y estadística | Reglas de las probabilidades | Resolver problemas | Baja | C |
+| [64](pregunta-64.qmd) | C | Probabilidad y estadística | Reglas de las probabilidades | Argumentar | Media | D |
+| [65](pregunta-65.qmd) | B | Probabilidad y estadística | Reglas de las probabilidades | Representar | Baja | D |
+
+## Cómo calibrar estas estimaciones
+
+Para reemplazar los juicios por estadísticas se necesitan respuestas reales:
+
+1. Reunir la alternativa marcada por cada persona en cada pregunta, sin datos que la identifiquen.
+2. Calcular el porcentaje de acierto y la frecuencia de cada alternativa por nivel de puntaje.
+3. Ajustar el modelo de Rasch para estimar $\delta$ y revisar el ajuste de cada pregunta.
+4. Comparar los resultados con las hipótesis de esta página y corregir las que no se cumplan.
+
+Los datos pueden provenir de una aplicación propia o de una solicitud a DEMRE. Con un curso se pueden revisar los errores frecuentes. Para obtener dificultades estables se necesita una muestra mucho mayor, habitualmente de cientos de personas. Las dificultades de un grupo propio, además, no quedan en la escala oficial.
+
+## Fuentes
+
+- DEMRE, [prueba oficial de Competencia Matemática M1, Invierno, Admisión 2027, Forma 111](https://demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf).
+- DEMRE, [clavijero de la Forma 111](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf).
+- DEMRE, [informe técnico PAES, capítulo 4: procesamiento y análisis de datos](https://portaldemre.demre.cl/investigacion/documentos/informes/informe-tecnico-paes-capitulo-04.pdf).

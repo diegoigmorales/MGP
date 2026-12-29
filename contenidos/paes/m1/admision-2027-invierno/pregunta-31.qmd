@@ -1,0 +1,71 @@
+---
+title: "Pregunta 31 · PAES M1 Invierno — Admisión 2027"
+paes-question: 31
+knowledge-tag: "00BE"
+---
+
+En la siguiente infografía se presenta información respecto a la rapidez máxima permitida en zonas de escuela.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿En cuál de las siguientes gráficas se representan únicamente todas las posibles rapideces de un vehículo, en $\mathrm{km\,h^{-1}}$, con las que puede transitar en zona de escuela en horario de entrada y salida de clases?
+
+
+::: {.answer-options}
+1. (imagen)
+1. (imagen)
+1. (imagen)
+1. (imagen)
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La infografía indica que los vehículos no deben circular a más de $30\,\mathrm{km\,h^{-1}}$ en los horarios de entrada y salida. Las gráficas son: A, entre $0$ y $30$ con ambos extremos abiertos; B, entre $0$ y $30$ con $0$ abierto y $30$ cerrado; C, desde $30$ abierto hacia la derecha; D, desde $30$ cerrado hacia la derecha.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+“No más de $30$” significa que se permite $30$ y todo valor menor. Un vehículo que transita tiene rapidez positiva. El conjunto es $0<v\le30$: extremo abierto en $0$ y cerrado en $30$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueban valores. $50$ está prohibido, lo que descarta C y D. $30$ está permitido, lo que descarta A, donde ese extremo está abierto. Queda B.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Interpreta “no más de $30$” como “menos de $30$”.
+- **C:** Interpreta la condición como “más de $30$”.
+- **D:** Interpreta la condición como “al menos $30$”.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Ecuaciones e inecuaciones de primer grado.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A domina el sentido de la desigualdad y falla solo en el extremo, por lo que debería atraer habilidades mayores que C y D.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

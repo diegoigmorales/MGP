@@ -1,0 +1,78 @@
+---
+title: "Pregunta 64 · PAES M1 Invierno — Admisión 2027"
+paes-question: 64
+knowledge-tag: "00CB"
+---
+
+Una ruleta está dividida en nueve partes de igual área, como se representa a continuación:
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Un juego consiste en realizar $3$ giros de la ruleta, pero si en algunos de esos giros se obtiene un fantasma, se termina el juego y no se puede seguir girando la ruleta y el premio es la suma de lo obtenido en cada giro. Por cada estrella que se obtenga se ganan $\$50\,000$ y por cada diamante que se obtenga se ganan $\$100\,000$.
+
+La probabilidad de ganar exactamente $\$100\,000$ en un juego se calcula con la siguiente expresión:
+$$
+\frac{4}{9} \cdot \frac{4}{9} \cdot \frac{2}{9} + \frac{3}{9} \cdot \frac{2}{9}
+$$
+
+¿Qué representa el término $\dfrac{4}{9} \cdot \dfrac{4}{9} \cdot \dfrac{2}{9}$ en la expresión anterior?
+
+
+::: {.answer-options}
+1. La probabilidad de sacar un diamante en el primer lanzamiento y una estrella en el segundo.
+1. La probabilidad de sacar un diamante en el primer lanzamiento y un fantasma en el segundo.
+1. La probabilidad de sacar una estrella en el primer lanzamiento, una estrella en el segundo y un fantasma en el tercero.
+1. La probabilidad de sacar dos estrellas en los dos primeros lanzamientos y un diamante en el tercero.
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La ruleta tiene $4$ estrellas, $3$ diamantes y $2$ fantasmas.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+Las probabilidades en cada giro son $\frac49$ para estrella, $\frac39$ para diamante y $\frac29$ para fantasma. El término $\frac49\cdot\frac49\cdot\frac29$ corresponde a estrella, estrella y fantasma, en ese orden.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se buscan las formas de ganar exactamente $\$100\,000$. Se puede obtener estrella, estrella y fantasma, o bien diamante y fantasma. Tres giros sin fantasma entregan al menos $\$150\,000$. El segundo término, $\frac39\cdot\frac29$, es diamante y fantasma. El primero es el otro caso.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Tendría probabilidad $\frac39\cdot\frac49$ y no considera el tercer factor.
+- **B:** Describe el segundo término de la suma.
+- **D:** Tendría probabilidad $\frac49\cdot\frac49\cdot\frac39$ y un premio de $\$200\,000$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Reglas de las probabilidades.
+- **Habilidad principal:** Argumentar.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D reconoce las dos estrellas y falla en el último factor, por lo que debería ser el distractor más cercano. B depende de confundir los términos de la expresión.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

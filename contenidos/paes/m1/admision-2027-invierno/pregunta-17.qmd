@@ -1,0 +1,92 @@
+---
+title: "Pregunta 17 · PAES M1 Invierno — Admisión 2027"
+paes-question: 17
+knowledge-tag: "00B0"
+---
+
+Para arrendar botes en una empresa se debe enviar una solicitud. En la siguiente figura se representa una solicitud que está en estado de “Aprobada” y le falta pasar por los últimos tres estados.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Para calcular el progreso de las últimas $20$ solicitudes, la empresa calcula el porcentaje de ellas que está o ya ha pasado el estado “Aprobada”.
+
+En la siguiente tabla se presentan las últimas $20$ solicitudes:
+
+$$
+\begin{array}{c|c|c|c}
+\text{Solicitud} & \text{Estado} & \text{Solicitud} & \text{Estado} \\
+\hline
+1 & \text{Enviada} & 11 & \text{En curso} \\
+2 & \text{En curso} & 12 & \text{En curso} \\
+3 & \text{En curso} & 13 & \text{En curso} \\
+4 & \text{Finalizada} & 14 & \text{Enviada} \\
+5 & \text{Finalizada} & 15 & \text{Enviada} \\
+6 & \text{Pagada} & 16 & \text{Pagada} \\
+7 & \text{Enviada} & 17 & \text{Finalizada} \\
+8 & \text{Aprobada} & 18 & \text{Aprobada} \\
+9 & \text{Enviada} & 19 & \text{Pagada} \\
+10 & \text{Pagada} & 20 & \text{Pagada}
+\end{array}
+$$
+
+¿Cuál es el porcentaje de las solicitudes que está o ya ha pasado por el estado “Aprobada”?
+
+
+::: {.answer-options}
+1. $13\,\%$
+1. $15\,\%$
+1. $65\,\%$
+1. $75\,\%$
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La secuencia de estados es Enviada, Aprobada, Pagada, En curso y Finalizada.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+Las únicas solicitudes que no han llegado a “Aprobada” son las que siguen en “Enviada”: la $1$, $7$, $9$, $14$ y $15$. Son $5$ de $20$, así que las demás son $15$: $\frac{15}{20}=75\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuentan directamente los estados que cumplen: $2$ aprobadas, $5$ pagadas, $5$ en curso y $3$ finalizadas. Suman $15$, y $\frac{15}{20}\cdot100\,\%=75\,\%$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Excluye las dos que están en “Aprobada” y entrega el conteo, $13$, como porcentaje.
+- **B:** Cuenta bien, pero entrega la cantidad, $15$, como porcentaje.
+- **C:** Excluye las que están en “Aprobada”: $\frac{13}{20}=65\,\%$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C depende de leer mal la condición “está o ya ha pasado”, no del cálculo. Puede atraer a personas con buena habilidad y poca precisión lectora.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

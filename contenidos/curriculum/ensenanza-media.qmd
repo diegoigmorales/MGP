@@ -1,0 +1,14 @@
+---
+title: Enseñanza media
+description: Objetivos de aprendizaje de Matemática de primero a cuarto medio.
+number-sections: false
+toc: true
+toc-depth: 3
+format:
+  html:
+    title: Enseñanza media
+    include-in-header:
+    - text: <meta http-equiv="refresh" content="0; url=index.html#oa-primero-medio">
+---
+
+Estos objetivos forman parte de [Objetivos de aprendizaje](index.qmd#oa-primero-medio) en el capítulo Sistema curricular chileno.

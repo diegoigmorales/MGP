@@ -1,0 +1,57 @@
+---
+title: "Pregunta 14 · PAES M1 Invierno — Admisión 2027"
+paes-question: 14
+knowledge-tag: "00AX"
+---
+
+En una prueba, el índice de dificultad de una pregunta se calcula como $\dfrac{c}{n}$, tal que $c$ es la cantidad de personas que respondieron correctamente la pregunta y $n$ es el total de personas que la respondieron. Considera una pregunta que fue respondida correctamente por $280$ personas e incorrectamente por $560$ personas. ¿Cuál es el índice de dificultad de esa pregunta?
+
+
+::: {.answer-options}
+1. $\dfrac{1}{3}$
+1. $\dfrac{1}{2}$
+1. $\dfrac{2}{3}$
+1. $2$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Respondieron $280+560=840$ personas. El índice es $\frac{280}{840}=\frac13$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Hay dos respuestas incorrectas por cada correcta, porque $560=2\cdot280$. De cada tres personas acertó una: el índice es $\frac13$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Divide correctas por incorrectas, $\frac{280}{560}$, y no por el total.
+- **C:** Calcula la proporción de respuestas incorrectas, $\frac{560}{840}$.
+- **D:** Divide incorrectas por correctas, $\frac{560}{280}$. Un índice mayor que $1$ no es posible aquí.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B confunde la razón entre partes con la razón entre parte y total, error frecuente que puede persistir en habilidades medias. El contenido del ítem es la dificultad de la teoría clásica: allí un valor mayor indica una pregunta más fácil, al revés que $\delta$ en el modelo de Rasch.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

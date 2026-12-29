@@ -1,0 +1,57 @@
+---
+title: "Pregunta 2 · PAES M1 Invierno — Admisión 2027"
+paes-question: 2
+knowledge-tag: "00AL"
+---
+
+Una persona compra manzanas en cajas de $24$ unidades para vender en su local. Si esta persona hace un pedido de $45$ de estas cajas, pero le llegaron solo $38$ cajas, ¿cuántas manzanas le faltaron en el pedido?
+
+
+::: {.answer-options}
+1. $42$
+1. $148$
+1. $168$
+1. $278$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+Faltaron $45-38=7$ cajas. Como cada una trae $24$ manzanas, faltaron $7\cdot24=168$ manzanas.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se comparan los totales: se pidieron $45\cdot24=1080$ manzanas y llegaron $38\cdot24=912$. Faltaron $1080-912=168$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Pierde el valor posicional al multiplicar: $7\cdot2+7\cdot4=42$, como si el $2$ de $24$ fueran unidades.
+- **B:** Olvida la reserva: escribe el $8$ de $7\cdot4=28$, no suma las $2$ decenas a $7\cdot2=14$ y obtiene $148$.
+- **D:** No se reconoce una ruta única. La estimación $7\cdot25=175$ permite descartarla.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+El planteamiento es directo; los distractores A y B detectan errores de algoritmo, no de comprensión. Se espera que las tres curvas de error decaigan temprano.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

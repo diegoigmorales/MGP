@@ -1,0 +1,73 @@
+---
+title: "Pregunta 38 · PAES M1 Invierno — Admisión 2027"
+paes-question: 38
+knowledge-tag: "00BL"
+---
+
+El peso $p$ en newtons ($\mathrm{N}$) de un cuerpo depende de su masa $m$ en kilogramos, y se modela mediante la expresión $p = g \cdot m$, tal que $g$ es una constante que depende del planeta donde se encuentre el cuerpo.
+
+En Mercurio, el valor de $g$ es aproximadamente $3.7\,\mathrm{m\,s^{-2}}$, de manera que se puede establecer el siguiente gráfico:
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Si el valor de $g$ en la Tierra es aproximadamente $10\,\mathrm{m\,s^{-2}}$, ¿cuál de los siguientes gráficos podría representar el peso en función de la masa en Mercurio y en la Tierra?
+
+
+::: {.answer-options}
+1. (imagen)
+1. (imagen)
+1. (imagen)
+1. (imagen)
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+El gráfico inicial muestra para Mercurio una recta desde el origen que pasa por $10\,\mathrm{kg}$ y $37\,\mathrm{N}$. La recta de la Tierra aparece así: en A, desde el origen y menos inclinada; en B, desde el origen y más inclinada; en C, con intercepto positivo y menos inclinada; en D, con intercepto positivo y más inclinada.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+En la Tierra, $p=10m$. Es una recta que pasa por el origen y tiene pendiente $10$, mayor que $3.7$. Debe ser más inclinada que la de Mercurio: gráfico B.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se evalúan dos masas. Con $0\,\mathrm{kg}$ el peso es $0\,\mathrm{N}$, lo que descarta C y D. Con $10\,\mathrm{kg}$ el peso en la Tierra es $100\,\mathrm{N}$, mayor que $37\,\mathrm{N}$, lo que descarta A.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Invierte la relación entre la constante y la inclinación.
+- **C:** Agrega un peso inicial y además invierte la inclinación.
+- **D:** Reconoce la mayor inclinación, pero no que sin masa el peso es cero.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función lineal y afín.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D separa a quienes comparan pendientes de quienes además exigen pasar por el origen. Se espera como el distractor más persistente.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

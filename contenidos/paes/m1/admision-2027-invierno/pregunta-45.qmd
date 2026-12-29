@@ -1,0 +1,76 @@
+---
+title: "Pregunta 45 · PAES M1 Invierno — Admisión 2027"
+paes-question: 45
+knowledge-tag: "00BS"
+---
+
+En la figura adjunta se explican los términos “DAP” y “altura comercial” que se utilizan en la industria de producción forestal.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+El volumen de madera que se obtiene de un cedro se calcula con la expresión
+$$
+\frac{3}{4}\pi \left(\frac{\text{DAP}}{2}\right)^2 \cdot \text{altura comercial}.
+$$
+
+¿Cuál es el volumen de madera que se obtendrá de un cedro de altura comercial de $6\,\mathrm{m}$ y DAP de $0.4\,\mathrm{m}$?
+
+
+::: {.answer-options}
+1. $0.72\pi\,\mathrm{m^3}$
+1. $0.18\pi\,\mathrm{m^3}$
+1. $0.039\pi\,\mathrm{m^3}$
+1. $0.156\pi\,\mathrm{m^3}$
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+El DAP es el diámetro del árbol medido a $1.3\,\mathrm{m}$ de la base. La altura comercial llega hasta donde el tronco es recto.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+Se reemplaza: $\frac34\pi\left(\frac{0.4}{2}\right)^2\cdot6=\frac34\pi\cdot0.04\cdot6=0.18\pi\,\mathrm{m^3}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se interpreta la fórmula como tres cuartos de un cilindro. El radio es $0.2\,\mathrm{m}$ y el cilindro completo tiene volumen $\pi\cdot0.2^2\cdot6=0.24\pi$. Tres cuartos de ese valor son $0.18\pi\,\mathrm{m^3}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Usa el diámetro como radio: $\frac34\pi\cdot0.4^2\cdot6=0.72\pi$.
+- **C:** Usa $1.3\,\mathrm{m}$ como altura: $\frac34\pi\cdot0.04\cdot1.3=0.039\pi$.
+- **D:** Comete ambos errores: $\frac34\pi\cdot0.16\cdot1.3=0.156\pi$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Cuerpos geométricos.
+- **Habilidad principal:** Modelar.
+- **Teoría necesaria:** [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** no; DEMRE la excluyó del cálculo.
+
+A detecta la confusión entre diámetro y radio. C usa un dato de la figura que no participa en la fórmula. D combina ambos y debería ser el menos elegido.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

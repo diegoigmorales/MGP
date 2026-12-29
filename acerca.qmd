@@ -1,0 +1,94 @@
+---
+pagetitle: "Sobre MGP"
+description: "Propósito, público, alcance y criterios editoriales de Matemática para Gañanes y Patanes."
+toc: true
+toc-depth: 2
+number-sections: false
+---
+
+# Sobre MGP {.unnumbered}
+
+## Qué es MGP
+
+**Matemática para Gañanes y Patanes (MGP)** es una obra abierta de referencia orientada principalmente a profesores de matemática. Reúne y conecta conocimiento matemático, didáctico, curricular, evaluativo y metodológico para facilitar su consulta, recuperación y profundización profesional.
+
+No está concebida como un curso que deba seguirse linealmente. Puede consultarse desde un contenido, un problema, una evaluación, una habilidad, un error o una pregunta profesional concreta.
+
+## Objetivo
+
+> **MGP tiene como objetivo organizar, desarrollar y conectar conocimiento matemático y profesional relevante para la enseñanza de la matemática, de modo que profesores de matemática puedan consultar, recuperar, profundizar y relacionar contenidos disciplinares, didácticos, curriculares, evaluativos y metodológicos en una única obra de referencia.**
+
+## El problema que busca resolver
+
+La formación y el ejercicio de un profesor reúnen conocimientos adquiridos en momentos, cursos y fuentes diferentes. Parte de ese conocimiento puede dejar de estar inmediatamente disponible; otra parte permanece dispersa entre textos matemáticos, artículos, documentos curriculares, evaluaciones, apuntes y experiencia de aula.
+
+MGP responde a esa dispersión. Busca permitir que un concepto pueda recuperarse con su estructura, sus fundamentos y sus conexiones profesionales, con suficiente profundidad para comprenderlo y con suficiente síntesis para consultarlo cuando se necesita.
+
+La obra no pretende sustituir libros especializados ni convertir el olvido en una deficiencia profesional. Funciona como una memoria externa organizada que orienta hacia fuentes más profundas cuando corresponde.
+
+## Para quién está pensado
+
+El público principal de MGP son los **profesores de matemática**.
+
+También puede resultar útil para:
+
+- estudiantes de pedagogía en matemática;
+- formadores de profesores;
+- investigadores en educación matemática;
+- investigadores y profesionales de evaluación y medición educativa;
+- profesionales vinculados con currículo, formación docente y políticas educativas;
+- otros lectores con interés profesional o académico en la enseñanza de la matemática.
+
+**MGP no está diseñado como plataforma de estudio dirigida directamente a estudiantes escolares.** Las preguntas PAES y de otras evaluaciones se incorporan como objetos de análisis matemático, curricular, didáctico y evaluativo, no como un preuniversitario o solucionario.
+
+## Qué conocimiento reúne
+
+El horizonte editorial integra cinco dominios:
+
+- **Conocimiento profesional y enseñanza:** tareas, representaciones, planificación, evaluación, resolución de problemas, heurismos, errores y análisis profesional.
+- **Matemática escolar:** contenidos escolares desarrollados con profundidad suficiente para comprender qué se enseña, cómo se relaciona y por qué funciona.
+- **Fundamentos universitarios y aplicaciones:** conocimientos para recuperar fundamentos disciplinares y ampliar el horizonte matemático del profesor.
+- **Currículo, evaluación y desarrollo profesional:** currículo chileno, PAES, SIMCE, END, ECEP, estándares y formación docente.
+- **Psicometría, observatorio e investigación:** medición educativa, análisis de resultados y métodos de investigación.
+
+La [tabla de contenidos maestra](docs/tabla-contenidos-maestra.md) describe ese alcance proyectado. La navegación pública muestra solamente el contenido disponible, en el orden de esa tabla y con numeración consecutiva provisional.
+
+## Cómo se organiza
+
+El contenido desarrollado se organiza en partes, capítulos, secciones y subsecciones. Además, MGP utiliza objetos reutilizables —definiciones, técnicas, problemas, preguntas, errores y otros— que pueden relacionarse transversalmente.
+
+Un problema puede conectarse simultáneamente con un contenido matemático, una habilidad, un prerrequisito, una evaluación y una referencia curricular. Las colecciones permiten recuperar conjuntos de objetos, pero no se convierten por ello en capítulos.
+
+Los identificadores permanentes, referencias cruzadas y relaciones permiten reorganizar la obra sin perder la identidad de sus objetos.
+
+## Criterio editorial
+
+MGP busca un equilibrio entre síntesis y profundidad: **contenido detallado y amplio, pero organizado para la consulta profesional**.
+
+Según el tema, una exposición puede incluir:
+
+- definiciones y fundamentos;
+- demostraciones o justificaciones;
+- representaciones y métodos alternativos;
+- ejemplos, no ejemplos y contraejemplos;
+- errores frecuentes y distractores;
+- conexiones curriculares y evaluativas;
+- aplicaciones y referencias para profundizar.
+
+La obra procura distinguir aquello que es conocimiento matemático, evidencia investigativa, material oficial, interpretación documentada o propuesta propia de MGP.
+
+## Fuentes y evidencia
+
+MGP puede utilizar bibliografía matemática, investigación en educación matemática, documentos curriculares oficiales, publicaciones de DEMRE, Agencia de Calidad, Mineduc y CPEIP, evaluaciones nacionales e internacionales, literatura psicométrica y datos públicos.
+
+Las fuentes externas deben identificarse con claridad. Los materiales oficiales conservan su autoría y condiciones de uso; ante discrepancias, prevalece la fuente original. Las preguntas creadas para MGP se identifican como originales, y las inferencias propias deben distinguirse de las afirmaciones de una fuente.
+
+## Desarrollo, autoría y colaboración
+
+MGP es un proyecto independiente desarrollado y mantenido por **Diego Morales**. Se encuentra en desarrollo continuo: la arquitectura maestra representa el alcance previsto, no una afirmación de que todos sus capítulos estén terminados.
+
+El proyecto no representa ni está afiliado al DEMRE, a la Universidad de Chile ni a otra institución educativa.
+
+Se pueden proponer correcciones, fuentes, explicaciones, métodos alternativos y mejoras de accesibilidad mediante las [incidencias del repositorio](https://github.com/diegoigmorales/MGP/issues). Las contribuciones extensas deben acordar previamente su autoría, procedencia y condiciones de incorporación.
+
+El repositorio todavía no declara una licencia general de reutilización. Hasta que exista una licencia expresa, no debe suponerse autorización para copiar, adaptar o redistribuir su contenido más allá de lo permitido por la legislación aplicable. Los materiales de terceros conservan sus propios derechos y licencias.

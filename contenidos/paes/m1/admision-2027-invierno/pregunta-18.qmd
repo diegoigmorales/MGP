@@ -1,0 +1,78 @@
+---
+title: "Pregunta 18 · PAES M1 Invierno — Admisión 2027"
+paes-question: 18
+knowledge-tag: "00B1"
+---
+
+En la siguiente tabla se presenta la cantidad de licencias de conducir tramitadas a mujeres durante el 2021 por clase.
+
+$$
+\begin{array}{c|c}
+\text{Clase} & \text{Cantidad} \\
+\hline
+A1 & 244 \\
+A2 & 3617 \\
+A3 & 1962 \\
+A4 & 1535 \\
+A5 & 199 \\
+B & 248\,700 \\
+C & 5859 \\
+D & 3734 \\
+E & 7 \\
+F & 687 \\
+\hline
+\text{Total} & 266\,544
+\end{array}
+$$
+
+¿Cuál de las siguientes expresiones representa el porcentaje de licencias clase A1 que se tramitaron, con respecto al total de licencias cuya clase comienza con la letra A?
+
+
+::: {.answer-options}
+1. $\dfrac{244 \cdot 100}{7557}\,\%$
+1. $\dfrac{244}{7557 \cdot 100}\,\%$
+1. $\dfrac{244 \cdot 100}{7313}\,\%$
+1. $\dfrac{244}{7313 \cdot 100}\,\%$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Las licencias cuya clase comienza con A suman $244+3617+1962+1535+199=7557$. El porcentaje de A1 es $\frac{244}{7557}\cdot100\,\%=\frac{244\cdot100}{7557}\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se plantea la proporción entre parte y total: $\frac{x}{100}=\frac{244}{7557}$. Al despejar, $x=\frac{244\cdot100}{7557}\approx3.2$. La estimación confirma el orden de magnitud: $244$ es cerca de un $3\,\%$ de $7557$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Divide por $100$ en vez de multiplicar.
+- **C:** Excluye la clase A1 del total: $7557-244=7313$.
+- **D:** Combina ambos errores.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C mide si la parte se incluye en el total. Es una confusión conceptual y se espera que permanezca en habilidades medias, mientras B y D decaen antes.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

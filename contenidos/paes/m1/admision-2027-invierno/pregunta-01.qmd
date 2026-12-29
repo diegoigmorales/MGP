@@ -1,0 +1,93 @@
+---
+title: "Pregunta 1 · PAES M1 Invierno — Admisión 2027"
+paes-question: 1
+knowledge-tag: "00AK"
+---
+
+En un juego de mesa se pueden obtener las siguientes tarjetas:
+
+
+::: {.text-center}
+Diamante \quad Estrella \quad Calavera
+:::
+
+
+Para determinar el puntaje de cada jugador se debe sumar o restar los puntos de cada tarjeta.
+
+Al finalizar una partida, cuatro jugadores habían sacado las siguientes tarjetas:
+
+$$
+\begin{array}{c|ccc}
+& \text{Diamante} & \text{Estrella} & \text{Calavera} \\
+\hline
+\text{Claudio} & 5 & 10 & 1 \\
+\text{María} & 3 & 10 & 0 \\
+\text{Angélica} & 5 & 5 & 2 \\
+\text{Roberto} & 8 & 5 & 1
+\end{array}
+$$
+
+¿Cuál de los jugadores obtuvo el mayor puntaje en esta partida?
+
+
+::: {.answer-options}
+1. Claudio
+1. María
+1. Angélica
+1. Roberto
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+Cada diamante suma $10$ puntos, cada estrella suma $5$ y cada calavera resta $20$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+Se calcula el puntaje de cada jugador:
+
+- Claudio: $5\cdot10+10\cdot5-1\cdot20=80$.
+- María: $3\cdot10+10\cdot5-0\cdot20=80$.
+- Angélica: $5\cdot10+5\cdot5-2\cdot20=35$.
+- Roberto: $8\cdot10+5\cdot5-1\cdot20=85$.
+
+El mayor puntaje es el de Roberto.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se compara a cada jugador con Claudio, sin calcular totales. Roberto tiene $3$ diamantes más ($+30$) y $5$ estrellas menos ($-25$): queda $5$ puntos arriba. María tiene $2$ diamantes menos ($-20$) y una calavera menos ($+20$): empata. Angélica tiene $5$ estrellas menos y una calavera más: queda $45$ puntos abajo. Gana Roberto.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Cuenta tarjetas en vez de puntos; Claudio es quien reúne más ($16$).
+- **B:** Elige a quien no tiene calaveras, como si evitar la resta bastara para ganar.
+- **C:** Toma el $20$ de la calavera como el mayor aporte y no como una resta.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A debería atraer a quienes no ponderan las tarjetas y perder fuerza pronto al aumentar la habilidad. B exige descartar una heurística razonable, por lo que puede persistir algo más.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

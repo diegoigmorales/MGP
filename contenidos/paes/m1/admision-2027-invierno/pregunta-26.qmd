@@ -1,0 +1,71 @@
+---
+title: "Pregunta 26 · PAES M1 Invierno — Admisión 2027"
+paes-question: 26
+knowledge-tag: "00B9"
+---
+
+Martina debe realizar un viaje por una calle recta y para esto revisa un mapa. En la figura adjunta se presenta el mapa y la distancia en el mapa entre los dos puntos que tiene que recorrer. Se sabe que $2\,\mathrm{cm}$ en el mapa equivalen a $200\,\mathrm{m}$ de distancia en la realidad.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Cuál es la distancia que debe recorrer Martina?
+
+
+::: {.answer-options}
+1. $400\,\mathrm{m}$
+1. $1100\,\mathrm{m}$
+1. $2200\,\mathrm{m}$
+1. $4400\,\mathrm{m}$
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La distancia en el mapa entre los dos puntos es $11\,\mathrm{cm}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+Si $2\,\mathrm{cm}$ representan $200\,\mathrm{m}$, un centímetro representa $100\,\mathrm{m}$. Entonces $11\,\mathrm{cm}$ representan $1100\,\mathrm{m}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se plantea la proporción $\frac{2}{200}=\frac{11}{x}$. Luego $x=\frac{11\cdot200}{2}=1100$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Multiplica los datos de la escala, $2\cdot200$, y no usa la distancia del mapa.
+- **C:** Toma $200\,\mathrm{m}$ como el valor de un centímetro: $11\cdot200=2200$.
+- **D:** Multiplica todos los datos: $11\cdot200\cdot2=4400$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Proporcionalidad.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C omite la reducción a la unidad y es el error más cercano a la clave. A y D revelan operar sin interpretar la escala y deberían decaer antes.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

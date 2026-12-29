@@ -1,0 +1,76 @@
+---
+title: "Pregunta 54 · PAES M1 Invierno — Admisión 2027"
+paes-question: 54
+knowledge-tag: "00C1"
+---
+
+Una municipalidad desea implementar un plan de vacunación y esterilización de mascotas, para lo cual realiza una encuesta sobre la cantidad de mascotas que hay en cierto sector.
+
+Los resultados de la encuesta se presentan en la siguiente tabla:
+
+$$
+\begin{array}{c|c}
+\text{Cantidad de mascotas} & \text{Cantidad de familias} \\
+\hline
+0 & 12 \\
+1 & 10 \\
+2 & 15 \\
+3 & 6 \\
+4 & 5 \\
+5 \text{ o más} & 2
+\end{array}
+$$
+
+Esta municipalidad dará un beneficio a las familias que tengan $3$ o más mascotas que consiste en vacunación o esterilización gratis.
+
+¿Cuál de las siguientes expresiones representa el porcentaje de familias beneficiadas?
+
+
+::: {.answer-options}
+1. $\dfrac{7}{50} \cdot 100\,\%$
+1. $\dfrac{13}{50} \cdot 100\,\%$
+1. $\dfrac{37}{50} \cdot 100\,\%$
+1. $\dfrac{43}{50} \cdot 100\,\%$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+Las familias encuestadas son $12+10+15+6+5+2=50$. Tienen $3$ o más mascotas $6+5+2=13$. El porcentaje es $\frac{13}{50}\cdot100\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa el complemento. Tienen menos de $3$ mascotas $12+10+15=37$ familias. Las beneficiadas son $50-37=13$, es decir, $\frac{13}{50}\cdot100\,\%=26\,\%$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Interpreta “$3$ o más” como “más de $3$”: $5+2=7$.
+- **C:** Calcula las familias sin beneficio, $37$.
+- **D:** Cuenta las familias con $3$ mascotas o menos: $12+10+15+6=43$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+El ítem mide la misma condición de extremo que la pregunta 52. A debería ser el error más persistente. La semejanza entre ambos ítems merece atención, porque sus respuestas podrían no ser independientes.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

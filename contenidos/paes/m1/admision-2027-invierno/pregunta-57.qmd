@@ -1,0 +1,71 @@
+---
+title: "Pregunta 57 · PAES M1 Invierno — Admisión 2027"
+paes-question: 57
+knowledge-tag: "00C4"
+---
+
+En los siguientes pictogramas se representa la cantidad de personas que hay en cinco grupos, tal que cada $\square$ corresponde a una persona.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿En cuál de los pictogramas hay un mayor promedio de personas por grupo?
+
+
+::: {.answer-options}
+1. En el pictograma 1
+1. En el pictograma 2
+1. En el pictograma 3
+1. En el pictograma 4
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+Personas en los grupos $1$ a $5$: pictograma 1, $5$, $5$, $2$, $2$ y $1$; pictograma 2, $1$, $2$, $2$, $5$ y $5$; pictograma 3, $5$, $2$, $2$, $2$ y $5$; pictograma 4, $2$, $2$, $2$, $4$ y $5$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+Se calcula cada promedio. Los totales son $15$, $15$, $16$ y $15$. Al dividir por $5$ grupos se obtiene $3$, $3$, $3.2$ y $3$. El mayor es el del pictograma 3.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Como todos tienen cinco grupos, basta comparar los totales. El pictograma 2 tiene los mismos valores que el 1, en otro orden. El 3 cambia el $1$ por un $2$, así que tiene una persona más. El 4, frente al 3, cambia un $5$ por un $4$ y tiene una menos.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Se guía por las dos primeras columnas altas.
+- **B:** Se guía por el crecimiento hacia la derecha, aunque los datos son los mismos del pictograma 1.
+- **D:** Valora tener tres columnas parejas y dos altas, sin contar el total.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+Los totales difieren en una sola persona, de modo que la estimación visual no basta. Quien no calcula responde casi al azar entre los distractores, por lo que se esperan tres curvas parecidas.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

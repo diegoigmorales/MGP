@@ -1,0 +1,73 @@
+---
+title: "Pregunta 11 · PAES M1 Invierno — Admisión 2027"
+paes-question: 11
+knowledge-tag: "00AU"
+---
+
+En el siguiente mapa se presenta la hora en cuatro ciudades del mundo en un mismo momento del día lunes.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Una persona viaja en un vuelo directo desde Nueva York hasta Tokio. Su vuelo partió a las $05:00$ $\mathrm{h}$ de Nueva York de ese día lunes y duró $14.5\,\mathrm{h}$.
+
+¿A qué hora de Tokio aterrizó el vuelo de esta persona?
+
+
+::: {.answer-options}
+1. A las $19:50$ $\mathrm{h}$ del día lunes
+1. A las $19:30$ $\mathrm{h}$ del día lunes
+1. A las $09:30$ $\mathrm{h}$ del día martes
+1. A las $09:50$ $\mathrm{h}$ del día miércoles
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+En un mismo momento del lunes son las $05{:}00$ en Nueva York, las $10{:}00$ en Londres, las $18{:}00$ en Pekín y las $19{:}00$ en Tokio.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+Cuando el vuelo parte, en Tokio son las $19{:}00$ del lunes. Al sumar $14$ horas y $30$ minutos se llega a las $09{:}30$ del martes.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se trabaja primero con la hora de Nueva York: $05{:}00$ más $14$ horas y $30$ minutos da las $19{:}30$ del lunes. Tokio está $19-5=14$ horas adelantado, así que allí son las $09{:}30$ del martes.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Lee $14.5$ horas como $14$ horas y $50$ minutos, y no cambia de huso horario.
+- **B:** Calcula bien la duración, pero entrega la hora de Nueva York.
+- **D:** Lee $14.5$ horas como $14$ horas y $50$ minutos y agrega un día de más.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B resuelve la mitad del problema, de modo que se espera que resista hasta habilidades medias o altas. A y D combinan dos errores y deberían ser menos elegidos.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

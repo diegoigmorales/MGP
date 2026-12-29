@@ -1,0 +1,59 @@
+---
+title: "Pregunta 12 · PAES M1 Invierno — Admisión 2027"
+paes-question: 12
+knowledge-tag: "00AV"
+---
+
+En la entrada de una obra de teatro, hay una persona encargada de recibir los tickets de entrada de los asistentes.
+
+Si se estima que la persona encargada recibe $15$ tickets cada $60\,\mathrm{s}$, ¿cuál de las siguientes expresiones permite estimar la cantidad de tickets que recibe cada $t$ minutos?
+
+
+::: {.answer-options}
+1. $15t$
+1. $900t$
+1. $4t$
+1. $\dfrac{t}{900}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Como $60\,\mathrm{s}$ es un minuto, la persona recibe $15$ tickets por minuto. En $t$ minutos recibe $15t$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con valores: en $t=1$ deben ser $15$ tickets y en $t=2$, $30$. Las alternativas entregan $15$, $900$, $4$ y $\frac{1}{900}$ para $t=1$. Solo $15t$ cumple.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Multiplica por $60$ sin advertir que el tiempo ya está en minutos.
+- **C:** Divide $60$ por $15$ y obtiene los segundos por ticket, no los tickets por minuto.
+- **D:** Invierte la relación y además multiplica por $60$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Proporcionalidad.
+- **Habilidad principal:** Modelar.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B y C revelan un manejo mecánico de los números sin controlar las unidades. Se espera una caída rápida de ambas curvas cuando se reconoce la equivalencia entre $60\,\mathrm{s}$ y un minuto.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

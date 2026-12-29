@@ -1,0 +1,76 @@
+---
+title: "Pregunta 52 · PAES M1 Invierno — Admisión 2027"
+paes-question: 52
+knowledge-tag: "00BZ"
+---
+
+En la siguiente tabla se presenta el tiempo que las personas han trabajado en un colegio.
+
+$$
+\begin{array}{c|c}
+\text{Tiempo de trabajo en años} & \text{Cantidad de personas} \\
+\hline
+1 & 2 \\
+2 & 4 \\
+3 & 5 \\
+4 & 4 \\
+5 & 2 \\
+6 & 6 \\
+7 & 2 \\
+8 & 5 \\
+9 & 3 \\
+10 & 2
+\end{array}
+$$
+
+Si se entrega una bonificación salarial a aquellas personas que lleven como mínimo $6$ años trabajando en el colegio, ¿cuántas personas recibirán la bonificación salarial?
+
+
+::: {.answer-options}
+1. $12$
+1. $17$
+1. $18$
+1. $23$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+“Como mínimo $6$ años” incluye a quienes llevan $6$, $7$, $8$, $9$ y $10$: $6+2+5+3+2=18$ personas.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa el complemento. En total hay $35$ personas. Llevan menos de $6$ años $2+4+5+4+2=17$. Reciben la bonificación $35-17=18$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Excluye a quienes llevan exactamente $6$ años: $2+5+3+2=12$.
+- **B:** Cuenta a quienes no reciben la bonificación.
+- **D:** Interpreta “como mínimo” como “como máximo”: $17+6=23$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A y D dependen del significado de “como mínimo”, no de la lectura de la tabla. A controla el sentido de la condición y falla solo en el extremo, por lo que debería persistir más.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

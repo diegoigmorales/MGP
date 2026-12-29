@@ -1,0 +1,73 @@
+---
+title: "Pregunta 56 · PAES M1 Invierno — Admisión 2027"
+paes-question: 56
+knowledge-tag: "00C3"
+---
+
+El examen médico de tolerancia a la glucosa consiste en medir la respuesta del cuerpo a la glucosa. Se inicia midiendo la concentración de la glucosa basal y luego se ingiere un líquido con una determinada concentración de glucosa para monitorear su concentración en el cuerpo al transcurrir las horas.
+
+En el siguiente gráfico se representa la concentración de glucosa en el cuerpo de un paciente al realizarse este examen.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Cuál de las siguientes afirmaciones se puede deducir del gráfico?
+
+
+::: {.answer-options}
+1. El paciente ingiere la glucosa aproximadamente una hora después de iniciar el examen.
+1. La concentración de glucosa se estabiliza en su nivel basal luego de aproximadamente $4\,\mathrm{h}$ de ingerir glucosa.
+1. La concentración de glucosa basal del paciente es de $110\,\mathrm{mg\,dL^{-1}}$, aproximadamente.
+1. El punto más alto de la concentración de glucosa sucede $3\,\mathrm{h}$ después de ingerir la glucosa.
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La curva comienza cerca de $60\,\mathrm{mg\,dL^{-1}}$ en la hora $0$, sube hasta un máximo cercano a $110$ algo después de $1.5\,\mathrm{h}$, baja a un mínimo cerca de las $3.4\,\mathrm{h}$ y desde las $4\,\mathrm{h}$ se mantiene casi constante, algo por encima de $60$. El eje horizontal mide las horas después de ingerir la glucosa.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+Desde aproximadamente las $4\,\mathrm{h}$ la curva es casi horizontal y su valor es cercano al inicial. La afirmación B se deduce del gráfico.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se descartan las demás. A es falsa porque la hora $0$ es el momento de la ingesta. C es falsa porque $110$ es el máximo y no el valor inicial. D es falsa porque el máximo ocurre antes de las $2\,\mathrm{h}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Interpreta el inicio de la subida como el momento de la ingesta y no lee el título del eje.
+- **C:** Confunde el valor basal con el valor máximo.
+- **D:** Asocia las $3\,\mathrm{h}$ con un punto destacado, pero el que está cerca es el mínimo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Argumentar.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+A y C dependen de comprender los términos del enunciado. La carga lectora es alta, y podría influir en la respuesta más allá de la habilidad matemática que se desea medir.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,71 @@
+---
+title: "Pregunta 51 · PAES M1 Invierno — Admisión 2027"
+paes-question: 51
+knowledge-tag: "00BY"
+---
+
+En la siguiente figura se representa un cuadrilátero cuyas medidas están en centímetros.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Cuál de las siguientes expresiones corresponde al perímetro del cuadrilátero?
+
+
+::: {.answer-options}
+1. $22\,\mathrm{cm}$
+1. $(\sqrt{6} + 15)$ cm
+1. $20\,\mathrm{cm}$
+1. $(\sqrt{29} + 15)$ cm
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+El cuadrilátero tiene base de $5\,\mathrm{cm}$ y dos lados perpendiculares a ella, de $4$ y $6\,\mathrm{cm}$. El cuarto lado es oblicuo y no tiene medida.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+El lado oblicuo es la hipotenusa de un triángulo rectángulo de catetos $5$ y $6-4=2$. Mide $\sqrt{5^2+2^2}=\sqrt{29}$. El perímetro es $4+5+6+\sqrt{29}=(\sqrt{29}+15)\,\mathrm{cm}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se ubica la figura en el plano. Los extremos del lado oblicuo son $(0,4)$ y $(5,6)$, a distancia $\sqrt{(5-0)^2+(6-4)^2}=\sqrt{29}$. Al sumar los otros lados, $15\,\mathrm{cm}$, se obtiene D. Como $\sqrt{29}\approx5.4$, el perímetro es cercano a $20.4\,\mathrm{cm}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Suma los catetos en vez de aplicar Pitágoras: $15+5+2=22$.
+- **B:** No se reconoce una ruta única; el $6$ puede venir de operar $4$ y $2$ sin elevar al cuadrado.
+- **C:** Supone que el lado oblicuo mide lo mismo que la base: $15+5=20$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** no; DEMRE la excluyó del cálculo.
+
+C proviene de la apariencia de la figura y A, de reemplazar Pitágoras por una suma. A exige haber visto el triángulo auxiliar, así que debería corresponder a una habilidad mayor que C.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

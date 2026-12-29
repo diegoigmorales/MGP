@@ -1,0 +1,99 @@
+---
+pagetitle: "Tabla de contenidos publicada"
+description: "Contenido actualmente publicado en MGP según la arquitectura editorial maestra."
+toc: false
+number-sections: false
+---
+
+# Tabla de contenidos publicada {.unnumbered}
+
+Esta página reúne solamente material desarrollado, en el orden de la [tabla de contenidos maestra](../docs/tabla-contenidos-maestra.md) y con numeración pública consecutiva. Los números se ajustarán al incorporar capítulos pendientes.
+
+## Parte I. Matemática escolar para la enseñanza
+
+### Capítulo 1. Magnitudes, medición y unidades
+
+- [Desarrollo del capítulo](libro/numeros/magnitudes-medicion-unidades.qmd): magnitudes, unidades, instrumentos, estimación, conversiones, dimensiones y cifras significativas.
+
+### Capítulo 2. Números naturales
+
+- [Desarrollo del capítulo](libro/numeros/numeros-naturales.qmd): conteo, numeración, operaciones, algoritmos, divisibilidad, primos, MCD y MCM.
+
+### Capítulo 3. Números enteros
+
+- [Desarrollo del capítulo](libro/numeros/numeros-enteros.qmd): negativos, recta, orden, opuestos, valor absoluto, operaciones y divisibilidad.
+
+### Capítulo 4. Números racionales
+
+- [Desarrollo del capítulo](libro/numeros/numeros-racionales.qmd): interpretaciones de fracciones, equivalencia, operaciones, decimales y densidad.
+
+### Capítulo 5. Números reales
+
+- [Desarrollo del capítulo](libro/numeros/numeros-reales.qmd): irracionales, recta, orden, intervalos, densidad, aproximación y cotas.
+
+### Capítulo 6. Razones y proporcionalidad
+
+- [Desarrollo del capítulo](libro/numeros/razones-proporcionalidad.qmd): razones, tasas, proporciones, modelos directos e inversos, escalas y regla de tres.
+
+### Capítulo 7. Porcentajes
+
+- [Desarrollo del capítulo](libro/numeros/porcentajes.qmd): interpretaciones, parte y total, aumentos, descuentos, variaciones y puntos porcentuales.
+- [Pregunta original sobre descuento porcentual](paes/m1/preguntas-originales/porcentajes.qmd)
+
+### Capítulo 8. Potencias, raíces y logaritmos
+
+- [Desarrollo del capítulo](libro/algebra/potencias-raices-logaritmos.qmd): potencias, radicales, exponentes, logaritmos, dominio, estimación y aplicaciones.
+
+### Capítulo 9. Álgebra elemental
+
+- [Desarrollo del capítulo](libro/algebra/algebra-elemental.qmd): generalización, variables, expresiones, identidades, productos notables y factorización.
+
+### Capítulo 10. Ecuaciones e inecuaciones
+
+- [Desarrollo del capítulo](libro/algebra/ecuaciones-inecuaciones.qmd): conjuntos solución, equivalencias, ecuaciones, inecuaciones, sistemas y métodos gráficos.
+
+### Capítulo 11. Sucesiones y series elementales
+
+- [Desarrollo del capítulo](libro/algebra/sucesiones-series.qmd): patrones, fórmulas, recurrencias, progresiones, sumas y convergencia intuitiva.
+
+### Capítulo 12. Funciones
+
+- [Desarrollo del capítulo](libro/algebra/funciones.qmd): correspondencia, covariación, dominio, representaciones, familias y modelación.
+
+### Capítulo 13. Combinatoria y probabilidad
+
+- [Desarrollo del capítulo](libro/probabilidad/combinatoria-probabilidad.qmd): conteo, probabilidad, condicionalidad, simulación y modelos escolares.
+
+### Capítulo 14. Estadística escolar
+
+- [Desarrollo del capítulo](libro/estadistica/index.qmd): ciclo estadístico, tablas, gráficos, medidas, variabilidad, asociación y lectura crítica.
+- [Problema de media ponderada](universitario/estadistica/media-ponderada.qmd)
+
+## Parte II. Currículo, evaluación y desarrollo profesional
+
+### Capítulo 15. Sistema curricular chileno
+
+- [Presentación del capítulo](curriculum/index.qmd)
+- [Ejes y materias](curriculum/ejes.qmd)
+- [Habilidades matemáticas](curriculum/habilidades.qmd)
+- [Enseñanza básica, ciclo I](curriculum/index.qmd#oa-primero-basico)
+- [Enseñanza básica, ciclo II](curriculum/index.qmd#oa-quinto-basico)
+- [Enseñanza media](curriculum/index.qmd#oa-primero-medio)
+- [Formación diferenciada](curriculum/index.qmd#oa-limites-derivadas-integrales)
+
+### Capítulo 16. PAES de Matemática
+
+- [Presentación del capítulo](paes/index.qmd)
+- Estudio de los temarios:
+  - [16.2.1 Cómo interpretar los temarios](paes/temarios/index.qmd)
+  - [16.2.2 Temario vigente](paes/temarios/vigente.qmd)
+  - [16.2.3 Evolución histórica](paes/temarios/evolucion/index.qmd)
+  - [16.2.4 Síntesis comparada](paes/temarios/comparacion.qmd)
+  - [16.2.5 Fuentes oficiales](paes/temarios/fuentes.qmd)
+- Pruebas:
+  - [Competencia Matemática M1](paes/m1/index.qmd)
+  - [Competencia Matemática M2](paes/m2/index.qmd)
+- Colecciones vinculadas:
+  - [65 preguntas oficiales · M1 Invierno, Admisión 2027](paes/m1/admision-2027-invierno/index.qmd)
+
+[Volver a la portada](../index.qmd)

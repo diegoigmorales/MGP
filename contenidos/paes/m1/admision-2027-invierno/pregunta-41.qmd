@@ -1,0 +1,80 @@
+---
+title: "Pregunta 41 · PAES M1 Invierno — Admisión 2027"
+paes-question: 41
+knowledge-tag: "00BO"
+---
+
+En la parte superior de un poste de $3\,\mathrm{m}$ de altura perpendicular al suelo, se atan dos cuerdas de manera tensa, quedando de $4\,\mathrm{m}$ cada una, tal como se representa en la figura adjunta.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Para determinar la distancia $x$ con respecto al poste, se realiza el siguiente procedimiento, cometiéndose un error.
+
+
+- Paso 1: para calcular la longitud $x$ se decide utilizar el teorema de Pitágoras, por lo que se reemplazan los valores, obteniéndose $x^2 + 3^2 = 4^2$.
+- Paso 2: se calculan las potencias en la ecuación anterior, obteniéndose $x^2 + 9 = 16$.
+- Paso 3: se despeja $x$, obteniéndose $x = \sqrt{16 + 9}$.
+- Paso 4: se calcula la raíz cuadrada del paso anterior, obteniéndose la distancia de $5\,\mathrm{m}$.
+
+
+¿En cuál de los pasos se cometió el error?
+
+
+::: {.answer-options}
+1. En el Paso 1
+1. En el Paso 2
+1. En el Paso 3
+1. En el Paso 4
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+El poste es la altura común de dos triángulos rectángulos iguales. La distancia $x$ va desde la base del poste hasta el punto donde cada cuerda toca el suelo.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+De $x^2+9=16$ se obtiene $x^2=16-9=7$ y $x=\sqrt7$. En el Paso 3 se sumó $9$ en vez de restarlo.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se juzga el resultado. La cuerda de $4\,\mathrm{m}$ es la hipotenusa, así que $x$ debe ser menor que $4$. El valor $5$ es imposible. Los Pasos 1 y 2 plantean bien el teorema y $\sqrt{25}=5$ está bien calculado: el error está en el despeje del Paso 3. El valor correcto es $\sqrt7\approx2.65\,\mathrm{m}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Cree que la cuerda debe ser un cateto y rechaza un planteamiento correcto.
+- **B:** Duda de $3^2=9$ o de $4^2=16$.
+- **D:** Reconoce que $5\,\mathrm{m}$ no es posible y culpa al último paso.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Argumentar.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+A indica dificultad con la identificación de la hipotenusa. D detecta el síntoma sin ubicar la causa y debería corresponder a una habilidad mayor.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,71 @@
+---
+title: "Pregunta 61 · PAES M1 Invierno — Admisión 2027"
+paes-question: 61
+knowledge-tag: "00C8"
+---
+
+En el siguiente diagrama de cajón se presenta el tiempo que tardó un grupo de personas en completar un circuito deportivo.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Qué representa el $16$ en el diagrama de cajón?
+
+
+::: {.answer-options}
+1. Que al menos un $75\,\%$ de las personas terminó el circuito en $16\,\mathrm{min}$ o menos.
+1. Que un $16\,\%$ de las personas terminó el circuito en a lo más $16\,\mathrm{min}$.
+1. Que la dieciseisava persona que terminó el circuito demoró $16\,\mathrm{min}$.
+1. Que la cuarta persona que terminó el circuito demoró $16\,\mathrm{min}$.
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+El diagrama muestra un mínimo cercano a $5$, primer cuartil $6$, mediana $9$, tercer cuartil $16$ y un máximo algo mayor que $17$, en minutos.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+El $16$ es el borde derecho de la caja, es decir, el tercer cuartil. Al menos un $75\,\%$ de los datos es menor o igual que él: afirmación A.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se descartan las demás. El diagrama no indica cuántas personas hay, por lo que no permite hablar de la cuarta ni de la decimosexta: C y D no se pueden afirmar. Tampoco es B, porque $16$ es un tiempo en minutos y no un porcentaje. Queda A.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Traslada el número del eje al porcentaje.
+- **C:** Interpreta el valor como una posición en la lista.
+- **D:** Asocia el borde de la caja con la cuarta persona, quizás por la palabra cuartil.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Medidas de posición.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+Los tres distractores confunden valor, porcentaje y posición. Requieren no conocer el significado del cuartil, así que se espera un aumento marcado de la clave cuando ese concepto se domina.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

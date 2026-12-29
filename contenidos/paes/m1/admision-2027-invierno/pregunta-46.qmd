@@ -1,0 +1,71 @@
+---
+title: "Pregunta 46 · PAES M1 Invierno — Admisión 2027"
+paes-question: 46
+knowledge-tag: "00BT"
+---
+
+En un plano cartesiano se proyecta la sombra de la cara de un gato, como se representa a continuación:
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Cuál de los siguientes puntos pertenece a la sombra de la cara del gato?
+
+
+::: {.answer-options}
+1. $(2, 4)$
+1. $(5, 5)$
+1. $(7, -4)$
+1. $(-1, 3)$
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La sombra ocupa aproximadamente desde $x=-2$ hasta $x=6.5$. Tiene dos orejas que llegan cerca de $y=4.8$ y, entre ellas, el borde superior está cerca de $y=3.4$. Hay bigotes delgados a los lados.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+Se ubica cada punto. $(2,4)$ queda sobre la cabeza, entre las orejas. $(5,5)$ queda sobre la oreja derecha. $(7,-4)$ queda fuera del contorno. $(-1,3)$ queda dentro, bajo la oreja izquierda.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se recorre la vertical de cada punto. En $x=2$ la sombra termina cerca de $3.4$, menos que $4$. En $x=5$ termina cerca de $4$, menos que $5$. En $x=7$ solo hay bigotes, a menor profundidad que $-4$. En $x=-1$ el borde superior está cerca de $4$, así que $3$ queda dentro.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Supone que la cabeza llega a la misma altura en toda su extensión.
+- **B:** Ubica el punto cerca de la oreja, sin verificar que queda sobre ella.
+- **C:** Confunde la zona de los bigotes con la sombra o comete un error con el signo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+La clave tiene una coordenada negativa, lo que mide la lectura del segundo cuadrante. Se espera que A y B decaigan pronto, pues basta ubicar los puntos con cuidado.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

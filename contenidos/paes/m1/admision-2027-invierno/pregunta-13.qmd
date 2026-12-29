@@ -1,0 +1,57 @@
+---
+title: "Pregunta 13 · PAES M1 Invierno — Admisión 2027"
+paes-question: 13
+knowledge-tag: "00AW"
+---
+
+¿Qué número corresponde al $15\,\%$ de $480$?
+
+
+::: {.answer-options}
+1. $28.8$
+1. $31.3$
+1. $68$
+1. $72$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+$15\,\%$ de $480$ es $\frac{15}{100}\cdot480=72$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se descompone el porcentaje. El $10\,\%$ de $480$ es $48$ y el $5\,\%$ es la mitad, $24$. La suma es $48+24=72$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Corresponde al $6\,\%$ de $480$. No se reconoce una ruta única que lleve a ese valor.
+- **B:** Es cercano a $480:15=32$, lo que sugiere dividir por el porcentaje, aunque no coincide exactamente.
+- **C:** Puede venir de sumar $48$ y $20$, es decir, de calcular mal el $5\,\%$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+Es un cálculo directo. Los distractores no representan concepciones claras, así que se espera poca información diagnóstica en ellos.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

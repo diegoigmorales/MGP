@@ -1,0 +1,57 @@
+---
+title: "Pregunta 22 · PAES M1 Invierno — Admisión 2027"
+paes-question: 22
+knowledge-tag: "00B5"
+---
+
+Un Gúgol es un número muy grande cuyos dígitos son un $1$ seguido por cien ceros. Por otra parte, un Gúgoplex es un número inmensamente más grande que el anterior cuyos dígitos son un $1$ seguido por un Gúgol de ceros. ¿Cuál de los siguientes números equivale a un Gúgoplex?
+
+
+::: {.answer-options}
+1. $10^{10^{100}}$
+1. $10^{100} \cdot 10^{100}$
+1. $2 \cdot 10^{100}$
+1. $10^{10^{99}}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Un $1$ seguido de $n$ ceros es $10^n$. Un Gúgol es $10^{100}$. En un Gúgoplex, la cantidad de ceros es un Gúgol: $n=10^{100}$, y el número es $10^{10^{100}}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuentan los ceros de cada alternativa. $10^{100}\cdot10^{100}=10^{200}$ tiene $200$ ceros. $2\cdot10^{100}$ tiene $100$ ceros y no comienza con $1$. $10^{10^{99}}$ tiene $10^{99}$ ceros, la décima parte de un Gúgol. Solo A tiene $10^{100}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Interpreta “un Gúgol de ceros” como multiplicar un Gúgol por sí mismo.
+- **C:** Interpreta la expresión como el doble de un Gúgol.
+- **D:** Usa la torre de potencias, pero cuenta mal los ceros del exponente.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** no; DEMRE la excluyó del cálculo.
+
+D exige entender la estructura del exponente, por lo que debería concentrar respuestas de mayor habilidad que B y C.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,61 @@
+---
+title: "Pregunta 15 · PAES M1 Invierno — Admisión 2027"
+paes-question: 15
+knowledge-tag: "00AY"
+---
+
+Una empresa de estacionamientos cobra una tarifa de $\$25$ por cada minuto de uso.
+
+Por un incremento en los costos, la empresa decide aumentar la tarifa por minuto en un $12\,\%$.
+
+¿Cuánto se tiene que pagar por usar el estacionamiento $10$ minutos, después del aumento de la tarifa?
+
+
+::: {.answer-options}
+1. $\$370$
+1. $\$300$
+1. $\$280$
+1. $\$120$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+La nueva tarifa es $25\cdot1.12=28$ pesos por minuto. Por $10$ minutos se pagan $\$280$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Antes del aumento, $10$ minutos costaban $\$250$. El $12\,\%$ de $250$ es $30$, y $250+30=280$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Suma el porcentaje como si fueran pesos: $(25+12)\cdot10=370$.
+- **B:** Equivale a aumentar un $20\,\%$. Puede venir de redondear la tarifa a $\$30$.
+- **D:** Usa solo el número del porcentaje: $12\cdot10=120$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A expresa una concepción errónea reconocible, la de tratar el porcentaje como cantidad absoluta. Debería ser el distractor más elegido en habilidades bajas.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

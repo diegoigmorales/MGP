@@ -1,0 +1,71 @@
+---
+title: "Pregunta 53 · PAES M1 Invierno — Admisión 2027"
+paes-question: 53
+knowledge-tag: "00C0"
+---
+
+En el siguiente gráfico se presenta la producción mensual de huevos de consumo en Chile desde febrero de 2024 a febrero de 2025.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Cuál de las siguientes afirmaciones interpreta de mejor manera la evolución de la producción mensual a lo largo del periodo?
+
+
+::: {.answer-options}
+1. Hasta agosto la producción aumentó mes a mes.
+1. En enero de 2024 no hubo producción.
+1. En junio hubo la menor producción.
+1. En agosto hubo la mayor producción.
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La producción, en millones, parte en $320$ en febrero de 2024, sube hasta mayo, cerca de $330$, baja levemente en junio, alcanza su máximo de $340$ en agosto y desciende hasta su mínimo, cerca de $314$, en febrero de 2025.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+El punto más alto del gráfico corresponde a agosto. La afirmación D es verdadera.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se descartan las demás. A es falsa porque junio está por debajo de mayo. B no se puede afirmar, porque enero de 2024 no aparece en el gráfico. C es falsa porque el mínimo está en febrero de 2025. Queda D.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Percibe la tendencia general al alza y no advierte la baja de junio.
+- **B:** Interpreta la ausencia de un dato como producción nula.
+- **C:** Confunde un descenso local con el mínimo de todo el periodo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Argumentar.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A describe bien la tendencia y falla en un detalle, por lo que se espera como distractor principal. B mide la diferencia entre dato ausente y valor cero.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

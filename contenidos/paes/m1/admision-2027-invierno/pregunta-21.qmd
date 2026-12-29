@@ -1,0 +1,65 @@
+---
+title: "Pregunta 21 · PAES M1 Invierno — Admisión 2027"
+paes-question: 21
+knowledge-tag: "00B4"
+---
+
+Para promocionar un negocio se contrata a un grupo de personas para que cada una pueda captar a un máximo de $20$ clientes por día.
+
+Para calcular el pago diario, en pesos, que recibirá cada persona se utiliza el siguiente modelo:
+$$
+2000 \cdot C + 10\,000,
+$$
+tal que $C$ es la cantidad de clientes captados.
+
+Si una persona logró captar en un día $16$ clientes, ¿qué porcentaje recibió del pago máximo diario?
+
+
+::: {.answer-options}
+1. $16\,\%$
+1. $20\,\%$
+1. $80\,\%$
+1. $84\,\%$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+El pago por $16$ clientes es $2000\cdot16+10\,000=42\,000$. El pago máximo, con $20$ clientes, es $2000\cdot20+10\,000=50\,000$. La razón es $\frac{42\,000}{50\,000}=84\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se parte del máximo. Faltaron $4$ clientes, es decir, $4\cdot2000=8000$ pesos, que son el $16\,\%$ de $50\,000$. Se recibió $100\,\%-16\,\%=84\,\%$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega la cantidad de clientes como porcentaje, o el porcentaje que faltó.
+- **B:** Entrega el máximo de clientes como porcentaje, o la parte fija respecto del máximo.
+- **C:** Compara clientes y no pagos: $\frac{16}{20}=80\,\%$. Ignora el pago fijo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C supone que el pago es proporcional a los clientes. Como el modelo es afín, este razonamiento falla de manera sutil y puede competir con la clave hasta habilidades altas.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

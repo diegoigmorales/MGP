@@ -1,0 +1,71 @@
+---
+title: "Pregunta 60 · PAES M1 Invierno — Admisión 2027"
+paes-question: 60
+knowledge-tag: "00C7"
+---
+
+En el siguiente gráfico se presenta el promedio de las puntuaciones que ha recibido un hotel por parte de sus huéspedes con respecto a seis categorías.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Si todas las personas contestaron todas las categorías, ¿cuál es el promedio general de puntuación del hotel considerando estas seis categorías?
+
+
+::: {.answer-options}
+1. $4.7$ puntos
+1. $4.8$ puntos
+1. $4.9$ puntos
+1. $5$ puntos
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+Las puntuaciones son: precio, $4.8$; check-in, $4.9$; ubicación, $4.4$; comunicación, $5.0$; exactitud, $4.9$, y limpieza, $4.8$. El eje comienza en $4.1$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+Se suman las seis categorías: $4.8+4.9+4.4+5.0+4.9+4.8=28.8$. El promedio es $28.8:6=4.8$. Se pueden promediar los promedios porque todas las personas contestaron todas las categorías.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se toma $4.8$ como referencia. Las diferencias son $0$, $+0.1$, $-0.4$, $+0.2$, $+0.1$ y $0$, que suman $0$. El promedio es exactamente $4.8$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Promedia solo los extremos: $\frac{4.4+5.0}{2}=4.7$.
+- **C:** Descarta la ubicación por ser distinta: $24.4:5=4.88$, que aproxima a $4.9$.
+- **D:** Entrega la puntuación máxima.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+A y C requieren leer bien el gráfico y fallan en el concepto de promedio. El eje truncado exagera la diferencia de ubicación y puede favorecer a C.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

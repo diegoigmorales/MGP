@@ -1,0 +1,73 @@
+---
+title: "Pregunta 48 · PAES M1 Invierno — Admisión 2027"
+paes-question: 48
+knowledge-tag: "00BV"
+---
+
+En el siguiente gráfico se representa una simulación bidimensional de una proteína con su grupo metilo, localizado en el punto $P(6, 2)$, con el objetivo de estudiar su desplazamiento.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Dicha proteína con su grupo metilo es sometida a una rotación de $90^\circ$ en sentido antihorario con respecto al origen del sistema de coordenadas cartesianas.
+
+¿En cuál de los siguientes gráficos se representa la proteína con su grupo metilo después de la rotación?
+
+
+::: {.answer-options}
+1. (imagen)
+1. (imagen)
+1. (imagen)
+1. (imagen)
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+El grupo metilo está en $(6,2)$ y la proteína, justo debajo. En las alternativas el grupo metilo queda en: A, $(-2,6)$; B, $(2,-6)$; C, $(6,-2)$; D, $(-6,-2)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Una rotación de $90^\circ$ antihoraria en torno al origen lleva $(x,y)$ a $(-y,x)$. Entonces $(6,2)$ pasa a $(-2,6)$, que corresponde a A.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usan los cuadrantes. Un punto del primer cuadrante que gira $90^\circ$ en sentido antihorario queda en el segundo, con $x$ negativa e $y$ positiva. Solo A lo cumple. Además, la distancia de $6$ que había hacia la derecha pasa a ser de $6$ hacia arriba.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Rota en sentido horario.
+- **C:** Refleja respecto del eje $X$.
+- **D:** Rota $180^\circ$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B conserva el ángulo y confunde el sentido, por lo que debería ser el distractor más competitivo. C y D reemplazan la transformación por otra.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

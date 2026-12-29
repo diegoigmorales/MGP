@@ -1,0 +1,65 @@
+---
+title: "Pregunta 44 · PAES M1 Invierno — Admisión 2027"
+paes-question: 44
+knowledge-tag: "00BR"
+---
+
+Un estanque de agua tiene forma de prisma recto de base rectangular, cuya base mide $4\,\mathrm{m}$ de ancho y $3\,\mathrm{m}$ de largo. Este se debe llenar hasta $2\,\mathrm{m}$ de altura con agua proveniente de un ducto.
+
+Para calcular el caudal del agua que sale de un ducto, se puede utilizar la siguiente expresión:
+$$
+\frac{V}{t}
+$$
+tal que $V$ corresponde al volumen de agua que sale del ducto durante $t$ unidades de tiempo.
+
+¿Cuál de las siguientes expresiones corresponde al caudal de agua que debe salir del ducto, medido en $\mathrm{m^{3}\,h^{-1}}$, para que el estanque se llene hasta $2\,\mathrm{m}$ de altura en $10\,\mathrm{h}$?
+
+
+::: {.answer-options}
+1. $\dfrac{4 \cdot 3 \cdot 2}{10}$
+1. $\dfrac{4 + 3 + 2}{10}$
+1. $\dfrac{2(4 + 3)}{10}$
+1. $\dfrac{2(4 \cdot 3 + 2 \cdot 4 + 2 \cdot 3)}{10}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+El volumen de agua es $4\cdot3\cdot2=24\,\mathrm{m^3}$ y el tiempo es $10\,\mathrm{h}$. El caudal es $\frac{4\cdot3\cdot2}{10}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se razona por hora. El nivel debe subir $2:10=0.2\,\mathrm{m}$ cada hora sobre una base de $4\cdot3=12\,\mathrm{m^2}$. Son $12\cdot0.2=2.4\,\mathrm{m^3\,h^{-1}}$, el valor de la expresión A.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Suma las dimensiones en vez de multiplicarlas.
+- **C:** Usa el perímetro de la base.
+- **D:** Usa el área total del prisma y no su volumen.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Cuerpos geométricos.
+- **Habilidad principal:** Modelar.
+- **Teoría necesaria:** [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D distingue superficie de volumen y es el distractor conceptual más cercano. Las unidades $\mathrm{m^3\,h^{-1}}$ del enunciado ofrecen una pista que reduce la dificultad.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,71 @@
+---
+title: "Pregunta 50 · PAES M1 Invierno — Admisión 2027"
+paes-question: 50
+knowledge-tag: "00BX"
+---
+
+En una empresa de embalaje, al ingresar una caja a una cinta transportadora se le efectúa suavemente los movimientos para su sellado, tal como se representa a continuación:
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Si los movimientos de la caja en la cinta transportadora son en relación con su cara frontal, ¿en qué posición ingresó la caja a la cinta transportadora?
+
+
+::: {.answer-options}
+1. (imagen)
+1. (imagen)
+1. (imagen)
+1. (imagen)
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La cinta aplica tres giros a la cara frontal: $90^\circ$ horario, $90^\circ$ antihorario y $90^\circ$ antihorario. La caja sale con sus flechas hacia arriba. Al ingresar, las flechas apuntan: en A, hacia arriba; en B, hacia abajo; en C, hacia la izquierda; en D, hacia la derecha.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+Se deshacen los giros desde el último. Las flechas salen hacia arriba. Al revertir el tercer giro, con uno horario, apuntan a la derecha. Al revertir el segundo, hacia abajo. Al revertir el primero, con uno antihorario, a la derecha. Ingresó como en D.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se calcula el giro total. El primero y el segundo se anulan, de modo que solo queda un giro de $90^\circ$ antihorario. La posición inicial es la que, al girar así, queda hacia arriba: flechas hacia la derecha.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Supone que los giros se compensan por completo.
+- **B:** Considera solo los dos giros antihorarios, es decir, $180^\circ$.
+- **C:** Aplica el giro total a la posición de salida, en vez de revertirlo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Argumentar.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C calcula bien el giro total y confunde el sentido del proceso. Se espera que compita con la clave hasta habilidades altas, porque el ítem exige razonar de manera inversa.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

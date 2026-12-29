@@ -1,0 +1,73 @@
+---
+title: "Pregunta 16 · PAES M1 Invierno — Admisión 2027"
+paes-question: 16
+knowledge-tag: "00AZ"
+---
+
+Se realizó una encuesta a un grupo de personas respecto a su legumbre preferida y cada persona eligió solo una opción. Los resultados se presentan en la siguiente tabla:
+
+$$
+\begin{array}{c|c}
+\text{Tipo de legumbre} & \text{Porcentaje de preferencia} \\
+\hline
+\text{Lentejas (L)} & 20\,\% \\
+\text{Garbanzos (G)} & 10\,\% \\
+\text{Porotos (P)} & 45\,\% \\
+\text{Otra legumbre (O)} & 25\,\%
+\end{array}
+$$
+
+¿Cuál de los siguientes gráficos representa mejor esta información?
+
+
+::: {.text-center}
+(imagen)
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+Los cuatro gráficos son circulares. En A, O ocupa un cuarto, L algo menos, G un sector pequeño y P algo menos de la mitad. En B, O es menor que L y G es demasiado grande. En C, O supera un cuarto y L es muy pequeño. En D, O y L ocupan un cuarto cada uno.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Se convierten los porcentajes en ángulos: O, $25\,\%$, mide $90^\circ$; L, $20\,\%$, mide $72^\circ$; G, $10\,\%$, mide $36^\circ$, y P, $45\,\%$, mide $162^\circ$. Corresponde al gráfico A.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se descarta por comparación. O debe ser exactamente un cuarto del círculo: quedan A y D. L debe ser menor que O, pero en D son iguales. Queda A.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Reconoce que P es casi la mitad, pero no controla los demás sectores.
+- **C:** Conserva el orden en que P y O son los mayores, sin verificar que O sea un cuarto.
+- **D:** Ubica bien el cuarto de O, pero acepta que L, con $20\,\%$, tenga el mismo tamaño.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D es el distractor más fino, porque exige distinguir $20\,\%$ de $25\,\%$. Se espera que sea el último en descartarse.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

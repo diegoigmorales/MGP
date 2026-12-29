@@ -1,0 +1,38 @@
+---
+number-sections: true
+toc: false
+title: Ejes y materias
+mgp-linked-section: true
+number-depth: 6
+format:
+  html:
+    title: 15.1 Ejes y materias
+    number-offset:
+    - 14
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+mgp-number-prefix: '15.1'
+---
+
+
+
+## Ejes escolares y PAES
+
+::: {.knowledge-object #tag-0000 tag="0000" type="materia" title="Números"}
+### Números
+
+Comprende sistemas numéricos, razones, proporciones, porcentajes, potencias y raíces, según el nivel curricular correspondiente.
+:::
+
+<!-- Contenido conservado para el grafo interno, aún no publicado.
+## Áreas universitarias
+
+::: {.knowledge-object #tag-0001 tag="0001" type="materia" title="Estadística"}
+### Estadística
+
+Estudio de la recolección, descripción, modelamiento e inferencia a partir de datos.
+:::
+-->

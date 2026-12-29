@@ -1,0 +1,403 @@
+---
+title: Números naturales
+description: Conteo, numeración, operaciones, algoritmos y divisibilidad elemental para la enseñanza.
+format:
+  html:
+    format-links: false
+    title: Capítulo 2. Números naturales
+    number-offset:
+    - 1
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+  pdf: default
+number-sections: true
+number-depth: 6
+mgp-number-prefix: '2'
+---
+
+## Propósito y alcance
+
+Los naturales organizan el conteo, las posiciones y buena parte de la aritmética escolar. Se estudian tanto sus propiedades como los significados que permiten aprenderlas: representar una cantidad, componer unidades, repartir y agrupar. La divisibilidad elemental se integra aquí; sus demostraciones y métodos generales se profundizan en la parte universitaria.
+
+## Conteo, cardinalidad y ordinalidad
+
+:::: {.knowledge-object #tag-00D5 tag="00D5" type="definicion" title="Naturales y convención sobre el cero"}
+::: {#def-00D5 .theorem-style-definition data-environment-tag="00D5"}
+## Naturales y convención sobre el cero
+
+El conjunto de los **números naturales**, con la convención de este libro, es
+$$\mathbb N=\{1,2,3,\ldots\}.$$
+El **sucesor** de $n\in\mathbb N$ es $n+1$. Se escribe $\mathbb N_0=\mathbb N\cup\{0\}$ para los enteros no negativos.
+:::
+
+Algunas fuentes incluyen el cero entre los naturales; aquí se mantiene la convención de comenzar en $1$. El cero puede representar ausencia de elementos o actuar como cifra posicional sin pertenecer a $\mathbb N$. Las operaciones con cero se desarrollan en [Números enteros](numeros-enteros.qmd).
+
+::: {#exm-00D5 .theorem-style-remark data-environment-tag="00D6"}
+## Naturales y convención sobre el cero
+
+(a) Una caja con una ficha tiene cardinalidad $1$, el menor elemento de $\mathbb N$ en la convención del libro.
+
+(b) Una caja vacía tiene cardinalidad $0$. Este valor pertenece a $\mathbb N_0$ y no a $\mathbb N$.
+
+(c) El sucesor de $205$ es $206$. Aunque su escritura contiene la cifra $0$, ambos números pertenecen a $\mathbb N$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00D7 tag="00D7" type="definicion" title="Cardinalidad, ordinalidad y conteo" requiere="00D5"}
+::: {#def-00D7 .theorem-style-definition data-environment-tag="00D7"}
+## Cardinalidad, ordinalidad y conteo
+
+Para una colección finita:
+
+(a) Su **cardinalidad** es el número de elementos que contiene: un natural si la colección no está vacía, y $0$ si está vacía.
+(b) Una posición en un orden se expresa mediante un **ordinal**: primero, segundo, tercero, etc.
+(c) **Contar** vincula cada elemento una sola vez con una palabra o símbolo de la secuencia numérica y utiliza el último número para expresar el total.
+:::
+
+Una correspondencia uno a uno entre dos colecciones finitas permite comparar sus cardinalidades. El total no depende del orden del conteo. Recitar números no asegura contar: hay que coordinar cada elemento con una única etiqueta y comprender que el último número resume el conjunto.
+
+::: {#exm-00D7 .theorem-style-remark data-environment-tag="00D8"}
+## Cardinalidad, ordinalidad y conteo
+
+(a) Al contar cinco fichas, la última etiqueta es cinco; la cardinalidad del conjunto es $5$.
+
+(b) En una fila de ocho personas, «la quinta» expresa una posición ordinal; no el tamaño de la fila.
+
+(c) Reordenar siete libros sin añadir ni retirar ninguno conserva su cardinalidad $7$, aunque cambien sus posiciones.
+:::
+::::
+
+## Sistemas de numeración y valor posicional
+
+:::: {.knowledge-object #tag-00D9 tag="00D9" type="definicion" title="Sistema decimal posicional" requiere="00D5"}
+::: {#def-00D9 .theorem-style-definition data-environment-tag="00D9"}
+## Sistema decimal posicional
+
+En el **sistema decimal posicional**, un numeral representa
+$$n=\sum_{i=0}^k d_i10^i,$$
+donde $k\in\mathbb N_0$ y cada cifra $d_i$ pertenece a $\{0,1,\ldots,9\}$. El valor posicional de $d_i$ es $d_i10^i$. Si el numeral es no nulo y no tiene ceros iniciales, $d_k\ne0$.
+:::
+
+Se distingue número de numeral: una cantidad admite distintas escrituras y representaciones. El cero conserva posiciones. Los agrupamientos de diez explican las reagrupaciones de los algoritmos; no son «llevadas» o «préstamos» sin significado.
+
+::: {#exm-00D9 .theorem-style-remark data-environment-tag="00DA"}
+## Sistema decimal posicional
+
+(a) $4072=4\cdot1000+0\cdot100+7\cdot10+2$; la cifra $7$ representa siete decenas.
+
+(b) En $704$, la misma cifra $7$ representa siete centenas y vale $700$.
+
+(c) Cambiar diez unidades por una decena transforma $3$ decenas y $14$ unidades en $4$ decenas y $4$ unidades: ambas representaciones valen $44$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00DB tag="00DB" type="tecnica" title="Numeración en otras bases y comparación" requiere="00D9"}
+::: {#concept-00DB .editorial-text}
+### Numeración en otras bases y comparación
+
+Una base entera $b\ge2$ utiliza cifras desde $0$ hasta $b-1$ y posiciones con pesos $1,b,b^2,\ldots$. En base diez, para comparar numerales sin ceros iniciales se compara primero su cantidad de cifras y, si coincide, la primera posición en que difieren.
+:::
+
+La base determina cómo se escribe el número, no la cantidad representada. Comparar desde la derecha confunde valor posicional con valor de la cifra. Otras bases ayudan a hacer visible la regla de agrupamiento.
+
+::: {#exm-00DB .theorem-style-remark data-environment-tag="00DC"}
+## Numeración en otras bases y comparación
+
+(a) $(101)_2=1\cdot2^2+0\cdot2+1=5$ en base diez.
+
+(b) $(23)_5=2\cdot5+3=13$; sus cifras son menores que la base $5$.
+
+(c) $4072<4702$: ambos numerales tienen cuatro cifras y la primera diferencia desde la izquierda está en las centenas, con $0<7$.
+:::
+::::
+
+## Significados y propiedades de las operaciones
+
+:::: {.knowledge-object #tag-00DD tag="00DD" type="definicion" title="Adición y sustracción en los naturales" requiere="00D7"}
+::: {#def-00DD .theorem-style-definition data-environment-tag="00DD"}
+## Adición y sustracción en los naturales
+
+Para $a,b\in\mathbb N$, la **adición** da el natural $a+b$. Si $a>b$, la **diferencia** $a-b$ es el único natural $c$ tal que $b+c=a$. Para $a=b$ vale cero; para $a<b$ es negativa. En estos últimos casos, se interpreta en $\mathbb Z$.
+:::
+
+La adición puede modelar reunión, aumento o comparación; la sustracción puede modelar retiro, diferencia o complemento. La estructura del problema determina la incógnita. «Más» y «menos» en un enunciado no bastan para elegir una operación.
+
+::: {#exm-00DD .theorem-style-remark data-environment-tag="00DE"}
+## Adición y sustracción en los naturales
+
+(a) Juntar colecciones de $18$ y $11$ fichas da $18+11=29$ fichas.
+
+(b) Si de $18$ fichas se retiran $11$, quedan $18-11=7$.
+
+(c) Si una colección tiene $18$ fichas y otra $11$, la primera tiene $18-11=7$ fichas más; la resta expresa una comparación.
+:::
+::::
+
+:::: {.knowledge-object #tag-00DF tag="00DF" type="definicion" title="Multiplicación y división exacta" requiere="00DD"}
+::: {#def-00DF .theorem-style-definition data-environment-tag="00DF"}
+## Multiplicación y división exacta
+
+Para $a,b\in\mathbb N$, el **producto** $ab$ es la suma de $a$ sumandos iguales a $b$. La **división exacta** de $a$ por $b$ existe en $\mathbb N$ si hay $q\in\mathbb N$ tal que
+$$a=bq.$$
+En ese caso, $q=a/b$ es el **cociente**.
+:::
+
+Los arreglos rectangulares conectan multiplicación con área. En división por reparto se conoce el número de grupos y se busca su tamaño; en división por agrupamiento se conoce su tamaño y se busca cuántos grupos hay. El mismo cociente responde preguntas distintas.
+
+::: {#exm-00DF .theorem-style-remark data-environment-tag="00DG"}
+## Multiplicación y división exacta
+
+(a) Cuatro paquetes de seis lápices contienen $4\cdot6=24$ lápices.
+
+(b) Repartir $24$ fichas entre seis personas da $24/6=4$ fichas por persona.
+
+(c) Formar grupos de seis fichas con $24$ fichas da $24/6=4$ grupos: el mismo cociente responde a otra pregunta.
+:::
+::::
+
+:::: {.knowledge-object #tag-00DH tag="00DH" type="propiedad" title="Propiedades de adición y multiplicación" requiere="00DF"}
+::: {#prp-00DH .theorem-style-plain data-environment-tag="00DH"}
+## Propiedades de adición y multiplicación
+
+Para $a,b,c\in\mathbb N$:
+
+(a) **Cierre, conmutatividad y asociatividad**
+
+    La adición y multiplicación son cerradas, conmutativas y asociativas.
+
+(b) **Elemento neutro de la multiplicación**
+
+    $$
+    a\cdot1=1\cdot a=a.
+    $$
+
+(c) **Distributividad**
+
+    $$
+    a(b+c)=ab+ac.
+    $$
+
+(d) **Cancelación**
+
+    Si $a+c=b+c$, o si $ac=bc$, entonces:
+
+    $$
+    a=b.
+    $$
+:::
+
+Sustracción y división no son operaciones cerradas en $\mathbb N$. La distributividad permite descomponer cálculos y fundamentar algoritmos. Todo factor natural es positivo y puede cancelarse en una igualdad. La adición no tiene elemento neutro dentro de $\mathbb N$: el cero se incorpora en el capítulo de enteros.
+
+::: {#exm-00DH .theorem-style-remark data-environment-tag="00DI"}
+## Propiedades de adición y multiplicación
+
+(a) Por distributividad, $7\cdot23=7(20+3)=140+21=161$.
+
+(b) Por asociatividad, $(25\cdot4)\cdot3=25\cdot(4\cdot3)=300$.
+
+(c) En $3\cdot5=3b$, el factor común $3$ es no nulo y puede cancelarse: $b=5$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00DJ tag="00DJ" type="tecnica" title="Algoritmos y cálculo mental" requiere="00D9,00DH"}
+::: {#concept-00DJ .editorial-text}
+### Algoritmos y cálculo mental
+
+Un **algoritmo** es un procedimiento finito con pasos especificados que produce una respuesta para cada entrada admisible. Los algoritmos de cálculo escolar se justifican mediante valor posicional, propiedades de las operaciones y reagrupación de unidades.
+:::
+
+El cálculo mental también puede ser sistemático: descomposición, compensación y uso de hechos conocidos. La eficiencia depende de los números. Para enseñar un algoritmo conviene relacionar escritura, representación y transformación de la cantidad, sin exigir un único método.
+
+::: {#exm-00DJ .theorem-style-remark data-environment-tag="00DK"}
+## Algoritmos y cálculo mental
+
+(a) $402-178=(300-100)+(90-70)+(12-8)=224$, tras reagrupar centenas, decenas y unidades.
+
+(b) Por compensación, $402-178=404-180=224$: sumar lo mismo a ambos términos conserva la diferencia.
+
+(c) Para calcular $25\cdot48$, se usa $25\cdot4\cdot12=100\cdot12=1200$.
+:::
+::::
+
+## División con resto y divisibilidad
+
+:::: {.knowledge-object #tag-00DL tag="00DL" type="teorema" title="División euclídea de naturales" requiere="00DF"}
+::: {#thm-00DL .theorem-style-plain data-environment-tag="00DL"}
+## División euclídea de naturales
+
+Dados $a,b\in\mathbb N$, existen únicos enteros no negativos $q,r\in\mathbb N_0$ tales que
+$$a=bq+r,\qquad 0\le r<b.$$
+Se llaman **cociente** $q$ y **resto** $r$.
+:::
+
+El cociente puede ser $0$ cuando $a<b$, y el resto es $0$ cuando la división es exacta; por eso se usa $\mathbb N_0$ para ambos, aunque el dividendo y el divisor sean naturales. La restricción sobre el resto asegura una representación única. El resto se interpreta según el contexto: objetos que sobran, capacidad disponible o necesidad de un grupo adicional.
+
+::: {#exm-00DL .theorem-style-remark data-environment-tag="00DM"}
+## División euclídea de naturales
+
+(a) $29=6\cdot4+5$: al formar grupos de seis, se completan cuatro y sobran cinco.
+
+(b) Para transportar esos $29$ objetos en cajas de capacidad seis hacen falta cinco cajas, pues el resto requiere una caja adicional.
+
+(c) En $3=6\cdot0+3$, el cociente es cero y el resto $3$ cumple $0\le3<6$.
+:::
+::::
+
+:::: {.knowledge-object #tag-00DN tag="00DN" type="definicion" title="Divisibilidad, divisores y múltiplos" requiere="00DL"}
+::: {#def-00DN .theorem-style-definition data-environment-tag="00DN"}
+## Divisibilidad, divisores y múltiplos
+
+Para $d,n\in\mathbb N$, se dice que **$d$ divide a $n$**, y se escribe $d\mid n$, si $n=dk$ para algún $k\in\mathbb N$. Entonces $d$ es un **divisor** de $n$ y $n$ es un **múltiplo** de $d$.
+:::
+
+Equivale a que el resto al dividir $n$ por $d$ sea cero. Los divisores y múltiplos considerados aquí son naturales y, por tanto, positivos. El cero y los múltiplos negativos se incorporan al extender la divisibilidad a los enteros en el capítulo siguiente.
+
+::: {#exm-00DN .theorem-style-remark data-environment-tag="00DO"}
+## Divisibilidad, divisores y múltiplos
+
+(a) $6\mid42$ porque $42=6\cdot7$, con cociente natural.
+
+(b) Los divisores naturales de $12$ son $1,2,3,4,6,12$; se obtienen de los pares de factores $1\cdot12$, $2\cdot6$ y $3\cdot4$.
+
+(c) Los primeros cuatro múltiplos naturales de $7$ son $7,14,21,28$; cada uno es $7$ por un natural.
+:::
+::::
+
+:::: {.knowledge-object #tag-00DP tag="00DP" type="propiedad" title="Paridad y criterios de divisibilidad" requiere="00DN,00D9"}
+::: {#prp-00DP .theorem-style-plain data-environment-tag="00DP"}
+## Paridad y criterios de divisibilidad
+
+En escritura decimal, un natural:
+
+(a) Es divisible por $2$ si su última cifra es par; por $5$ si termina en $0$ o $5$; por $10$ si termina en $0$.
+
+(b) Es divisible por $3$ o por $9$ si la suma de sus cifras es divisible por $3$ o por $9$, respectivamente.
+
+(c) Es divisible por $4$ si el número formado por sus dos últimas cifras lo es; por $6$ si es divisible por $2$ y por $3$.
+
+Un natural es **par** si tiene forma $2k$ e **impar** si tiene forma $2k-1$, con $k\in\mathbb N$. Así, el menor impar es $1$ y el menor par es $2$.
+:::
+
+Los criterios dependen del sistema de numeración. Para números de una cifra, el criterio de 4 se aplica al número mismo. La suma de cifras para 3 y 9 se explica porque cada potencia de diez deja resto 1 al dividirse por esos números. No se reemplaza arbitrariamente un criterio por otro.
+
+::: {#exm-00DP .theorem-style-remark data-environment-tag="00DQ"}
+## Paridad y criterios de divisibilidad
+
+(a) $372$ es divisible por $2$ y por $3$: termina en cifra par y sus cifras suman $12$. Como $2$ y $3$ son coprimos, también es divisible por $6$.
+
+(b) $1316$ es divisible por $4$ porque sus dos últimas cifras forman $16$, que es múltiplo de $4$.
+
+(c) $729$ es divisible por $9$ porque $7+2+9=18$ es múltiplo de $9$; en efecto, $729=9\cdot81$.
+:::
+::::
+
+## Primos, factorización y teorema fundamental
+
+:::: {.knowledge-object #tag-00DR tag="00DR" type="definicion" title="Números primos y compuestos" requiere="00DN"}
+::: {#def-00DR .theorem-style-definition data-environment-tag="00DR"}
+## Números primos y compuestos
+
+Un natural $p>1$ es **primo** si sus únicos divisores positivos son $1$ y $p$. Un natural $n>1$ es **compuesto** si tiene un divisor positivo distinto de $1$ y de sí mismo. El natural $1$ no es primo ni compuesto.
+:::
+
+Ser impar no equivale a ser primo: 9 y 15 son compuestos. El número 2 es el único primo par. Para decidir si un natural mayor que 1 es primo basta buscar divisores primos hasta su raíz cuadrada: un producto de dos factores mayores que esa raíz superaría el número.
+
+::: {#exm-00DR .theorem-style-remark data-environment-tag="00DS"}
+## Números primos y compuestos
+
+(a) $29$ es primo: ninguno de los primos $2,3,5$, que son los que no superan $\sqrt{29}$, lo divide.
+
+(b) $39=3\cdot13$ es compuesto porque tiene divisores naturales distintos de $1$ y de sí mismo.
+
+(c) $1$ tiene un solo divisor natural, mientras que un primo tiene exactamente dos; por ello, $1$ no es primo.
+:::
+::::
+
+:::: {.knowledge-object #tag-00DT tag="00DT" type="teorema" title="Teorema fundamental de la aritmética" requiere="00DR"}
+::: {#thm-00DT .theorem-style-plain data-environment-tag="00DT"}
+## Teorema fundamental de la aritmética
+
+Todo natural mayor que $1$ puede escribirse como un producto finito de números primos. Esa factorización es única salvo el orden de los factores. Agrupando primos repetidos, se obtiene
+$$n=p_1^{\alpha_1}\cdots p_k^{\alpha_k},$$
+donde los $p_i$ son primos distintos y los exponentes $\alpha_i$ son enteros positivos.
+:::
+
+Aquí se enuncia y se utiliza el resultado; la demostración de existencia y unicidad corresponde a [Teoría elemental de números](../../../docs/tabla-contenidos-maestra.md#capitulo-54), en la parte universitaria. La unicidad permite comparar divisibilidad mediante exponentes. Elegir distintos pares de factores iniciales no cambia la factorización prima final.
+
+::: {#exm-00DT .theorem-style-remark data-environment-tag="00DU"}
+## Teorema fundamental de la aritmética
+
+(a) $180=2^2\cdot3^2\cdot5$ expresa $180$ como producto de primos.
+
+(b) Partir de $180=12\cdot15$ produce $(2^2\cdot3)(3\cdot5)$ y recupera la misma factorización prima.
+
+(c) Si $n=2^3\cdot5^2$, entonces $n=200$. Sus exponentes primos quedan determinados de manera única por $n$.
+:::
+::::
+
+## MCD, MCM y problemas de agrupación
+
+:::: {.knowledge-object #tag-00DV tag="00DV" type="definicion" title="Máximo común divisor y mínimo común múltiplo" requiere="00DN"}
+::: {#def-00DV .theorem-style-definition data-environment-tag="00DV"}
+## Máximo común divisor y mínimo común múltiplo
+
+Para $a,b\in\mathbb N$:
+
+(a) El **máximo común divisor**, $\operatorname{MCD}(a,b)$, es el mayor divisor positivo común.
+(b) El **mínimo común múltiplo**, $\operatorname{MCM}(a,b)$, es el menor múltiplo positivo común.
+(c) $a,b$ son **coprimos** si $\operatorname{MCD}(a,b)=1$.
+:::
+
+El MCD se asocia a tamaños de grupos comunes sin sobrantes; el MCM, a coincidencias de ciclos que empiezan juntos. El significado de la tarea decide cuál usar: no basta buscar palabras clave.
+
+::: {#exm-00DV .theorem-style-remark data-environment-tag="00DW"}
+## Máximo común divisor y mínimo común múltiplo
+
+(a) Para cortar cintas de $18$ y $24\,\mathrm{cm}$ en trozos iguales del mayor largo posible, se usa $\operatorname{MCD}(18,24)=6\,\mathrm{cm}$.
+
+(b) Dos señales que se activan cada $18$ y $24$ minutos coinciden nuevamente tras $\operatorname{MCM}(18,24)=72$ minutos.
+
+(c) Para distribuir $20$ lápices y $30$ gomas en el mayor número de paquetes idénticos sin sobrantes, se forman $\operatorname{MCD}(20,30)=10$ paquetes.
+:::
+::::
+
+:::: {.knowledge-object #tag-00DX tag="00DX" type="propiedad" title="Cálculo de MCD y MCM por factores primos" requiere="00DT,00DV"}
+::: {#prp-00DX .theorem-style-plain data-environment-tag="00DX"}
+## Cálculo de MCD y MCM por factores primos
+
+Si $a,b$ son positivos y se incluyen todos los primos que aparecen en cualquiera de sus factorizaciones, con exponente cero cuando faltan, entonces:
+
+(a) **MCD**
+
+    El MCD utiliza el menor exponente de cada primo.
+
+(b) **MCM**
+
+    El MCM utiliza el mayor exponente de cada primo.
+
+(c) **Producto de MCD y MCM**
+
+    $$
+    \operatorname{MCD}(a,b)\operatorname{MCM}(a,b)=ab.
+    $$
+:::
+
+Listar divisores o múltiplos es útil para números pequeños. La factorización vuelve visible la estructura cuando las listas crecen. El algoritmo de Euclides se profundiza en el capítulo universitario; no es necesario introducir congruencias para explicar estos procedimientos escolares.
+
+::: {#exm-00DX .theorem-style-remark data-environment-tag="00DY"}
+## Cálculo de MCD y MCM por factores primos
+
+(a) Como $18=2\cdot3^2$ y $24=2^3\cdot3$, el MCD usa exponentes mínimos: $2\cdot3=6$.
+
+(b) Para los mismos números, el MCM usa exponentes máximos: $2^3\cdot3^2=72$. Se verifica $6\cdot72=18\cdot24$.
+
+(c) $45=3^2\cdot5$ y $75=3\cdot5^2$ dan MCD $15$ y MCM $225$.
+:::
+::::
+
+## Conexiones y procedencia
+
+Desarrolla el capítulo 27 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). Se conecta con [Números enteros](numeros-enteros.qmd), [Números racionales](numeros-racionales.qmd) y [Potencias, raíces y logaritmos](../algebra/potencias-raices-logaritmos.qmd). Los enunciados y ejemplos son originales para MGP; véanse las [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).

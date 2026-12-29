@@ -1,0 +1,54 @@
+---
+description: Capítulo sobre las pruebas de Competencia Matemática, sus temarios y sus colecciones de objetos.
+toc: true
+toc-depth: 2
+title: PAES de Matemática
+number-sections: true
+number-depth: 6
+format:
+  html:
+    title: Capítulo 16. PAES de Matemática
+    number-offset:
+    - 15
+    - 0
+    - 0
+    - 0
+    - 0
+    - 0
+mgp-number-prefix: '16'
+---
+
+
+La Prueba de Acceso a la Educación Superior contempla dos pruebas de Competencia Matemática: **M1** y **M2**. Las expresiones *regular* e *invierno* identifican oportunidades de rendición y series documentales; no designan pruebas matemáticas adicionales.
+
+## Las pruebas de Competencia Matemática
+
+### M1
+
+M1 evalúa la competencia matemática general requerida para las carreras que la solicitan. Sus conocimientos se organizan en Números, Álgebra y funciones, Geometría, y Probabilidad y estadística.
+
+- [Descripción de M1](m1/index.qmd)
+- [Colección oficial M1 Invierno — Admisión 2027](m1/admision-2027-invierno/index.qmd)
+
+### M2
+
+M2 se exige para determinadas carreras y considera toda la base de M1 más conocimientos adicionales. No es una versión “intensiva” de M1, sino la segunda prueba oficial de Competencia Matemática.
+
+- [Descripción de M2](m2/index.qmd)
+
+## Estudio de los temarios
+
+El estudio se presenta como una secuencia de lectura, desde los criterios metodológicos hasta la documentación de respaldo:
+
+1. [Cómo interpretar los temarios](temarios/index.qmd).
+2. [Temario vigente para M1 y M2](temarios/vigente.qmd).
+3. [Evolución histórica](temarios/evolucion/index.qmd).
+4. [Síntesis comparada](temarios/comparacion.qmd).
+5. [Fuentes oficiales](temarios/fuentes.qmd).
+
+## Colecciones vinculadas
+
+Las colecciones reúnen objetos consultables y permanecen subordinadas al capítulo; no reciben numeración de capítulo.
+
+- [Preguntas oficiales M1](m1/admision-2027-invierno/index.qmd)
+- [Preguntas originales vinculadas con PAES](m1/preguntas-originales/porcentajes.qmd)

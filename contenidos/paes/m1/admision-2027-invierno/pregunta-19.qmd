@@ -1,0 +1,61 @@
+---
+title: "Pregunta 19 · PAES M1 Invierno — Admisión 2027"
+paes-question: 19
+knowledge-tag: "00B2"
+---
+
+La Maratón de Santiago, realizada el 28 de abril de 2024 tenía tres categorías 10k, 21k y 42k, y participaron $31\,000$ corredores.
+
+Del total de corredores, un $25\,\%$ eran extranjeros y un $12\,\%$ de estos compitieron en la categoría 10k.
+
+¿Cuál de las siguientes expresiones representa la cantidad de corredores extranjeros que compitieron en la categoría 10k?
+
+
+::: {.answer-options}
+1. $25 \cdot 12 \cdot 31\,000$
+1. $(25 + 12) \cdot 31\,000$
+1. $0.25 \cdot 0.12 \cdot 31\,000$
+1. $(0.25 + 0.12) \cdot 31\,000$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+Los extranjeros son $0.25\cdot31\,000$. De ellos, el $12\,\%$ corrió 10k: $0.12\cdot0.25\cdot31\,000$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se avanza por etapas para comprobar. El $25\,\%$ de $31\,000$ es $7750$, y el $12\,\%$ de $7750$ es $930$. La expresión $0.25\cdot0.12\cdot31\,000$ entrega $930$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Multiplica en sucesión, pero no transforma los porcentajes en decimales.
+- **B:** Suma los porcentajes y tampoco los transforma.
+- **D:** Suma los porcentajes, como si ambos se aplicaran al mismo total.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D separa a quienes no interpretan “de estos” como un porcentaje de otro porcentaje. Es el distractor conceptual y debería ser el más persistente.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

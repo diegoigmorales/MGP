@@ -1,0 +1,14 @@
+---
+title: Formación diferenciada
+description: Objetivos de aprendizaje de los electivos matemáticos de formación diferenciada.
+number-sections: false
+toc: true
+toc-depth: 3
+format:
+  html:
+    title: Formación diferenciada
+    include-in-header:
+    - text: <meta http-equiv="refresh" content="0; url=index.html#oa-limites-derivadas-integrales">
+---
+
+Estos objetivos forman parte de [Objetivos de aprendizaje](index.qmd#oa-limites-derivadas-integrales) en el capítulo Sistema curricular chileno.

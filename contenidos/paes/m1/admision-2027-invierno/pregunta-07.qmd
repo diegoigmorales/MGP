@@ -1,0 +1,57 @@
+---
+title: "Pregunta 7 · PAES M1 Invierno — Admisión 2027"
+paes-question: 7
+knowledge-tag: "00AQ"
+---
+
+¿Cuál es el valor de $2 \cdot (2\sqrt{3}) \cdot \sqrt{3}$?
+
+
+::: {.answer-options}
+1. $12$
+1. $4\sqrt{18}$
+1. $12\sqrt{3}$
+1. $24$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Se agrupan los factores: $2\cdot2\cdot\sqrt3\cdot\sqrt3=4\cdot3=12$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se introduce el factor en la raíz: $2\cdot(2\sqrt3)=4\sqrt3=\sqrt{48}$. Luego $\sqrt{48}\cdot\sqrt3=\sqrt{144}=12$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Opera mal los radicandos: $\sqrt3\cdot\sqrt3=\sqrt9$, no $\sqrt{18}$.
+- **C:** Multiplica por $3$ pero conserva una raíz que ya se usó: $4\cdot3\cdot\sqrt3$.
+- **D:** Distribuye el $2$ sobre ambos factores, como si fuera una suma: $(4\sqrt3)\cdot(2\sqrt3)=24$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** no; DEMRE la excluyó del cálculo.
+
+C y D son errores de propiedades, no de cálculo. Se espera que compitan con la clave en habilidades medias, donde el procedimiento se recuerda sin dominar su justificación.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

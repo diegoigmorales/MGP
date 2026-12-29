@@ -1,0 +1,71 @@
+---
+title: "Pregunta 55 · PAES M1 Invierno — Admisión 2027"
+paes-question: 55
+knowledge-tag: "00C2"
+---
+
+En el siguiente gráfico se presentan los resultados de una encuesta realizada el 2016 a un grupo de personas estadounidenses y a un grupo de nutricionistas sobre qué alimentos consideraban saludables.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Para qué alimento existe la mayor diferencia entre los porcentajes según lo que consideran saludable el grupo de nutricionistas versus el grupo de estadounidenses encuestados?
+
+
+::: {.answer-options}
+1. Helado
+1. Quinoa
+1. Manzana
+1. Barra de cereal
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+Gráfico de dispersión con el porcentaje de estadounidenses en el eje horizontal y el de nutricionistas en el vertical. Una diagonal marca la igualdad. Los valores aproximados son: helado, $20\,\%$ y $12\,\%$; quinoa, $56\,\%$ y $89\,\%$; manzana, $95\,\%$ y $96\,\%$; barra de cereal, $78\,\%$ y $23\,\%$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+Se restan los porcentajes aproximados. Helado, $8$ puntos; quinoa, $33$; manzana, $1$; barra de cereal, $55$. La mayor diferencia es la de la barra de cereal.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+La diagonal reúne los alimentos con igual porcentaje en ambos grupos. Mientras más lejos de ella esté un alimento, mayor es la diferencia. De las alternativas, la barra de cereal es la más alejada.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Elige el alimento con los porcentajes más bajos.
+- **B:** Elige el más alejado por encima de la diagonal, sin comparar con los que están por debajo.
+- **C:** Elige el alimento con los porcentajes más altos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B interpreta la distancia a la diagonal en una sola dirección y supone comprensión del gráfico. Se espera en habilidades mayores que A y C, que leen valores y no diferencias.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

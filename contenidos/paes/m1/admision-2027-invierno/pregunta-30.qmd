@@ -1,0 +1,63 @@
+---
+title: "Pregunta 30 · PAES M1 Invierno — Admisión 2027"
+paes-question: 30
+knowledge-tag: "00BD"
+---
+
+En una empresa que se dedica a la mantención y reparación de calefont, trabajan Pedro, Joaquín, Rosario y Teresa, como técnicos.
+
+En una semana de trabajo se registra la cantidad de clientes atendidos por los técnicos, la cual dio un total de $79$ clientes.
+
+En dicha semana Pedro atendió $18$ clientes, Joaquín atendió $8$ clientes más que Rosario y Teresa atendió $9$ clientes más que Joaquín.
+
+¿Cuántos clientes atendió Rosario en esa semana de trabajo?
+
+
+::: {.answer-options}
+1. $12$
+1. $18$
+1. $22$
+1. $36$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Si Rosario atendió $R$ clientes, Joaquín atendió $R+8$ y Teresa, $R+17$. Entonces $18+R+(R+8)+(R+17)=79$. Resulta $3R+43=79$ y $R=12$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se igualan las cantidades sin usar una ecuación. Sin Pedro quedan $79-18=61$ clientes. Se quitan los $8$ que Joaquín tiene sobre Rosario y los $17$ que Teresa tiene sobre ella: $61-25=36$. Son tres partes iguales, de $12$ cada una.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Repite el dato de Pedro.
+- **C:** Descuenta $8$ y $9$ una sola vez y reparte entre dos: $(61-17):2=22$.
+- **D:** Llega a $36$ y no divide por tres.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Ecuaciones e inecuaciones de primer grado.
+- **Habilidad principal:** Modelar.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D interrumpe un procedimiento correcto. C revela no encadenar las relaciones entre Rosario, Joaquín y Teresa, dificultad propia del ítem que puede persistir en habilidades medias.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

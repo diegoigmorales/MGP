@@ -1,0 +1,22 @@
+<!-- Añade al final de cada página un enlace para informar errores en GitHub. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const main = document.querySelector("main.content");
+  if (!main) return;
+
+  const feedback = document.createElement("aside");
+  feedback.className = "page-feedback";
+  feedback.setAttribute("aria-label", "Comentarios sobre esta página");
+
+  const prompt = document.createElement("span");
+  prompt.textContent = "¿Encontraste un error o tienes una propuesta?";
+
+  const pageReference = encodeURIComponent(`Página: ${window.location.href}\n\n`);
+  const report = document.createElement("a");
+  report.href = `https://github.com/diegoigmorales/MGP/issues/new?title=Comentario%20sobre%20una%20página&body=${pageReference}`;
+  report.textContent = "Informar o proponer una mejora";
+
+  feedback.append(prompt, document.createTextNode(" "), report);
+  main.appendChild(feedback);
+});
+</script>

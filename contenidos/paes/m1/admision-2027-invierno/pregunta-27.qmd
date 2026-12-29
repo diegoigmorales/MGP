@@ -1,0 +1,57 @@
+---
+title: "Pregunta 27 · PAES M1 Invierno — Admisión 2027"
+paes-question: 27
+knowledge-tag: "00BA"
+---
+
+Una persona preparará un postre de frutilla. La receta que tiene indica que por cada $500\,\mathrm{g}$ de frutilla deberá usar $200\,\mathrm{g}$ de azúcar. Para elaborar el postre utilizará $100\,\mathrm{g}$ más de frutilla de lo indicado en la receta. ¿Cuántos gramos de azúcar en total deberá utilizar la persona para mantener la proporción indicada en la receta?
+
+
+::: {.answer-options}
+1. $100\,\mathrm{g}$
+1. $140\,\mathrm{g}$
+1. $240\,\mathrm{g}$
+1. $300\,\mathrm{g}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+Se usarán $500+100=600\,\mathrm{g}$ de frutilla. La proporción es $\frac{200}{500}=\frac{x}{600}$, de donde $x=240\,\mathrm{g}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se calcula solo el aumento. Por cada $100\,\mathrm{g}$ de frutilla se usan $40\,\mathrm{g}$ de azúcar. Al agregar $100\,\mathrm{g}$ de frutilla se agregan $40\,\mathrm{g}$ de azúcar: $200+40=240\,\mathrm{g}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega los $100\,\mathrm{g}$ adicionales de frutilla como si fueran la respuesta.
+- **B:** Suma el aumento de frutilla con el aumento de azúcar: $100+40=140$.
+- **D:** Agrega la misma cantidad a ambos ingredientes: $200+100=300$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Proporcionalidad.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D es el razonamiento aditivo en una situación proporcional, una de las concepciones más estables del eje. Debería ser el distractor dominante y mantenerse hasta habilidades medias.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

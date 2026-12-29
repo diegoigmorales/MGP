@@ -1,0 +1,71 @@
+---
+title: "Pregunta 47 · PAES M1 Invierno — Admisión 2027"
+paes-question: 47
+knowledge-tag: "00BU"
+---
+
+Una hoja de papel se dobla dos veces consecutivas y luego se le realiza una perforación con forma de triángulo, tal como se presenta a continuación:
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Cuál de las siguientes imágenes representa las perforaciones que tendrá el papel al extenderse?
+
+
+::: {.answer-options}
+1. (imagen)
+1. (imagen)
+1. (imagen)
+1. (imagen)
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+La hoja se dobla primero por una línea horizontal, de abajo hacia arriba, y luego por una vertical, de izquierda a derecha. La perforación es un triángulo rectángulo con la punta hacia arriba y el lado vertical a la izquierda. En A, B y C los cuatro triángulos apuntan hacia arriba. En D, los dos superiores apuntan hacia arriba y los dos inferiores, hacia abajo; en ambos casos hay simetría entre izquierda y derecha.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+Se deshacen los dobleces en orden inverso. Al abrir el doblez vertical, el triángulo se refleja hacia la izquierda. Al abrir el horizontal, la fila superior se refleja hacia abajo y sus puntas quedan invertidas. Resulta D.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa un criterio de simetría: cada doblez es un eje de reflexión del resultado. Respecto del eje horizontal, los triángulos inferiores deben apuntar hacia abajo. A, B y C no lo cumplen. D es simétrica respecto de ambos ejes.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Refleja bien la fila superior, pero en la inferior no invierte las puntas.
+- **B:** Repite la misma figura en cada fila y no refleja respecto del doblez vertical.
+- **C:** Traslada la perforación a los cuatro sectores, sin reflejarla.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+C corresponde a pensar en traslaciones y debería ubicarse en habilidades bajas. A reconoce una de las dos reflexiones y puede persistir más.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

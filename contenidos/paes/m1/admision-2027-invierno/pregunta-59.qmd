@@ -1,0 +1,67 @@
+---
+title: "Pregunta 59 · PAES M1 Invierno — Admisión 2027"
+paes-question: 59
+knowledge-tag: "00C6"
+---
+
+En la siguiente tabla se presenta el gasto diario en almuerzo de una persona durante una semana.
+
+$$
+\begin{array}{c|ccccccc}
+\text{Día} & \text{Lunes} & \text{Martes} & \text{Miércoles} & \text{Jueves} & \text{Viernes} & \text{Sábado} & \text{Domingo} \\
+\hline
+\text{Gasto (\$)} & 3200 & 5300 & 7200 & 2500 & 11\,400 & 12\,000 & 6000
+\end{array}
+$$
+
+¿Cuánto dinero gastó en promedio diariamente en almuerzo esa semana?
+
+
+::: {.answer-options}
+1. $\$2500$
+1. $\$6000$
+1. $\$6800$
+1. $\$9520$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+La suma es $3200+5300+7200+2500+11\,400+12\,000+6000=47\,600$. Al dividir por $7$ días, $47\,600:7=6800$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa $6000$ como referencia y se promedian las diferencias: $-2800-700+1200-3500+5400+6000+0=5600$. Como $5600:7=800$, el promedio es $6000+800=6800$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega el valor del día central sin ordenar los datos, que además es el menor.
+- **B:** Entrega la mediana, $6000$, en vez del promedio.
+- **D:** Divide por $5$ días: $47\,600:5=9520$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Estadística escolar](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B distingue promedio de mediana y es el distractor conceptual. D suma bien y falla en el divisor, así que debería corresponder a una habilidad mayor que A.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

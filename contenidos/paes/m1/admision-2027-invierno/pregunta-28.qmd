@@ -1,0 +1,68 @@
+---
+title: "Pregunta 28 · PAES M1 Invierno — Admisión 2027"
+paes-question: 28
+knowledge-tag: "00BB"
+---
+
+En una empresa hay $4$ trabajadores para cosechar uvas y estos logran llenar $2000$ cajas en $20$ días de trabajo, todos trabajando todos los días, al mismo ritmo y la misma cantidad de horas.
+
+En la empresa se realiza el siguiente procedimiento para calcular la cantidad de trabajadores necesarios para llenar $32\,000$ cajas en $10$ días, bajo las mismas condiciones, cometiéndose un error.
+
+
+- Paso 1: se calcula la cantidad de cajas que llenan diariamente los $4$ trabajadores iniciales en conjunto como $\dfrac{2000}{20}$, obteniéndose que llenan $100$ cajas diarias.
+- Paso 2: se calcula la cantidad de cajas que cada trabajador llena diariamente como $100 \cdot 4$, obteniéndose $400$ cajas diarias por trabajador.
+- Paso 3: se calcula la cantidad de cajas que se deben llenar diariamente para la nueva producción como $\dfrac{32\,000}{10}$, obteniéndose que deben llenar $3200$ cajas diarias.
+- Paso 4: se divide la cantidad de cajas diarias que deben llenar por la cantidad que cada trabajador llena diariamente como $\dfrac{3200}{400}$, obteniéndose que necesitan $8$ trabajadores.
+
+
+¿En cuál de los pasos se cometió el error?
+
+
+::: {.answer-options}
+1. En el Paso 1
+1. En el Paso 2
+1. En el Paso 3
+1. En el Paso 4
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+Se revisa cada paso. El Paso 1 es correcto: $2000:20=100$ cajas diarias entre los cuatro. Para obtener lo que llena cada uno hay que dividir, $100:4=25$, y no multiplicar. El error está en el Paso 2. Con el valor correcto se necesitan $3200:25=128$ trabajadores.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se controla la coherencia. Si cada trabajador llenara $400$ cajas diarias, los cuatro llenarían $1600$, pero el Paso 1 estableció que llenan $100$ en conjunto. La contradicción aparece en el Paso 2.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Duda del cálculo de las cajas diarias, que es correcto.
+- **C:** No reconoce que el nuevo ritmo también se obtiene dividiendo cajas por días.
+- **D:** Nota que $8$ trabajadores es muy poco para esa producción y atribuye el error al paso que entrega ese número.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Proporcionalidad.
+- **Habilidad principal:** Argumentar.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D atrae a quien evalúa bien la razonabilidad del resultado, pero no rastrea su origen. Se espera en habilidades mayores que A y C.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,57 @@
+---
+title: "Pregunta 29 · PAES M1 Invierno — Admisión 2027"
+paes-question: 29
+knowledge-tag: "00BC"
+---
+
+Josefa y Francisca asistieron al festival juvenil. La entrada a este evento tiene un precio de $\$20\,000$ por persona y quienes asistan pueden comprar chapitas para regalar a $\$500$ cada una. Josefa gastó en total $\$30\,000$ por la entrada y por las chapitas que compró, y por cada $5$ chapitas que compró Francisca, Josefa compró $4$. ¿Cuánto gastó Francisca en chapitas en el festival?
+
+
+::: {.answer-options}
+1. $\$12\,500$
+1. $\$37\,500$
+1. $\$42\,500$
+1. $\$62\,500$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.**
+
+Josefa gastó $30\,000-20\,000=10\,000$ pesos en chapitas, es decir, compró $10\,000:500=20$. La razón es $5$ de Francisca por $4$ de Josefa: Francisca compró $\frac{20}{4}\cdot5=25$ y gastó $25\cdot500=12\,500$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Como todas las chapitas cuestan lo mismo, el dinero guarda la misma razón que las cantidades. Francisca gastó $10\,000\cdot\frac54=12\,500$ pesos.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Aplica la razón al gasto total de Josefa, sin descontar la entrada: $30\,000\cdot\frac54=37\,500$.
+- **C:** Suma el gasto de Francisca en chapitas con el gasto total de Josefa: $12\,500+30\,000$.
+- **D:** Suma la entrada en vez de restarla: $(30\,000+20\,000)\cdot\frac54=62\,500$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Proporcionalidad.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B usa bien la proporción y falla en el dato al que la aplica. Se espera que compita con la clave en habilidades medias.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

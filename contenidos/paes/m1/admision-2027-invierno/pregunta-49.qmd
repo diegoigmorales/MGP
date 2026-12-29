@@ -1,0 +1,71 @@
+---
+title: "Pregunta 49 · PAES M1 Invierno — Admisión 2027"
+paes-question: 49
+knowledge-tag: "00BW"
+---
+
+En la figura adjunta se representan los asientos de un teatro, cuya distribución es simétrica con respecto a la línea segmentada.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿En cuál de las siguientes opciones la distribución de los asientos ocupados mantiene la simetría?
+
+
+::: {.answer-options}
+1. (imagen)
+1. (imagen)
+1. (imagen)
+1. (imagen)
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+A cada lado del eje hay cuatro filas de seis asientos. En el lado izquierdo están ocupados, en la tercera y cuarta filas, los asientos segundos desde el extremo exterior. En el lado derecho, contando desde el eje, están ocupados: en A, el segundo y el tercero; en B, el quinto y el quinto; en C, el cuarto y el quinto; en D, el segundo y el segundo.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+En una reflexión, cada asiento y su imagen están a igual distancia del eje. A la izquierda, los ocupados son los quintos desde el eje en ambas filas. A la derecha también deben ser los quintos: alternativa B.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuenta desde los extremos exteriores. A la izquierda, el ocupado es el segundo desde afuera en ambas filas. A la derecha debe ser el segundo desde afuera, y eso ocurre en ambas filas solo en B.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** No conserva la distancia al eje en ninguna de las dos filas.
+- **C:** Acierta la cuarta fila, pero desplaza un asiento en la tercera.
+- **D:** Cuenta desde la izquierda en ambos lados, es decir, traslada en vez de reflejar.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D es el error conceptual de confundir reflexión con traslación. C depende de la precisión del conteo y puede aparecer en habilidades mayores.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

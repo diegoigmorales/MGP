@@ -1,0 +1,11 @@
+<!-- Muestra plegadas las partes del menú lateral al abrir una página. -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("#quarto-sidebar .sidebar-section.collapse").forEach((section) => {
+    section.classList.remove("show");
+  });
+  document.querySelectorAll("#quarto-sidebar [data-bs-toggle='collapse']").forEach((toggle) => {
+    toggle.setAttribute("aria-expanded", "false");
+  });
+});
+</script>

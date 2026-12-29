@@ -1,0 +1,34 @@
+---
+title: Competencia Matemática M2
+description: Temarios, evolución y análisis de preguntas de Competencia Matemática M2.
+toc: false
+number-sections: true
+mgp-linked-section: true
+number-depth: 6
+format:
+  html:
+    title: 16.1.2 Competencia Matemática M2
+    number-offset:
+    - 15
+    - 0
+    - 1
+    - 0
+    - 0
+    - 0
+mgp-number-prefix: 16.1.2
+---
+
+
+
+La M2 evalúa todos los conocimientos definidos para M1 y agrega contenidos que requieren una comprensión conceptual más profunda, especialmente para carreras con mayores requerimientos matemáticos.
+
+## Temario y evolución
+
+- [Temario M2 vigente · Admisión 2027](../temarios/vigente.qmd#m2-vigente)
+- [Cambios históricos de M2](../temarios/evolucion/index.qmd)
+- [Comparación cronológica](../temarios/comparacion.qmd)
+- [Fuentes oficiales](../temarios/fuentes.qmd)
+
+## Preguntas
+
+Los análisis de preguntas oficiales y originales de M2 se incorporarán aquí como nodos conectados con el libro y el currículum.

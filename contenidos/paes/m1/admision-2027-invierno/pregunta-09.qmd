@@ -1,0 +1,86 @@
+---
+title: "Pregunta 9 · PAES M1 Invierno — Admisión 2027"
+paes-question: 9
+knowledge-tag: "00AS"
+---
+
+Una persona necesita comprar $3\,\mathrm{kg}$ de azúcar, $6\,\mathrm{L}$ de lavaloza, $4\,\mathrm{L}$ de leche y $1\,\mathrm{kg}$ de arroz.
+
+En la siguiente tabla se registraron los precios de los productos por comprar.
+
+$$
+\begin{array}{c|c|c}
+\text{Producto} & \text{Precio unitario} & \text{Promoción por dos unidades} \\
+\hline
+1 \text{ kilogramo de azúcar} & \$1400 & \$2600 \\
+\frac{1}{2} \text{ litro de lavaloza} & \$1600 & \$3000 \\
+1 \text{ litro de leche} & \$1200 & \$2200 \\
+1 \text{ kilogramo de arroz} & \$1700 & \$3300
+\end{array}
+$$
+
+Para calcular el menor precio por pagar, la persona efectúa el siguiente procedimiento, en el cual comete un error.
+
+
+- Paso 1: calcula que en azúcar debe gastar $\$2600 + \$1400 = \$4000$.
+- Paso 2: calcula que en lavaloza debe gastar $3 \cdot \$3000 = \$9000$.
+- Paso 3: calcula que en leche debe gastar $2 \cdot \$2200 = \$4400$.
+- Paso 4: suma a los valores anteriores el precio de un kilogramo de arroz y obtiene que el precio final por pagar es $\$19\,100$.
+
+
+¿En cuál de los pasos la persona cometió el error?
+
+
+::: {.answer-options}
+1. En el Paso 1
+1. En el Paso 2
+1. En el Paso 3
+1. En el Paso 4
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+Se revisa cada paso.
+
+- Paso 1: $3\,\mathrm{kg}$ son una promoción y una unidad, $2600+1400=4000$. Correcto.
+- Paso 2: el envase es de $\frac12\,\mathrm{L}$; $6\,\mathrm{L}$ son $12$ envases, es decir, $6$ promociones: $6\cdot3000=18\,000$. Aquí está el error.
+- Paso 3: $4\,\mathrm{L}$ son dos promociones, $4400$. Correcto.
+- Paso 4: la suma es coherente con los valores anteriores.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se controlan las cantidades compradas. Una promoción de lavaloza contiene $2\cdot\frac12=1\,\mathrm{L}$, de modo que tres promociones entregan solo $3$ de los $6\,\mathrm{L}$. El Paso 2 compra la mitad de lo necesario. El total correcto es $4000+18\,000+4400+1700=\$28\,100$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** No reconoce que conviene combinar una promoción con una unidad y espera $3\cdot1400$.
+- **C:** Espera $4\cdot1200$ y no advierte que la promoción es más barata.
+- **D:** Ve que el resultado final es incorrecto y culpa al último paso, aunque ese error viene del Paso 2.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Argumentar.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D distingue entre detectar un resultado erróneo y localizar su origen. Se espera que atraiga a quienes ya saben que el total está mal, con habilidad cercana a la media.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

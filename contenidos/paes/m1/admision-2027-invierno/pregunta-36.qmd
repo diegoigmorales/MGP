@@ -1,0 +1,70 @@
+---
+title: "Pregunta 36 · PAES M1 Invierno — Admisión 2027"
+paes-question: 36
+knowledge-tag: "00BJ"
+---
+
+En la siguiente tabla se presenta la tarifa a cobrar por minuto para el uso de los estacionamientos de dos centros comerciales.
+
+$$
+\begin{array}{c|c}
+\text{Estacionamiento} & \text{Tarifa por minuto} \\
+\hline
+\text{Centro comercial R} & \$16 \\
+\text{Centro comercial Q} & \$30
+\end{array}
+$$
+
+Para calcular el valor que se debe pagar por la estadía en estos centros comerciales, desde el ingreso por la barrera de entrada al estacionamiento hasta el pago en caja, utilizan la expresión $p \cdot (t - 15)$, tal que $p$ es la tarifa por minuto y $t$ es la cantidad de minutos de la estadía.
+
+Considerando una estadía de $55$ minutos, ¿cuánto más caro es estacionar en el estacionamiento Q que en el estacionamiento R?
+
+
+::: {.answer-options}
+1. $\$1200$
+1. $\$770$
+1. $\$640$
+1. $\$560$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+Se cobran $55-15=40$ minutos. En Q se pagan $30\cdot40=1200$ y en R, $16\cdot40=640$. La diferencia es $1200-640=560$ pesos.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se comparan las tarifas. Q cobra $30-16=14$ pesos más por minuto. En $40$ minutos cobrados la diferencia es $14\cdot40=560$ pesos.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega el costo en Q.
+- **B:** No descuenta los $15$ minutos: $14\cdot55=770$.
+- **C:** Entrega el costo en R.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+A y C son resultados intermedios correctos. B omite una condición del modelo. Los tres exigen parte del procedimiento, así que se esperan en habilidades medias.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

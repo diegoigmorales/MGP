@@ -1,0 +1,14 @@
+---
+title: Enseñanza básica, ciclo II
+description: Objetivos de aprendizaje de Matemática de quinto a octavo básico.
+number-sections: false
+toc: true
+toc-depth: 3
+format:
+  html:
+    title: Enseñanza básica, ciclo II
+    include-in-header:
+    - text: <meta http-equiv="refresh" content="0; url=index.html#oa-quinto-basico">
+---
+
+Estos objetivos forman parte de [Objetivos de aprendizaje](index.qmd#oa-quinto-basico) en el capítulo Sistema curricular chileno.

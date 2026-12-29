@@ -1,0 +1,57 @@
+---
+title: "Pregunta 34 · PAES M1 Invierno — Admisión 2027"
+paes-question: 34
+knowledge-tag: "00BH"
+---
+
+Si $(p - 3)^2 - 36 = 0$, ¿cuál de los siguientes valores puede ser un valor de $p$?
+
+
+::: {.answer-options}
+1. $-15$
+1. $-9$
+1. $9$
+1. $15$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+$(p-3)^2=36$ implica $p-3=6$ o $p-3=-6$. Entonces $p=9$ o $p=-3$. De las alternativas, solo $9$ es solución.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se reemplaza cada alternativa. Con $-15$ se obtiene $(-18)^2=324$; con $-9$, $(-12)^2=144$; con $9$, $6^2=36$, y con $15$, $12^2=144$. Solo $9$ cumple.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Toma $18$ como raíz de $36$, con signo negativo: $-18+3=-15$.
+- **B:** Despeja con el signo contrario, como si fuera $p+3=-6$.
+- **D:** Toma $18$ como raíz de $36$ y resta el $3$: $18-3=15$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función cuadrática y ecuaciones de segundo grado.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd), [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+A y D pueden venir de confundir elevar al cuadrado con duplicar. El ítem se puede resolver por sustitución, lo que reduce la dificultad frente a una ecuación de respuesta abierta.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

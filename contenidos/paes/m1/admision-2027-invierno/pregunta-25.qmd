@@ -1,0 +1,75 @@
+---
+title: "Pregunta 25 · PAES M1 Invierno — Admisión 2027"
+paes-question: 25
+knowledge-tag: "00B8"
+---
+
+Para organizar un torneo de ajedrez en dos grupos, se definió un sistema de clasificación por eliminación directa, es decir, un jugador se queda fuera del torneo al perder una partida.
+
+Se utilizó el siguiente esquema para registrar a las personas participantes y ganadoras en cada ronda, hasta llegar a la final.
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+Como la convocatoria al torneo fue exitosa, se decidió inscribir a más personas en el torneo, alcanzándose a completar los cupos para realizar una ronda más por grupo.
+
+¿Cuántas personas participarán en el torneo de ajedrez?
+
+
+::: {.answer-options}
+1. $10$
+1. $16$
+1. $20$
+1. $32$
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+El esquema tiene dos grupos con $8$ participantes cada uno en la primera ronda. Quedan $4$ por grupo en la segunda, $2$ en la tercera y uno por grupo en la final.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.**
+
+Con el esquema actual participan $8+8=16$ personas. Una ronda más por grupo duplica los cupos de cada uno: $16+16=32$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuenta desde la final hacia atrás. Cada ronda previa duplica a los participantes: con cuatro rondas hay $2^4=16$ personas y con cinco, $2^5=32$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Multiplica cinco rondas por dos grupos, como si el crecimiento fuera lineal.
+- **B:** Cuenta a los participantes del esquema original y no agrega la ronda nueva.
+- **C:** Suma una cantidad fija, $16+4$, en lugar de duplicar.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Modelar.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B responde a la figura y no a la pregunta. A y C revelan un modelo aditivo frente a uno exponencial, y se espera que persistan hasta que se reconoce la duplicación.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

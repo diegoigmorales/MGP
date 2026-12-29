@@ -1,0 +1,71 @@
+---
+title: "Pregunta 43 · PAES M1 Invierno — Admisión 2027"
+paes-question: 43
+knowledge-tag: "00BQ"
+---
+
+Una empresa que vende cajas de cereales decide ofrecer una oferta que implica un nuevo diseño de caja. Esta es un $10\,\%$ más alta que el diseño original, tal como se representa a continuación:
+
+
+::: {.text-center}
+(imagen)
+:::
+
+
+¿Cuál es el volumen de la caja con oferta si sus medidas originales eran de $20\,\mathrm{cm}$ de largo, $5\,\mathrm{cm}$ de fondo y $30\,\mathrm{cm}$ de alto?
+
+
+::: {.answer-options}
+1. $300\,\mathrm{cm^3}$
+1. $3300\,\mathrm{cm^3}$
+1. $3993\,\mathrm{cm^3}$
+1. $4000\,\mathrm{cm^3}$
+:::
+
+::: {.callout-important}
+### Datos de la figura
+
+Una caja de cereal con forma de paralelepípedo recto. La imagen no agrega medidas.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+La nueva altura es $30\cdot1.1=33\,\mathrm{cm}$. El volumen es $20\cdot5\cdot33=3300\,\mathrm{cm^3}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El volumen original es $20\cdot5\cdot30=3000\,\mathrm{cm^3}$. Como solo cambia una dimensión, el volumen aumenta en el mismo $10\,\%$: $3000\cdot1.1=3300\,\mathrm{cm^3}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega solo el aumento, el $10\,\%$ de $3000$.
+- **C:** Aumenta un $10\,\%$ las tres dimensiones: $3000\cdot1.1^3=3993$.
+- **D:** Suma $10\,\mathrm{cm}$ a la altura en vez de un $10\,\%$: $20\cdot5\cdot40=4000$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Cuerpos geométricos.
+- **Habilidad principal:** Resolver problemas.
+- **Teoría necesaria:** [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D trata el porcentaje como cantidad absoluta. C requiere un cálculo más elaborado sobre una lectura incorrecta, y debería tener una frecuencia menor.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

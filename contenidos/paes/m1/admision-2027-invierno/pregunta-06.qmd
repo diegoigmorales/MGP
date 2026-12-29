@@ -1,0 +1,66 @@
+---
+title: "Pregunta 6 · PAES M1 Invierno — Admisión 2027"
+paes-question: 6
+knowledge-tag: "00AP"
+---
+
+Sandra y Miguel quieren leer, cada uno por su cuenta, un libro de $175$ páginas en $5$ días.
+
+Sandra decide leer $40$ páginas el primer día, y cada día en adelante leer $3$ páginas menos que el día anterior, mientras que Miguel decide leer $25$ páginas el primer día, y cada día en adelante leer $5$ páginas más que el día anterior.
+
+Si ambos cumplen con la lectura diaria estipulada, ¿cuál de las siguientes afirmaciones es verdadera con respecto al plazo de lectura de Sandra y Miguel?
+
+
+::: {.answer-options}
+1. Ambos alcanzaron a leer el libro en el plazo.
+1. Sandra alcanzó a leer el libro en el plazo, pero Miguel no.
+1. Miguel alcanzó a leer el libro en el plazo, pero Sandra no.
+1. Ninguno alcanzó a leer el libro en el plazo.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.**
+
+Se suman las páginas de los cinco días.
+
+- Sandra: $40+37+34+31+28=170$.
+- Miguel: $25+30+35+40+45=175$.
+
+Solo Miguel completa las $175$ páginas.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+En cinco cantidades que cambian de manera constante, el total es cinco veces la del tercer día. Sandra lee $34$ páginas el tercer día: $5\cdot34=170$. Miguel lee $35$: $5\cdot35=175$. Como se necesitan $35$ páginas diarias en promedio, solo Miguel cumple.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Estima que ambos totales están cerca de $175$ y no calcula los $5$ que le faltan a Sandra.
+- **B:** Se guía por el primer día, en que Sandra lee mucho más que Miguel.
+- **D:** Interpreta que llegar exactamente a $175$ no basta, o comete un error al sumar los días de Miguel.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Argumentar.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B es el distractor intuitivo. A requiere haber sumado o estimado, de modo que debería persistir en habilidades algo mayores.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

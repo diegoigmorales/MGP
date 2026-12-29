@@ -1,0 +1,80 @@
+---
+title: "Pregunta 65 · PAES M1 Invierno — Admisión 2027"
+paes-question: 65
+knowledge-tag: "00CC"
+---
+
+De acuerdo al estudio “Profundización de Ocupaciones 2024” de la Subsecretaría del Trabajo, la cantidad de guías de turismo que se han registrado en Chile y en la Región de Valparaíso son:
+
+$$
+\begin{array}{c|c}
+\text{Guías de turismo} & \text{Cantidad} \\
+\hline
+\text{en Chile} & 3621 \\
+\text{en la Región de Valparaíso} & 441
+\end{array}
+$$
+
+Además, las comunas de la Región de Valparaíso con más guías de turismo son:
+
+$$
+\begin{array}{c|c}
+\text{Comuna} & \text{Cantidad de guías de turismo} \\
+\hline
+\text{Rapa Nui} & 172 \\
+\text{Valparaíso} & 64 \\
+\text{Viña del Mar} & 51
+\end{array}
+$$
+
+Si se escoge al azar a un guía de turismo de la Región de Valparaíso, ¿cuál de las siguientes expresiones representa la probabilidad de que esté registrado en la comuna de Valparaíso o en la de Viña del Mar?
+
+
+::: {.answer-options}
+1. $\dfrac{64}{64 + 51}$
+1. $\dfrac{64 + 51}{441}$
+1. $\dfrac{441}{3621}$
+1. $\dfrac{64 + 51}{3621}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.**
+
+El grupo del que se elige son los $441$ guías de la región. Los casos favorables son los de Valparaíso o Viña del Mar: $64+51$. La probabilidad es $\frac{64+51}{441}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se aplica la regla aditiva. Los sucesos son excluyentes, porque cada guía se registra en una comuna: $\frac{64}{441}+\frac{51}{441}=\frac{64+51}{441}=\frac{115}{441}\approx0.26$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula la proporción de Valparaíso entre las dos comunas.
+- **C:** Calcula la probabilidad de que un guía de Chile sea de la región.
+- **D:** Suma bien los casos favorables, pero usa el total del país.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Reglas de las probabilidades.
+- **Habilidad principal:** Representar.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D falla solo en el espacio muestral y debería persistir más que A y C, que responden otras preguntas.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.

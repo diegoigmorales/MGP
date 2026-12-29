@@ -1,0 +1,92 @@
+---
+pagetitle: "Inicio"
+description: "Obra de referencia sobre matemática y conocimiento profesional para la enseñanza."
+toc: false
+number-sections: false
+---
+
+# Matemática para Gañanes y Patanes {.unnumbered}
+
+::: {.mgp-home-hero}
+## Matemática y conocimiento profesional para la enseñanza {.unnumbered}
+
+**MGP es una obra de referencia para profesores de matemática que conecta conocimiento matemático, enseñanza, resolución de problemas, currículo, evaluación e investigación.**
+
+Su propósito es facilitar la consulta, recuperación y profundización de conocimientos que suelen encontrarse dispersos entre libros, artículos, documentos oficiales, evaluaciones y experiencias profesionales.
+:::
+
+## Alcance de la obra {.unnumbered}
+
+La arquitectura proyectada comprende cinco grandes dominios. Esta organización expresa el horizonte de MGP, no el estado actual de publicación.
+
+::: {.mgp-domain-grid}
+::: {.mgp-domain-card}
+### Conocimiento profesional y enseñanza
+
+Conocimiento docente, tareas, representaciones, argumentación, resolución de problemas, heurismos y análisis de errores.
+:::
+
+::: {.mgp-domain-card}
+### Matemática escolar
+
+Fundamentos y profundización de los contenidos matemáticos escolares, incluida la formación diferenciada.
+:::
+
+::: {.mgp-domain-card}
+### Fundamentos universitarios y aplicaciones
+
+Conocimientos que permiten fundamentar, recuperar y ampliar la matemática relevante para el trabajo profesional.
+:::
+
+::: {.mgp-domain-card}
+### Currículo, evaluación y desarrollo profesional
+
+Currículo chileno, PAES, SIMCE, END, ECEP, estándares y formación docente.
+:::
+
+::: {.mgp-domain-card}
+### Psicometría, observatorio e investigación
+
+Medición educativa, análisis de resultados y métodos para investigar evaluaciones, materiales y necesidades profesionales.
+:::
+:::
+
+## Contenido disponible {.unnumbered}
+
+MGP se encuentra en desarrollo. El contenido disponible sigue el orden de la [tabla de contenidos maestra](docs/tabla-contenidos-maestra.md) y se numera consecutivamente. La numeración pública es provisional y se ajustará al incorporar capítulos pendientes.
+
+::: {.published-toc}
+### Parte I. Matemática escolar para la enseñanza
+
+- [Capítulo 1. Magnitudes, medición y unidades](contenidos/libro/numeros/magnitudes-medicion-unidades.qmd)
+- [Capítulo 2. Números naturales](contenidos/libro/numeros/numeros-naturales.qmd)
+- [Capítulo 3. Números enteros](contenidos/libro/numeros/numeros-enteros.qmd)
+- [Capítulo 4. Números racionales](contenidos/libro/numeros/numeros-racionales.qmd)
+- [Capítulo 5. Números reales](contenidos/libro/numeros/numeros-reales.qmd)
+- [Capítulo 6. Razones y proporcionalidad](contenidos/libro/numeros/razones-proporcionalidad.qmd)
+- [Capítulo 7. Porcentajes](contenidos/libro/numeros/porcentajes.qmd)
+- [Capítulo 8. Potencias, raíces y logaritmos](contenidos/libro/algebra/potencias-raices-logaritmos.qmd)
+- [Capítulo 9. Álgebra elemental](contenidos/libro/algebra/algebra-elemental.qmd)
+- [Capítulo 10. Ecuaciones e inecuaciones](contenidos/libro/algebra/ecuaciones-inecuaciones.qmd)
+- [Capítulo 11. Sucesiones y series elementales](contenidos/libro/algebra/sucesiones-series.qmd)
+- [Capítulo 12. Funciones](contenidos/libro/algebra/funciones.qmd)
+- [Capítulo 13. Combinatoria y probabilidad](contenidos/libro/probabilidad/combinatoria-probabilidad.qmd)
+- [Capítulo 14. Estadística escolar](contenidos/libro/estadistica/index.qmd)
+
+### Parte II. Currículo, evaluación y desarrollo profesional
+
+- [Capítulo 15. Sistema curricular chileno](contenidos/curriculum/index.qmd)
+- [Capítulo 16. PAES de Matemática](contenidos/paes/index.qmd)
+:::
+
+## Colecciones disponibles {.unnumbered}
+
+- [Preguntas oficiales de PAES M1 Invierno — Admisión 2027](contenidos/paes/m1/admision-2027-invierno/index.qmd)
+- [Preguntas originales](contenidos/paes/m1/preguntas-originales/porcentajes.qmd)
+- [Problemas matemáticos](contenidos/universitario/estadistica/media-ponderada.qmd)
+
+## Consultar MGP {.unnumbered}
+
+Utiliza la búsqueda del sitio para localizar conceptos, pruebas y objetos, o abre la [tabla completa del contenido publicado](contenidos/index.qmd).
+
+[Qué es MGP y por qué existe →](acerca.qmd)
