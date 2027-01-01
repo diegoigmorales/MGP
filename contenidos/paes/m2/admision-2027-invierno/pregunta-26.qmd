@@ -1,0 +1,69 @@
+---
+title: "Pregunta 26 · PAES M2 Invierno — Admisión 2027"
+paes-question: 26
+knowledge-tag: "00IF"
+---
+
+En el mercado de un determinado producto, su demanda y oferta se modelan mediante funciones de la forma $f(x)=ax+b$, tal como se representa en el gráfico adjunto.
+
+::: {.text-center}
+![](figuras/pregunta-26-figura-1.png){fig-alt="Oferta y demanda" width=82%}
+:::
+
+Si el precio del producto se fija en $40$ dólares, ¿cuál será la diferencia entre la cantidad de la demanda y la cantidad de la oferta?
+
+::: {.answer-options}
+1. $100$
+1. $120$
+1. $140$
+1. $160$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+El eje horizontal es la cantidad de productos y el vertical, el precio en dólares. La demanda es una recta decreciente que pasa por $(0,110)$ y $(80,70)$. La oferta es una recta creciente que pasa por $(40,40)$ y $(80,70)$. Una línea horizontal marca el precio $40$ hasta la recta de la demanda.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave oficial del DEMRE.
+
+La pendiente de la demanda es $\frac{70-110}{80-0}=-\frac{1}{2}$, así que el precio es $-\frac{1}{2}x+110$. Para un precio de $40$ resulta $\frac{1}{2}x=70$ y $x=140$. La oferta a ese precio es $40$, según el gráfico. La diferencia es $140-40=100$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa la proporcionalidad de la recta. En la demanda, cuando el precio baja $40$ dólares, la cantidad aumenta $80$; es decir, $2$ productos por dólar. De $110$ a $40$ el precio baja $70$ y la cantidad llega a $140$. Al restar los $40$ de la oferta quedan $100$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Estima la demanda en $160$, el doble de $80$, y resta $40$.
+- **C:** Entrega la cantidad demandada sin restar la oferta.
+- **D:** Estima la demanda en $160$ y tampoco resta la oferta.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función lineal y afín.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** función afín, oferta y demanda, preimagen, pendiente negativa.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C completa el cálculo más difícil y responde por una sola de las cantidades. El punto de la demanda para el precio $40$ no está rotulado y hay que calcularlo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 23, pregunta 26. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

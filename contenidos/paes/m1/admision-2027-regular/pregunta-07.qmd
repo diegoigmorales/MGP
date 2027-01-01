@@ -1,0 +1,59 @@
+---
+title: "Pregunta 7 · PAES M1 Regular — Admisión 2027"
+paes-question: 7
+knowledge-tag: "00JF"
+---
+
+Al mezclar dos sustancias con temperaturas $P$ y $Q$, la temperatura de la mezcla se puede calcular como $\dfrac{P+Q}{2}$.
+
+¿Cuál es la temperatura que se obtiene al mezclar dos sustancias, una con $5\,{}^\circ\mathrm{C}$ y otra con $-4\,{}^\circ\mathrm{C}$?
+
+::: {.answer-options}
+1. $-4.5\,{}^\circ\mathrm{C}$
+1. $-0.5\,{}^\circ\mathrm{C}$
+1. $0.5\,{}^\circ\mathrm{C}$
+1. $4.5\,{}^\circ\mathrm{C}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se reemplaza en la expresión: $\frac{5+(-4)}{2}=\frac{1}{2}=0.5$. La temperatura es $0.5\,{}^\circ\mathrm{C}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El promedio es el punto medio entre $-4$ y $5$ en la recta numérica. La distancia entre ambos es $9$; desde $-4$ se avanza la mitad: $-4+4.5=0.5$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Suma los valores absolutos y conserva el signo negativo: $-\frac{5+4}{2}$.
+- **B:** Calcula bien $\frac{1}{2}$, pero asigna el signo del número negativo.
+- **D:** Ignora el signo de $-4$: $\frac{5+4}{2}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** número negativo, sustituir, promedio, temperatura.
+- **Teoría necesaria:** [Números enteros](../../../libro/numeros/numeros-enteros.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Los tres distractores son errores de signo. D y A suman donde corresponde restar; B llega al valor absoluto correcto y debería persistir en habilidades algo mayores.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 7, pregunta 7. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

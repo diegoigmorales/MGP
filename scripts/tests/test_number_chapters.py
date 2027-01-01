@@ -64,8 +64,8 @@ class NumberChaptersTests(unittest.TestCase):
         self.write_book()
 
     def write_book(self):
-        book = {"book": {"chapters": ["index.qmd", "acerca.qmd", {"part": "part.qmd", "chapters": self.entries}]}}
-        (self.root / "_quarto-book.yml").write_text(yaml.safe_dump(book), encoding="utf-8")
+        book = {"chapters": ["index.qmd", "acerca.qmd", {"part": "part.qmd", "chapters": self.entries}]}
+        (self.root / "_capitulos.yml").write_text(yaml.safe_dump(book), encoding="utf-8")
 
     def sync(self):
         with contextlib.redirect_stdout(io.StringIO()):
@@ -92,6 +92,17 @@ class NumberChaptersTests(unittest.TestCase):
         self.sync()
         meta = yaml.safe_load((self.root / "linked.qmd").read_text(encoding="utf-8").split("---")[1])
         self.assertEqual(meta["format"]["html"]["title"], "6.2 Ampliación")
+
+    def test_section_without_chapter_loses_number(self):
+        self.sync()
+        path = self.root / "c6.qmd"
+        path.write_text(path.read_text(encoding="utf-8").replace("[Ampliación](linked.qmd)", "Texto."),
+                        encoding="utf-8")
+        self.sync()
+        meta = yaml.safe_load((self.root / "linked.qmd").read_text(encoding="utf-8").split("---")[1])
+        self.assertEqual(meta["title"], "Ampliación")
+        self.assertFalse(meta["number-sections"])
+        self.assertNotIn("mgp-number-prefix", meta)
 
     def insert(self):
         (self.root / "nuevo.qmd").write_text("---\ntitle: Nuevo\n---\n\n## Inicio\n", encoding="utf-8")

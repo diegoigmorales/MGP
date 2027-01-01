@@ -1,0 +1,61 @@
+---
+title: "Pregunta 17 · PAES M1 Regular — Admisión 2027"
+paes-question: 17
+knowledge-tag: "00JM"
+---
+
+De los animales conocidos en la Tierra, la ballena azul es el más grande. Estos majestuosos mamíferos marinos dominan los océanos con una longitud aproximada de $30$ metros en edad adulta.
+
+Cuando llegan al mundo, las crías de la ballena azul ya se encuentran entre las criaturas más grandes del planeta. La cría de la ballena azul al nacer emerge con una longitud aproximada de $8$ metros.
+
+¿Qué porcentaje es la longitud de la cría al nacer con respecto a la longitud que alcanzará como ballena adulta, aproximadamente?
+
+::: {.answer-options}
+1. $4\,\%$
+1. $8\,\%$
+1. $27\,\%$
+1. $375\,\%$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La referencia es la longitud adulta: $\frac{8}{30}\approx0.267$, es decir, aproximadamente el $27\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se estima. El $25\,\%$ de $30$ es $7.5$ y el $30\,\%$ es $9$. Como $8$ está entre ambos y más cerca de $7.5$, el porcentaje es algo mayor que $25\,\%$. Solo C cumple.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Divide al revés, $30:8=3.75$, aproxima a $4$ y agrega el signo de porcentaje.
+- **B:** Copia la longitud de la cría como si fuera un porcentaje.
+- **D:** Toma la cría como referencia: $\frac{30}{8}=375\,\%$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** porcentaje, referencia, aproximación, longitud.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+D domina la conversión a porcentaje e invierte la referencia. Basta notar que la cría es menor que la adulta para descartarlo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 12, pregunta 17. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

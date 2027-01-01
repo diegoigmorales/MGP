@@ -1,0 +1,69 @@
+---
+title: "Pregunta 33 · PAES M2 Invierno — Admisión 2027"
+paes-question: 33
+knowledge-tag: "00IM"
+---
+
+En la siguiente figura se representa la gráfica de una función trigonométrica.
+
+::: {.text-center}
+![](figuras/pregunta-33-figura-1.png){fig-alt="Gráfica trigonométrica" width=100%}
+:::
+
+¿Cuál de las siguientes funciones corresponde a esta gráfica?
+
+::: {.answer-options}
+1. $f(x)=6\cdot\operatorname{sen}(x)+1$
+1. $f(x)=7\cdot\operatorname{sen}(x)+1$
+1. $f(x)=6\cdot\operatorname{sen}\left(\dfrac{x}{2}\right)+1$
+1. $f(x)=6\cdot\operatorname{sen}(x+4)+1$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+La curva pasa por $(0,1)$ y crece hasta su máximo $(\pi,7)$. Vuelve a tomar el valor $1$ en $2\pi$, llega a su mínimo $-5$ entre $2\pi$ y $4\pi$, y retoma el valor $1$ en $4\pi$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+La curva oscila entre $-5$ y $7$. Su valor medio es $\frac{7+(-5)}{2}=1$ y su amplitud es $\frac{7-(-5)}{2}=6$. Completa un ciclo entre $0$ y $4\pi$, así que su periodo es $4\pi$. En $\operatorname{sen}(bx)$ el periodo es $\frac{2\pi}{b}$, de donde $b=\frac{1}{2}$. La función es $6\cdot\operatorname{sen}\left(\frac{x}{2}\right)+1$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se evalúa en el máximo, $x=\pi$, donde la función debe valer $7$. A y B entregan $1$, porque $\operatorname{sen}(\pi)=0$. C entrega $6\cdot\operatorname{sen}\left(\frac{\pi}{2}\right)+1=7$. D no cumple $f(0)=1$, porque $\operatorname{sen}(4)\neq0$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Determina bien la amplitud y el valor medio, pero no revisa el periodo.
+- **B:** Toma el máximo, $7$, como amplitud y no revisa el periodo.
+- **D:** Interpreta el $4\pi$ como un desplazamiento horizontal.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Funciones trigonométricas.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** amplitud, periodo, función seno, desplazamiento vertical.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+Tres de las cuatro alternativas comparten la amplitud y el valor medio correctos. La discriminación depende de relacionar el periodo con el coeficiente de $x$.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 29, pregunta 33. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

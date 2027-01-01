@@ -8,7 +8,7 @@ Considera las siguientes botellas de agua y sus respectivas capacidades en L.
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-08.png){fig-alt="Capacidades de las botellas. Véase Datos de la figura." width=37%}
 :::
 
 
@@ -22,7 +22,7 @@ Considera las siguientes botellas de agua y sus respectivas capacidades en L.
 1. $(2 + 1) - \left(\frac{1}{8} + \frac{1}{4}\right)$
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 La botella mayor tiene capacidad $2\frac18\,\mathrm{L}$ y la menor, $1\frac14\,\mathrm{L}$.
@@ -68,4 +68,4 @@ B recoge la creencia de que siempre se resta lo menor de lo mayor. Es una concep
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 8. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

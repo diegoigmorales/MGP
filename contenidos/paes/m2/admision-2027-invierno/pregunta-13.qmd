@@ -1,0 +1,67 @@
+---
+title: "Pregunta 13 · PAES M2 Invierno — Admisión 2027"
+paes-question: 13
+knowledge-tag: "00I2"
+---
+
+El nivel de la intensidad acústica, en decibeles, se calcula mediante la siguiente expresión:
+
+$$
+10\cdot\log\left(\frac{I}{I_0}\right),
+$$
+
+tal que $I$ corresponde a la intensidad acústica, en $\mathrm{W\,m^{-2}}$, e $I_0$ corresponde al umbral de audición y su valor es de $10^{-12}\,\mathrm{W\,m^{-2}}$.
+
+Según cierta normativa, el nivel de exposición a ruidos debe ser menor o igual que $65$ decibeles.
+
+¿Cuál es la intensidad acústica máxima, en $\mathrm{W\,m^{-2}}$, que permite cumplir con la normativa?
+
+::: {.answer-options}
+1. $10^{6.5}$
+1. $10^{-5.5}$
+1. $10^{-12\cdot6.5}$
+1. $10^{18.5}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+En el caso máximo, $10\cdot\log\left(\frac{I}{10^{-12}}\right)=65$, así que $\log\left(\frac{I}{10^{-12}}\right)=6.5$. Por definición de logaritmo, $\frac{I}{10^{-12}}=10^{6.5}$. Entonces $I=10^{6.5}\cdot10^{-12}=10^{-5.5}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa el logaritmo de un cociente: $\log I-\log10^{-12}=6.5$, es decir, $\log I+12=6.5$. De aquí $\log I=-5.5$ e $I=10^{-5.5}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega el cociente $\frac{I}{I_0}$ y no multiplica por $I_0$.
+- **C:** Multiplica los exponentes en vez de sumarlos.
+- **D:** Divide por $10^{-12}$ en lugar de multiplicar: $6.5+12=18.5$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Logaritmos.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** decibeles, definición de logaritmo, producto de potencias.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A aplica bien la definición y se detiene antes de despejar $I$. C y D fallan en la propiedad de las potencias o en el despeje.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 12, pregunta 13. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

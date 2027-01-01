@@ -1,0 +1,59 @@
+---
+title: "Pregunta 7 · PAES M2 Invierno — Admisión 2027"
+paes-question: 7
+knowledge-tag: "00HW"
+---
+
+Considera un litro de una mezcla que está formada por un $80\,\%$ de agua y un $20\,\%$ de otros líquidos.
+
+Si a la mezcla se le saca el $50\,\%$ del agua, ¿qué porcentaje de agua tendrá la nueva mezcla?
+
+::: {.answer-options}
+1. $30\,\%$
+1. $40\,\%$
+1. $42\,\%$
+1. $66.\overline{6}\,\%$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+En un litro hay $0.8$ litros de agua y $0.2$ de otros líquidos. Al sacar la mitad del agua quedan $0.4$ litros de agua, y la mezcla completa mide $0.4+0.2=0.6$ litros. El porcentaje de agua es $\frac{0.4}{0.6}=\frac{2}{3}=66.\overline{6}\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa la razón entre agua y otros líquidos. Al inicio es $4:1$. Al quitar la mitad del agua pasa a $2:1$, así que el agua es $2$ de cada $3$ partes.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Resta los porcentajes: $80-50$.
+- **B:** Calcula la mitad de $80\,\%$ y mantiene el litro como total.
+- **C:** No se reconoce una ruta clara hacia este valor.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** mezcla, cambio de total, porcentaje, razón.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd) y [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B calcula bien el agua que queda y no actualiza el total de la mezcla. Debería persistir en habilidades medias y altas.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 8, pregunta 7. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

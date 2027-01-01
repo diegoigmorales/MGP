@@ -1,0 +1,66 @@
+---
+title: "Pregunta 27 · PAES M2 Invierno — Admisión 2027"
+paes-question: 27
+knowledge-tag: "00IG"
+---
+
+El precio $P$ por pagar por el consumo de agua depende de la cantidad $x$ de metros cúbicos consumidos en el mes. En cierta ciudad, el cobro se realiza de la siguiente forma:
+
+- Si se consume una cantidad menor o igual que $64\,\mathrm{m^3}$, entonces el precio total por pagar se calcula mediante la ecuación $P=1800x+1000$.
+- Si se consume una cantidad mayor que $64\,\mathrm{m^3}$, entonces el precio total por pagar se calcula mediante la ecuación $P=3500x-104\,300$.
+
+Considera que por solamente llenar una piscina hasta $\dfrac{4}{5}$ de su capacidad máxima se debe pagar $\$116\,200$.
+
+¿Cuánto se debe pagar por llenar a su máxima capacidad una piscina de igual volumen que la anterior?
+
+::: {.answer-options}
+1. $\$119\,700$
+1. $\$145\,000$
+1. $\$145\,250$
+1. $\$175\,700$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Con la primera ecuación, $1800x+1000=116\,200$ entrega $x=64$, que pertenece a ese tramo. Con la segunda se obtendría $x=63$, que no es mayor que $64$, así que se descarta.
+
+Los $64\,\mathrm{m^3}$ son $\frac{4}{5}$ de la capacidad, que es $64\cdot\frac{5}{4}=80\,\mathrm{m^3}$. Como $80>64$, se usa la segunda ecuación: $3500\cdot80-104\,300=175\,700$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa el límite entre tramos. Al consumir $64\,\mathrm{m^3}$ se pagan $1800\cdot64+1000=116\,200$, justo el monto dado. La piscina completa requiere $16\,\mathrm{m^3}$ más, y el total de $80$ cae en el segundo tramo, donde $P=280\,000-104\,300=175\,700$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Evalúa la segunda ecuación en $64$ y no en la capacidad total.
+- **B:** Encuentra los $80\,\mathrm{m^3}$, pero sigue usando la primera ecuación.
+- **C:** Aplica proporcionalidad directa al precio: $116\,200\cdot\frac{5}{4}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función lineal y afín.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** función por tramos, función afín, fracción de un total.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B realiza casi todo el procedimiento y no cambia de tramo. C es la ruta de quien supone que pagar es proporcional a consumir.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 24, pregunta 27. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

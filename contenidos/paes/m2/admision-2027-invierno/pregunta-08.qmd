@@ -1,0 +1,75 @@
+---
+title: "Pregunta 8 · PAES M2 Invierno — Admisión 2027"
+paes-question: 8
+knowledge-tag: "00HX"
+---
+
+En la siguiente tabla se presentan las emisiones aproximadas del contaminante MP10 provenientes de fuentes fijas de algunas regiones en los años 2021 y 2022, en toneladas por año.
+
+| Región | 2021 | 2022 |
+|---|---:|---:|
+| Valparaíso | $96$ | $210$ |
+| Ñuble | $175$ | $218$ |
+| Biobío | $499$ | $341$ |
+| Magallanes | $58$ | $94$ |
+
+El cuadernillo cita: adaptado de Instituto Nacional de Estadísticas (2024), Informe anual de estadísticas del medio ambiente 2024.
+
+¿En qué región se produjo una variación porcentual anual de contaminante MP10 más cercana a $0$?
+
+::: {.answer-options}
+1. En Valparaíso
+1. En Ñuble
+1. En Biobío
+1. En Magallanes
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+La variación porcentual es el cambio dividido por el valor inicial:
+
+- Valparaíso: $\frac{114}{96}\approx119\,\%$.
+- Ñuble: $\frac{43}{175}\approx25\,\%$.
+- Biobío: $\frac{-158}{499}\approx-32\,\%$.
+- Magallanes: $\frac{36}{58}\approx62\,\%$.
+
+La más cercana a $0$ es la de Ñuble.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se estima con fracciones. En Ñuble el cambio es cerca de un cuarto del valor inicial; en Biobío, cerca de un tercio; en Magallanes, más de la mitad; y en Valparaíso, más que el valor inicial. El menor en tamaño es un cuarto.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Puede venir de elegir la mayor variación en lugar de la más cercana a $0$.
+- **C:** Elige la variación de menor valor con signo, y no la de menor tamaño.
+- **D:** Compara los cambios absolutos; el de Magallanes, $36$ toneladas, es el menor.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** variación porcentual, valor inicial, comparación, valor absoluto.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D confunde cambio absoluto con cambio relativo. C revela una dificultad distinta, interpretar "cercana a $0$" con un valor negativo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 9, pregunta 8. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

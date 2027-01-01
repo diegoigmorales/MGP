@@ -1,0 +1,73 @@
+---
+title: "Pregunta 52 · PAES M2 Regular — Admisión 2027"
+paes-question: 52
+knowledge-tag: "00LG"
+---
+
+Se invierte un capital al cual se le aplicará una tasa de interés compuesto anual. Se puede determinar cuánto tiempo demorará el capital en duplicarse, si se sabe que:
+
+- $(1)$ el capital inicial es de $\$300\,000$.
+- $(2)$ la tasa de interés anual es de un $0.2\,\%$.
+
+::: {.answer-options}
+1. $(1)$ por sí sola
+1. $(2)$ por sí sola
+1. Ambas juntas, (1) y (2)
+1. Cada una por sí sola, (1) ó (2)
+1. Se requiere información adicional
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Con capital inicial $C$ y tasa anual $i$, el capital después de $t$ años es $C(1+i)^{t}$. Se duplica cuando:
+
+$$
+C(1+i)^{t}=2C \quad\Rightarrow\quad (1+i)^{t}=2
+$$
+
+El capital se simplifica, así que el tiempo depende solo de la tasa.
+
+- **(1) por sí sola:** no basta, porque falta la tasa.
+- **(2) por sí sola:** basta. La ecuación $1.002^{t}=2$ permite obtener $t=\frac{\log2}{\log1.002}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se comparan dos capitales con la misma tasa. Si $\$100$ se duplican en cierto tiempo, $\$300\,000$ equivalen a $3000$ grupos de $\$100$ y todos se duplican en ese mismo tiempo.
+
+El monto inicial no influye. La tasa sí: a mayor tasa, menor tiempo.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Cree que basta saber cuál es el monto que se debe alcanzar, $\$600\,000$.
+- **C:** Supone que la fórmula necesita todos sus valores y no advierte que $C$ se simplifica.
+- **D:** Reconoce que (2) basta, pero extiende la conclusión a (1).
+- **E:** Cree que falta un dato, como el monto final o el plazo. El plazo es justamente la incógnita.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Matemática financiera.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** interés compuesto, tiempo de duplicación, suficiencia de datos, logaritmo.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd) y [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+No se pide el tiempo, solo saber si se puede determinar. Plantear la ecuación y observar que $C$ desaparece es suficiente.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 29, pregunta 52. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

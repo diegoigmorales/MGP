@@ -1,0 +1,80 @@
+---
+title: "Pregunta 52 · PAES M1 Regular — Admisión 2027"
+paes-question: 52
+knowledge-tag: "00KA"
+---
+
+En el siguiente gráfico se presenta la proyección del costo nivelado de hidrógeno verde desde el 2025 hasta el 2050, considerando cada zona del país.
+
+::: {.text-center}
+![](figuras/pregunta-52-figura-1.png){fig-alt="Costo del hidrógeno por zona y año" width=100%}
+:::
+
+¿Cuál de las siguientes afirmaciones es verdadera con respecto a la proyección del costo nivelado de hidrógeno verde?
+
+::: {.answer-options}
+1. En la zona norte se proyecta el menor costo nivelado de hidrógeno verde para el 2050.
+1. En la zona sur se proyecta la mayor baja del costo nivelado de hidrógeno verde desde el 2025 al 2050.
+1. En la zona centro se produce la misma disminución cada cinco años en el costo nivelado de hidrógeno verde.
+1. En las tres zonas la disminución del costo nivelado de hidrógeno verde desde el 2025 al 2030 es la misma.
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Costo en dólares por kilogramo de hidrógeno:
+
+| Año | Centro | Norte | Sur |
+|---|---:|---:|---:|
+| 2025 | $2.6$ | $2.0$ | $1.7$ |
+| 2030 | $1.8$ | $1.4$ | $1.3$ |
+| 2035 | $1.5$ | $1.1$ | $1.2$ |
+| 2040 | $1.3$ | $1.0$ | $1.1$ |
+| 2045 | $1.2$ | $0.9$ | $1.1$ |
+| 2050 | $1.1$ | $0.8$ | $1.0$ |
+
+El cuadernillo cita: adaptada de Estrategia Nacional de Hidrógeno Verde Chile (2020), Ministerio de Energía de Chile. Fuente del gráfico: McKinsey & Company. Datos del Gobierno de Chile.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Para el 2050 los costos son $1.1$ en el centro, $0.8$ en el norte y $1.0$ en el sur. El menor es el del norte.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se descartan las demás. Entre 2025 y 2050 el centro baja $1.5$, el norte $1.2$ y el sur $0.7$, así que B es falsa. El centro baja $0.8$ en el primer período y $0.3$ en el segundo, lo que descarta C. Entre 2025 y 2030 las bajas son $0.8$, $0.6$ y $0.4$, lo que descarta D.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Confunde el menor costo inicial del sur con la mayor baja.
+- **C:** Generaliza la baja de $0.1$ de los dos últimos períodos a toda la serie.
+- **D:** Observa que las tres líneas bajan y no compara cuánto.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** gráfico de líneas, lectura de datos, variación, comparación.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+La clave se obtiene con una lectura directa del último año. B confunde nivel con cambio, un error frecuente al leer gráficos de líneas.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 33, pregunta 52. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

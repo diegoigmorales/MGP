@@ -1,0 +1,81 @@
+---
+title: "Pregunta 40 · PAES M2 Regular — Admisión 2027"
+paes-question: 40
+knowledge-tag: "00L7"
+---
+
+A continuación, se presenta la circunferencia con centro en $O$, con $\angle QOR=70^\circ$ y $\angle PRO=50^\circ$.
+
+::: {.text-center}
+![](figuras/pregunta-40-figura-1.png){fig-alt="Cuerdas y radios de la circunferencia" width=52%}
+:::
+
+¿Cuánto mide el $\angle RSP$?
+
+::: {.answer-options}
+1. $40^\circ$
+1. $80^\circ$
+1. $95^\circ$
+1. $105^\circ$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+$P$, $Q$ y $R$ están en la circunferencia. La cuerda $PQ$ corta al radio $OR$ en el punto $S$. También están trazados la cuerda $PR$ y el radio $OQ$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El ángulo inscrito $\angle QPR$ y el ángulo central $\angle QOR$ abarcan el mismo arco. El inscrito mide la mitad:
+
+$$
+\angle QPR=\frac{70^\circ}{2}=35^\circ
+$$
+
+En el triángulo $PSR$, el ángulo en $P$ mide $35^\circ$ y el ángulo en $R$ mide $50^\circ$. Entonces:
+
+$$
+\angle RSP=180^\circ-35^\circ-50^\circ=95^\circ
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usan solo triángulos isósceles. Como $OP=OR$, el ángulo $\angle OPR$ también mide $50^\circ$ y $\angle POR=80^\circ$. Luego $\angle POQ=80^\circ+70^\circ=150^\circ$.
+
+En el triángulo $OPQ$, con $OP=OQ$, se tiene $\angle OQP=15^\circ$. En el triángulo $OSQ$, el ángulo en $S$ mide $180^\circ-70^\circ-15^\circ=95^\circ$. Es opuesto por el vértice a $\angle RSP$, así que ambos miden $95^\circ$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Usa $70^\circ$ dos veces, como si el triángulo fuera isósceles con esos ángulos: $180^\circ-70^\circ-70^\circ$.
+- **B:** Supone que el ángulo en $P$ también mide $50^\circ$. Ese dato corresponde a $\angle OPR$, no a $\angle QPR$.
+- **D:** Suma el ángulo central y el inscrito: $70^\circ+35^\circ$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Relaciones métricas en la circunferencia.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** ángulo central, ángulo inscrito, arco, suma de ángulos interiores.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Una vez obtenido el ángulo inscrito, queda un solo paso. El punto $S$ no es el centro, y confundirlo con él lleva a suponer triángulos isósceles que no existen.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 21, pregunta 40. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

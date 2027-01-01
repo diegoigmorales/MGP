@@ -1,0 +1,95 @@
+---
+title: "Lectura IRT de las 45 preguntas"
+description: "Cómo leer el análisis de la PAES M1 Regular, Admisión 2027, y cuáles son sus límites."
+toc: true
+---
+
+Esta página reúne los resultados del análisis de cada ejercicio. El modelo de Rasch, el método para estudiar los errores y la forma de calibrar las estimaciones se explican en la [lectura IRT de M1 Invierno](../admision-2027-invierno/analisis-irt.qmd).
+
+::: {.callout-important}
+### Qué es oficial y qué es una estimación
+
+- **Oficial:** los enunciados y las alternativas del cuadernillo publicado por el DEMRE.
+- **Calculado por MGP:** la clave de cada pregunta. El DEMRE aún no publica el clavijero de esta forma. Las 45 claves coinciden con una versión preliminar y no oficial del preuniversitario Filadd.
+- **Juicio de MGP:** la dificultad estimada, el error probable detrás de cada alternativa, el distractor más competitivo y la clasificación por contenido y habilidad.
+
+Cuando se publique el clavijero oficial habrá que contrastar las claves e indicar qué preguntas no se consideran en el puntaje. Ninguna estimación de esta página es un parámetro calibrado.
+:::
+
+## Dificultad estimada
+
+- **Baja**, 22 preguntas: uno o dos pasos directos y distractores fáciles de descartar.
+- **Media**, 22 preguntas: hay que elegir los datos, coordinar pasos o superar un error frecuente.
+- **Alta**, 1 pregunta: hay que coordinar varias condiciones o razonar de manera inversa.
+
+El cuadernillo publicado contiene 45 de las 65 preguntas de la prueba, así que este conteo no describe la prueba completa.
+
+## Errores que se repiten
+
+| Error probable | Alternativas donde aparece |
+|---|---|
+| Invertir la razón entre la parte y la referencia | [14 A y D](pregunta-14.qmd), [17 A y D](pregunta-17.qmd) |
+| Tratar una cantidad absoluta como porcentaje | [15 A y B](pregunta-15.qmd), [17 B](pregunta-17.qmd) |
+| Usar un total equivocado | [64 A y D](pregunta-64.qmd), [65 B y D](pregunta-65.qmd) |
+| Entregar un resultado intermedio | [16 C](pregunta-16.qmd), [44 A](pregunta-44.qmd), [53 A y B](pregunta-53.qmd) |
+| Mezclar las propiedades de las potencias | [22 D](pregunta-22.qmd), [24 C](pregunta-24.qmd), [27 B](pregunta-27.qmd) |
+| Leer el cuadrado como el doble o la raíz como la mitad | [20 C](pregunta-20.qmd), [26 D](pregunta-26.qmd), [27 C](pregunta-27.qmd) |
+| Confundir un valor con su cambio o con su promedio | [37 C y D](pregunta-37.qmd), [52 B](pregunta-52.qmd), [60 A](pregunta-60.qmd) |
+| Intercambiar las componentes de un vector | [46 C y D](pregunta-46.qmd), [48 C](pregunta-48.qmd) |
+| Reemplazar una transformación isométrica por otra | [47 B, C y D](pregunta-47.qmd), [49 C](pregunta-49.qmd) |
+| Notar un resultado erróneo sin ubicar su origen | [23 D](pregunta-23.qmd), [51 D](pregunta-51.qmd) |
+
+## Resumen por pregunta
+
+| Pregunta | Clave | Eje | Contenido | Habilidad | Dificultad estimada | Distractor más competitivo |
+|---:|:---:|---|---|---|---|:---:|
+| [1](pregunta-01.qmd) | C | Números | Enteros y racionales | Resolver problemas | Baja | A |
+| [2](pregunta-02.qmd) | B | Números | Enteros y racionales | Resolver problemas | Baja | C |
+| [3](pregunta-03.qmd) | D | Números | Enteros y racionales | Resolver problemas | Baja | C |
+| [4](pregunta-04.qmd) | A | Números | Enteros y racionales | Representar | Media | D |
+| [5](pregunta-05.qmd) | D | Números | Enteros y racionales | Resolver problemas | Baja | A |
+| [6](pregunta-06.qmd) | A | Números | Enteros y racionales | Argumentar | Media | D |
+| [7](pregunta-07.qmd) | C | Números | Enteros y racionales | Resolver problemas | Baja | D |
+| [8](pregunta-08.qmd) | B | Álgebra y funciones | Expresiones algebraicas | Modelar | Baja | A |
+| [9](pregunta-09.qmd) | C | Números | Porcentaje | Argumentar | Media | D |
+| [12](pregunta-12.qmd) | C | Números | Enteros y racionales | Representar | Media | B |
+| [14](pregunta-14.qmd) | B | Números | Porcentaje | Resolver problemas | Baja | A |
+| [15](pregunta-15.qmd) | C | Números | Porcentaje | Representar | Baja | D |
+| [16](pregunta-16.qmd) | D | Números | Porcentaje | Resolver problemas | Media | C |
+| [17](pregunta-17.qmd) | C | Números | Porcentaje | Resolver problemas | Baja | D |
+| [20](pregunta-20.qmd) | B | Números | Porcentaje | Modelar | Media | A |
+| [22](pregunta-22.qmd) | B | Números | Potencias y raíces enésimas | Resolver problemas | Baja | D |
+| [23](pregunta-23.qmd) | A | Números | Potencias y raíces enésimas | Argumentar | Media | C |
+| [24](pregunta-24.qmd) | A | Números | Potencias y raíces enésimas | Resolver problemas | Media | B |
+| [26](pregunta-26.qmd) | B | Números | Potencias y raíces enésimas | Resolver problemas | Media | A |
+| [27](pregunta-27.qmd) | A | Números | Potencias y raíces enésimas | Resolver problemas | Media | C |
+| [28](pregunta-28.qmd) | D | Álgebra y funciones | Expresiones algebraicas | Modelar | Baja | B |
+| [31](pregunta-31.qmd) | C | Álgebra y funciones | Sistemas de ecuaciones lineales | Resolver problemas | Media | B |
+| [32](pregunta-32.qmd) | B | Álgebra y funciones | Ecuaciones e inecuaciones de primer grado | Resolver problemas | Media | C |
+| [35](pregunta-35.qmd) | C | Álgebra y funciones | Función lineal y afín | Modelar | Baja | A |
+| [36](pregunta-36.qmd) | D | Álgebra y funciones | Función lineal y afín | Argumentar | Media | B |
+| [37](pregunta-37.qmd) | A | Álgebra y funciones | Función lineal y afín | Representar | Media | B |
+| [41](pregunta-41.qmd) | D | Geometría | Figuras geométricas | Resolver problemas | Media | C |
+| [42](pregunta-42.qmd) | C | Geometría | Figuras geométricas | Resolver problemas | Baja | A |
+| [43](pregunta-43.qmd) | D | Geometría | Figuras geométricas | Modelar | Baja | C |
+| [44](pregunta-44.qmd) | B | Geometría | Cuerpos geométricos | Resolver problemas | Alta | A |
+| [45](pregunta-45.qmd) | C | Geometría | Transformaciones isométricas y plano cartesiano | Argumentar | Baja | B |
+| [46](pregunta-46.qmd) | B | Geometría | Transformaciones isométricas y plano cartesiano | Resolver problemas | Media | A |
+| [47](pregunta-47.qmd) | A | Geometría | Transformaciones isométricas y plano cartesiano | Representar | Baja | C |
+| [48](pregunta-48.qmd) | B | Geometría | Transformaciones isométricas y plano cartesiano | Representar | Baja | C |
+| [49](pregunta-49.qmd) | D | Geometría | Transformaciones isométricas y plano cartesiano | Representar | Media | A |
+| [50](pregunta-50.qmd) | B | Geometría | Figuras geométricas | Resolver problemas | Baja | A |
+| [51](pregunta-51.qmd) | C | Probabilidad y estadística | Tablas, gráficos y promedio | Argumentar | Media | D |
+| [52](pregunta-52.qmd) | A | Probabilidad y estadística | Tablas, gráficos y promedio | Representar | Baja | B |
+| [53](pregunta-53.qmd) | C | Probabilidad y estadística | Tablas, gráficos y promedio | Resolver problemas | Media | D |
+| [57](pregunta-57.qmd) | D | Probabilidad y estadística | Tablas, gráficos y promedio | Argumentar | Media | A |
+| [58](pregunta-58.qmd) | C | Probabilidad y estadística | Tablas, gráficos y promedio | Resolver problemas | Baja | B |
+| [59](pregunta-59.qmd) | B | Probabilidad y estadística | Tablas, gráficos y promedio | Resolver problemas | Media | A |
+| [60](pregunta-60.qmd) | D | Probabilidad y estadística | Tablas, gráficos y promedio | Resolver problemas | Baja | A |
+| [64](pregunta-64.qmd) | B | Probabilidad y estadística | Reglas de las probabilidades | Resolver problemas | Media | D |
+| [65](pregunta-65.qmd) | C | Probabilidad y estadística | Reglas de las probabilidades | Resolver problemas | Baja | D |
+
+## Fuentes
+
+- DEMRE, [cuadernillo de Competencia Matemática M1, Regular, Admisión 2027, forma 113](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf).
+- DEMRE, [informe técnico PAES, capítulo 4: procesamiento y análisis de datos](https://portaldemre.demre.cl/investigacion/documentos/informes/informe-tecnico-paes-capitulo-04.pdf).

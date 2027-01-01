@@ -1,0 +1,71 @@
+---
+title: "Pregunta 46 · PAES M1 Regular — Admisión 2027"
+paes-question: 46
+knowledge-tag: "00K4"
+---
+
+En un juego se sitúan dos vehículos lanzadores de pelotas en una cuadrícula y los lanzamientos de estas se realizan por turnos en línea recta, mediante vectores.
+
+Carlos y Verónica juegan a este juego y tienen ubicados sus vehículos desde donde lanzan las pelotas en las posiciones $(2,7)$ y $(5,1)$, respectivamente.
+
+::: {.text-center}
+![](figuras/pregunta-46-figura-1.png){fig-alt="Posiciones de los vehículos" width=44%}
+:::
+
+Si es el turno de Verónica, ¿con cuál de los siguientes vectores debe lanzar para acertar al vehículo de Carlos?
+
+::: {.answer-options}
+1. $(3,6)$
+1. $(-3,6)$
+1. $(6,3)$
+1. $(6,-3)$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Una cuadrícula de $0$ a $8$ en ambos ejes, con el vehículo de Carlos en $(2,7)$ y el de Verónica en $(5,1)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El vector va desde Verónica hasta Carlos, así que se resta el punto de partida al de llegada: $(2,7)-(5,1)=(2-5,7-1)=(-3,6)$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuenta en la cuadrícula. Desde $(5,1)$ hay que avanzar $3$ unidades a la izquierda y $6$ hacia arriba para llegar a $(2,7)$. Izquierda es negativo y arriba es positivo: $(-3,6)$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Cuenta bien las unidades, pero no asigna signo negativo al movimiento hacia la izquierda.
+- **C:** Intercambia las componentes y omite el signo.
+- **D:** Intercambia las componentes y mantiene el signo negativo en el desplazamiento horizontal.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** vector, componentes, punto inicial y final, plano cartesiano.
+- **Teoría necesaria:** [Números enteros](../../../libro/numeros/numeros-enteros.qmd); el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A acierta los tamaños y falla en el sentido. C y D muestran además una confusión entre las componentes horizontal y vertical.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 27, pregunta 46. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

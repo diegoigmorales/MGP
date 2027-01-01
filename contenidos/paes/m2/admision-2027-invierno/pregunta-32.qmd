@@ -1,0 +1,69 @@
+---
+title: "Pregunta 32 · PAES M2 Invierno — Admisión 2027"
+paes-question: 32
+knowledge-tag: "00IL"
+---
+
+En un laboratorio, la función cuadrática $f$ modela la altura alcanzada por una pelota lanzada verticalmente hacia arriba en función del tiempo. En la figura adjunta se presenta la gráfica de $f$.
+
+::: {.text-center}
+![](figuras/pregunta-32-figura-1.png){fig-alt="Altura de la pelota en el tiempo" width=83%}
+:::
+
+Si la altura máxima alcanzada por la pelota es $q$ metros, ¿cuál de las siguientes afirmaciones es verdadera?
+
+::: {.answer-options}
+1. La cantidad de metros que recorre la pelota desde que es lanzada hasta alcanzar su altura máxima es $q$ metros.
+1. La altura alcanzada por la pelota a los $2$ segundos es $p$ metros.
+1. Desde su altura máxima, la pelota demoró $8$ segundos en llegar al suelo.
+1. La cantidad total de metros que recorrió la pelota fue $q+4$.
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+El eje horizontal es el tiempo en segundos y el vertical, la altura en metros. La curva parte en $(0,4)$, alcanza su máximo en $(3,q)$, pasa por $(4,p)$ y llega al suelo en $(8,0)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+La gráfica es simétrica respecto de la recta $x=3$, que pasa por el vértice. Los instantes $2$ y $4$ están a la misma distancia de $3$, así que tienen la misma altura. Como $f(4)=p$, también $f(2)=p$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se descartan las falsas. La pelota parte a $4$ metros, así que sube $q-4$ y no $q$. La altura máxima ocurre a los $3$ segundos y llega al suelo a los $8$, por lo que la caída dura $5$. El recorrido total es $(q-4)+q=2q-4$ metros, que solo sería igual a $q+4$ si $q=8$. Con los datos, $f(x)=-\frac{1}{4}(x-3)^2+6.25$, así que $q=6.25$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Supone que la pelota parte desde el suelo.
+- **C:** Lee el instante de llegada como la duración de la caída.
+- **D:** Suma la altura inicial a la máxima en lugar de calcular lo que sube y lo que baja.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función cuadrática y ecuaciones de segundo grado.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** eje de simetría, altura máxima, interpretación de gráfico.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+La clave usa un valor que no está rotulado, el de los $2$ segundos, y requiere la simetría. A confunde la altura alcanzada con la distancia recorrida.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 28, pregunta 32. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

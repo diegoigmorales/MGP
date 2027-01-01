@@ -8,21 +8,18 @@ En la figura adjunta se representan los asientos de un teatro, cuya distribució
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-49.png){fig-alt="Plano de los asientos. Véase Datos de la figura." width=61%}
 :::
 
 
 ¿En cuál de las siguientes opciones la distribución de los asientos ocupados mantiene la simetría?
 
 
-::: {.answer-options}
-1. (imagen)
-1. (imagen)
-1. (imagen)
-1. (imagen)
+::: {.text-center}
+![](figuras/pregunta-49-alternativas.png){fig-alt="Alternativas gráficas A a D. Véase Datos de la figura." width=67%}
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 A cada lado del eje hay cuatro filas de seis asientos. En el lado izquierdo están ocupados, en la tercera y cuarta filas, los asientos segundos desde el extremo exterior. En el lado derecho, contando desde el eje, están ocupados: en A, el segundo y el tercero; en B, el quinto y el quinto; en C, el cuarto y el quinto; en D, el segundo y el segundo.
@@ -68,4 +65,4 @@ D es el error conceptual de confundir reflexión con traslación. C depende de l
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 49. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

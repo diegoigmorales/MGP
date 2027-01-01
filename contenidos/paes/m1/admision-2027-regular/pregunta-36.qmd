@@ -1,0 +1,63 @@
+---
+title: "Pregunta 36 · PAES M1 Regular — Admisión 2027"
+paes-question: 36
+knowledge-tag: "00JX"
+---
+
+Para realizar una mudanza se cotiza en las empresas Moda y Búfalo.
+
+La empresa Moda cobra a sus clientes un costo base de $\$25\,000$ y $\$1000$ por cada kilómetro recorrido.
+
+La empresa Búfalo cobra un costo base de $\$15\,000$ y $\$1500$ por cada kilómetro recorrido.
+
+¿Cuál de las siguientes afirmaciones es verdadera respecto a la comparación del cobro de ambas empresas?
+
+::: {.answer-options}
+1. La empresa Moda siempre será más cara.
+1. La empresa Búfalo es más económica para distancias mayores a $20$ kilómetros.
+1. Ambas tienen igual costo para distancias menores a $19$ kilómetros.
+1. La empresa Búfalo es más económica para una distancia de $10$ kilómetros.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Para $10$ kilómetros, Moda cobra $25\,000+1000\cdot10=35\,000$ pesos y Búfalo, $15\,000+1500\cdot10=30\,000$ pesos. Búfalo es más económica.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se busca la distancia en que cobran lo mismo: $25\,000+1000x=15\,000+1500x$, de donde $x=20$. Búfalo parte más barata, así que conviene antes de los $20$ kilómetros, y Moda conviene después. Esto descarta A, B y C, y confirma D.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Compara solo el costo base.
+- **B:** Encuentra el punto de igualdad, pero invierte qué empresa conviene después.
+- **C:** Interpreta el punto de igualdad como un intervalo en que los costos coinciden.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función lineal y afín.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** función afín, costo fijo, costo variable, comparación de tarifas.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+B exige resolver la ecuación y falla en la interpretación, por lo que debería atraer a habilidades mayores que A. D se puede verificar con un solo cálculo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 20, pregunta 36. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

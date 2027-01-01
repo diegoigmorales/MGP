@@ -1,0 +1,75 @@
+---
+title: "Pregunta 41 · PAES M1 Regular — Admisión 2027"
+paes-question: 41
+knowledge-tag: "00JZ"
+---
+
+Un niño que tiene una estatura de $1.5\,\mathrm{m}$ proyecta una sombra de $1.25\,\mathrm{m}$ de largo cuando se sitúa a una distancia de $4.75\,\mathrm{m}$ del árbol, como se representa en la siguiente figura.
+
+::: {.text-center}
+![](figuras/pregunta-41-figura-1.png){fig-alt="Árbol y sombra del niño" width=65%}
+:::
+
+¿Cuál es la altura del árbol?
+
+::: {.answer-options}
+1. $4.2\,\mathrm{m}$
+1. $5.0\,\mathrm{m}$
+1. $5.7\,\mathrm{m}$
+1. $7.2\,\mathrm{m}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+El árbol y el niño son perpendiculares al suelo. La recta que une la copa del árbol con la cabeza del niño llega al suelo en el extremo de la sombra, a $1.25\,\mathrm{m}$ del niño.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Los triángulos del niño y del árbol son semejantes. La base del triángulo mayor es $4.75+1.25=6\,\mathrm{m}$. Entonces:
+
+$$
+\frac{h}{6}=\frac{1.5}{1.25}
+$$
+
+De aquí, $h=6\cdot1.2=7.2\,\mathrm{m}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+La base del triángulo mayor es $6:1.25=4.8$ veces la del menor. La altura crece en la misma razón: $1.5\cdot4.8=7.2\,\mathrm{m}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Usa $4.75$ como base, obtiene $5.7$ y además resta la estatura del niño.
+- **B:** Razona con diferencias: la estatura supera a la sombra en $0.25$ y suma esa cantidad a $4.75$.
+- **C:** Usa $4.75$ como base del triángulo mayor, sin agregar la sombra: $1.2\cdot4.75=5.7$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** triángulos semejantes, sombra, proporción, altura.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd); el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+C plantea la proporción correcta con un lado equivocado. Debería persistir en habilidades medias, pues exige leer la figura y no solo los datos.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 22, pregunta 41. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

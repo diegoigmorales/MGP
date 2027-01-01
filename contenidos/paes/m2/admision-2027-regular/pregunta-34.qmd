@@ -1,0 +1,83 @@
+---
+title: "Pregunta 34 · PAES M2 Regular — Admisión 2027"
+paes-question: 34
+knowledge-tag: "00L4"
+---
+
+Se necesita construir la cercha de un techo. Una de las partes de la cercha está compuesta por tres listones de madera que forman un triángulo isósceles. Además, se necesita otro listón que se coloca en forma vertical que corresponde a la altura de dicho triángulo, tal como se representa en la figura.
+
+::: {.text-center}
+![](figuras/pregunta-34-figura-1.png){fig-alt="Medidas de la cercha" width=93%}
+:::
+
+¿Cuántos metros lineales se necesitan como mínimo para construir esta parte de la cercha del techo?
+
+::: {.answer-options}
+1. $16\,\mathrm{m}$
+1. $17\,\mathrm{m}$
+1. $18\,\mathrm{m}$
+1. $19\,\mathrm{m}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+La altura mide $2\,\mathrm{m}$ y es perpendicular a la base. La mitad de la base mide $4\,\mathrm{m}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Cada lado igual es la hipotenusa de un triángulo rectángulo con catetos de $2\,\mathrm{m}$ y $4\,\mathrm{m}$:
+
+$$
+\sqrt{2^{2}+4^{2}}=\sqrt{20}\approx4.47
+$$
+
+Se suman los cuatro listones: la base de $8\,\mathrm{m}$, la altura de $2\,\mathrm{m}$ y los dos lados iguales:
+
+$$
+8+2+2\sqrt{20}\approx18.94
+$$
+
+Con $18\,\mathrm{m}$ no alcanza. De las alternativas, la menor cantidad suficiente es $19\,\mathrm{m}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se acota sin calcular la raíz. Como $4.4^{2}=19.36$ y $4.5^{2}=20.25$, cada lado igual mide entre $4.4$ y $4.5\,\mathrm{m}$.
+
+El total está entre $10+8.8=18.8$ y $10+9=19\,\mathrm{m}$. Se necesitan $19\,\mathrm{m}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Aproxima cada lado igual a $4\,\mathrm{m}$ y omite la altura: $8+4+4$.
+- **B:** Omite el listón vertical: $8+2\sqrt{20}\approx16.9$.
+- **C:** Aproxima hacia abajo, ya sea cada lado a $4\,\mathrm{m}$ o el total de $18.94\,\mathrm{m}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** teorema de Pitágoras, triángulo isósceles, perímetro, aproximación.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd); el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+B recoge el perímetro del triángulo, que es una respuesta natural si se olvida el cuarto listón. «Como mínimo» obliga a aproximar hacia arriba.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 18, pregunta 34. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

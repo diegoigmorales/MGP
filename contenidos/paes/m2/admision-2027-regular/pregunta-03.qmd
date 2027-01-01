@@ -1,0 +1,81 @@
+---
+title: "Pregunta 3 · PAES M2 Regular — Admisión 2027"
+paes-question: 3
+knowledge-tag: "00KJ"
+---
+
+La eficiencia de una ampolleta se mide con el cociente entre el flujo luminoso en lúmenes ($\mathrm{lm}$) y la potencia en vatios ($\mathrm{W}$). Mientras mayor el resultado, más eficiente es la ampolleta.
+
+La tabla siguiente presenta algunas ampolletas, su flujo luminoso y su potencia.
+
+| Ampolleta | Flujo luminoso ($\mathrm{lm}$) | Potencia ($\mathrm{W}$) |
+|:---:|---:|---:|
+| (1) | $350$ | $3.5$ |
+| (2) | $618$ | $7.2$ |
+| (3) | $861$ | $10$ |
+| (4) | $1063$ | $13$ |
+| (5) | $763$ | $9.5$ |
+| (6) | $462$ | $5.9$ |
+| (7) | $718$ | $9.4$ |
+| (8) | $1248$ | $16.3$ |
+
+¿Cuál de las ampolletas presentadas es la más eficiente?
+
+::: {.answer-options}
+1. La ampolleta (1)
+1. La ampolleta (3)
+1. La ampolleta (4)
+1. La ampolleta (8)
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se calcula el cociente de las cuatro ampolletas que aparecen en las alternativas:
+
+- Ampolleta (1): $350:3.5=100$.
+- Ampolleta (3): $861:10=86.1$.
+- Ampolleta (4): $1063:13\approx81.8$.
+- Ampolleta (8): $1248:16.3\approx76.6$.
+
+El mayor es el de la ampolleta (1).
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El cociente de la ampolleta (1) es exactamente $100$. Otra ampolleta la superaría solo si su flujo fuera mayor que $100$ veces su potencia.
+
+Esos productos son $1000$, $1300$ y $1630$ para las ampolletas (3), (4) y (8), y sus flujos son menores: $861$, $1063$ y $1248$. Ninguna la supera.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Elige la división más cómoda, por $10$, o compara solo algunas ampolletas.
+- **C:** Busca un equilibrio entre flujo alto y potencia media, sin calcular el cociente.
+- **D:** Elige la de mayor flujo luminoso y no considera la potencia.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** cociente, eficiencia, comparación, tabla.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd) y [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+El enunciado define el cociente y su interpretación. D separa a quien compara una magnitud aislada de quien compara la razón.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 5, pregunta 3. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -8,7 +8,7 @@ Considera la siguiente oferta:
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-32.png){fig-alt="Oferta de tomates. Véase Datos de la figura." width=35%}
 :::
 
 
@@ -24,7 +24,7 @@ Una persona tiene $\$10\,000$ para comprar un paquete de tallarines de $\$800$ y
 1. $10\,000 + 800 \geq \dfrac{1800}{x}$
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 El cartel ofrece el tomate a $\$1800$ el kilogramo.
@@ -70,4 +70,4 @@ C confunde un gasto con un ingreso, pero modela bien el costo de los tomates. Se
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 32. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '10'
@@ -560,4 +559,4 @@ Para $ax+by=e$ y $cx+dy=f$, si $ad-bc\ne0$ existe una única solución. Si $ad-b
 
 ## Conexiones y procedencia
 
-Se desarrollan las secciones del capítulo 35 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). La exposición y los ejemplos son una elaboración original para MGP. Las transformaciones de expresiones se fundamentan en [Álgebra elemental](algebra-elemental.qmd); las operaciones inversas, en [Potencias, raíces y logaritmos](potencias-raices-logaritmos.qmd); y las gráficas, en [Funciones](funciones.qmd).
+La exposición y los ejemplos son una elaboración original para MGP. Las transformaciones de expresiones se fundamentan en [Álgebra elemental](algebra-elemental.qmd); las operaciones inversas, en [Potencias, raíces y logaritmos](potencias-raices-logaritmos.qmd); y las gráficas, en [Funciones](funciones.qmd).

@@ -1,0 +1,67 @@
+---
+title: "Pregunta 24 · PAES M2 Invierno — Admisión 2027"
+paes-question: 24
+knowledge-tag: "00ID"
+---
+
+Una persona venderá $20$ prendas entre faldas y jeans, y venderá cada tipo de prenda a un precio fijo.
+
+Se sabe que si vende todas las prendas ganará en total $\$134\,000$ y que hay más faldas que jeans.
+
+El siguiente modelo representa la situación anterior:
+
+$$
+r\cdot x+s\cdot(20-x)=134\,000
+$$
+
+Si $x>10$, ¿qué representa $s$ en el modelo?
+
+::: {.answer-options}
+1. Cantidad de jeans
+1. Cantidad de faldas
+1. Precio de cada jean
+1. Precio de cada falda
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+El modelo suma dos productos de precio por cantidad. Las cantidades son $x$ y $20-x$, porque suman $20$. Como $x>10$ y hay más faldas que jeans, $x$ es la cantidad de faldas y $20-x$, la de jeans. El factor $s$ multiplica la cantidad de jeans, así que es el precio de cada jean.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con una cantidad: si $x=12$, el modelo queda $12r+8s=134\,000$. Hay $12$ prendas de un tipo y $8$ del otro. La mayoría son faldas, así que las $8$ son jeans y $s$ es su precio.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Identifica el término de los jeans, pero confunde el precio con la cantidad.
+- **B:** Confunde el precio con la cantidad y también el tipo de prenda.
+- **D:** Reconoce que $s$ es un precio y no usa la condición $x>10$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Ecuaciones e inecuaciones de primer grado.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** interpretación de parámetros, precio por cantidad, condición.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+No hay nada que calcular: la pregunta mide la lectura de un modelo ya construido. D depende de haber pasado por alto una sola condición.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 21, pregunta 24. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

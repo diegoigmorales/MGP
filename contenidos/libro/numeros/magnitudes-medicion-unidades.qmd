@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '1'
@@ -320,4 +319,4 @@ Las reglas escolares de cifras significativas son convenciones de comunicación,
 
 ## Conexiones y procedencia
 
-Desarrolla el capítulo 26 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). Se conecta con [Números racionales](numeros-racionales.qmd), [Razones y proporcionalidad](razones-proporcionalidad.qmd) y [Números reales](numeros-reales.qmd). La exposición y los ejemplos son originales para MGP; las referencias y sus alcances se registran en [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).
+Se conecta con [Números racionales](numeros-racionales.qmd), [Razones y proporcionalidad](razones-proporcionalidad.qmd) y [Números reales](numeros-reales.qmd). La exposición y los ejemplos son originales para MGP; las referencias y sus alcances se registran en [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).

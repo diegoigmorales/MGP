@@ -20,7 +20,7 @@ Para construir el diagrama de cajón, ella realiza los siguientes pasos, cometie
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-62.png){fig-alt="Diagrama construido en el paso 4. Véase Datos de la figura." width=60%}
 :::
 
 
@@ -34,7 +34,7 @@ Para construir el diagrama de cajón, ella realiza los siguientes pasos, cometie
 1. En el Paso 4
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 El diagrama construido tiene mínimo $0$, primer cuartil $1$, mediana $2$, tercer cuartil $3$ y máximo $4$.
@@ -80,4 +80,4 @@ La explicación del Paso 3 suena razonable y el tercer cuartil es correcto, lo q
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 62. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

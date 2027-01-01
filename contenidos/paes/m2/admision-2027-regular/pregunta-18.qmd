@@ -1,0 +1,67 @@
+---
+title: "Pregunta 18 · PAES M2 Regular — Admisión 2027"
+paes-question: 18
+knowledge-tag: "00KT"
+---
+
+Dos personas se encuentran a una distancia de $100$ metros entre sí y en la línea recta que las une se encuentra un parlante que está entre ellas.
+
+Considera que la rapidez del sonido es $343\,\mathrm{m\,s^{-1}}$ y que la menor distancia entre el parlante y una de las personas es $30\,\mathrm{m}$.
+
+¿Cuántos segundos después de que la primera persona escucha el sonido lo escucha la otra?
+
+::: {.answer-options}
+1. $\dfrac{40}{343}$
+1. $\dfrac{100}{343}$
+1. $\dfrac{160}{343}$
+1. $\dfrac{686}{105}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Una persona está a $30\,\mathrm{m}$ del parlante y la otra, a $100-30=70\,\mathrm{m}$. El tiempo es la distancia dividida por la rapidez:
+
+$$
+\frac{70}{343}-\frac{30}{343}=\frac{40}{343}
+$$
+
+La segunda persona escucha el sonido $\frac{40}{343}$ segundos después.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Cuando la primera persona escucha el sonido, este ha recorrido $30\,\mathrm{m}$ en ambos sentidos. Le faltan $70-30=40\,\mathrm{m}$ para llegar a la segunda, y tarda $\frac{40}{343}$ segundos en recorrerlos.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Calcula el tiempo que tarda el sonido en recorrer la distancia entre las personas.
+- **C:** Suma distancias en lugar de restarlas. No reconocemos una ruta única que lleve a $160$.
+- **D:** Invierte el cociente y divide la rapidez por la distancia: $\frac{343}{30}-\frac{343}{70}=\frac{686}{105}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Proporcionalidad.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** rapidez, distancia, tiempo, diferencia.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd) y [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Un dibujo del segmento con el parlante resuelve casi toda la pregunta. D se descarta por tamaño: supera los seis segundos para una distancia menor que $343\,\mathrm{m}$.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 11, pregunta 18. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

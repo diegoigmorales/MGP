@@ -1,0 +1,61 @@
+---
+title: "Pregunta 2 · PAES M2 Invierno — Admisión 2027"
+paes-question: 2
+knowledge-tag: "00HR"
+---
+
+En un cumpleaños hay $13$ asistentes, entre los cuales se reparte de manera equitativa el contenido de una bolsa abierta de $100$ caramelos a la que ya le habían sacado algunos. En esta repartición sobró $1$ caramelo.
+
+Si se hubiesen repartido los caramelos de manera equitativa entre $11$ asistentes no hubiese sobrado ningún caramelo.
+
+¿Cuántos caramelos recibió cada uno de los $13$ asistentes?
+
+::: {.answer-options}
+1. $8$
+1. $7$
+1. $6$
+1. $5$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Si cada asistente recibió $k$ caramelos, se repartieron $13k+1$, menos de $100$. Ese número debe ser múltiplo de $11$. Al probar $k=1,2,3,\ldots$ se obtiene $14,27,40,53,66,79,92$. Solo $66$ es múltiplo de $11$, así que $k=5$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se revisan las alternativas. Con $8$, $7$, $6$ y $5$ caramelos por persona, el total sería $105$, $92$, $79$ y $66$. El primero supera $100$ y, de los demás, solo $66=11\cdot6$ es divisible por $11$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Redondea $100:13\approx7.7$ sin considerar los caramelos que faltaban.
+- **B:** Reparte los $100$ caramelos y toma la parte entera de $100:13$.
+- **C:** Encuentra el total de $66$, pero lo divide por $11$ y no por $13$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** múltiplos, división con resto, reparto equitativo.
+- **Teoría necesaria:** [Números naturales](../../../libro/numeros/numeros-naturales.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C requiere haber encontrado el total y responde por el reparto hipotético. Probar alternativas es una estrategia eficaz y reduce la dificultad.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 5, pregunta 2. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

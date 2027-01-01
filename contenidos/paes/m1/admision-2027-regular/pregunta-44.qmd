@@ -1,0 +1,75 @@
+---
+title: "Pregunta 44 · PAES M1 Regular — Admisión 2027"
+paes-question: 44
+knowledge-tag: "00K2"
+---
+
+Un artesano necesita trozos de madera cilíndricos cuya altura mida la mitad de su radio, tal como se presenta en la figura.
+
+::: {.text-center}
+![](figuras/pregunta-44-figura-1.png){fig-alt="Radio y altura del cilindro" width=50%}
+:::
+
+Si el área total del tronco es de $300\pi\,\mathrm{cm^2}$, ¿cuál es la medida del radio?
+
+::: {.answer-options}
+1. $5\,\mathrm{cm}$
+1. $10\,\mathrm{cm}$
+1. $20\,\mathrm{cm}$
+1. $25\,\mathrm{cm}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Un cilindro de radio $r\,\mathrm{cm}$ y altura $h\,\mathrm{cm}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El área total de un cilindro es $2\pi r^2+2\pi rh$. Con $h=\frac{r}{2}$:
+
+$$
+2\pi r^2+2\pi r\cdot\frac{r}{2}=3\pi r^2
+$$
+
+Entonces $3\pi r^2=300\pi$, $r^2=100$ y $r=10\,\mathrm{cm}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueban las alternativas. Con $r=10$ y $h=5$, las dos bases suman $200\pi$ y el manto mide $2\pi\cdot10\cdot5=100\pi$. El total es $300\pi$, como se pide.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega la altura en lugar del radio.
+- **C:** Entrega el diámetro en lugar del radio.
+- **D:** No se reconoce una ruta clara hacia este valor.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Cuerpos geométricos.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** cilindro, área total, radio, altura.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd); el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Hay que recordar el área total, expresar la altura según el radio y resolver una ecuación cuadrática. A puede venir de un desarrollo correcto que responde por otra medida.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 25, pregunta 44. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -8,7 +8,7 @@ En el siguiente mapa se presenta la hora en cuatro ciudades del mundo en un mism
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-11.png){fig-alt="Mapa de husos horarios. Véase Datos de la figura." width=68%}
 :::
 
 
@@ -24,7 +24,7 @@ Una persona viaja en un vuelo directo desde Nueva York hasta Tokio. Su vuelo par
 1. A las $09:50$ $\mathrm{h}$ del día miércoles
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 En un mismo momento del lunes son las $05{:}00$ en Nueva York, las $10{:}00$ en Londres, las $18{:}00$ en Pekín y las $19{:}00$ en Tokio.
@@ -70,4 +70,4 @@ B resuelve la mitad del problema, de modo que se espera que resista hasta habili
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 11. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

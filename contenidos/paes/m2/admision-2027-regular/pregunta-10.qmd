@@ -1,0 +1,77 @@
+---
+title: "Pregunta 10 · PAES M2 Regular — Admisión 2027"
+paes-question: 10
+knowledge-tag: "00KN"
+---
+
+Considera que $k$, $m$, $x$ e $y$ son números enteros mayores que $1$, además $k=10^{y}$ y $\log x=y$.
+
+¿Cuál de las siguientes expresiones es igual a $\sqrt[k]{\left(\dfrac{\log_{m}x}{\log_{m}10}\right)^{x}}$?
+
+::: {.answer-options}
+1. $y$
+1. $\sqrt[\log x]{y^{x}}$
+1. $\log_{x}m$
+1. $\log_{m}(x-10)$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Por el cambio de base, el cociente es el logaritmo decimal de $x$:
+
+$$
+\frac{\log_{m}x}{\log_{m}10}=\log x=y
+$$
+
+Por la definición de logaritmo, $\log x=y$ significa $x=10^{y}$. Entonces $x=k$ y la expresión queda:
+
+$$
+\sqrt[k]{y^{x}}=\sqrt[k]{y^{k}}=y
+$$
+
+La última igualdad vale porque $y$ es positivo.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se eligen valores que cumplan las condiciones: $y=2$, $x=100$, $k=100$ y $m=10$. Entonces:
+
+$$
+\sqrt[100]{\left(\frac{\log_{10}100}{\log_{10}10}\right)^{100}}=\sqrt[100]{2^{100}}=2
+$$
+
+El resultado es $y$. En las otras alternativas se obtiene $\sqrt{2^{100}}=2^{50}$, $\log_{100}10=\frac{1}{2}$ y $\log_{10}90\approx1.95$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Reduce bien el cociente a $y$, pero reemplaza el índice $k$ por $\log x$. Confunde $k=10^{y}$ con $k=y$.
+- **C:** Aplica mal el cambio de base e intercambia la base con el argumento. Además, pierde el $10$.
+- **D:** Transforma el cociente de logaritmos en el logaritmo de una resta.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Logaritmos.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** cambio de base, definición de logaritmo, raíz enésima, sustitución.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Hay que reunir tres ideas: cambio de base, equivalencia entre logaritmo y potencia, y raíz de una potencia. B recoge un trabajo correcto hasta el penúltimo paso.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 8, pregunta 10. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

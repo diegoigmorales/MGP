@@ -1,0 +1,76 @@
+---
+title: "Pregunta 9 · PAES M1 Regular — Admisión 2027"
+paes-question: 9
+knowledge-tag: "00JH"
+---
+
+Un examen tiene $80$ preguntas:
+
+- un cuarto de ellas son de desarrollo y valen tres puntos cada una,
+- y el resto son de selección múltiple y valen dos puntos cada una.
+
+Este examen se aprueba si se alcanza un $60\,\%$ del puntaje máximo.
+
+Un estudiante respondió correctamente $5$ de las preguntas de desarrollo y la mitad de las preguntas de selección múltiple. Para determinar si aprobó o no el examen, realiza el siguiente procedimiento, en el cual comete un error.
+
+- Paso 1: determina que la cantidad de preguntas de desarrollo y de selección múltiple son $20$ y $60$, respectivamente, estableciendo que el puntaje máximo de la prueba es $20\cdot3+60\cdot2=180$ puntos.
+- Paso 2: calcula el puntaje que obtuvo en las preguntas de desarrollo y en las de selección múltiple que fueron respondidas correctamente como $5\cdot3$ y $30\cdot2$, respectivamente, obteniendo $15$ y $60$ puntos.
+- Paso 3: calcula que para aprobar el examen requiere un puntaje equivalente a $0.6\cdot80$, es decir, $48$ puntos.
+- Paso 4: determina que su puntaje es de $75$ puntos y, como es mayor que $48$ puntos, concluye que aprobó el examen.
+
+¿En cuál de los pasos el estudiante cometió el error?
+
+::: {.answer-options}
+1. En el Paso 1
+1. En el Paso 2
+1. En el Paso 3
+1. En el Paso 4
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se revisa cada paso.
+
+- Paso 1: hay $20$ preguntas de desarrollo y $60$ de selección múltiple; el máximo es $180$ puntos. Correcto.
+- Paso 2: $5\cdot3=15$ y $30\cdot2=60$. Correcto.
+- Paso 3: el $60\,\%$ se calcula sobre las $80$ preguntas y no sobre los $180$ puntos. Aquí está el error: se necesitan $0.6\cdot180=108$ puntos.
+- Paso 4: la comparación es coherente con el valor anterior.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se revisa a qué se refiere cada número. El Paso 3 habla de un puntaje, pero opera con $80$, que es una cantidad de preguntas. La unidad no corresponde. Con $108$ puntos requeridos, los $75$ obtenidos no alcanzan para aprobar.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Duda del puntaje máximo, que está bien calculado.
+- **B:** Espera que se use la mitad de las $80$ preguntas y no la mitad de las $60$ de selección múltiple.
+- **D:** Nota que la conclusión es falsa y culpa al paso donde aparece, aunque el error viene del Paso 3.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** porcentaje, total de referencia, puntaje, detección de errores.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+D distingue entre detectar una conclusión falsa y localizar su origen. Se espera en habilidades cercanas a la media.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 8, pregunta 9. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

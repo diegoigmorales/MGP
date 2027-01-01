@@ -1,0 +1,67 @@
+---
+title: "Pregunta 14 · PAES M2 Regular — Admisión 2027"
+paes-question: 14
+knowledge-tag: "00KQ"
+---
+
+Para medir la acidez de una sustancia se utiliza el $\mathrm{pH}$, el cual se define como $\mathrm{pH}=-\log\left[\mathrm{H}^{+}\right]$, tal que $\left[\mathrm{H}^{+}\right]$ corresponde a la concentración de iones de hidrógeno en $\mathrm{mol\,L^{-1}}$.
+
+Si una sustancia tiene una concentración de iones de hidrógeno de $2.7\cdot10^{-7}\,\mathrm{mol\,L^{-1}}$, ¿cuál de las siguientes expresiones corresponde a su $\mathrm{pH}$?
+
+::: {.answer-options}
+1. $7\log27$
+1. $6-3\log3$
+1. $7-3\log3$
+1. $8-3\log3$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se escribe la concentración con un número entero: $2.7\cdot10^{-7}=27\cdot10^{-8}$. Entonces:
+
+$$
+\mathrm{pH}=-\log\left(27\cdot10^{-8}\right)=-\log27+8
+$$
+
+Como $27=3^{3}$, se tiene $\log27=3\log3$. El resultado es $8-3\log3$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se estima. Como $10^{-7}<2.7\cdot10^{-7}<10^{-6}$, el $\mathrm{pH}$ está entre $6$ y $7$.
+
+Con $\log3\approx0.48$, se tiene $3\log3\approx1.43$. Las alternativas valen cerca de $10.0$, $4.57$, $5.57$ y $6.57$. Solo D está entre $6$ y $7$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Combina el exponente y el logaritmo en un producto, en lugar de separar el logaritmo del producto en una suma.
+- **B:** Corre la coma, pero ajusta el exponente en sentido contrario: escribe $27\cdot10^{-6}$.
+- **C:** Reemplaza $2.7$ por $27$ y mantiene el exponente $-7$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Logaritmos.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** logaritmo de un producto, notación científica, pH, potencia.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+B, C y D tienen la misma estructura y solo difieren en el entero. La discriminación depende de la notación científica tanto como de los logaritmos.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 9, pregunta 14. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,75 @@
+---
+title: "Pregunta 36 · PAES M2 Invierno — Admisión 2027"
+paes-question: 36
+knowledge-tag: "00IP"
+---
+
+En un partido de fútbol, la pelota está ubicada en un lugar llamado punto penal, tal como se representa en la figura.
+
+::: {.text-center}
+![](figuras/pregunta-36-figura-1.png){fig-alt="Arco y punto penal" width=97%}
+:::
+
+La altura del arco de fútbol es $h$ metros y la distancia entre el punto penal y el punto medio entre ambos postes es $d$ metros.
+
+Si un jugador patea la pelota de manera que su trayectoria hasta que pasa $1\,\mathrm{m}$ sobre el centro del travesaño es una línea recta, ¿cuál de las siguientes expresiones representa la distancia recorrida por la pelota hasta que pasa por sobre el travesaño, en metros?
+
+::: {.answer-options}
+1. $\sqrt{d^2+h^2}$
+1. $\sqrt{d^2+h^2+1}$
+1. $\sqrt{d^2+2d+1+h^2}$
+1. $\sqrt{d^2+h^2+2h+1}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Un arco de fútbol con sus dos postes y el travesaño. Una línea punteada une las bases de los postes y otra, perpendicular a ella, va desde su punto medio hasta el punto penal.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+La trayectoria es la hipotenusa de un triángulo rectángulo. Un cateto es la distancia horizontal, $d$. El otro es la altura por la que pasa la pelota, $h+1$. Por el teorema de Pitágoras:
+
+$$
+\sqrt{d^2+(h+1)^2}=\sqrt{d^2+h^2+2h+1}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con números sencillos, aunque no sean medidas reales: $d=4$ y $h=2$. La altura de paso es $3$ y la hipotenusa mide $5$. Las alternativas entregan $\sqrt{20}$, $\sqrt{21}$, $\sqrt{29}$ y $\sqrt{25}=5$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** No considera el metro adicional sobre el travesaño.
+- **B:** Escribe $(h+1)^2=h^2+1$ y omite el doble producto.
+- **C:** Suma el metro a la distancia horizontal y no a la altura.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** teorema de Pitágoras, cuadrado de binomio, distancia.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd). El libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+B plantea bien la situación geométrica y falla en el cuadrado del binomio. Un error algebraico decide una pregunta de geometría.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 32, pregunta 36. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

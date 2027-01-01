@@ -1,0 +1,75 @@
+---
+title: "Pregunta 20 · PAES M2 Regular — Admisión 2027"
+paes-question: 20
+knowledge-tag: "00KV"
+---
+
+Una persona se dio cuenta de que la regla que estaba usando para tomar medidas está defectuosa, de tal forma que cada cinco centímetros, la medida está errada en un milímetro tal como se representa en la figura.
+
+Al medir el ancho de un cajón con la regla defectuosa, esta marcaba $45\,\mathrm{cm}$.
+
+::: {.text-center}
+![](figuras/pregunta-20-figura-1.png){fig-alt="Comparación de reglas" width=97%}
+:::
+
+¿Cuál es el ancho correcto de este cajón?
+
+::: {.answer-options}
+1. $44.1\,\mathrm{cm}$
+1. $44.9\,\mathrm{cm}$
+1. $45.1\,\mathrm{cm}$
+1. $45.9\,\mathrm{cm}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Las dos reglas están alineadas en el $0$. La marca de $5\,\mathrm{cm}$ de la regla defectuosa coincide con la marca de $5.1\,\mathrm{cm}$ de la regla correcta.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Cuando la regla defectuosa marca $5\,\mathrm{cm}$, la longitud real es $5.1\,\mathrm{cm}$: la regla marca menos de lo que mide. En $45\,\mathrm{cm}$ hay $45:5=9$ tramos, y cada uno agrega $0.1\,\mathrm{cm}$:
+
+$$
+45+9\cdot0.1=45.9\,\mathrm{cm}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+La medida real es proporcional a la marcada, con razón $\frac{5.1}{5}=1.02$. Entonces el ancho es $45\cdot1.02=45.9\,\mathrm{cm}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula bien el error acumulado de $0.9\,\mathrm{cm}$, pero lo resta. Lee la figura al revés.
+- **B:** Considera un solo milímetro de error en toda la medida y lo resta.
+- **C:** Considera un solo milímetro de error en toda la medida y lo suma.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Proporcionalidad.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** medición, error acumulado, proporción, lectura de figura.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd) y [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+El enunciado no dice en qué sentido se equivoca la regla: esa información está solo en la figura. A detecta a quien calcula bien y no la consulta.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 12, pregunta 20. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

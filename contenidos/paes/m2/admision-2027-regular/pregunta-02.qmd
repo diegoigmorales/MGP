@@ -1,0 +1,71 @@
+---
+title: "Pregunta 2 · PAES M2 Regular — Admisión 2027"
+paes-question: 2
+knowledge-tag: "00KI"
+---
+
+Considera que $15<\sqrt{p}<16$.
+
+¿Entre qué valores está $\sqrt{p+2}$?
+
+::: {.answer-options}
+1. Entre $17$ y $18$
+1. Entre $\sqrt{227}$ y $\sqrt{258}$
+1. Entre $227$ y $258$
+1. Entre $\left(15+\sqrt{2}\right)$ y $\left(16+\sqrt{2}\right)$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Los tres números son positivos, así que elevar al cuadrado conserva el orden:
+
+$$
+225<p<256
+$$
+
+Se suma $2$ y luego se extrae la raíz cuadrada, que también conserva el orden:
+
+$$
+227<p+2<258 \quad\Rightarrow\quad \sqrt{227}<\sqrt{p+2}<\sqrt{258}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con un valor, por ejemplo $p=240$, que cumple la condición. Entonces $\sqrt{p+2}=\sqrt{242}\approx15.6$.
+
+Ese número no está entre $17$ y $18$, ni entre $227$ y $258$, ni entre $16.4$ y $17.4$. Solo queda B.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Suma $2$ a los extremos, como si $\sqrt{p+2}$ fuera igual a $\sqrt{p}+2$.
+- **C:** Acota $p+2$ correctamente, pero no extrae la raíz al final.
+- **D:** Separa la raíz de una suma: $\sqrt{p+2}=\sqrt{p}+\sqrt{2}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Conjunto de los números reales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** raíz cuadrada, desigualdad, orden, acotación.
+- **Teoría necesaria:** [Números reales](../../../libro/numeros/numeros-reales.qmd) y [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A y D comparten un mismo error: tratar la raíz como si se distribuyera en la suma. C muestra otra dificultad: operar bien y no volver a la expresión pedida.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 5, pregunta 2. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

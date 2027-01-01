@@ -1,0 +1,74 @@
+---
+title: "Pregunta 55 · PAES M2 Invierno — Admisión 2027"
+paes-question: 55
+knowledge-tag: "00J8"
+---
+
+Para un estudio se registraron las masas de un grupo de $83$ personas. En la siguiente tabla se presentan algunos datos de los resultados parciales del estudio:
+
+| Masa mínima | Percentil 50 | Masa máxima |
+|---:|---:|---:|
+| $45\,\mathrm{kg}$ | $65\,\mathrm{kg}$ | $92\,\mathrm{kg}$ |
+
+Luego, en este registro se agregaron las masas de $11$ personas que faltaba considerar.
+
+Se puede determinar el percentil 50 de las masas de las $94$ personas, si se sabe que:
+
+- $(1)$ de las $11$ personas que faltaba considerar exactamente $5$ tienen una masa menor que $65\,\mathrm{kg}$.
+- $(2)$ de las $94$ personas exactamente $46$ tienen una masa de más de $65\,\mathrm{kg}$ y solo $2$ tienen una masa de $65\,\mathrm{kg}$.
+
+::: {.answer-options}
+1. $(1)$ por sí sola
+1. $(2)$ por sí sola
+1. Ambas juntas, (1) y (2)
+1. Cada una por sí sola, (1) ó (2)
+1. Se requiere información adicional
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+Con $94$ datos ordenados, el percentil 50 depende de los que ocupan los lugares $47$ y $48$.
+
+Con (2): hay $94-46-2=46$ personas con menos de $65\,\mathrm{kg}$. Los lugares $47$ y $48$ son los de las dos personas de $65\,\mathrm{kg}$. El percentil 50 es $65\,\mathrm{kg}$ y (2) basta.
+
+Con (1): se sabe que el dato del lugar $47$ es $65\,\mathrm{kg}$, pero el del lugar $48$ puede ser $65\,\mathrm{kg}$ o una masa mayor, según los datos restantes. Entonces (1) no basta.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se muestran dos casos que cumplen (1). En ambos, entre las $83$ personas hay $41$ con menos de $65\,\mathrm{kg}$, una con $65\,\mathrm{kg}$ y $41$ con más. Si una de las nuevas pesa $65\,\mathrm{kg}$, los lugares $47$ y $48$ valen $65$. Si las seis restantes y las $41$ anteriores pesan $70\,\mathrm{kg}$ o más, el lugar $48$ es mayor que $65$ y la mediana cambia.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Supone que cinco menores y seis no menores mantienen la mediana, sin revisar el lugar $48$.
+- **C:** No advierte que (2) ya determina las posiciones centrales.
+- **D:** Reconoce (2) y además acepta (1) por el motivo de A.
+- **E:** Cree que se necesitan las masas de las $11$ personas.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Medidas de posición.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** percentil 50, mediana, cantidad par de datos, suficiencia de datos.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+Al pasar de $83$ a $94$ datos, la mediana deja de ser un solo dato central. Ese cambio de impar a par es el centro de la dificultad.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 47, pregunta 55. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,65 @@
+---
+title: "Pregunta 64 · PAES M1 Regular — Admisión 2027"
+paes-question: 64
+knowledge-tag: "00KG"
+---
+
+Considera un grupo de ampolletas conformado por $100$ ampolletas tipo led y $300$ ampolletas tipo vintage.
+
+Se sabe que están defectuosas el $4\,\%$ de las ampolletas led y el $7\,\%$ de las ampolletas vintage.
+
+Si se escoge de este grupo una ampolleta al azar, ¿cuál es la probabilidad de que esta salga defectuosa?
+
+::: {.answer-options}
+1. $\dfrac{25}{100}$
+1. $\dfrac{25}{400}$
+1. $\dfrac{1}{25}$
+1. $\dfrac{11}{100}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Las led defectuosas son $0.04\cdot100=4$ y las vintage defectuosas, $0.07\cdot300=21$. Hay $25$ defectuosas entre $400$ ampolletas, por lo que la probabilidad es $\frac{25}{400}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se ponderan los porcentajes. Las led son $\frac{1}{4}$ del grupo y las vintage, $\frac{3}{4}$:
+
+$$
+\frac{1}{4}\cdot0.04+\frac{3}{4}\cdot0.07=0.0625=\frac{25}{400}
+$$
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Cuenta bien las $25$ defectuosas, pero divide por $100$ y no por el total.
+- **C:** Usa solo las led: $4\,\%=\frac{1}{25}$.
+- **D:** Suma los porcentajes, $4\,\%+7\,\%=11\,\%$, aunque se refieren a grupos distintos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Reglas de las probabilidades.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** probabilidad, porcentaje de grupos distintos, casos favorables, total.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+D suma porcentajes con bases distintas, un error persistente. A resuelve casi todo y falla en el total de casos.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 39, pregunta 64. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

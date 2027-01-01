@@ -1,0 +1,67 @@
+---
+title: "Pregunta 21 · PAES M2 Invierno — Admisión 2027"
+paes-question: 21
+knowledge-tag: "00IA"
+---
+
+Los trabajadores de cierta empresa tienen derecho a $15$ días de vacaciones anuales, las cuales se pueden calcular proporcionalmente, considerando doce meses de un año y que cada mes trabajado otorga al trabajador $1.25$ días de vacaciones.
+
+Luego de diez años de trabajo, se agrega un día de vacaciones anuales por cada año adicional a los diez años de trabajo, los cuales también se pueden calcular proporcionalmente a los meses del año.
+
+Un trabajador necesita calcular la cantidad de días de vacaciones que le corresponden luego de $(10+n)$ años, con $n$ un número positivo.
+
+¿Cuál de las siguientes expresiones permite calcular la cantidad de días de vacaciones que le corresponden por cada mes trabajado?
+
+::: {.answer-options}
+1. $1.25+\dfrac{n}{12}$
+1. $1.25+\dfrac{n+10}{12}$
+1. $\dfrac{n+10}{12}$
+1. $\dfrac{n}{12}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave oficial del DEMRE.
+
+Después de $10+n$ años, le corresponden $15+n$ días de vacaciones al año. Por cada mes trabajado son:
+
+$$
+\frac{15+n}{12}=1.25+\frac{n}{12}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con $n=12$. El trabajador tiene $15+12=27$ días al año, es decir, $2.25$ por mes. A entrega $1.25+1=2.25$. Las demás entregan cerca de $3.08$, $1.83$ y $1$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Agrega un día por todos los años trabajados y no solo por los posteriores al décimo.
+- **C:** Cuenta todos los años y además olvida los $15$ días de base.
+- **D:** Considera solo los días adicionales.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** expresión algebraica, proporcionalidad, lectura de condiciones.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd) y [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+El enunciado es largo y el cálculo es breve. B mantiene la base mensual y aplica mal la condición "adicional a los diez años".
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 18, pregunta 21. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

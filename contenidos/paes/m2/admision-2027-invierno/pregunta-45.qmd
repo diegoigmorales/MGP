@@ -1,0 +1,71 @@
+---
+title: "Pregunta 45 · PAES M2 Invierno — Admisión 2027"
+paes-question: 45
+knowledge-tag: "00IY"
+---
+
+En el diagrama de cajón de la figura adjunta se representan los resultados de una prueba que mide los tiempos de reacción de un grupo de personas frente a un estímulo visual.
+
+::: {.text-center}
+![](figuras/pregunta-45-figura-1.png){fig-alt="Distribución de tiempos de reacción" width=30%}
+:::
+
+En una nueva prueba, todos los participantes que tuvieron resultados menores o iguales que el tercer cuartil aumentaron su tiempo de reacción en $50\,\mathrm{ms}$, y todos quienes obtuvieron resultados mayores que el tercer cuartil mantuvieron su tiempo de reacción original.
+
+¿Cuál de las siguientes afirmaciones es verdadera en relación con los tiempos de reacción de esta nueva prueba?
+
+::: {.answer-options}
+1. El promedio aumenta.
+1. El rango intercuartílico aumenta en $50\,\mathrm{ms}$.
+1. El nuevo mínimo es mayor que el nuevo primer cuartil.
+1. El segundo cuartil se mantiene en $350\,\mathrm{ms}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+El mínimo es $300\,\mathrm{ms}$, la mediana $350\,\mathrm{ms}$ y el máximo $500\,\mathrm{ms}$. Según la escala, el primer cuartil está cerca de $325\,\mathrm{ms}$ y el tercero, cerca de $420\,\mathrm{ms}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave oficial del DEMRE.
+
+Una parte de los participantes aumentó su tiempo y nadie lo disminuyó. La suma de los tiempos crece y la cantidad de personas es la misma, así que el promedio aumenta.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se descartan las falsas. Ningún mínimo puede superar al primer cuartil, lo que elimina C. El primer y el segundo cuartil aumentan $50\,\mathrm{ms}$, porque los valores que se mantuvieron siguen siendo mayores que ellos; la mediana pasa a $400\,\mathrm{ms}$, lo que elimina D. El tercer cuartil aumenta a lo más $50\,\mathrm{ms}$, así que el rango intercuartílico no puede crecer, lo que elimina B.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Traslada el aumento de los datos a una medida que depende de la diferencia entre cuartiles.
+- **C:** Aumenta el mínimo a $350\,\mathrm{ms}$ y lo compara con el primer cuartil original.
+- **D:** Supone que la mediana no cambia porque el cambio no afecta a todos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Medidas de posición.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** diagrama de cajón, cuartiles, promedio, efecto de un cambio en los datos.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+El promedio no aparece en el diagrama de cajón. Esto puede llevar a descartar A por creer que falta información, aunque solo se pregunta si aumenta.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 39, pregunta 45. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

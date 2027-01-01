@@ -1,0 +1,68 @@
+---
+title: "Pregunta 44 · PAES M2 Regular — Admisión 2027"
+paes-question: 44
+knowledge-tag: "00LB"
+---
+
+Para contratar una empresa de transporte, una persona está evaluando dos opciones: Rapidito y Ágiles. Para ello decide analizar cuántos días tardan ambas empresas en entregar pedidos similares.
+
+Al analizar los datos de Rapidito, obtiene que el primer cuartil de los tiempos de entrega es de $3$ días, mientras que el primer cuartil de los tiempos de entrega de Ágiles es de $4$ días.
+
+¿Cuál de las siguientes afirmaciones se puede deducir de la información anterior?
+
+::: {.answer-options}
+1. Exactamente un $25\,\%$ de los pedidos de Rapidito tardan más de $3$ días.
+1. Al menos un $75\,\%$ de los pedidos de Ágiles tardan $4$ días o más.
+1. Exactamente un $75\,\%$ de los pedidos de Rapidito tardan más de $3$ días.
+1. Al menos un $25\,\%$ de los pedidos de Ágiles tardan menos de $4$ días.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El primer cuartil cumple dos condiciones a la vez:
+
+- Al menos un $25\,\%$ de los datos es **menor o igual** que él.
+- Al menos un $75\,\%$ de los datos es **mayor o igual** que él.
+
+Para Ágiles, el primer cuartil es $4$ días. La segunda condición dice que al menos un $75\,\%$ de los pedidos tarda $4$ días o más.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se busca un caso que haga falsas las otras alternativas. Supongamos que todos los pedidos de Rapidito tardan $3$ días y todos los de Ágiles, $4$ días. Los primeros cuartiles son $3$ y $4$, como dice el enunciado.
+
+En ese caso, ningún pedido de Rapidito tarda más de $3$ días, por lo que A y C son falsas. Ningún pedido de Ágiles tarda menos de $4$ días, por lo que D es falsa. B se cumple, porque el $100\,\%$ tarda $4$ días o más.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Asocia el primer cuartil con un $25\,\%$, pero lo ubica por sobre el valor y no por debajo.
+- **C:** Ubica bien el $75\,\%$, pero afirma que es exacto y deja fuera los pedidos que tardan justo $3$ días.
+- **D:** Usa la condición del $25\,\%$ con «menos de» en lugar de «menos o igual». Si hay datos repetidos en $4$, puede ser falsa.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Medidas de posición.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** primer cuartil, al menos, exactamente, datos repetidos.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Todas las alternativas usan $25\,\%$ o $75\,\%$, así que recordar los porcentajes no basta. La respuesta depende de dos matices: «al menos» y la inclusión del valor del cuartil.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 24, pregunta 44. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

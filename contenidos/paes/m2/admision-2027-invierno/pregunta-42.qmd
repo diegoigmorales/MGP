@@ -1,0 +1,75 @@
+---
+title: "Pregunta 42 · PAES M2 Invierno — Admisión 2027"
+paes-question: 42
+knowledge-tag: "00IV"
+---
+
+En la tabla adjunta se presenta la frecuencia acumulada para un grupo de datos.
+
+| Dato | Frecuencia acumulada |
+|---:|---:|
+| $1$ | $5$ |
+| $2$ | $7$ |
+| $3$ | $9$ |
+| $4$ | $12$ |
+
+¿Cuál de los siguientes gráficos representa de mejor manera la frecuencia de los datos?
+
+::: {.answer-options}
+1. ![](figuras/pregunta-42-figura-1.png){fig-alt="Opción A. Descripción en Datos de la figura." width=46%}
+1. ![](figuras/pregunta-42-figura-2.png){fig-alt="Opción B. Descripción en Datos de la figura." width=44%}
+1. ![](figuras/pregunta-42-figura-3.png){fig-alt="Opción C. Descripción en Datos de la figura." width=45%}
+1. ![](figuras/pregunta-42-figura-4.png){fig-alt="Opción D. Descripción en Datos de la figura." width=46%}
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+- **A.** Gráfico de barras para los datos $1$, $2$, $3$ y $4$, con frecuencias $5$, $7$, $9$ y $12$.
+- **B.** Gráfico de barras para los datos $1$, $2$, $3$ y $4$, con frecuencias $5$, $2$, $2$ y $3$.
+- **C.** Gráfico de barras para los datos $5$, $7$, $9$ y $12$, con frecuencias $1$, $2$, $3$ y $4$.
+- **D.** Gráfico de barras para los datos $5$, $7$, $9$ y $12$, con frecuencias $1$, $3$, $6$ y $10$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+La frecuencia de cada dato es la diferencia entre su frecuencia acumulada y la anterior: $5$, $7-5=2$, $9-7=2$ y $12-9=3$. El gráfico con esas alturas es el de B.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa el total. La última frecuencia acumulada indica que hay $12$ datos, así que las barras deben sumar $12$. En B, $5+2+2+3=12$. En las otras, las sumas son $33$, $10$ y $20$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Grafica la frecuencia acumulada como si fuera la frecuencia de cada dato.
+- **C:** Intercambia los datos con las frecuencias acumuladas.
+- **D:** Intercambia las columnas y además acumula los valores $1$, $2$, $3$ y $4$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** frecuencia acumulada, frecuencia absoluta, gráfico de barras.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A reproduce los números de la tabla. Atrae a quien no distingue entre frecuencia y frecuencia acumulada.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 36, pregunta 42. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

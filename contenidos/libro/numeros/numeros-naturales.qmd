@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '2'
@@ -325,7 +324,7 @@ $$n=p_1^{\alpha_1}\cdots p_k^{\alpha_k},$$
 donde los $p_i$ son primos distintos y los exponentes $\alpha_i$ son enteros positivos.
 :::
 
-Aquí se enuncia y se utiliza el resultado; la demostración de existencia y unicidad corresponde a [Teoría elemental de números](../../../docs/tabla-contenidos-maestra.md#capitulo-54), en la parte universitaria. La unicidad permite comparar divisibilidad mediante exponentes. Elegir distintos pares de factores iniciales no cambia la factorización prima final.
+Aquí se enuncia y se utiliza el resultado; la demostración de existencia y unicidad corresponde a la teoría elemental de números, de nivel universitario. La unicidad permite comparar divisibilidad mediante exponentes. Elegir distintos pares de factores iniciales no cambia la factorización prima final.
 
 ::: {#exm-00DT .theorem-style-remark data-environment-tag="00DU"}
 ## Teorema fundamental de la aritmética
@@ -400,4 +399,4 @@ Listar divisores o múltiplos es útil para números pequeños. La factorizació
 
 ## Conexiones y procedencia
 
-Desarrolla el capítulo 27 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). Se conecta con [Números enteros](numeros-enteros.qmd), [Números racionales](numeros-racionales.qmd) y [Potencias, raíces y logaritmos](../algebra/potencias-raices-logaritmos.qmd). Los enunciados y ejemplos son originales para MGP; véanse las [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).
+Se conecta con [Números enteros](numeros-enteros.qmd), [Números racionales](numeros-racionales.qmd) y [Potencias, raíces y logaritmos](../algebra/potencias-raices-logaritmos.qmd). Los enunciados y ejemplos son originales para MGP; véanse las [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).

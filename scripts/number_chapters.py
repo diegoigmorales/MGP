@@ -1,6 +1,6 @@
 """Sincroniza títulos, menú y numeración HTML con el orden del libro.
 
-La única fuente del orden es `book.chapters`, en `_quarto-book.yml`. A partir de
+La única fuente del orden es `chapters`, en `_capitulos.yml`. A partir de
 ella, synchronize():
     1. asigna un prefijo a cada capítulo: (6,), (7,)...
     2. asigna un prefijo a cada página de sección según el encabezado que la
@@ -88,7 +88,7 @@ def linked_documents(root: Path, chapters: set[str]) -> dict[str, Document]:
     documents = {}
     for path in root.rglob("*.qmd"):
         relative = path.relative_to(root)
-        if any(part.startswith((".", "_")) for part in relative.parts):
+        if relative.parts[0] == "archive" or any(part.startswith((".", "_")) for part in relative.parts):
             continue
         if relative.as_posix() in chapters:
             continue
@@ -158,9 +158,6 @@ def number_pages(
                 prefixes[target] = prefixes[relative] + heading + position
                 pending.append(target)
 
-    missing = set(documents) - set(prefixes)
-    if missing:
-        raise ValueError("Páginas de sección sin enlace desde su capítulo: " + ", ".join(sorted(missing)))
     return prefixes
 
 
@@ -202,6 +199,21 @@ def number_document(
     body = NUMBERED_HEADING_RE.sub(r"\1 ", body)
     write_if_changed(root / relative, "---\n" + dump_yaml(meta) + "---\n" + body)
     return label
+
+
+def clear_numbering(root: Path, relative: str, meta: dict, body: str) -> None:
+    """Publica sin número una página de sección que no cuelga de un capítulo."""
+    html = html_options(meta)
+    html.pop("title", None)
+    html.pop("number-offset", None)
+    if not html:
+        meta["format"].pop("html")
+    if not meta["format"]:
+        meta.pop("format")
+    meta["number-sections"] = False
+    meta.pop("number-depth", None)
+    meta.pop("mgp-number-prefix", None)
+    write_if_changed(root / relative, "---\n" + dump_yaml(meta) + "---\n" + body)
 
 
 # --- Índice publicado y menú -----------------------------------------------
@@ -253,12 +265,14 @@ def navigation(root: Path, entries: list, labels: dict[str, str]) -> list[dict]:
 def update_sidebar(root: Path, entries: list, labels: dict[str, str]) -> None:
     config_path = root / "_quarto.yml"
     config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
+    if "sidebar" not in config["website"]:  # el sitio usa solo el menú superior
+        return
     config["website"]["sidebar"]["contents"] = navigation(root, entries, labels)
     write_if_changed(config_path, dump_yaml(config))
 
 
 def synchronize(root: Path = ROOT) -> None:
-    book = yaml.safe_load((root / "_quarto-book.yml").read_text(encoding="utf-8"))["book"]
+    book = yaml.safe_load((root / "_capitulos.yml").read_text(encoding="utf-8"))
     chapters = list(chapter_order(book["chapters"]))
     if len(chapters) != len(set(chapters)):
         raise ValueError("Un capítulo aparece más de una vez en el índice del libro")
@@ -273,6 +287,9 @@ def synchronize(root: Path = ROOT) -> None:
         label = number_document(root, relative, prefix, meta, body, chapter=is_chapter)
         if is_chapter:
             labels[relative] = label
+
+    for relative in sorted(set(documents) - set(prefixes)):
+        clear_numbering(root, relative, *documents[relative])
 
     update_published_index(root, labels, prefixes)
     update_sidebar(root, book["chapters"], labels)

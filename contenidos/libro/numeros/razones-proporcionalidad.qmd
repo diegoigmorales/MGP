@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '6'
@@ -443,4 +442,4 @@ El razonamiento aditivo y el multiplicativo responden a estructuras distintas. D
 
 ## Conexiones y procedencia
 
-Desarrolla el capítulo 31 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md), «Razones y proporcionalidad». Se conecta con [Racionales](numeros-racionales.qmd), [Magnitudes y unidades](magnitudes-medicion-unidades.qmd), [Porcentajes](porcentajes.qmd) y [Funciones](../algebra/funciones.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).
+Se conecta con [Racionales](numeros-racionales.qmd), [Magnitudes y unidades](magnitudes-medicion-unidades.qmd), [Porcentajes](porcentajes.qmd) y [Funciones](../algebra/funciones.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).

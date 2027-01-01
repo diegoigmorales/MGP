@@ -2,7 +2,6 @@
 /_site/
 /_book/
 /docs/*
-!/docs/tabla-contenidos-maestra.md
 !/docs/organizacion-editorial.md
 !/docs/convenciones-notacion-matematica.md
 !/docs/referencias-numeros-medicion.md
@@ -12,3 +11,7 @@ __pycache__/
 
 
 **/*.quarto_ipynb
+/_nuevo/
+/archive/
+/BITACORA.md
+/AGENTS.md

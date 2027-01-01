@@ -1,0 +1,76 @@
+---
+title: "Pregunta 29 · PAES M2 Invierno — Admisión 2027"
+paes-question: 29
+knowledge-tag: "00II"
+---
+
+Una parábola que es tangente al eje $X$ se rota en $180^\circ$ y se traslada obteniéndose una parábola cuyo vértice está en el origen. Luego se dibuja un cuadrado de lado $18$ unidades de modo que:
+
+- uno de los lados del cuadrado interseca al eje $Y$ en el mismo punto que lo hace la parábola,
+- ambas parábolas pasan por un vértice del cuadrado.
+
+En la figura adjunta se representa esta situación.
+
+::: {.text-center}
+![](figuras/pregunta-29-figura-1.png){fig-alt="Parábolas en el cuadrado" width=59%}
+:::
+
+¿Cuál de las siguientes funciones tiene como gráfica la parábola original?
+
+::: {.answer-options}
+1. $f(x)=(x-6)^2+45$
+1. $g(x)=\dfrac{3}{2}(x-6)^2$
+1. $h(x)=x(x-6)+9$
+1. $m(x)=\dfrac{1}{4}(x-6)^2$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+El cuadrado va desde $-9$ hasta $9$ en el eje $Y$. La parábola original se abre hacia arriba, toca el eje $X$ a la derecha del origen y pasa por $(0,9)$ y por el vértice superior derecho del cuadrado. La otra se abre hacia abajo, tiene vértice en el origen y pasa por el vértice inferior izquierdo del cuadrado.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Sea $(v,0)$ el vértice de la parábola original. Por simetría, pasa por $(0,9)$ y $(2v,9)$, así que el lado derecho del cuadrado está en $x=2v$. La segunda parábola es congruente con la primera y desciende $9$ unidades al alejarse $v$ de su eje, por lo que el lado izquierdo está en $x=-v$.
+
+El lado mide $2v-(-v)=3v=18$, de donde $v=6$. La función tiene la forma $a(x-6)^2$ y pasa por $(0,9)$: $36a=9$ y $a=\frac{1}{4}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usan las alternativas. La parábola es tangente al eje $X$ y pasa por $(0,9)$. En $x=0$, A entrega $81$ y B entrega $54$, así que se descartan. C y D entregan $9$. Como $h(x)=(x-3)^2$, su vértice es $(3,0)$ y el cuadrado tendría lado $3\cdot3=9$. Con D, el lado es $3\cdot6=18$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Reconoce el eje de simetría $x=6$, pero la parábola no es tangente al eje $X$.
+- **B:** Calcula $\frac{9}{6}$ y olvida elevar el $6$ al cuadrado.
+- **C:** Usa el $6$ como el ancho de la parábola a la altura $9$ y no como la abscisa del vértice.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función cuadrática y ecuaciones de segundo grado.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** vértice, simetría, forma canónica, transformaciones, cuadrado.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** no, según la clave oficial.
+
+Exige relacionar el lado del cuadrado con la simetría de dos parábolas. Evaluar en $x=0$ descarta dos alternativas sin resolver el problema. La exclusión del puntaje no permite concluir que la pregunta tenga un defecto.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 26, pregunta 29. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

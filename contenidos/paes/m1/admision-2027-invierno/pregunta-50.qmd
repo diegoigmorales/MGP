@@ -8,21 +8,18 @@ En una empresa de embalaje, al ingresar una caja a una cinta transportadora se l
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-50.png){fig-alt="Secuencia de giros sobre la cinta. Véase Datos de la figura." width=98%}
 :::
 
 
 Si los movimientos de la caja en la cinta transportadora son en relación con su cara frontal, ¿en qué posición ingresó la caja a la cinta transportadora?
 
 
-::: {.answer-options}
-1. (imagen)
-1. (imagen)
-1. (imagen)
-1. (imagen)
+::: {.text-center}
+![](figuras/pregunta-50-alternativas.png){fig-alt="Alternativas gráficas A a D. Véase Datos de la figura." width=80%}
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 La cinta aplica tres giros a la cara frontal: $90^\circ$ horario, $90^\circ$ antihorario y $90^\circ$ antihorario. La caja sale con sus flechas hacia arriba. Al ingresar, las flechas apuntan: en A, hacia arriba; en B, hacia abajo; en C, hacia la izquierda; en D, hacia la derecha.
@@ -68,4 +65,4 @@ C calcula bien el giro total y confunde el sentido del proceso. Se espera que co
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 50. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

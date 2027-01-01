@@ -1,0 +1,68 @@
+---
+title: "Pregunta 53 · PAES M2 Invierno — Admisión 2027"
+paes-question: 53
+knowledge-tag: "00J6"
+---
+
+La altura $h$ de un proyectil en función de los segundos transcurridos $x$ desde que es lanzado, se modela mediante una función $h$ de la forma $h(x)=ax^2+bx+c$, con $a<0$, $c>0$ y $b$ distinto de cero.
+
+Se puede asegurar que el proyectil se mantendrá por más de $3$ segundos en el aire, si se sabe que:
+
+- $(1)$ el único cero positivo de $h$ es $6$ segundos.
+- $(2)$ el máximo de $h$ se alcanza a los $2$ segundos.
+
+::: {.answer-options}
+1. $(1)$ por sí sola
+1. $(2)$ por sí sola
+1. Ambas juntas, (1) y (2)
+1. Cada una por sí sola, (1) ó (2)
+1. Se requiere información adicional
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+El proyectil parte a una altura $h(0)=c>0$ y está en el aire hasta que $h$ vale $0$.
+
+Con (1): llega al suelo a los $6$ segundos, así que está más de $3$ segundos en el aire. Basta.
+
+Con (2): la parábola es simétrica respecto de $x=2$, por lo que $h(4)=h(0)=c>0$. A los $4$ segundos todavía está en el aire, es decir, más de $3$ segundos. También basta.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Para (2) se bosqueja la parábola: se abre hacia abajo, su eje es $x=2$ y corta al eje vertical sobre el origen. Un cero es negativo, es decir, está a más de $2$ unidades del eje de simetría. El otro está a la misma distancia, hacia la derecha, por lo que es mayor que $4$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Reconoce (1), pero no usa la simetría con $c>0$ para analizar (2).
+- **B:** Puede venir de no interpretar el cero de la función como la llegada al suelo.
+- **C:** Cree que hacen falta el máximo y el cero para describir el movimiento.
+- **E:** Intenta encontrar $a$, $b$ y $c$, lo que no es necesario.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función cuadrática y ecuaciones de segundo grado.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** ceros, eje de simetría, suficiencia de datos, altura inicial.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** no, según la clave oficial.
+
+La condición (1) responde de forma directa. La (2) exige combinar la simetría con el dato $c>0$, fácil de pasar por alto. La exclusión del puntaje no permite concluir que la pregunta tenga un defecto.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 45, pregunta 53. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

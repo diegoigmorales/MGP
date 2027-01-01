@@ -1,0 +1,80 @@
+---
+title: "Pregunta 54 · PAES M2 Invierno — Admisión 2027"
+paes-question: 54
+knowledge-tag: "00J7"
+---
+
+En la figura adjunta se representa la red de un paralelepípedo recto de base cuadrada.
+
+::: {.text-center}
+![](figuras/pregunta-54-figura-1.png){fig-alt="Red del paralelepípedo" width=60%}
+:::
+
+Se puede determinar el volumen del cuerpo generado por la red, si se conoce:
+
+- $(1)$ el área de la base y el perímetro de la red.
+- $(2)$ el área lateral del cuerpo y el perímetro de la base.
+
+::: {.answer-options}
+1. $(1)$ por sí sola
+1. $(2)$ por sí sola
+1. Ambas juntas, (1) y (2)
+1. Cada una por sí sola, (1) ó (2)
+1. Se requiere información adicional
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+La red tiene cuatro rectángulos iguales, uno al lado del otro, y dos cuadrados: uno sobre el segundo rectángulo y otro bajo el tercero.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Sean $a$ el lado de la base y $h$ la altura. El volumen es $a^2h$, así que basta conocer $a$ y $h$.
+
+Con (1): el área de la base es $a^2$ y entrega $a$. El borde de la red tiene $2$ segmentos de longitud $h$ y $12$ de longitud $a$, por lo que su perímetro es $2h+12a$. Con ambos datos se obtiene $h$.
+
+Con (2): el perímetro de la base es $4a$ y entrega $a$. El área lateral es $4ah$ y entrega $h$.
+
+Cada condición basta por sí sola.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuentan incógnitas y datos. El cuerpo depende de dos medidas, $a$ y $h$. Cada condición entrega dos datos: el primero depende solo de $a$ y el segundo relaciona $a$ con $h$. En ambos casos se determinan las dos medidas, que son positivas.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Reconoce (1), pero no relaciona el área lateral con $4ah$.
+- **B:** Reconoce (2), pero no cuenta el borde de la red y cree que su perímetro no ayuda.
+- **C:** Cree que necesita el área de la base de una condición y el área lateral de la otra.
+- **E:** Cree que se necesita la altura en forma explícita.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Cuerpos geométricos.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** red, paralelepípedo, volumen, área lateral, suficiencia de datos.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+La condición (2) usa fórmulas conocidas y la (1) exige recorrer el borde de la red. Contar los segmentos sobre la figura es la parte que más conviene practicar.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 46, pregunta 54. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

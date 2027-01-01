@@ -1,0 +1,13 @@
+<!-- Carga los datos de las preguntas y las funciones del diseño en todas las páginas. -->
+<script>
+(() => {
+  const meta = document.querySelector('meta[name="quarto:offset"]');
+  const base = meta ? meta.content : "./";
+  ["datos.js", "conceptos.js", "tablero.js"].forEach((file) => {
+    const script = document.createElement("script");
+    script.src = base + "assets/" + file;
+    script.async = false;
+    document.body.append(script);
+  });
+})();
+</script>

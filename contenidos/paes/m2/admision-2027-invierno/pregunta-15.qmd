@@ -1,0 +1,62 @@
+---
+title: "Pregunta 15 · PAES M2 Invierno — Admisión 2027"
+paes-question: 15
+knowledge-tag: "00I4"
+---
+
+Una entidad bancaria ofrece dos opciones para depósitos:
+
+- Opción 1: una tasa de interés compuesto semestral del $2\,\%$.
+- Opción 2: una tasa de interés compuesto trimestral del $1\,\%$.
+
+Si un cliente quiere invertir $\$1\,000\,000$, ¿cuál de las siguientes alternativas de inversión es económicamente más conveniente en un mismo periodo de tiempo y superior a tres meses?
+
+::: {.answer-options}
+1. Invertir todo el dinero en la opción 1 es más conveniente.
+1. Invertir todo el dinero en la opción 2 es más conveniente.
+1. Invertir la mitad del dinero en la opción 1 y el resto en la opción 2 es más conveniente.
+1. Invertir todo el dinero en la opción 1 o en la opción 2 es igual de conveniente.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+Se comparan las opciones en un semestre. La opción 1 multiplica el capital por $1.02$. La opción 2 capitaliza dos veces: $1.01^2=1.0201$. Como $1.0201>1.02$, la opción 2 rinde más, y la ventaja se mantiene en los semestres siguientes.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se calcula con el monto dado. En un semestre, la opción 1 entrega $\$1\,020\,000$. La opción 2 llega a $\$1\,010\,000$ en el primer trimestre y a $\$1\,020\,100$ en el segundo. La diferencia de $\$100$ son los intereses ganados sobre los intereses del primer trimestre.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Compara solo las tasas, $2\,\%$ y $1\,\%$, sin considerar los periodos.
+- **C:** Supone que repartir el dinero mejora el rendimiento; en realidad entrega un valor intermedio.
+- **D:** Suma las tasas trimestrales, $1\,\%+1\,\%=2\,\%$, como si el interés fuera simple.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Matemática financiera.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** interés compuesto, capitalización, periodo, comparación de tasas.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** no, según la clave oficial.
+
+D reconoce que un semestre tiene dos trimestres y trata el interés compuesto como simple. La exclusión del puntaje no permite concluir que la pregunta tenga un defecto.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 13, pregunta 15. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

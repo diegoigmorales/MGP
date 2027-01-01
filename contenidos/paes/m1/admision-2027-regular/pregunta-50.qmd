@@ -1,0 +1,59 @@
+---
+title: "Pregunta 50 · PAES M1 Regular — Admisión 2027"
+paes-question: 50
+knowledge-tag: "00K8"
+---
+
+En un modelo a escala de un edificio, una de sus ventanas rectangulares tiene un ancho de $5\,\mathrm{cm}$ y una altura de $10\,\mathrm{cm}$.
+
+Si la altura real de la ventana en el edificio es de $2$ metros, ¿cuál es el ancho real de la ventana?
+
+::: {.answer-options}
+1. $0.5\,\mathrm{m}$
+1. $1.0\,\mathrm{m}$
+1. $1.5\,\mathrm{m}$
+1. $2.0\,\mathrm{m}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La ventana real y la del modelo son semejantes, así que ancho y altura están en la misma razón: $\frac{5}{10}=\frac{x}{2}$. Entonces $x=1\,\mathrm{m}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se busca la escala. Como $2\,\mathrm{m}=200\,\mathrm{cm}$, cada centímetro del modelo representa $200:10=20\,\mathrm{cm}$. El ancho real es $5\cdot20=100\,\mathrm{cm}=1\,\mathrm{m}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega la razón entre ancho y altura, $5:10=0.5$, como si fuera el ancho.
+- **C:** No se reconoce una ruta clara; puede venir de un razonamiento con diferencias.
+- **D:** Repite la altura real, sin aplicar la proporción.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** escala, semejanza, proporción, unidades de longitud.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd); el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+La razón entre ancho y altura es un medio, lo que permite responder sin convertir unidades. A se detiene en esa razón.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 31, pregunta 50. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

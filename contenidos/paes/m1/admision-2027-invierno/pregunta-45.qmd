@@ -8,7 +8,7 @@ En la figura adjunta se explican los términos “DAP” y “altura comercial�
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-45.png){fig-alt="Diámetro y altura comercial del árbol. Véase Datos de la figura." width=76%}
 :::
 
 
@@ -27,7 +27,7 @@ $$
 1. $0.156\pi\,\mathrm{m^3}$
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 El DAP es el diámetro del árbol medido a $1.3\,\mathrm{m}$ de la base. La altura comercial llega hasta donde el tronco es recto.
@@ -73,4 +73,4 @@ A detecta la confusión entre diámetro y radio. C usa un dato de la figura que 
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 45. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

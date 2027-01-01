@@ -8,7 +8,7 @@ En el siguiente diagrama de cajón se presenta el tiempo que tardó un grupo de 
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-61.png){fig-alt="Diagrama de cajón de tiempos. Véase Datos de la figura." width=62%}
 :::
 
 
@@ -22,7 +22,7 @@ En el siguiente diagrama de cajón se presenta el tiempo que tardó un grupo de 
 1. Que la cuarta persona que terminó el circuito demoró $16\,\mathrm{min}$.
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 El diagrama muestra un mínimo cercano a $5$, primer cuartil $6$, mediana $9$, tercer cuartil $16$ y un máximo algo mayor que $17$, en minutos.
@@ -68,4 +68,4 @@ Los tres distractores confunden valor, porcentaje y posición. Requieren no cono
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 61. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

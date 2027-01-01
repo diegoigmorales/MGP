@@ -1,0 +1,61 @@
+---
+title: "Pregunta 59 · PAES M1 Regular — Admisión 2027"
+paes-question: 59
+knowledge-tag: "00KE"
+---
+
+En la tabla se presenta la cantidad de veces a la semana que entrenan $6$ personas: $1$, $2$, $6$, $6$, $4$ y $5$.
+
+Considera un grupo de $8$ personas, formado por las $6$ personas anteriores y $2$ personas nuevas. Estas personas nuevas entrenan la misma cantidad de veces a la semana.
+
+Si el promedio de veces que entrenan las $8$ personas es el mismo promedio de veces que entrenan las $6$ primeras personas, ¿cuántas veces a la semana entrena cada una de las dos personas nuevas?
+
+::: {.answer-options}
+1. $3$
+1. $4$
+1. $6$
+1. $12$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El promedio inicial es $\frac{1+2+6+6+4+5}{6}=\frac{24}{6}=4$. Si $x$ es la cantidad de cada persona nueva, $\frac{24+2x}{8}=4$. Entonces $24+2x=32$ y $x=4$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Agregar datos no cambia el promedio cuando el promedio de los datos nuevos es igual al anterior. Como las dos personas entrenan lo mismo, cada una entrena $4$ veces.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Divide el total inicial por $8$: $24:8=3$.
+- **C:** Elige el valor más repetido de la tabla, la moda.
+- **D:** No se reconoce una ruta clara; puede venir de dividir el total inicial por las dos personas nuevas.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** promedio, datos agregados, ecuación, propiedad de la media.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A combina el total anterior con la cantidad nueva de personas. La propiedad del promedio permite responder sin ecuación y favorece a quien la comprende.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 37, pregunta 59. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

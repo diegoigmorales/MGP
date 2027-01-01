@@ -1,0 +1,57 @@
+---
+title: "Pregunta 1 · PAES M1 Regular — Admisión 2027"
+paes-question: 1
+knowledge-tag: "00J9"
+---
+
+¿Cuál es el resultado de $2\cdot\dfrac{3}{5}-3$?
+
+::: {.answer-options}
+1. $-\dfrac{24}{5}$
+1. $-\dfrac{12}{5}$
+1. $-\dfrac{9}{5}$
+1. $0$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Primero se multiplica y después se resta: $2\cdot\frac{3}{5}=\frac{6}{5}$ y $\frac{6}{5}-3=\frac{6}{5}-\frac{15}{5}=-\frac{9}{5}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Con decimales, $2\cdot0.6-3=1.2-3=-1.8$. Las alternativas valen $-4.8$, $-2.4$, $-1.8$ y $0$; coincide C.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Resta antes de multiplicar: $2\cdot\left(\frac{3}{5}-3\right)=-\frac{24}{5}$.
+- **B:** Omite el factor $2$ y calcula $\frac{3}{5}-3$.
+- **D:** No se reconoce una ruta clara; puede venir de cancelar el $3$ del numerador con el $3$ que se resta.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** prioridad de operaciones, fracción, número negativo.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A reúne a quienes operan bien con fracciones, pero no respetan la prioridad. Debería perder fuerza pronto al aumentar la habilidad.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 3, pregunta 1. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,76 @@
+---
+title: "Pregunta 47 · PAES M1 Regular — Admisión 2027"
+paes-question: 47
+knowledge-tag: "00K5"
+---
+
+Un diseñador gráfico elaboró para una empresa de fruta el logotipo que se representa a continuación.
+
+::: {.text-center}
+![](figuras/pregunta-47-figura-1.png){fig-alt="Logotipo original de la pera" width=30%}
+:::
+
+Luego de ir por un café, se da cuenta de que su gato apretó por accidente el teclado, aplicando una reflexión al logotipo, respecto a una recta vertical.
+
+¿Cuál de las siguientes imágenes podría corresponder a esta reflexión?
+
+::: {.answer-options}
+1. ![](figuras/pregunta-47-figura-2.png){fig-alt="Opción A. Descripción en Datos de la figura." width=30%}
+1. ![](figuras/pregunta-47-figura-3.png){fig-alt="Opción B. Descripción en Datos de la figura." width=30%}
+1. ![](figuras/pregunta-47-figura-4.png){fig-alt="Opción C. Descripción en Datos de la figura." width=30%}
+1. ![](figuras/pregunta-47-figura-5.png){fig-alt="Opción D. Descripción en Datos de la figura." width=30%}
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+El logotipo original es una pera en posición vertical, con el tallo arriba y la hoja hacia la derecha.
+
+- **A.** Una pera en posición vertical, con el tallo arriba y la hoja hacia la izquierda.
+- **B.** Una pera invertida, con el tallo abajo y la hoja hacia la izquierda.
+- **C.** Una pera invertida, con el tallo abajo y la hoja hacia la derecha.
+- **D.** Una pera inclinada hacia la derecha, con la hoja hacia la derecha.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Una reflexión respecto a una recta vertical intercambia izquierda y derecha, y conserva arriba y abajo. La pera sigue de pie y la hoja pasa de la derecha a la izquierda.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se sigue una sola parte de la figura. El tallo debe quedar arriba, lo que descarta B y C. La hoja debe cambiar de lado, lo que descarta D.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Cambia ambos sentidos; corresponde a una rotación en $180^\circ$.
+- **C:** Refleja respecto a una recta horizontal.
+- **D:** Rota la figura en vez de reflejarla.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** reflexión, eje vertical, simetría, rotación.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+C aplica una reflexión correcta respecto al eje equivocado. Suele venir de asociar "vertical" con el movimiento de la figura y no con la recta.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 28, pregunta 47. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

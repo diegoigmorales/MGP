@@ -1,0 +1,71 @@
+---
+title: "Pregunta 18 · PAES M2 Invierno — Admisión 2027"
+paes-question: 18
+knowledge-tag: "00I7"
+---
+
+Considera la secuencia de números $a_1=5$, $a_2=8$, $a_3=13$ y para todo número entero $n$ mayor que $3$, $a_n=n^2+4$.
+
+Con la secuencia anterior se forma una nueva secuencia de la siguiente manera:
+
+- el primer término es $a_2-a_1$,
+- el segundo término es $a_3-a_2$,
+- para todo número entero $n$ mayor que $3$, el $n$-ésimo término es $a_{n+1}-a_n$.
+
+¿Cuál es el término $2020$ de la nueva secuencia?
+
+::: {.answer-options}
+1. $4041$
+1. $2021$
+1. $5$
+1. $2$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave oficial del DEMRE.
+
+Se calcula el término general de la nueva secuencia:
+
+$$
+a_{n+1}-a_n=(n+1)^2+4-(n^2+4)=2n+1
+$$
+
+Para $n=2020$ resulta $2\cdot2020+1=4041$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa la suma por su diferencia: $2021^2-2020^2=(2021-2020)(2021+2020)=4041$. Los sumandos $4$ se cancelan. No hace falta calcular los cuadrados.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Entrega el índice siguiente, $n+1$, en lugar de la diferencia de los términos.
+- **C:** Entrega el segundo término de la nueva secuencia, $13-8$.
+- **D:** Entrega cuánto aumenta la nueva secuencia de un término al siguiente.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** secuencia, término general, diferencia de cuadrados.
+- **Teoría necesaria:** [Sucesiones y series](../../../libro/algebra/sucesiones-series.qmd) y [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D observa que los términos $3,5,7,\ldots$ aumentan de $2$ en $2$ y confunde ese aumento con el término pedido. La notación de subíndices es la principal barrera de lectura.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 16, pregunta 18. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,6 +1,6 @@
 """Regresiones para normalizar notación sin cambiar significado matemático."""
 import unittest
-from math_notation import format_number, normalize_math, normalize_qmd, normalize_tex
+from math_notation import format_number, normalize_math, normalize_qmd
 
 
 class SINotationTests(unittest.TestCase):
@@ -40,11 +40,7 @@ class SINotationTests(unittest.TestCase):
         protected = '---\ntitle: "2027"\n---\n`$12345$`\n```tex\n$3{,}7$\n```\n[Fuente](https://example.org/12345)\n'
         self.assertEqual(normalize_qmd(protected + r'$3{,}7$'), protected + '$3.7$')
 
-    def test_tex_fragments_and_idempotence(self):
-        raw = r'Valor 3{,}7\,\mathrm{m/s^2}; $1\,000$ y $25\%$'
-        expected = r'Valor 3.7\,\mathrm{m\,s^{-2}}; $1000$ y $25\,\%$'
-        self.assertEqual(normalize_tex(raw), expected)
-        self.assertEqual(normalize_tex(expected), expected)
+    def test_qmd_idempotence(self):
         qmd = r'$1\,234\,567.89$; $0.00450$; $80\,\mathrm{km\,h^{-1}}$'
         self.assertEqual(normalize_qmd(qmd), qmd)
 

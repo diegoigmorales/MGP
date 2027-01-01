@@ -1,0 +1,75 @@
+---
+title: "Pregunta 17 · PAES M2 Invierno — Admisión 2027"
+paes-question: 17
+knowledge-tag: "00I6"
+---
+
+El triángulo de Sierpinski es un fractal que se puede construir uniendo sucesivamente los puntos medios de los lados de un triángulo equilátero sombreado. Se pinta de blanco el triángulo central y se repite el mismo procedimiento sobre los nuevos triángulos sombreados que se generan.
+
+La imagen representa el procedimiento antes mencionado hasta la tercera figura.
+
+::: {.text-center}
+![](figuras/pregunta-17-figura-1.png){fig-alt="Construcción del triángulo de Sierpinski" width=98%}
+:::
+
+Si $\mathrm{A}$ es el área del triángulo de la Figura 1, ¿cuál de las siguientes expresiones permite calcular la suma del área de todos los triángulos en blanco de la Figura 3?
+
+::: {.answer-options}
+1. $\left(\dfrac{1}{4}\right)^2\,\mathrm{A}$
+1. $3\cdot\left(\dfrac{1}{4}\right)^2\,\mathrm{A}$
+1. $\dfrac{1}{4}\left(1+\dfrac{3}{4}\right)\,\mathrm{A}$
+1. $\dfrac{1}{4}\left(1+\dfrac{3}{4}+\left(\dfrac{3}{4}\right)^2\right)\,\mathrm{A}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+La Figura 1 es un triángulo sombreado. La Figura 2 tiene un triángulo blanco central y tres sombreados. La Figura 3 tiene un triángulo blanco grande, tres blancos pequeños y nueve sombreados.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+Al unir los puntos medios se forman cuatro triángulos congruentes, cada uno con un cuarto del área. En la Figura 3 hay un triángulo blanco grande, de área $\frac{1}{4}\,\mathrm{A}$, y tres pequeños, de área $\frac{1}{16}\,\mathrm{A}$ cada uno:
+
+$$
+\frac{1}{4}\,\mathrm{A}+3\cdot\frac{1}{16}\,\mathrm{A}=\frac{1}{4}\left(1+\frac{3}{4}\right)\,\mathrm{A}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se calcula lo sombreado. En cada paso queda sombreado $\frac{3}{4}$ de lo anterior, así que en la Figura 3 queda $\frac{9}{16}\,\mathrm{A}$. Lo blanco es $\frac{7}{16}\,\mathrm{A}$, igual a $\frac{1}{4}\cdot\frac{7}{4}\,\mathrm{A}$, la expresión de C.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula el área de un solo triángulo blanco pequeño.
+- **B:** Suma los tres blancos pequeños y olvida el grande.
+- **D:** Agrega un paso más; corresponde a la Figura 4.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** fractal, suma de áreas, patrón, factor común.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd) y [Sucesiones y series](../../../libro/algebra/sucesiones-series.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D reconoce el patrón de la suma y asocia tres términos a la Figura 3. B se concentra en lo que se agregó en el último paso.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 15, pregunta 17. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

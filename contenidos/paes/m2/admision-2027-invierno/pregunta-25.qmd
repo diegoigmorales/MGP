@@ -1,0 +1,75 @@
+---
+title: "Pregunta 25 · PAES M2 Invierno — Admisión 2027"
+paes-question: 25
+knowledge-tag: "00IE"
+---
+
+En el siguiente gráfico se presentan los costos de arriendo de un vehículo dependiendo de la cantidad de días $x$ que se arrienda.
+
+::: {.text-center}
+![](figuras/pregunta-25-figura-1.png){fig-alt="Tarifa por días de arriendo" width=84%}
+:::
+
+¿Cuál de las siguientes funciones modela el costo de arriendo de un vehículo en función de los días de arriendo?
+
+::: {.answer-options}
+1. $h(x)=88\,200x$
+1. $g(x)=\dfrac{970\,200x}{10}$
+1. $p(x)=88\,200x+88\,200$
+1. $t(x)=\dfrac{88\,200x}{10}+88\,200$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Una recta creciente con el tiempo en días en el eje horizontal y el costo en pesos en el vertical. Pasa por $(0,88\,200)$ y $(10,970\,200)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+El costo inicial es $88\,200$, el valor en $x=0$. La pendiente es:
+
+$$
+\frac{970\,200-88\,200}{10-0}=\frac{882\,000}{10}=88\,200
+$$
+
+La función es $p(x)=88\,200x+88\,200$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se evalúan las alternativas en los dos puntos. En $x=0$ el costo debe ser $88\,200$, lo que descarta A y B. En $x=10$, C entrega $882\,000+88\,200=970\,200$, mientras que D entrega $176\,400$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Omite el costo inicial.
+- **B:** Calcula la pendiente desde el origen, como si fuera una proporcionalidad directa.
+- **D:** Incluye el costo inicial, pero toma como pendiente su décima parte.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función lineal y afín.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** función afín, pendiente, coeficiente de posición, gráfico.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** sí.
+
+Que la pendiente y el coeficiente de posición tengan el mismo valor puede generar desconfianza en la respuesta correcta. Evaluar en los dos puntos la resuelve con seguridad.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 22, pregunta 25. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

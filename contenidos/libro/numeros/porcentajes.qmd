@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '7'
@@ -301,4 +300,4 @@ Los ejemplos económicos son hipotéticos: una tasa elegida para ilustrar un cá
 
 ## Conexiones y procedencia
 
-Desarrolla el capítulo 32 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). Se conecta con [Razones y proporcionalidad](razones-proporcionalidad.qmd), [Números racionales](numeros-racionales.qmd) y [Potencias, raíces y logaritmos](../algebra/potencias-raices-logaritmos.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).
+Se conecta con [Razones y proporcionalidad](razones-proporcionalidad.qmd), [Números racionales](numeros-racionales.qmd) y [Potencias, raíces y logaritmos](../algebra/potencias-raices-logaritmos.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).

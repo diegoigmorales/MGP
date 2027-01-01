@@ -1,55 +1,12 @@
 # Organización editorial del proyecto
 
-MGP posee una arquitectura maestra de cinco partes y 102 capítulos como horizonte editorial. La navegación pública muestra sólo el contenido desarrollado, en el orden de la tabla maestra y con numeración consecutiva provisional.
+MGP se organiza por evaluaciones. El Tablero PAES reúne M1 y M2 y enlaza las preguntas con contenidos escolares, habilidades y objetivos del currículo chileno.
 
-## Jerarquía editorial
+## Capítulos y colecciones
 
-1. Parte.
-2. Capítulo.
-3. Sección.
-4. Subsección.
-5. Objeto de conocimiento.
+Los 14 capítulos escolares se ordenan en `_capitulos.yml`. Cada capítulo reúne secciones, subsecciones y objetos de conocimiento. Los identificadores permanentes se conservan cuando cambia la numeración.
 
-El orden de las partes y capítulos publicados sigue la tabla maestra. La numeración pública de partes y capítulos es consecutiva y provisional: se omite el material pendiente sin dejar saltos. Al incorporar capítulos intermedios, se ajustan los números públicos. La numeración maestra identifica la ubicación editorial proyectada y se conserva como referencia independiente. Cada objeto reutilizable posee un identificador permanente independiente; su ubicación puede cambiar sin modificar ese identificador.
-
-## Correspondencia entre capítulos publicados y maestros
-
-Esta correspondencia registra el estado actual; los números públicos cambian al incorporar contenido. Las rutas y los identificadores de objetos se conservan.
-
-| Capítulo público | Capítulo maestro | Contenido |
-|---:|---:|---|
-| 1 | 26 | Magnitudes, medición y unidades |
-| 2 | 27 | Números naturales |
-| 3 | 28 | Números enteros |
-| 4 | 29 | Números racionales |
-| 5 | 30 | Números reales |
-| 6 | 31 | Razones y proporcionalidad |
-| 7 | 32 | Porcentajes |
-| 8 | 33 | Potencias, raíces y logaritmos |
-| 9 | 34 | Álgebra elemental |
-| 10 | 35 | Ecuaciones e inecuaciones |
-| 11 | 36 | Sucesiones y series elementales |
-| 12 | 37 | Funciones |
-| 13 | 43 | Combinatoria y probabilidad |
-| 14 | 44 | Estadística escolar |
-| 15 | 74 | Sistema curricular chileno |
-| 16 | 75 | PAES de Matemática |
-
-## Capítulos, colecciones e índices
-
-Un capítulo desarrolla un cuerpo de conocimiento, una metodología o un sistema institucional estable y autónomo. Las preguntas PAES, M1, M2 y otras evaluaciones son objetos agrupados en colecciones: no constituyen capítulos. Los índices y vistas sirven para recuperar capítulos u objetos, pero tampoco amplían la arquitectura maestra.
-
-## Ubicación del contenido
-
-- Matemática escolar: contenidos/libro/.
-- Fundamentos universitarios y aplicaciones: contenidos/universitario/.
-- Currículo y evaluación: contenidos/curriculum/ y contenidos/paes/.
-- Colecciones PAES: contenidos/paes/<prueba>/.
-- Infraestructura editorial compartida: filters/, scripts/ y _generated/.
-
-## Publicación progresiva
-
-La tabla maestra se conserva en docs/tabla-contenidos-maestra.md. La existencia de un capítulo en ella no implica que esté desarrollado ni publicado, y no obliga a crear páginas vacías. La navegación pública incorpora cada capítulo cuando dispone de contenido utilizable.
+Las pruebas son colecciones de preguntas. Se mantiene la numeración original incluso si el cuadernillo contiene una selección. Los índices y las colecciones tienen navegación propia.
 
 ## Procedencia
 
@@ -84,9 +41,7 @@ llevan, respectivamente, `.theorem-style-definition`, `.theorem-style-plain`,
 se conservan; las antiguas anclas `def-TAG` de objetos expositivos se mantienen
 como anclas de compatibilidad, sin crear un entorno de definición.
 
-En QMD las listas numeradas se convierten en listas HTML y en enumeraciones
-LaTeX; no requieren escribir `enumitem` en el contenido. Los colores se centralizan
-en `styles.css` e `includes/theorem-styles.tex`. El registro valida la separación
+Las listas de QMD se convierten en listas HTML. Los colores se definen en `styles.css`. El registro valida la separación
 entre entornos y rechaza un ejemplo contenido dentro de un enunciado.
 
 ## Marcadores de listas
@@ -102,7 +57,7 @@ Los pasos de un procedimiento o de una solución usan `1., 2., 3.`. La numeraci�
 del entorno y la de sus incisos son independientes: «Proposición 1, inciso (b)».
 La fuente usa listas Markdown reales de Pandoc, no letras insertadas dentro de
 una fórmula. `styles.css` conserva ambos paréntesis en HTML mediante un estilo de
-contador; Pandoc conserva el delimitador de la lista en su salida LaTeX.
+contador.
 
 ## Lectura rápida de propiedades y proposiciones
 

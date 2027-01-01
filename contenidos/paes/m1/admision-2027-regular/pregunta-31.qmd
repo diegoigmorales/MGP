@@ -1,0 +1,59 @@
+---
+title: "Pregunta 31 · PAES M1 Regular — Admisión 2027"
+paes-question: 31
+knowledge-tag: "00JU"
+---
+
+Una librería ofrece $2$ tipos de packs con lápices, el pack A contiene $2$ lápices y un sacapuntas que cuesta $\$3000$, mientras que el pack B contiene $4$ lápices por $\$1000$. Se sabe que una persona pagó $\$12\,000$ por cierta cantidad de packs comprados.
+
+Si con esta compra la persona obtuvo exactamente $2$ sacapuntas, ¿cuál de las siguientes afirmaciones es verdadera con respecto a la compra que realizó la persona?
+
+::: {.answer-options}
+1. Compró un solo pack A.
+1. Gastó más dinero en la compra de packs B que de packs A.
+1. Con los packs comprados obtuvo un total de $28$ lápices.
+1. Con los packs B obtuvo $6$ lápices más que con los packs A.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Solo el pack A trae sacapuntas, así que se compraron $2$ packs A, por $2\cdot3000=6000$ pesos. Los $12\,000-6000=6000$ pesos restantes corresponden a $6$ packs B. En total hay $2\cdot2+6\cdot4=28$ lápices.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Si $a$ y $b$ son las cantidades de packs, se cumple $a=2$ y $3000a+1000b=12\,000$, de donde $b=6$. Al revisar las afirmaciones: A exige $a=1$; B exige $6000>6000$; en D la diferencia es $24-4=20$. Queda C.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** No relaciona los $2$ sacapuntas con la cantidad de packs A.
+- **B:** Compara cantidades de packs, $6$ contra $2$, y no el dinero, que es igual.
+- **D:** Confunde los $6$ packs B con una diferencia de lápices.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Sistemas de ecuaciones lineales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** sistema de ecuaciones, costo total, cantidad de packs.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+B requiere haber encontrado los $6$ packs B y falla al comparar magnitudes distintas. Debería atraer a habilidades medias.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 18, pregunta 31. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

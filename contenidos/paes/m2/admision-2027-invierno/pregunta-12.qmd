@@ -1,0 +1,71 @@
+---
+title: "Pregunta 12 · PAES M2 Invierno — Admisión 2027"
+paes-question: 12
+knowledge-tag: "00I1"
+---
+
+El volumen $V$ de una esfera se modela en función de su radio $r$ de acuerdo con la función potencia $V(r)=\dfrac{4\pi}{3}r^3$.
+
+Para "linealizar" la función anterior, se aplica la función logaritmo y se grafica $\log V(r)$ versus $\log r$, como se representa en la figura.
+
+::: {.text-center}
+![](figuras/pregunta-12-figura-1.png){fig-alt="Relación entre logaritmos de radio y volumen" width=67%}
+:::
+
+¿Qué valor debe tomar el radio de la esfera para obtener el punto $\left(0,\log\dfrac{4\pi}{3}\right)$ en el gráfico "linealizado"?
+
+::: {.answer-options}
+1. $0$
+1. $\log\dfrac{4\pi}{3}$
+1. $1$
+1. $\dfrac{4\pi}{3}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Una recta creciente con $\log r$ en el eje horizontal y $\log V(r)$ en el vertical. Corta al eje vertical en $\log\frac{4\pi}{3}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+La primera coordenada del punto es $\log r$, no $r$. Si $\log r=0$, entonces $r=10^0=1$. Se comprueba con la segunda coordenada: $V(1)=\frac{4\pi}{3}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa la segunda coordenada. Si $\log V(r)=\log\frac{4\pi}{3}$, entonces $V(r)=\frac{4\pi}{3}$. Al igualar con $\frac{4\pi}{3}r^3$ resulta $r^3=1$ y $r=1$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Lee la primera coordenada como el radio. Además, el logaritmo de $0$ no está definido.
+- **B:** Lee la segunda coordenada como el radio.
+- **D:** Entrega el volumen de la esfera en lugar del radio.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Logaritmos.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** logaritmo de uno, linealizar, función potencia, ejes.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd) y [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+La pregunta requiere un solo cálculo. La dificultad está en leer qué magnitud representa cada eje, y A es el resultado de no hacerlo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 11, pregunta 12. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

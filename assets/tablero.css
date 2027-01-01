@@ -1,0 +1,896 @@
+/* Diseño Tablero: números de preguntas con el color de su eje. */
+@import url("https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap");
+
+:root {
+  --mgp-tinta: #14181f;
+  --mgp-linea: #d5d8de;
+  --mgp-gris: #4a5160;
+}
+
+/* Un color por eje: el fuerte y uno claro para fondos. */
+.mgp-eje-0 { --mgp-eje: #1d4ed8; --mgp-eje-claro: #eef1fb; }
+.mgp-eje-1 { --mgp-eje: #b4371c; --mgp-eje-claro: #fbefec; }
+.mgp-eje-2 { --mgp-eje: #0b6b63; --mgp-eje-claro: #e3f1ef; }
+.mgp-eje-3 { --mgp-eje: #6b2fa0; --mgp-eje-claro: #f3edf9; }
+
+body,
+.navbar,
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Schibsted Grotesk", Arial, sans-serif;
+}
+
+/* Las medidas del diseño suponen 16 px por rem; el tema usa 17. */
+html {
+  font-size: 16px !important;
+}
+
+body {
+  color: var(--mgp-tinta);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-weight: 800;
+  letter-spacing: -.01em;
+}
+
+main h2 {
+  border-bottom: 0;
+}
+
+main a {
+  color: var(--mgp-tinta);
+}
+
+main a:hover {
+  color: var(--mgp-eje, #1d4ed8);
+}
+
+:focus-visible {
+  outline: 3px solid var(--mgp-tinta);
+  outline-offset: 2px;
+}
+
+.mgp-nota {
+  color: var(--mgp-gris);
+}
+
+/* --- Menú y franja de título --- */
+
+.navbar {
+  border-bottom: 1px solid var(--mgp-linea);
+}
+
+.navbar-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.navbar .nav-link.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.quarto-title-banner {
+  background: var(--mgp-eje, var(--mgp-tinta)) !important;
+  color: #fff;
+  display: block !important;
+  margin-bottom: 2rem;
+  padding: 1.6rem 0 1.5rem;
+}
+
+.quarto-title-banner .quarto-title {
+  box-sizing: border-box;
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: 0 2.5rem;
+}
+
+.quarto-title-banner .title {
+  color: #fff;
+  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  letter-spacing: -.02em;
+  line-height: 1.05;
+}
+
+.quarto-title-banner .description {
+  font-size: 1.3rem;
+  line-height: 1.4;
+  margin-top: .9rem;
+  max-width: 56rem;
+}
+
+.quarto-title-banner a {
+  color: #fff;
+}
+
+.quarto-title-banner :focus-visible {
+  outline-color: #fff;
+}
+
+.mgp-franja-eje {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0 0 .1rem;
+}
+
+.mgp-franja-enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .1rem 1.4rem;
+  margin-top: .6rem;
+}
+
+.mgp-franja-enlaces a {
+  padding: .6rem 0;
+}
+
+/* --- Páginas a todo el ancho: portada, PAES, preguntas y Sobre MGP --- */
+
+/* Estas páginas no usan las barras laterales: vacías, taparían el texto. */
+:is(.mgp-ancha, .mgp-filas, .mgp-pregunta, .mgp-capitulo) :is(.sidebar, .mobile-page-toc, .identifier-control) {
+  display: none !important;
+}
+
+body.mgp-ancha main,
+body.mgp-filas main,
+body.mgp-pregunta main,
+body.mgp-capitulo main {
+  box-sizing: border-box;
+  display: block !important;
+  grid-column: screen-start / screen-end !important;
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: 0 2.5rem 2.5rem;
+  width: 100%;
+}
+
+body.mgp-ancha main {
+  padding-top: 2rem;
+}
+
+.mgp-nombre {
+  font-size: clamp(2.6rem, 7.2vw, 5.75rem);
+  letter-spacing: -.035em;
+  line-height: .98;
+  margin: 1.25rem 0 0;
+}
+
+.mgp-titulo {
+  font-size: 2.75rem;
+  letter-spacing: -.02em;
+  line-height: 1.05;
+  margin: 0;
+}
+
+.mgp-bajada {
+  font-size: 1.375rem;
+  line-height: 1.4;
+  margin: 1.6rem 0 0;
+  max-width: 46rem;
+}
+
+.mgp-bloque {
+  margin-top: 3.25rem;
+}
+
+.mgp-bloque h2 {
+  font-size: 1.875rem;
+  line-height: 1.15;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-encabezado {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 2rem;
+  justify-content: space-between;
+  margin-bottom: .9rem;
+}
+
+.mgp-leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .95rem;
+  gap: .25rem 1.25rem;
+}
+
+.mgp-leyenda span {
+  align-items: center;
+  display: inline-flex;
+  gap: .5rem;
+}
+
+.mgp-leyenda span::before {
+  background: var(--mgp-eje);
+  border-radius: 2px;
+  content: "";
+  height: 14px;
+  width: 14px;
+}
+
+.mgp-prueba {
+  align-items: center;
+  border-top: 1px solid var(--mgp-linea);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  padding: .75rem 0;
+  text-decoration: none;
+}
+
+.mgp-prueba-nombre {
+  color: var(--mgp-gris);
+  flex: 0 0 210px;
+}
+
+.mgp-prueba-nombre strong {
+  color: var(--mgp-tinta);
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.mgp-prueba:hover strong {
+  text-decoration: underline;
+}
+
+.mgp-prueba-barra {
+  flex: 999 1 260px;
+  min-width: 0;
+}
+
+.mgp-prueba-barra > span {
+  display: flex;
+  gap: 3px;
+}
+
+.mgp-prueba-barra > span > span {
+  align-items: center;
+  background: var(--mgp-eje);
+  border-radius: 4px;
+  color: #fff;
+  display: flex;
+  flex-basis: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  height: 52px;
+  justify-content: center;
+  min-width: 0;
+}
+
+.mgp-columnas {
+  display: grid;
+  gap: 1.75rem 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 1.1rem;
+}
+
+.mgp-columnas > div {
+  border-top: 4px solid var(--mgp-eje);
+  padding-top: .75rem;
+}
+
+.mgp-columnas h3 {
+  color: var(--mgp-eje);
+  font-size: 1.2rem;
+  margin: 0 0 .25rem;
+}
+
+.mgp-columnas ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-columnas a {
+  display: block;
+  padding: .3rem 0;
+  text-decoration: none;
+}
+
+.mgp-columnas a:hover {
+  text-decoration: underline;
+}
+
+.mgp-cierre {
+  border-top: 1px solid var(--mgp-linea);
+  color: var(--mgp-gris);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 3rem;
+  justify-content: space-between;
+  margin-top: 3rem;
+  padding-top: 1.1rem;
+}
+
+.mgp-cierre span {
+  max-width: 45rem;
+}
+
+.mgp-cierre a {
+  font-weight: 700;
+}
+
+/* --- Tablero PAES --- */
+
+.mgp-pruebas {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  margin-top: 1.4rem;
+}
+
+#mgp-tablero button {
+  background: #fff;
+  border: 1px solid var(--mgp-tinta);
+  color: var(--mgp-tinta);
+  font: inherit;
+}
+
+#mgp-tablero button[aria-pressed="true"] {
+  background: var(--mgp-tinta);
+  color: #fff;
+}
+
+#mgp-tablero .mgp-pruebas button {
+  border-radius: 4px;
+  border-width: 2px;
+  padding: .9rem 1.1rem;
+  text-align: left;
+}
+
+.mgp-pruebas strong,
+.mgp-pruebas span {
+  display: block;
+}
+
+.mgp-pruebas strong {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.mgp-habilidades {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 1.5rem 0 1.4rem;
+}
+
+#mgp-tablero .mgp-habilidades button,
+#mgp-tablero .mgp-palabra button {
+  border-radius: 22px;
+  min-height: 44px;
+  padding: 0 1rem;
+}
+
+.mgp-fila-eje {
+  align-items: start;
+  border-top: 1px solid var(--mgp-linea);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+  margin-bottom: .9rem;
+  padding-top: .9rem;
+}
+
+.mgp-fila-eje > div:first-child {
+  flex: 0 0 210px;
+}
+
+.mgp-fila-eje h2 {
+  color: var(--mgp-eje);
+  font-size: 1.25rem;
+  line-height: 1.2;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-fila-eje p {
+  color: var(--mgp-gris);
+  font-size: .95rem;
+  margin: .25rem 0 0;
+}
+
+.mgp-numeros {
+  display: grid;
+  flex: 999 1 300px;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(58px, 1fr));
+  min-width: 0;
+}
+
+main a.mgp-numero {
+  align-items: center;
+  background: var(--mgp-eje);
+  border: 2px solid var(--mgp-eje);
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  font-size: 1.3rem;
+  font-weight: 700;
+  height: 58px;
+  justify-content: center;
+  text-decoration: none;
+}
+
+main a.mgp-numero:hover {
+  background: var(--mgp-tinta);
+  border-color: var(--mgp-tinta);
+  color: #fff;
+}
+
+main a.mgp-apagado {
+  background: #fff;
+  border-color: var(--mgp-linea);
+  color: #5b6270;
+}
+
+main a.mgp-borde {
+  background: #fff;
+  color: var(--mgp-eje);
+  font-size: 1.2rem;
+  height: 48px;
+  width: 52px;
+}
+
+/* --- Capítulos --- */
+
+.mgp-franja-capitulo .quarto-title-banner .description {
+  display: none;
+}
+
+.mgp-capitulo .mgp-dos-columnas {
+  gap: 1.75rem 3rem;
+}
+
+.mgp-conceptos {
+  align-self: flex-start;
+  display: flex;
+  flex: 1 1 290px;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mgp-conceptos button {
+  background: var(--mgp-eje-claro);
+  border: 0;
+  border-radius: 4px;
+  color: var(--mgp-tinta);
+  font: inherit;
+  font-weight: 500;
+  line-height: 1.3;
+  min-height: 46px;
+  padding: .55rem .9rem;
+  text-align: left;
+}
+
+.mgp-conceptos button:hover {
+  text-decoration: underline;
+}
+
+.mgp-conceptos button[aria-pressed="true"] {
+  background: var(--mgp-eje);
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Un concepto a la vez: se oculta lo que no está en el camino hacia él. */
+.mgp-camino > :not(.mgp-camino, .mgp-elegido, .mgp-concepto) {
+  display: none;
+}
+
+.mgp-camino .mgp-elegido {
+  margin: 0;
+}
+
+/* Su título ya aparece arriba. */
+.mgp-camino .mgp-elegido .editorial-text :is(h2, h3, h4, h5) {
+  display: none;
+}
+
+.mgp-capitulo .header-section-number {
+  display: none;
+}
+
+.mgp-capitulo .mgp-columna {
+  scroll-margin-top: 5rem;
+}
+
+.mgp-concepto h2 {
+  font-size: 2.125rem;
+  letter-spacing: -.01em;
+  line-height: 1.1;
+  margin: 0 0 .7rem;
+  padding: 0;
+}
+
+.mgp-capitulo .mgp-columna section > h2 {
+  font-size: 1.75rem;
+  margin: 2rem 0 .7rem;
+}
+
+.mgp-resumen > p {
+  max-width: 42.5rem;
+}
+
+.mgp-resumen > p:first-child {
+  font-size: 1.19rem;
+}
+
+.mgp-resumen .mgp-formula {
+  color: var(--mgp-eje);
+  font-size: 1.69rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 1.5rem;
+  max-width: none;
+  white-space: pre-wrap;
+}
+
+.mgp-resumen h3 {
+  font-size: 1.25rem;
+  margin: 1.5rem 0 .4rem;
+}
+
+.mgp-resumen .mgp-detalle {
+  border-top: 1px solid var(--mgp-linea);
+  margin-top: 2rem;
+  padding-top: 1.1rem;
+}
+
+.mgp-barra {
+  margin-bottom: 10px;
+  max-width: 720px;
+}
+
+.mgp-barra p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  justify-content: space-between;
+  margin: 0 0 3px;
+}
+
+.mgp-barra > div {
+  background: var(--mgp-eje-claro);
+  height: 24px;
+}
+
+.mgp-barra > div > span {
+  background: var(--mgp-eje);
+  display: block;
+  height: 100%;
+}
+
+main a.mgp-borde.mgp-lleno {
+  background: var(--mgp-eje);
+  color: #fff;
+}
+
+/* Índice lateral del resto de las páginas */
+nav#TOC ul li > a {
+  border-radius: 4px;
+  color: var(--mgp-tinta);
+}
+
+nav#TOC ul li > a.active {
+  background: #f1f2f5;
+  border-left-color: var(--mgp-tinta);
+  color: var(--mgp-tinta) !important;
+  font-weight: 700;
+}
+
+.mgp-relacionadas {
+  margin-top: 2.5rem;
+}
+
+.mgp-relacionadas h2 {
+  font-size: 1.75rem;
+  margin: 0 0 .9rem;
+  padding: 0;
+}
+
+.mgp-fila-prueba {
+  align-items: center;
+  border-top: 1px solid var(--mgp-linea);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: .6rem 0;
+}
+
+.mgp-fila-prueba h3 {
+  flex: 0 0 150px;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.mgp-ejes main section[class*="mgp-eje-"] {
+  border-top: 4px solid var(--mgp-eje);
+  margin-top: 2rem;
+  padding-top: .75rem;
+}
+
+.mgp-ejes main section[class*="mgp-eje-"] > h2 {
+  color: var(--mgp-eje);
+  margin-top: 0;
+  padding: 0;
+}
+
+/* --- Preguntas --- */
+
+.mgp-pregunta .quarto-title-banner {
+  padding: .7rem 0;
+}
+
+/* El título completo queda para lectores de pantalla: la página ya lo muestra. */
+.mgp-pregunta .quarto-title-banner .title,
+.mgp-pregunta .quarto-title-banner .description {
+  clip-path: inset(50%);
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.mgp-franja-pregunta {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-weight: 700;
+  gap: .5rem 1.5rem;
+  justify-content: space-between;
+}
+
+.mgp-franja-pregunta nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mgp-franja-pregunta nav a {
+  align-items: center;
+  border-radius: 4px;
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  text-decoration: none;
+  width: 44px;
+}
+
+.mgp-franja-pregunta nav a:hover {
+  text-decoration: underline;
+}
+
+.mgp-franja-pregunta nav a[aria-current] {
+  background: #fff;
+  color: var(--mgp-eje);
+}
+
+.mgp-dos-columnas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem 3.5rem;
+}
+
+.mgp-columna {
+  flex: 999 1 480px;
+  min-width: 0;
+}
+
+.mgp-columna h2 {
+  font-size: 2.5rem;
+  letter-spacing: -.02em;
+  line-height: 1.05;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-recordar {
+  align-self: flex-start;
+  background: var(--mgp-eje-claro);
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: var(--mgp-tinta);
+  flex: 1 1 300px;
+  font-size: 1.0625rem;
+  min-width: 0;
+  padding: 1.6rem 1.75rem;
+}
+
+.mgp-recordar h2 {
+  font-size: 1.45rem;
+  line-height: 1.15;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-recordar h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1.1rem 0 .2rem;
+}
+
+.mgp-recordar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-recordar li {
+  line-height: 1.9;
+}
+
+.mgp-recordar a {
+  color: var(--mgp-eje);
+}
+
+.mgp-recordar a:hover {
+  color: var(--mgp-tinta);
+}
+
+.mgp-pregunta .answer-options > ol {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  list-style-position: inside;
+  padding: 0;
+}
+
+.mgp-pregunta .answer-options > ol > li {
+  border: 1px solid #7b8290;
+  border-radius: 4px;
+  margin: 0;
+  padding: .85rem 1rem;
+}
+
+.mgp-pregunta .answer-options > ol > li::marker {
+  font-weight: 800;
+}
+
+.mgp-pregunta .answer-options > ol > li > p {
+  display: inline;
+}
+
+/* Alternativas con gráficos: cada uno ocupa su tarjeta completa. */
+.mgp-pregunta .answer-options > ol:has(img) {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.mgp-pregunta .answer-options img {
+  height: auto;
+  max-width: 100%;
+  width: 100% !important;
+}
+
+/* Desplegables sin color de fondo, con la flecha a la izquierda. */
+body.mgp-pregunta main div.callout {
+  border: 0;
+  border-radius: 0;
+  border-top: 1px solid var(--mgp-linea);
+  margin: 0;
+}
+
+body.mgp-pregunta main div.callout > .callout-header {
+  background: none !important;
+  color: var(--mgp-tinta);
+  font-size: 1.19rem;
+  font-weight: 700;
+  opacity: 1;
+  padding: .9rem 0 !important;
+}
+
+body.mgp-pregunta main .callout-header .callout-btn-toggle {
+  margin-right: .5rem;
+  order: -1;
+}
+
+body.mgp-pregunta main div.callout .callout-body {
+  font-size: 1.0625rem;
+  padding: 0 0 .9rem;
+}
+
+.mgp-columna > .knowledge-object:first-of-type {
+  margin-top: 0;
+}
+
+.mgp-pregunta .callout-icon-container {
+  display: none;
+}
+
+.question-grid a {
+  border: 2px solid var(--mgp-tinta);
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.question-grid a:hover,
+.question-grid a:focus-visible {
+  background: var(--mgp-tinta);
+  color: #fff;
+}
+
+/* --- Sobre MGP: título a la izquierda y texto a la derecha --- */
+
+.mgp-filas main section.level2 {
+  border-top: 1px solid var(--mgp-linea);
+  column-gap: 3rem;
+  display: grid;
+  grid-template-columns: 300px minmax(0, 46rem);
+  margin: 0;
+  padding: 1.75rem 0;
+}
+
+.mgp-filas main section.level2:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.mgp-filas main section.level2 > * {
+  grid-column: 2;
+}
+
+.mgp-filas main section.level2 > h2 {
+  font-size: 1.55rem;
+  grid-column: 1;
+  grid-row: 1 / span 6;
+  line-height: 1.15;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-filas main dl {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  margin: 0;
+}
+
+.mgp-filas main dt,
+.mgp-filas main dd {
+  border-bottom: 1px solid var(--mgp-linea);
+  margin: 0;
+  padding: .5rem 0;
+}
+
+.mgp-filas main dd p {
+  margin: 0;
+}
+
+@media (max-width: 767.98px) {
+  body.mgp-ancha main,
+  body.mgp-filas main,
+  body.mgp-pregunta main,
+  body.mgp-capitulo main,
+  .quarto-title-banner .quarto-title {
+    padding-left: 1.1rem;
+    padding-right: 1.1rem;
+  }
+
+  .mgp-filas main section.level2 {
+    display: block;
+  }
+
+  .mgp-filas main section.level2 > h2 {
+    margin-bottom: .75rem;
+  }
+
+  .mgp-filas main dl {
+    grid-template-columns: 1fr;
+  }
+
+  .mgp-filas main dt {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+}

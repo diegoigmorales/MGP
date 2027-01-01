@@ -1,0 +1,67 @@
+---
+title: "Pregunta 7 · PAES M2 Regular — Admisión 2027"
+paes-question: 7
+knowledge-tag: "00KL"
+---
+
+Hace una semana, un videojuego tenía un descuento del $20\,\%$ sobre su precio original. Esta semana, el videojuego tiene un precio de $\$P$, que corresponde al precio original con un $5\,\%$ de descuento.
+
+¿Cuál de las siguientes expresiones representa el aumento en el precio del videojuego durante la última semana, en términos de $P$?
+
+::: {.answer-options}
+1. $\$P\cdot\dfrac{3}{20}$
+1. $\$P\cdot\dfrac{3}{19}$
+1. $\$P\cdot\dfrac{16}{19}$
+1. $\$P\cdot\dfrac{17}{20}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Sea $x$ el precio original. El precio pasó de $0.80x$ a $0.95x$, es decir, aumentó $0.15x$.
+
+Como $P=0.95x$, el precio original es $x=\frac{P}{0.95}$. Entonces:
+
+$$
+0.15x=P\cdot\frac{0.15}{0.95}=P\cdot\frac{15}{95}=P\cdot\frac{3}{19}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se supone un precio original de $\$100$. La semana pasada costaba $\$80$ y ahora cuesta $\$95$, así que $P=95$ y el aumento es $15$.
+
+El aumento es $\frac{15}{95}=\frac{3}{19}$ de $P$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula bien los $15$ puntos de diferencia, pero los aplica a $P$ y no al precio original.
+- **C:** Entrega el precio de la semana pasada en términos de $P$: $\frac{80}{95}=\frac{16}{19}$.
+- **D:** Descuenta el $15\,\%$ a $P$ y entrega lo que queda, $\frac{85}{100}=\frac{17}{20}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** descuento, precio original, referencia, aumento.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd) y [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Los dos descuentos se refieren al precio original, pero la respuesta se pide en términos de $P$. A recoge justamente ese cambio de referencia no advertido.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 7, pregunta 7. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

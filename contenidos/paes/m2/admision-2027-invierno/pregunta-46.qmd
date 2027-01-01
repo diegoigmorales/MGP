@@ -1,0 +1,73 @@
+---
+title: "Pregunta 46 · PAES M2 Invierno — Admisión 2027"
+paes-question: 46
+knowledge-tag: "00IZ"
+---
+
+Una cadena de gimnasios decidió realizar un estudio para obtener información que permita mejorar sus futuras campañas de marketing. Dentro del estudio, se seleccionó una de las sucursales del gimnasio y se registró la asistencia de $5$ de sus clientes en el último mes. Los resultados obtenidos se presentan en la siguiente tabla:
+
+| Cliente | Cantidad de veces que asistió |
+|---|---:|
+| Rodrigo | $0$ |
+| Marcela | $8$ |
+| Esteban | $12$ |
+| Catalina | $6$ |
+| Rosario | $4$ |
+
+¿Cuál es la desviación estándar de la cantidad de veces que asistieron estos clientes al gimnasio en el último mes?
+
+::: {.answer-options}
+1. $3.2$
+1. $4.0$
+1. $6.0$
+1. $16.0$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+El promedio es $\frac{0+8+12+6+4}{5}=6$. Las desviaciones respecto del promedio son $-6$, $2$, $6$, $0$ y $-2$. La varianza es:
+
+$$
+\frac{36+4+36+0+4}{5}=\frac{80}{5}=16
+$$
+
+La desviación estándar es $\sqrt{16}=4$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa el promedio de los cuadrados menos el cuadrado del promedio. Los cuadrados suman $0+64+144+36+16=260$ y su promedio es $52$. La varianza es $52-6^2=16$ y la desviación estándar, $4$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Promedia las desviaciones en valor absoluto: $\frac{16}{5}=3.2$.
+- **C:** Entrega el promedio de los datos.
+- **D:** Entrega la varianza y no extrae la raíz.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Medidas de dispersión.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** desviación estándar, varianza, promedio, desviación media.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+Cada distractor es una medida real de los mismos datos, calculada en lugar de la pedida. Se divide por $5$ porque se pide la desviación de estos clientes, sin estimar la de una población.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 40, pregunta 46. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

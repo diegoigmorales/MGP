@@ -1,0 +1,59 @@
+---
+title: "Pregunta 5 · PAES M1 Regular — Admisión 2027"
+paes-question: 5
+knowledge-tag: "00JD"
+---
+
+Una persona compra $15$ productos de $\$1800$ cada uno. Para estimar cuánto debe pagar, calcula $15\cdot\$2000$ y entrega en la caja esa cantidad de dinero.
+
+¿Cuánto dinero debería recibir de vuelto esta persona?
+
+::: {.answer-options}
+1. $\$200$
+1. $\$300$
+1. $\$2000$
+1. $\$3000$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La persona entrega $15\cdot2000=30\,000$ pesos y debe pagar $15\cdot1800=27\,000$ pesos. El vuelto es $30\,000-27\,000=3000$ pesos.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+En cada producto entrega $2000-1800=200$ pesos de más. Por los $15$ productos, el vuelto es $15\cdot200=3000$ pesos.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega la diferencia de un solo producto.
+- **B:** Calcula $15\cdot200$ y pierde un cero.
+- **C:** Responde con el precio usado en la estimación, no con el vuelto.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** estimación, diferencia, vuelto, distributividad.
+- **Teoría necesaria:** [Números naturales](../../../libro/numeros/numeros-naturales.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A es un resultado intermedio de la vía más corta. B conoce el procedimiento completo y falla en el valor posicional.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 6, pregunta 5. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,63 @@
+---
+title: "Pregunta 11 · PAES M2 Invierno — Admisión 2027"
+paes-question: 11
+knowledge-tag: "00I0"
+---
+
+Considera que cada día se realizan $1\,600\,000$ viajes en bicicleta en el país.
+
+¿Cuál de las siguientes expresiones representa la cantidad de viajes realizados en bicicleta durante $365$ días?
+
+::: {.answer-options}
+1. $\dfrac{16\cdot10^{5}}{365}$
+1. $\dfrac{1.6\cdot10^{5}}{3.65}$
+1. $5.84\cdot10^{7}$
+1. $5.84\cdot10^{8}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Se multiplica la cantidad diaria por los días, en notación científica:
+
+$$
+1.6\cdot10^{6}\cdot3.65\cdot10^{2}=5.84\cdot10^{8}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se estima el orden de magnitud. Son cerca de un millón y medio de viajes por cerca de $400$ días, unos $600$ millones. Esa cantidad es del orden de $6\cdot10^{8}$, como en D.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Divide por los días en lugar de multiplicar.
+- **B:** También divide, y además ajusta mal la potencia de $10$.
+- **C:** Obtiene el coeficiente correcto, pero cuenta un cero de menos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** notación científica, orden de magnitud, producto.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C comparte el coeficiente con la clave y depende solo de contar bien la potencia de $10$.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 10, pregunta 11. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

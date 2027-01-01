@@ -1,0 +1,65 @@
+---
+title: "Pregunta 20 · PAES M2 Invierno — Admisión 2027"
+paes-question: 20
+knowledge-tag: "00I9"
+---
+
+Una llave llena un estanque vacío en $4$ horas a caudal constante, otra llave llena el mismo estanque vacío en $3$ horas a caudal constante y una tercera llave llena el mismo estanque vacío en $4.5$ horas a caudal constante.
+
+Si las tres llaves se abren simultáneamente para llenar este mismo estanque vacío, tal que cada una mantiene su caudal constante, ¿qué fracción del estanque queda por llenar luego de haber transcurrido una hora?
+
+::: {.answer-options}
+1. $\dfrac{10}{115}$
+1. $\dfrac{4}{36}$
+1. $\dfrac{7}{36}$
+1. $\dfrac{105}{135}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+En una hora, las llaves llenan $\frac{1}{4}$, $\frac{1}{3}$ y $\frac{1}{4.5}=\frac{2}{9}$ del estanque. Juntas llenan:
+
+$$
+\frac{9}{36}+\frac{12}{36}+\frac{8}{36}=\frac{29}{36}
+$$
+
+Queda por llenar $1-\frac{29}{36}=\frac{7}{36}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se elige una capacidad cómoda, por ejemplo $36$ litros. Las llaves aportan $9$, $12$ y $8$ litros por hora, en total $29$. Faltan $7$ litros de $36$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Suma los tiempos y calcula $\frac{1}{11.5}=\frac{10}{115}$, como si los tiempos se acumularan.
+- **B:** No se reconoce una ruta clara; puede venir de un error al sumar las fracciones con denominador $36$.
+- **D:** Equivale a $\frac{7}{9}$, lo que quedaría si solo se abriera la tercera llave.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** caudal, fracción por hora, suma de fracciones, complemento.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd) y [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A suma tiempos en lugar de rapideces, el error clásico en problemas de llenado. El decimal $4.5$ agrega una dificultad de cálculo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 17, pregunta 20. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

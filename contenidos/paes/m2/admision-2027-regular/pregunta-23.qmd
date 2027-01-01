@@ -1,0 +1,82 @@
+---
+title: "Pregunta 23 · PAES M2 Regular — Admisión 2027"
+paes-question: 23
+knowledge-tag: "00KY"
+---
+
+Para determinar la ganancia $G$, en pesos, obtenida por la realización de un taller de teatro, se utiliza el siguiente modelo:
+
+$$
+G=35\,000p+50\,000q-2000\,(p+q),
+$$
+
+tal que $p$ es la cantidad de personas inscritas en el nivel básico y $q$ es la cantidad de personas inscritas en el nivel avanzado. En el modelo se consideró un gasto de $\$2000$ por persona para la compra de materiales.
+
+El último mes asistieron $20$ personas al taller, lo que generó una ganancia de $\$780\,000$, ¿cuál fue la ganancia obtenida considerando solo a las personas inscritas en el nivel básico?
+
+::: {.answer-options}
+1. $\$264\,000$
+1. $\$396\,000$
+1. $\$420\,000$
+1. $\$576\,000$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Al descontar los materiales, cada persona del nivel básico deja $\$33\,000$ y cada una del avanzado, $\$48\,000$:
+
+$$
+\begin{cases}
+p+q=20\\
+33\,000p+48\,000q=780\,000
+\end{cases}
+$$
+
+Se reemplaza $q=20-p$ en la segunda ecuación:
+
+$$
+960\,000-15\,000p=780\,000 \quad\Rightarrow\quad p=12
+$$
+
+La ganancia del nivel básico es $12\cdot33\,000=\$396\,000$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Si las $20$ personas fueran del nivel avanzado, la ganancia sería $20\cdot48\,000=\$960\,000$. Sobran $\$180\,000$.
+
+Cada persona del nivel básico reduce la ganancia en $\$15\,000$. Entonces hay $180\,000:15\,000=12$ personas en ese nivel, que aportan $\$396\,000$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Intercambia las cantidades y calcula con las $8$ personas del nivel avanzado: $8\cdot33\,000$.
+- **C:** Encuentra las $12$ personas, pero no descuenta los materiales: $12\cdot35\,000$.
+- **D:** Multiplica las $12$ personas por la ganancia del nivel avanzado: $12\cdot48\,000$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Sistemas de ecuaciones lineales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** sistema de ecuaciones, ganancia, costo, interpretación del modelo.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Los tres distractores suponen que el sistema se resolvió bien. La pregunta distingue, al final, entre ingreso y ganancia, y entre las dos incógnitas.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 13, pregunta 23. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

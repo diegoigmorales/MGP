@@ -8,7 +8,7 @@ En la parte superior de un poste de $3\,\mathrm{m}$ de altura perpendicular al s
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-41.png){fig-alt="Poste y cables. Véase Datos de la figura." width=56%}
 :::
 
 
@@ -31,7 +31,7 @@ Para determinar la distancia $x$ con respecto al poste, se realiza el siguiente 
 1. En el Paso 4
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 El poste es la altura común de dos triángulos rectángulos iguales. La distancia $x$ va desde la base del poste hasta el punto donde cada cuerda toca el suelo.
@@ -77,4 +77,4 @@ A indica dificultad con la identificación de la hipotenusa. D detecta el sínto
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 41. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

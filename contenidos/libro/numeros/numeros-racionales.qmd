@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '4'
@@ -376,4 +375,4 @@ La propiedad contrasta con los enteros, donde cada número tiene un sucesor. Una
 
 ## Conexiones y procedencia
 
-Desarrolla el capítulo 29 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). Se conecta con [Naturales](numeros-naturales.qmd), [Reales](numeros-reales.qmd), [Razones y proporcionalidad](razones-proporcionalidad.qmd) y [Porcentajes](porcentajes.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).
+Se conecta con [Naturales](numeros-naturales.qmd), [Reales](numeros-reales.qmd), [Razones y proporcionalidad](razones-proporcionalidad.qmd) y [Porcentajes](porcentajes.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).

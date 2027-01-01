@@ -1,0 +1,61 @@
+---
+title: "Pregunta 9 · PAES M2 Invierno — Admisión 2027"
+paes-question: 9
+knowledge-tag: "00HY"
+---
+
+¿Cuál es el valor de $\dfrac{\sqrt[6]{2^4}\cdot\sqrt[6]{2^2}}{\sqrt{2}}$?
+
+::: {.answer-options}
+1. $\sqrt[5]{2^2}$
+1. $\sqrt[9]{2^4}$
+1. $\sqrt{2}$
+1. $\sqrt{2^3}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+Las raíces del numerador tienen igual índice, así que se multiplican los radicandos: $\sqrt[6]{2^4\cdot2^2}=\sqrt[6]{2^6}=2$. Luego, $\frac{2}{\sqrt{2}}=\sqrt{2}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se escriben las raíces como potencias de exponente fraccionario:
+
+$$
+2^{\frac{4}{6}+\frac{2}{6}-\frac{1}{2}}=2^{1-\frac{1}{2}}=2^{\frac{1}{2}}=\sqrt{2}
+$$
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** No se reconoce una ruta clara; indica que se operó con los índices.
+- **B:** No se reconoce una ruta clara; también altera el índice.
+- **D:** Simplifica el numerador a $2$, pero multiplica por $\sqrt{2}$ en vez de dividir: $2\sqrt{2}=\sqrt{2^3}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** raíces de igual índice, exponente fraccionario, racionalizar.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D domina el producto de raíces y falla al cerrar el cálculo. A y B muestran desconocimiento del papel del índice.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 9, pregunta 9. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,65 @@
+---
+title: "Pregunta 35 · PAES M1 Regular — Admisión 2027"
+paes-question: 35
+knowledge-tag: "00JW"
+---
+
+Un grupo de investigadores desarrolló una ecuación para estimar la estatura de las personas. En el caso de los hombres, la ecuación es la siguiente:
+
+$$
+T=2.72\cdot L+66.4,
+$$
+
+tal que $T$ es la estatura estimada y $L$ es la longitud máxima de la tibia, ambas en centímetros.
+
+Si la longitud máxima de la tibia de un hombre será de $40\,\mathrm{cm}$, ¿cuál será su estatura estimada según esta ecuación?
+
+::: {.answer-options}
+1. $109.1\,\mathrm{cm}$
+1. $133.6\,\mathrm{cm}$
+1. $175.2\,\mathrm{cm}$
+1. $207.1\,\mathrm{cm}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se reemplaza $L=40$: $T=2.72\cdot40+66.4=108.8+66.4=175.2$. La estatura estimada es $175.2\,\mathrm{cm}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se estima. El producto $2.72\cdot40$ está entre $2.5\cdot40=100$ y $3\cdot40=120$. Al sumar $66.4$, la estatura queda entre $166.4$ y $186.4$. Solo C está en ese rango.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Suma los tres números: $2.72+40+66.4=109.12$.
+- **B:** No se reconoce una ruta clara hacia este valor.
+- **D:** No se reconoce una ruta clara hacia este valor.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función lineal y afín.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** función afín, sustituir, estimación, estatura.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A es el único distractor con un error identificable, leer el producto como suma. El contexto ayuda a descartarlo, porque una estatura adulta de $109\,\mathrm{cm}$ es poco razonable.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 19, pregunta 35. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

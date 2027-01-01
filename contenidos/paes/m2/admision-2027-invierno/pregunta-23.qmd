@@ -1,0 +1,59 @@
+---
+title: "Pregunta 23 · PAES M2 Invierno — Admisión 2027"
+paes-question: 23
+knowledge-tag: "00IC"
+---
+
+Una empresa láctea produce queso y crema. Para fabricar un kilogramo de queso, la empresa requiere $12$ litros de leche y para fabricar un kilogramo de crema requiere $10$ litros de leche. Además, en una hora de procesamiento se pueden fabricar $3$ kilogramos de queso o $2$ kilogramos de crema.
+
+Si se ocuparán $9200$ litros de leche y $300$ horas para el procesamiento de esta leche, ¿cuál de los siguientes sistemas permite calcular la cantidad $x$ de kilogramos de queso y la cantidad $y$ de kilogramos de crema que se pueden fabricar?
+
+::: {.answer-options}
+1. $\begin{cases}6x+5y=4600\\3x+2y=300\end{cases}$
+1. $\begin{cases}6x+5y=9200\\3x+2y=300\end{cases}$
+1. $\begin{cases}6x+5y=4600\\\frac{1}{3}x+\frac{1}{2}y=300\end{cases}$
+1. $\begin{cases}6x+5y=9200\\\frac{1}{3}x+\frac{1}{2}y=300\end{cases}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+La leche utilizada es $12x+10y=9200$; al dividir por $2$ queda $6x+5y=4600$. Para el tiempo, un kilogramo de queso ocupa $\frac{1}{3}$ de hora y uno de crema, $\frac{1}{2}$ hora. Entonces $\frac{1}{3}x+\frac{1}{2}y=300$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se revisan las unidades. En la ecuación del tiempo, cada término debe estar en horas. Si $x$ son kilogramos, hay que multiplicar por horas por kilogramo, que es $\frac{1}{3}$. Multiplicar por $3$ daría una cantidad sin sentido. Esto deja C y D, y la simplificación correcta de la leche deja C.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Usa los kilogramos por hora como si fueran horas por kilogramo.
+- **B:** Comete ese error y además divide por $2$ solo un lado de la ecuación de la leche.
+- **D:** Plantea bien el tiempo, pero no divide $9200$ por $2$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Sistemas de ecuaciones lineales ($2\times2$).
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** sistema de ecuaciones, tasa inversa, ecuación equivalente, unidades.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd) y [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A traslada los números del enunciado en el orden en que aparecen. Las alternativas cruzan dos decisiones, lo que permite distinguir cuál de ellas falló.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 20, pregunta 23. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

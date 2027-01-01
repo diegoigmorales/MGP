@@ -8,21 +8,18 @@ Una hoja de papel se dobla dos veces consecutivas y luego se le realiza una perf
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-47.png){fig-alt="Secuencia de dobleces y perforación. Véase Datos de la figura." width=68%}
 :::
 
 
 ¿Cuál de las siguientes imágenes representa las perforaciones que tendrá el papel al extenderse?
 
 
-::: {.answer-options}
-1. (imagen)
-1. (imagen)
-1. (imagen)
-1. (imagen)
+::: {.text-center}
+![](figuras/pregunta-47-alternativas.png){fig-alt="Alternativas gráficas A a D. Véase Datos de la figura." width=82%}
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 La hoja se dobla primero por una línea horizontal, de abajo hacia arriba, y luego por una vertical, de izquierda a derecha. La perforación es un triángulo rectángulo con la punta hacia arriba y el lado vertical a la izquierda. En A, B y C los cuatro triángulos apuntan hacia arriba. En D, los dos superiores apuntan hacia arriba y los dos inferiores, hacia abajo; en ambos casos hay simetría entre izquierda y derecha.
@@ -68,4 +65,4 @@ C corresponde a pensar en traslaciones y debería ubicarse en habilidades bajas.
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 47. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

@@ -1,20 +1,8 @@
 ---
-number-sections: true
+number-sections: false
 toc: false
 title: Ejes y materias
 mgp-linked-section: true
-number-depth: 6
-format:
-  html:
-    title: 15.1 Ejes y materias
-    number-offset:
-    - 14
-    - 0
-    - 0
-    - 0
-    - 0
-    - 0
-mgp-number-prefix: '15.1'
 ---
 
 

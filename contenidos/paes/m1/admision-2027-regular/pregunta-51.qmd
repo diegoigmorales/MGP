@@ -1,0 +1,73 @@
+---
+title: "Pregunta 51 · PAES M1 Regular — Admisión 2027"
+paes-question: 51
+knowledge-tag: "00K9"
+---
+
+A un concierto asisten $6000$ personas. En la siguiente tabla se presenta la frecuencia relativa de la cantidad de entradas vendidas según el precio de cada una, pero falta la frecuencia relativa correspondiente a las entradas de $\$80\,000$.
+
+| Precio de la entrada (en pesos) | Frecuencia relativa |
+|---:|---:|
+| $20\,000$ | $0.42$ |
+| $35\,000$ | $0.26$ |
+| $50\,000$ | $0.12$ |
+| $80\,000$ | |
+
+Una persona calcula el dinero total que se recaudó por la compra de entradas que cuestan $\$80\,000$ mediante los siguientes pasos, cometiendo un error.
+
+- Paso 1: expresa la ecuación $\mathrm{P}+0.42+0.26+0.12=1$, tal que $\mathrm{P}$ es la frecuencia relativa de las entradas que cuestan $\$80\,000$.
+- Paso 2: despeja $\mathrm{P}$, obteniendo $\mathrm{P}=0.2$.
+- Paso 3: calcula la cantidad de entradas vendidas de $\$80\,000$ multiplicando $\$80\,000\cdot0.2$, obteniendo $16\,000$.
+- Paso 4: para obtener lo recolectado en entradas de $\$80\,000$ multiplica el valor de las entradas por la cantidad que se vendieron, obteniendo $\$1\,280\,000\,000$.
+
+¿En cuál de los pasos la persona cometió el error?
+
+::: {.answer-options}
+1. En el Paso 1
+1. En el Paso 2
+1. En el Paso 3
+1. En el Paso 4
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Los pasos 1 y 2 son correctos: las frecuencias relativas suman $1$ y $1-0.8=0.2$. En el Paso 3, la cantidad de entradas se obtiene con el total de personas, no con el precio: $6000\cdot0.2=1200$. Lo recaudado sería $1200\cdot80\,000=96\,000\,000$ pesos.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se revisa la coherencia de los resultados. El Paso 3 afirma que se vendieron $16\,000$ entradas de $\$80\,000$, pero al concierto asistieron $6000$ personas. El error aparece ahí.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** No reconoce que las frecuencias relativas suman $1$.
+- **B:** Duda del despeje, aunque $1-0.42-0.26-0.12=0.2$.
+- **D:** Nota que el monto final es excesivo y culpa al último paso, que solo arrastra el error.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** frecuencia relativa, frecuencia absoluta, tabla, detección de errores.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+D percibe el resultado absurdo y no localiza su origen. La pregunta distingue a quien sabe a qué total se aplica una frecuencia relativa.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 32, pregunta 51. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

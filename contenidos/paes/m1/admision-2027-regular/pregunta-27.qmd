@@ -1,0 +1,63 @@
+---
+title: "Pregunta 27 · PAES M1 Regular — Admisión 2027"
+paes-question: 27
+knowledge-tag: "00JS"
+---
+
+La energía $E$ de un electrón, en joules, se puede calcular mediante la expresión $E=mc^2$, tal que $m$ es la masa del electrón, en $\mathrm{kg}$, y $c$ es la rapidez de la luz en el vacío que es aproximadamente de $3\cdot10^{8}\,\mathrm{m\,s^{-1}}$.
+
+Si un electrón tiene una masa de $9.1\cdot10^{-31}\,\mathrm{kg}$, ¿cuál de las siguientes expresiones corresponde a la energía de un electrón, en joules?
+
+::: {.answer-options}
+1. $81.9\cdot10^{-15}$
+1. $81.9\cdot10^{-248}$
+1. $54.6\cdot10^{-23}$
+1. $27.3\cdot10^{-248}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Primero se eleva al cuadrado la rapidez: $(3\cdot10^{8})^2=9\cdot10^{16}$. Después se multiplica por la masa:
+
+$$
+9.1\cdot10^{-31}\cdot9\cdot10^{16}=81.9\cdot10^{-31+16}=81.9\cdot10^{-15}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se separan las dos partes. El coeficiente es $9.1\cdot3^2=81.9$, lo que descarta C y D. El exponente es $-31+2\cdot8=-15$, lo que descarta B.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Obtiene el coeficiente correcto, pero multiplica los exponentes: $-31\cdot8=-248$.
+- **C:** Calcula $3^2$ como $3\cdot2$, lo que da $54.6$, y no eleva la potencia de $10$: $-31+8=-23$.
+- **D:** No eleva al cuadrado y multiplica los exponentes.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** notación científica, potencia de un producto, exponente negativo, energía.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+C suma bien los exponentes y falla en el cuadrado. B y D confunden la regla del producto con la de potencia de una potencia.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 17, pregunta 27. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

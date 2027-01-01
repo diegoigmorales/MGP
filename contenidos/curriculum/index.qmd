@@ -1,33 +1,18 @@
 ---
+title: "Currículo chileno"
+description: "Ejes, habilidades y objetivos de aprendizaje por curso."
 toc: true
 toc-depth: 3
-title: Sistema curricular chileno
-number-sections: true
-number-depth: 6
-format:
-  html:
-    title: Capítulo 15. Sistema curricular chileno
-    number-offset:
-    - 14
-    - 0
-    - 0
-    - 0
-    - 0
-    - 0
-mgp-number-prefix: '15'
+number-sections: false
 ---
 
-
-Este capítulo organiza el currículo escolar de Matemática actualmente incorporado en MGP. Los objetivos mantienen su orden oficial dentro de cada curso.
+Los objetivos mantienen su orden oficial dentro de cada curso.
 
 La etiqueta [Prioritario]{.change-badge .change-priority} identifica los objetivos que la fuente original marcaba mediante color como parte de la priorización curricular chilena. La etiqueta se aplica al OA particular y no al eje completo.
 
-## Ejes y materias
+## Ejes y habilidades
 
 - [Ejes y materias](ejes.qmd)
-
-## Habilidades matemáticas
-
 - [Habilidades matemáticas](habilidades.qmd)
 
 ## Objetivos de aprendizaje {#objetivos-de-aprendizaje}

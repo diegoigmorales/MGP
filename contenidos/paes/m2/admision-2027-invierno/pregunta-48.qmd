@@ -1,0 +1,59 @@
+---
+title: "Pregunta 48 · PAES M2 Invierno — Admisión 2027"
+paes-question: 48
+knowledge-tag: "00J1"
+---
+
+La probabilidad de que un trabajador llegue tarde a una empresa un día de lluvia es $0.3$, mientras que en un día sin lluvia esa probabilidad es $0.1$.
+
+Si la probabilidad de que llueva cierto día es $0.4$, ¿cuál es la probabilidad de que un trabajador llegue tarde ese día?
+
+::: {.answer-options}
+1. $0.3$
+1. $0.7$
+1. $0.12$
+1. $0.18$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Hay dos casos que no pueden ocurrir a la vez. Que llueva y llegue tarde tiene probabilidad $0.4\cdot0.3=0.12$. Que no llueva y llegue tarde, $0.6\cdot0.1=0.06$. La probabilidad total es $0.12+0.06=0.18$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se imaginan $100$ días con esas condiciones. En $40$ llueve y llega tarde en $12$. En $60$ no llueve y llega tarde en $6$. En total llega tarde $18$ de cada $100$ días.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Supone que ese día llueve y repite el dato.
+- **B:** Puede venir de sumar $0.3+0.4$ o de calcular el complemento de $0.3$.
+- **C:** Considera solo el caso con lluvia.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Probabilidad condicional.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** probabilidad total, casos excluyentes, diagrama de árbol.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C aplica la regla del producto y omite el caso sin lluvia. El resultado debe estar entre $0.1$ y $0.3$, lo que descarta B de inmediato.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 42, pregunta 48. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

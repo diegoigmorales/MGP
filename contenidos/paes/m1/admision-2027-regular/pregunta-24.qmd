@@ -1,0 +1,67 @@
+---
+title: "Pregunta 24 · PAES M1 Regular — Admisión 2027"
+paes-question: 24
+knowledge-tag: "00JQ"
+---
+
+La densidad de la Tierra se calcula dividiendo su masa $5.9\cdot10^{24}\,\mathrm{kg}$ por su volumen $1.1\cdot10^{12}\,\mathrm{km^3}$.
+
+Una persona quiere calcular la densidad de la Tierra y para ello introduce $59:11$ en la calculadora, obteniendo lo siguiente: $5.36363636364$.
+
+¿Cuál es la densidad aproximada que debería registrar la persona según su cálculo?
+
+::: {.answer-options}
+1. $5.36\cdot10^{12}\,\mathrm{kg\,km^{-3}}$
+1. $5.36\cdot10^{13}\,\mathrm{kg\,km^{-3}}$
+1. $5.36\cdot10^{2}\,\mathrm{kg\,km^{-3}}$
+1. $5.36\cdot10^{3}\,\mathrm{kg\,km^{-3}}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se separan los coeficientes y las potencias de $10$:
+
+$$
+\frac{5.9\cdot10^{24}}{1.1\cdot10^{12}}=\frac{5.9}{1.1}\cdot10^{24-12}\approx5.36\cdot10^{12}
+$$
+
+Además, $\frac{5.9}{1.1}=\frac{59}{11}$, por lo que el resultado de la calculadora sirve sin ajustes.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se escriben ambas cantidades sin decimales: $59\cdot10^{23}$ y $11\cdot10^{11}$. El cociente es $(59:11)\cdot10^{23-11}=5.36\cdot10^{12}$, aproximadamente.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Cree que usar $59$ en lugar de $5.9$ obliga a corregir el exponente en una unidad.
+- **C:** Divide los exponentes, $24:12=2$, en vez de restarlos.
+- **D:** Divide los exponentes y además corrige en una unidad.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** notación científica, división de potencias, densidad, calculadora.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+C y D revelan un error en la propiedad de potencias. B la domina y corrige de más la coma decimal, por lo que debería atraer a habilidades mayores.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 15, pregunta 24. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

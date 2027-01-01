@@ -9,9 +9,10 @@ Quarto los llama en este orden, según `_quarto.yml`:
 
 | Paso | Script | Qué hace | Qué modifica |
 |---|---|---|---|
-| Antes | `number_chapters.py` | Numera capítulos y secciones según `_quarto-book.yml` | Metadatos de los QMD numerados, `contenidos/index.qmd` y el menú de `_quarto.yml` |
+| Antes | `number_chapters.py` | Numera capítulos y secciones según `_capitulos.yml` | Metadatos de los QMD numerados, `contenidos/index.qmd` y el menú de `_quarto.yml` |
 | Antes | `math_notation.py --check` | Valida la notación matemática | Nada |
 | Antes | `build_registry.py` | Valida los objetos y sus relaciones | `_generated/` |
+| Antes | `build_search_data.py` | Reúne preguntas, capítulos y conceptos para el buscador | `assets/datos.js` |
 | Después | `clean_chapter_toc.py` | Quita del índice lateral los encabezados auxiliares | HTML de `_site/` |
 
 ## Se ejecutan a mano
@@ -23,9 +24,7 @@ Quarto los llama en este orden, según `_quarto.yml`:
 | `python scripts/math_notation.py --write` | Normalizarlos |
 | `python scripts/render_numerical_figures.py` | Regenerar las figuras de los capítulos numéricos (requiere `matplotlib` y `numpy`) |
 
-`convert_paes_invierno_2027.py` importó las 65 preguntas desde LaTeX y ya cumplió
-su función. Las páginas QMD se corrigieron después, por lo que el script se
-detiene si existen; `--overwrite` las reemplaza y pierde esas correcciones.
+El importador histórico de M1 Invierno queda en `archive/2027-01-01-solo-html/scripts/`. Las fichas QMD son la fuente vigente.
 
 ## Archivos de apoyo
 
@@ -42,3 +41,13 @@ python -m unittest discover -s scripts/tests -t scripts
 
 La prueba de numeración compila páginas con Quarto y tarda cerca de medio minuto;
 se omite si Quarto no está instalado.
+
+## Navegación PAES
+
+Para una prueba completa, usa `paes-total` en el archivo `_metadata.yml` de la
+colección. Para una selección, usa `paes-numbers` con los números publicados
+en orden y separados por comas entre comillas. Conserva el número original en
+el nombre de archivo y en `paes-question`.
+
+Después de ejecutar `quarto render contenidos/paes --to html`, comprueba
+los índices, la navegación y las imágenes con `python scripts/check_paes_html.py`.

@@ -1,0 +1,66 @@
+---
+title: "Pregunta 60 · PAES M1 Regular — Admisión 2027"
+paes-question: 60
+knowledge-tag: "00KF"
+---
+
+En la tabla adjunta se presenta el kilometraje de cuatro automóviles fabricados en distintos años.
+
+| | Kilometraje | Años transcurridos desde su fabricación |
+|---|---:|---:|
+| Automóvil 1 | $30\,000$ | $1$ |
+| Automóvil 2 | $93\,000$ | $3$ |
+| Automóvil 3 | $104\,000$ | $4$ |
+| Automóvil 4 | $100\,000$ | $5$ |
+
+¿Cuál de los automóviles tiene menor promedio de kilometraje anual?
+
+::: {.answer-options}
+1. Automóvil 1
+1. Automóvil 2
+1. Automóvil 3
+1. Automóvil 4
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se divide el kilometraje por los años. Resultan $30\,000$, $31\,000$, $26\,000$ y $20\,000$ kilómetros por año, en ese orden. El menor es el del automóvil 4.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se compara con una referencia de $25\,000$ kilómetros anuales. A ese ritmo, los automóviles tendrían $25\,000$, $75\,000$, $100\,000$ y $125\,000$ kilómetros. Solo el automóvil 4 tiene menos que eso.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Elige el menor kilometraje total, sin considerar los años.
+- **B:** Elige el mayor promedio anual; lee al revés lo que se pide.
+- **C:** Elige el mayor kilometraje total.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** promedio anual, tasa, tabla, comparación.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd) y [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A responde por el total y no por la tasa. Los cocientes son exactos, así que la dificultad está en interpretar lo que se pide.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 38, pregunta 60. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

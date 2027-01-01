@@ -274,8 +274,9 @@
   text-decoration: underline;
 }
 
-@media (max-width: 1199.98px) {
-  #quarto-margin-sidebar {
+@media (max-width: 991.98px) {
+  #quarto-margin-sidebar,
+  .sidebar.toc-left {
     display: none !important;
   }
 

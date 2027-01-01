@@ -13,7 +13,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 execute:
   echo: false
   warning: false

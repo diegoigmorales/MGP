@@ -1,0 +1,87 @@
+---
+title: "Pregunta 54 · PAES M2 Regular — Admisión 2027"
+paes-question: 54
+knowledge-tag: "00LI"
+---
+
+Una empresa ha arrendado una oficina con forma de paralelepípedo, la cual cuenta con dos habitaciones, tal como se representa en la figura.
+
+::: {.text-center}
+![](figuras/pregunta-54-figura-1.png){fig-alt="Planta de la oficina" width=93%}
+:::
+
+Se ha decidido pintar las paredes interiores, considerando que sobre las puertas hay ventanas que llegan hasta el techo. Se puede determinar el área de la superficie por pintar, si se conoce:
+
+- $(1)$ el área de las paredes de la habitación pequeña.
+- $(2)$ el volumen de la habitación pequeña.
+
+::: {.answer-options}
+1. $(1)$ por sí sola
+1. $(2)$ por sí sola
+1. Ambas juntas, (1) y (2)
+1. Cada una por sí sola, (1) ó (2)
+1. Se requiere información adicional
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+La planta está dibujada sobre una cuadrícula en la que cada cuadrado representa $1\,\mathrm{m}^{2}$. La oficina mide $10\,\mathrm{m}$ por $5\,\mathrm{m}$. La habitación pequeña mide $3\,\mathrm{m}$ por $2\,\mathrm{m}$ y la grande, $4\,\mathrm{m}$ por $3\,\mathrm{m}$. Hay tres puertas de $1\,\mathrm{m}$ de ancho: la de entrada y una en cada habitación.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La cuadrícula entrega todos los largos. Solo falta la altura $h$ de la oficina, que es la misma en todos los recintos.
+
+Como sobre las puertas hay ventanas hasta el techo, cada puerta quita una franja completa de $1\,\mathrm{m}$ de ancho. La superficie por pintar es el largo total de pared multiplicado por $h$.
+
+- **(1) por sí sola:** basta. La habitación pequeña tiene $2\cdot(3+2)-1=9\,\mathrm{m}$ de pared. Si su área es $A$, entonces $h=\frac{A}{9}$.
+- **(2) por sí sola:** basta. El piso mide $3\cdot2=6\,\mathrm{m}^{2}$. Si el volumen es $V$, entonces $h=\frac{V}{6}$.
+
+Cada dato permite determinar la altura y, con ella, el área.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se calcula el largo total de pared visto desde el interior de cada recinto:
+
+- Habitación pequeña: $10-1=9\,\mathrm{m}$.
+- Habitación grande: $14-1=13\,\mathrm{m}$.
+- Espacio común: $27\,\mathrm{m}$, sin contar las tres puertas.
+
+El total es $49\,\mathrm{m}$ y la superficie por pintar, $49h$. Depende de un solo valor desconocido, así que basta cualquier dato que determine $h$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Relaciona área con área y no advierte que el volumen también entrega la altura.
+- **B:** Obtiene la altura con el volumen, pero cree que el área de una habitación no sirve para las demás.
+- **C:** Cree que se necesitan dos datos porque hay dos habitaciones o dos magnitudes.
+- **E:** Cree que falta la altura o las medidas de la habitación grande. Esas medidas están en la cuadrícula.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Cuerpos geométricos.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** paralelepípedo, área lateral, volumen, altura, suficiencia de datos.
+- **Teoría necesaria:** [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd); el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+La clave es reconocer la altura como única incógnita. Quien intenta calcular el área completa trabaja de más, porque la pregunta solo pide decidir.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 30, pregunta 54. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

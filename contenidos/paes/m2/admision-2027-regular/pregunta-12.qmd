@@ -1,0 +1,71 @@
+---
+title: "Pregunta 12 · PAES M2 Regular — Admisión 2027"
+paes-question: 12
+knowledge-tag: "00KO"
+---
+
+Para el tratamiento de ciertas enfermedades se requiere una estimación de la superficie corporal del animal que está siendo tratado. En el caso de los gatos adultos, su superficie corporal, en $\mathrm{cm}^{2}$, se puede estimar a partir de su masa $M$, en gramos, de acuerdo con la siguiente expresión:
+
+$$
+10\cdot M^{\frac{2}{3}}
+$$
+
+¿Cuál de las siguientes expresiones representa la superficie corporal de un gato adulto cuya masa es $4\,\mathrm{kg}$?
+
+::: {.answer-options}
+1. $20\cdot\sqrt[3]{2}\,\mathrm{cm}^{2}$
+1. $100\cdot\sqrt[3]{4}\,\mathrm{cm}^{2}$
+1. $1000\cdot\sqrt[3]{4}\,\mathrm{cm}^{2}$
+1. $2000\cdot\sqrt[3]{2}\,\mathrm{cm}^{2}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La expresión usa gramos: $4\,\mathrm{kg}=4000\,\mathrm{g}$. Como $4000=4\cdot10^{3}$:
+
+$$
+4000^{\frac{2}{3}}=4^{\frac{2}{3}}\cdot\left(10^{3}\right)^{\frac{2}{3}}=\sqrt[3]{16}\cdot100=2\sqrt[3]{2}\cdot100=200\sqrt[3]{2}
+$$
+
+Al multiplicar por $10$ se obtiene $2000\cdot\sqrt[3]{2}\,\mathrm{cm}^{2}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Primero se extrae la raíz cúbica y después se eleva al cuadrado: $\sqrt[3]{4000}=10\sqrt[3]{4}\approx15.9$, y $15.9^{2}\approx252$. La superficie es cercana a $2520\,\mathrm{cm}^{2}$.
+
+Con $\sqrt[3]{2}\approx1.26$ y $\sqrt[3]{4}\approx1.59$, las alternativas valen cerca de $25$, $159$, $1590$ y $2520$. Corresponde D.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Usa $M=4$, sin convertir los kilogramos a gramos: $10\cdot\sqrt[3]{16}=20\sqrt[3]{2}$.
+- **B:** Calcula $10\cdot\sqrt[3]{4000}$, es decir, aplica el exponente $\frac{1}{3}$ y olvida elevar al cuadrado.
+- **C:** Eleva al cuadrado la parte de $1000$, pero no el $4$: $10\cdot100\cdot\sqrt[3]{4}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** exponente racional, raíz cúbica, conversión de unidades, descomposición.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd) y [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Cada alternativa incorrecta aísla un error distinto: la unidad en A, el numerador del exponente en B y la potencia de un producto en C.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 8, pregunta 12. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

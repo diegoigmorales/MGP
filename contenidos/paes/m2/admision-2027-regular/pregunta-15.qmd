@@ -1,0 +1,73 @@
+---
+title: "Pregunta 15 · PAES M2 Regular — Admisión 2027"
+paes-question: 15
+knowledge-tag: "00KR"
+---
+
+Considera las siguientes expresiones $P=z+x+1$ y $Q=z-x+1$.
+
+¿Cuál de las siguientes expresiones es igual a $PQ-P-Q+1$?
+
+::: {.answer-options}
+1. $z^{2}-x^{2}$
+1. $z^{2}-x^{2}+4$
+1. $(z-x)^{2}$
+1. $z^{2}-x^{2}-2z+4$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La expresión se factoriza por agrupación:
+
+$$
+PQ-P-Q+1=P(Q-1)-(Q-1)=(P-1)(Q-1)
+$$
+
+Como $P-1=z+x$ y $Q-1=z-x$, resulta una suma por su diferencia:
+
+$$
+(z+x)(z-x)=z^{2}-x^{2}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se desarrolla cada parte. El producto es $PQ=(z+1)^{2}-x^{2}=z^{2}+2z+1-x^{2}$ y la suma es $P+Q=2z+2$. Entonces:
+
+$$
+z^{2}+2z+1-x^{2}-(2z+2)+1=z^{2}-x^{2}
+$$
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Resta $2z$, pero suma el $2$: no cambia el signo de las constantes al restar $P$ y $Q$. Obtiene $1+2+1=4$.
+- **C:** Llega a los factores $z+x$ y $z-x$ y los trata como si fueran iguales.
+- **D:** Suma las constantes como en B y, además, omite el término $2z$ del producto $PQ$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** factorización, suma por diferencia, agrupación, signos.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+La factorización resuelve la pregunta en dos líneas. Quien desarrolla también llega, pero se expone a los errores de signo que recogen B y D.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 10, pregunta 15. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

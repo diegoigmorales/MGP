@@ -1,0 +1,59 @@
+---
+title: "Pregunta 2 · PAES M1 Regular — Admisión 2027"
+paes-question: 2
+knowledge-tag: "00JA"
+---
+
+Una empresa de venta de computadores tiene por política donar un computador por cada $100$ vendidos.
+
+Si esta empresa vende $5470$ computadores, ¿cuántos computadores donará en total?
+
+::: {.answer-options}
+1. $50$
+1. $54$
+1. $55$
+1. $60$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se cuentan los grupos completos de $100$: $5470=54\cdot100+70$. Los $70$ computadores restantes no completan otro grupo, por lo que se donan $54$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se acota la cantidad. Para donar $54$ hay que vender $5400$ y para donar $55$, $5500$. Como $5400\le5470<5500$, se donan $54$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Considera solo los $5000$ vendidos y deja fuera los $4$ grupos completos siguientes.
+- **C:** Divide $5470:100=54.7$ y redondea al entero más cercano.
+- **D:** Redondea las ventas a $6000$ antes de dividir.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** división con resto, cociente entero, redondeo.
+- **Teoría necesaria:** [Números naturales](../../../libro/numeros/numeros-naturales.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+C divide bien y falla al interpretar el decimal. Distingue entre calcular un cociente y decidir qué significa en la situación.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 3, pregunta 2. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

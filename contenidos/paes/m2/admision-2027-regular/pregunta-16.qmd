@@ -1,0 +1,73 @@
+---
+title: "Pregunta 16 · PAES M2 Regular — Admisión 2027"
+paes-question: 16
+knowledge-tag: "00KS"
+---
+
+Considera que $a+\dfrac{1}{a}=3$.
+
+¿Cuál es el valor de $a^{3}+\dfrac{1}{a^{3}}$?
+
+::: {.answer-options}
+1. $9$
+1. $18$
+1. $21$
+1. $27$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se eleva al cubo la igualdad dada. Como $a\cdot\frac{1}{a}=1$, el desarrollo queda:
+
+$$
+\left(a+\frac{1}{a}\right)^{3}=a^{3}+\frac{1}{a^{3}}+3\left(a+\frac{1}{a}\right)
+$$
+
+Entonces $27=a^{3}+\frac{1}{a^{3}}+3\cdot3$, y el valor pedido es $27-9=18$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Primero se eleva al cuadrado: $a^{2}+2+\frac{1}{a^{2}}=9$, de donde $a^{2}+\frac{1}{a^{2}}=7$.
+
+Luego se multiplica por la igualdad original:
+
+$$
+\left(a+\frac{1}{a}\right)\left(a^{2}+\frac{1}{a^{2}}\right)=a^{3}+\frac{1}{a^{3}}+a+\frac{1}{a}
+$$
+
+El lado izquierdo es $3\cdot7=21$. Entonces $a^{3}+\frac{1}{a^{3}}=21-3=18$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Multiplica $3$ por $3$, como si elevar al cubo fuera triplicar.
+- **C:** Calcula $3\cdot7=21$ y no resta los términos cruzados $a+\frac{1}{a}$.
+- **D:** Eleva cada término por separado, como si el cubo de una suma fuera la suma de los cubos: $3^{3}=27$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** cubo de un binomio, producto notable, recíproco, términos cruzados.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+D es atractivo porque parece una sustitución directa. Despejar $a$ también es posible, pero conduce a $\frac{3\pm\sqrt{5}}{2}$ y a un cálculo largo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 10, pregunta 16. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

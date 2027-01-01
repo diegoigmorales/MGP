@@ -1,0 +1,71 @@
+---
+title: "Pregunta 37 · PAES M1 Regular — Admisión 2027"
+paes-question: 37
+knowledge-tag: "00JY"
+---
+
+La temperatura del agua en ${}^\circ\mathrm{C}$ en cierta piscina industrial se modela por una función $f$, definida por $f(t)=a\cdot t+b$, tal que $a$ y $b$ son números reales y $t$ corresponde al tiempo en minutos desde que se comenzó a calentar el agua.
+
+En la siguiente gráfica se representa la temperatura del agua a medida que transcurre el tiempo.
+
+::: {.text-center}
+![](figuras/pregunta-37-figura-1.png){fig-alt="Temperatura en función del tiempo" width=84%}
+:::
+
+¿En cuánto aumenta la temperatura del agua cada minuto transcurrido?
+
+::: {.answer-options}
+1. En $0.2\,{}^\circ\mathrm{C}$
+1. En $0.5\,{}^\circ\mathrm{C}$
+1. En $6\,{}^\circ\mathrm{C}$
+1. En $8\,{}^\circ\mathrm{C}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+La gráfica es una recta creciente que pasa por $(5,6)$ y $(15,8)$, con el tiempo en minutos en el eje horizontal y la temperatura en grados Celsius en el vertical.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El aumento por minuto es la pendiente de la recta: $a=\frac{8-6}{15-5}=\frac{2}{10}=0.2$. La temperatura sube $0.2\,{}^\circ\mathrm{C}$ cada minuto.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Entre los minutos $5$ y $15$ pasan $10$ minutos y la temperatura sube $2$ grados. Si en $10$ minutos sube $2$ grados, en uno sube la décima parte, $0.2$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** No se reconoce una ruta clara; puede venir de estimar a simple vista la inclinación de la recta.
+- **C:** Lee la temperatura en el minuto $5$.
+- **D:** Lee la temperatura en el minuto $15$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función lineal y afín.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** pendiente, tasa de cambio, gráfico, temperatura.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+C y D confunden un valor de la función con su cambio. B tiene un tamaño razonable y puede atraer a quien sabe que busca una tasa y no logra calcularla.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 21, pregunta 37. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

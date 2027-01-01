@@ -6,8 +6,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-# Carpetas que producen Quarto, Git o los propios scripts: nunca son fuentes.
-DERIVED_DIRS = {".git", ".quarto", "_book", "_freeze", "_generated", "_site"}
+# Carpetas que producen Quarto, Git o los propios scripts, y material archivado:
+# nunca son fuentes.
+DERIVED_DIRS = {".git", ".quarto", "_book", "_freeze", "_generated", "_site", "_nuevo", "archive"}
 
 
 def source_files(suffix: str) -> list[Path]:

@@ -1,0 +1,59 @@
+---
+title: "Pregunta 65 · PAES M1 Regular — Admisión 2027"
+paes-question: 65
+knowledge-tag: "00KH"
+---
+
+Una inmobiliaria tiene departamentos a la venta en un edificio con $18$ pisos. En cada piso hay $8$ departamentos y del total de departamentos del edificio solo $5$ de ellos tienen cuatro dormitorios.
+
+Si la inmobiliaria quiere regalar un año de gastos comunes y se elige un departamento del edificio al azar, ¿cuál es la probabilidad de que lo gane un departamento de cuatro dormitorios?
+
+::: {.answer-options}
+1. $\dfrac{1}{5}$
+1. $\dfrac{5}{18}$
+1. $\dfrac{5}{144}$
+1. $\dfrac{5}{8}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El edificio tiene $18\cdot8=144$ departamentos, todos con la misma posibilidad de ser elegidos. Hay $5$ casos favorables, así que la probabilidad es $\frac{5}{144}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se estima. Son $5$ departamentos entre más de $100$, así que la probabilidad debe ser menor que $0.05$. Las otras alternativas superan $0.2$ y solo C cumple.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula la probabilidad de uno de los cinco departamentos entre ellos mismos.
+- **B:** Usa la cantidad de pisos como total de casos.
+- **D:** Usa los departamentos de un solo piso como total de casos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Reglas de las probabilidades.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** probabilidad, casos favorables, casos posibles, principio multiplicativo.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+El enunciado no entrega el total de casos y hay que construirlo. B y D toman uno de los dos factores.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 40, pregunta 65. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

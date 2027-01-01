@@ -1,0 +1,72 @@
+---
+title: "Pregunta 12 · PAES M1 Regular — Admisión 2027"
+paes-question: 12
+knowledge-tag: "00JI"
+---
+
+En un colegio se llevó a cabo el siguiente procedimiento con una hoja de papel cuadrada:
+
+- Primero, se dobló la hoja por uno de sus lados en $4$ partes iguales y se pintaron de color gris $3$ de los sectores obtenidos del doblez.
+- Luego, se dobló la hoja por el otro lado en $3$ partes iguales y se achuraron $2$ de los sectores obtenidos.
+
+::: {.text-center}
+![](figuras/pregunta-12-figura-1.png){fig-alt="Hoja antes y después del achurado" width=30%}
+:::
+
+¿Cuál de las siguientes expresiones representa la fracción de la hoja que está achurada y a la vez pintada de color gris?
+
+::: {.answer-options}
+1. $\dfrac{1}{4}+\dfrac{1}{3}$
+1. $\dfrac{3}{4}-\dfrac{2}{3}$
+1. $\dfrac{3}{4}\cdot\dfrac{2}{3}$
+1. $\dfrac{1}{4}:\dfrac{1}{3}$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+La hoja queda dividida en $4$ columnas y $3$ filas. Las tres primeras columnas son grises y las dos filas inferiores están achuradas.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Lo achurado ocupa $\frac{2}{3}$ de cada columna. La parte que además es gris corresponde a $\frac{2}{3}$ de los $\frac{3}{4}$ pintados, es decir, $\frac{3}{4}\cdot\frac{2}{3}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuentan los rectángulos. La hoja queda dividida en $12$ partes iguales y $6$ son grises y achuradas: $\frac{6}{12}=\frac{1}{2}$. Las expresiones valen $\frac{7}{12}$, $\frac{1}{12}$, $\frac{1}{2}$ y $\frac{3}{4}$. Coincide C.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Suma las fracciones de un solo sector de cada doblez.
+- **B:** Interpreta la parte común como una diferencia entre lo pintado y lo achurado.
+- **D:** Asocia doblar o repartir con dividir, y usa el tamaño de un sector.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** producto de fracciones, fracción de una fracción, modelo de área.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+B usa las dos fracciones correctas y falla en la operación. Quien cuenta los rectángulos puede responder sin reconocer el producto.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 9, pregunta 12. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

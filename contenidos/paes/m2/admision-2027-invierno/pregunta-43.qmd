@@ -1,0 +1,63 @@
+---
+title: "Pregunta 43 · PAES M2 Invierno — Admisión 2027"
+paes-question: 43
+knowledge-tag: "00IW"
+---
+
+El cuarto medio B tiene $25$ estudiantes, pero uno de ellos está con su promedio final pendiente.
+
+En el sistema de registro de notas se presenta el promedio final de este curso considerando los $24$ estudiantes que tienen sus notas al día. El promedio registrado es exactamente $6.0$.
+
+Posteriormente, se agregó el promedio final del estudiante que estaba pendiente, el cual corresponde a un $4.5$.
+
+¿Cuál es el promedio del cuarto medio B luego de incorporar el promedio final del estudiante que estaba pendiente?
+
+::: {.answer-options}
+1. $5.25$
+1. $5.76$
+1. $5.94$
+1. $6.18$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+La suma de los $24$ promedios es $24\cdot6.0=144$. Al agregar $4.5$ queda $148.5$. Se divide por los $25$ estudiantes: $\frac{148.5}{25}=5.94$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se reparte la diferencia. El estudiante que se agrega está $1.5$ por debajo de $6.0$. Esa diferencia se distribuye entre $25$ personas: $\frac{1.5}{25}=0.06$. El nuevo promedio es $6.0-0.06=5.94$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Promedia $6.0$ y $4.5$ como si tuvieran el mismo peso.
+- **B:** Divide $144$ por $25$ y no agrega el $4.5$.
+- **D:** Agrega el $4.5$, pero divide por $24$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** promedio, suma total, dato nuevo, ponderación.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A promedia promedios, un error muy frecuente. D se descarta sin calcular: agregar una nota menor no puede subir el promedio.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 37, pregunta 43. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

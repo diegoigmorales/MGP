@@ -1,0 +1,68 @@
+---
+title: "Pregunta 31 · PAES M2 Invierno — Admisión 2027"
+paes-question: 31
+knowledge-tag: "00IK"
+---
+
+Las siguientes tablas presentan puntos de dos funciones cuadráticas, $f$ y $g$, tal que $g(x)$ corresponde a una variación de uno de los parámetros $h$ o $k$ de $f(x)=(x+h)^2+k$.
+
+| $x$ | $f(x)$ | $g(x)$ |
+|---:|---:|---:|
+| $-1$ | $6$ | $5$ |
+| $0$ | $3$ | $2$ |
+| $1$ | $2$ | $1$ |
+| $2$ | $3$ | $2$ |
+
+En el cuadernillo, los valores de $f$ y $g$ aparecen en dos tablas separadas.
+
+¿Cuál fue el cambio en los parámetros que se reflejó en las tablas?
+
+::: {.answer-options}
+1. Se aumentó en $1$ el valor de $h$.
+1. Se aumentó en $1$ el valor de $k$.
+1. Se disminuyó en $1$ el valor de $h$.
+1. Se disminuyó en $1$ el valor de $k$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Para cada $x$ de la tabla, $g(x)=f(x)-1$. Todas las imágenes bajan una unidad sin que cambien los valores de $x$. Ese es el efecto de disminuir $k$ en $1$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se comparan los vértices. Por simetría, ambas funciones tienen su mínimo en $x=1$: $f$ en $(1,2)$ y $g$ en $(1,1)$. La abscisa no cambió, así que $h$ se mantiene en $-1$. La ordenada bajó de $2$ a $1$, así que $k$ disminuyó en $1$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Asocia la variación con el parámetro horizontal y confunde su sentido.
+- **B:** Reconoce el parámetro, pero compara las tablas al revés, de $g$ a $f$.
+- **C:** Reconoce la disminución y la atribuye al parámetro que desplaza en horizontal.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función cuadrática y ecuaciones de segundo grado.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** forma canónica, parámetros, traslación vertical, tabla de valores.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+Las alternativas separan dos decisiones: qué parámetro cambió y en qué sentido. C acierta solo la segunda.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 27, pregunta 31. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

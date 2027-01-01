@@ -1,0 +1,59 @@
+---
+title: "Pregunta 6 · PAES M1 Regular — Admisión 2027"
+paes-question: 6
+knowledge-tag: "00JE"
+---
+
+En un centro médico se tiene que vacunar a $120$ personas y se dispone de $50$ ampollas de esa vacuna. Cada una de esas ampollas alcanza para vacunar a tres personas.
+
+¿Cuál de los siguientes argumentos garantiza que se podrán vacunar todas las personas con las ampollas disponibles?
+
+::: {.answer-options}
+1. Que la cantidad de personas es menor que $150$.
+1. Que la cantidad de personas es mayor que $50$.
+1. Que la cantidad de personas es múltiplo de $10$.
+1. Que la cantidad de personas es múltiplo de $3$ y de $5$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Las ampollas alcanzan para $50\cdot3=150$ personas. Como $120<150$, todas pueden vacunarse. El argumento que lo garantiza es el que compara la cantidad de personas con esa capacidad.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se busca un contraejemplo para cada argumento. Con $300$ personas se cumplen B, C y D, pues $300$ es mayor que $50$ y múltiplo de $10$, de $3$ y de $5$; sin embargo, las ampollas no alcanzan. Ninguno de los tres garantiza la conclusión. Para A no existe contraejemplo.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Compara personas con ampollas, sin considerar cuántas dosis tiene cada una.
+- **C:** Toma una propiedad verdadera de $120$ que no se relaciona con la capacidad.
+- **D:** Confunde que la división por $3$ sea exacta con que las ampollas sean suficientes.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** condición suficiente, capacidad, múltiplo, contraejemplo.
+- **Teoría necesaria:** [Números naturales](../../../libro/numeros/numeros-naturales.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Las cuatro afirmaciones son verdaderas para $120$. La pregunta separa a quien verifica si una frase es cierta de quien evalúa si permite concluir.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 6, pregunta 6. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

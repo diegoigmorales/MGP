@@ -1,0 +1,75 @@
+---
+title: "Pregunta 53 · PAES M2 Regular — Admisión 2027"
+paes-question: 53
+knowledge-tag: "00LH"
+---
+
+Se puede determinar el valor de $(h+k)^{2}$, si se conoce el valor de:
+
+- $(1)$ $h^{2}+k^{2}$
+- $(2)$ $(h-k)^{2}$
+
+::: {.answer-options}
+1. $(1)$ por sí sola
+1. $(2)$ por sí sola
+1. Ambas juntas, (1) y (2)
+1. Cada una por sí sola, (1) ó (2)
+1. Se requiere información adicional
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se desarrolla lo pedido: $(h+k)^{2}=h^{2}+k^{2}+2hk$. Hacen falta la suma de los cuadrados y el producto $hk$.
+
+- **(1) por sí sola:** no basta, porque falta $2hk$.
+- **(2) por sí sola:** no basta. Entrega $h^{2}+k^{2}-2hk$, sin separar sus partes.
+- **Ambas juntas:** de (1) y (2) se obtiene $2hk=\left(h^{2}+k^{2}\right)-(h-k)^{2}$. Entonces:
+
+$$
+(h+k)^{2}=2\left(h^{2}+k^{2}\right)-(h-k)^{2}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se buscan ejemplos que muestren que cada dato es insuficiente.
+
+- Con $h^{2}+k^{2}=25$: si $h=3$ y $k=4$, resulta $(h+k)^{2}=49$; si $h=5$ y $k=0$, resulta $25$.
+- Con $(h-k)^{2}=1$: si $h=4$ y $k=3$, resulta $49$; si $h=1$ y $k=0$, resulta $1$.
+
+Ninguno basta por sí solo. Juntos sí, por la identidad $(h+k)^{2}+(h-k)^{2}=2\left(h^{2}+k^{2}\right)$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Cree que $(h+k)^{2}$ es igual a $h^{2}+k^{2}$.
+- **B:** Cree que conocer el cuadrado de la diferencia equivale a conocer el de la suma.
+- **D:** Comete los errores de A y de B.
+- **E:** Intenta encontrar $h$ y $k$ por separado y no advierte que solo se necesita $2hk$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** cuadrado de un binomio, doble producto, suficiencia de datos, identidad.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A recoge uno de los errores más frecuentes del álgebra escolar: omitir el doble producto. E aparece más bien en quien conoce la identidad y no la combina.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 29, pregunta 53. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

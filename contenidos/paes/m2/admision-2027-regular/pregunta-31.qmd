@@ -1,0 +1,79 @@
+---
+title: "Pregunta 31 · PAES M2 Regular — Admisión 2027"
+paes-question: 31
+knowledge-tag: "00L2"
+---
+
+En un determinado momento un cuerpo tiene $400$ gramos de cierto yodo, el cual disminuye con el tiempo debido el decaimiento radiactivo. Para calcular la cantidad de gramos de este yodo en este cuerpo, transcurridos $t$ días, se puede utilizar el siguiente modelo:
+
+$$
+400\cdot\left(\frac{1}{2}\right)^{\frac{t}{8}}
+$$
+
+Considera la aproximación $\log2\approx0.3$.
+
+¿Desde qué día la cantidad de gramos de este yodo en este cuerpo será menor que $80$ gramos?
+
+::: {.answer-options}
+1. Desde el día $3$
+1. Desde el día $4$
+1. Desde el día $18$
+1. Desde el día $19$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se plantea la inecuación y se divide por $400$:
+
+$$
+400\cdot\left(\frac{1}{2}\right)^{\frac{t}{8}}<80 \quad\Rightarrow\quad \left(\frac{1}{2}\right)^{\frac{t}{8}}<\frac{1}{5} \quad\Rightarrow\quad 2^{\frac{t}{8}}>5
+$$
+
+Se aplica logaritmo. Como $\log5=\log10-\log2\approx0.7$:
+
+$$
+\frac{t}{8}\cdot0.3>0.7 \quad\Rightarrow\quad t>\frac{5.6}{0.3}\approx18.7
+$$
+
+El primer día entero que cumple la condición es el $19$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+La cantidad se reduce a la mitad cada $8$ días: $200$ gramos el día $8$, $100$ el día $16$ y $50$ el día $24$. El valor de $80$ gramos se alcanza entre los días $16$ y $24$, lo que descarta A y B.
+
+Para decidir entre $18$ y $19$ se usa $2^{\frac{t}{8}}>5$. Con la aproximación dada, $\log2^{\frac{18}{8}}\approx0.675$ y $\log2^{\frac{19}{8}}\approx0.713$. Solo el segundo supera a $\log5\approx0.7$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula $0.7:0.3\approx2.3$ y aproxima hacia arriba, sin multiplicar por $8$. También puede venir de contar tres reducciones a la mitad como si fueran tres días.
+- **B:** No reconocemos una ruta única. Probablemente cuenta períodos de $8$ días y los confunde con días.
+- **C:** Obtiene $18.7$ y conserva solo la parte entera. El día $18$ todavía quedan más de $80$ gramos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función potencia, exponencial y logarítmica.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** decaimiento, logaritmo, inecuación exponencial, redondeo.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd) y [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Hay que obtener $\log5$ a partir de $\log2$, resolver y luego interpretar el decimal. C separa a quien termina el cálculo de quien además vuelve al contexto.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 16, pregunta 31. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

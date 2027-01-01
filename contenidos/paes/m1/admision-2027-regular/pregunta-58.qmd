@@ -1,0 +1,66 @@
+---
+title: "Pregunta 58 · PAES M1 Regular — Admisión 2027"
+paes-question: 58
+knowledge-tag: "00KD"
+---
+
+En un entrenamiento, un atleta registró el tiempo que demoró en correr las cuatro vueltas a una pista.
+
+| Vuelta | Tiempo en segundos |
+|---|---:|
+| Primera | $84$ |
+| Segunda | $86$ |
+| Tercera | $90$ |
+| Cuarta | $90$ |
+
+¿Cuál es el tiempo promedio por vuelta del atleta en esta carrera, en segundos?
+
+::: {.answer-options}
+1. $85$
+1. $86.7$
+1. $87.5$
+1. $88$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se suman los tiempos y se divide por la cantidad de vueltas: $\frac{84+86+90+90}{4}=\frac{350}{4}=87.5$ segundos.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se compara con $90$. Las diferencias son $-6$, $-4$, $0$ y $0$, con promedio $-2.5$. El tiempo promedio es $90-2.5=87.5$ segundos.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Promedia solo las dos primeras vueltas: $\frac{84+86}{2}=85$.
+- **B:** Cuenta una sola vez el valor repetido: $\frac{84+86+90}{3}\approx86.7$.
+- **D:** Calcula la mediana: $\frac{86+90}{2}=88$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** promedio, media aritmética, mediana, dato repetido.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+B conoce el procedimiento y trata el $90$ repetido como un solo dato. D confunde dos medidas de tendencia central.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 36, pregunta 58. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

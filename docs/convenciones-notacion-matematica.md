@@ -5,7 +5,6 @@
 - Matemática en línea en QMD: `$...$`.
 - Matemática desplegada en QMD: `$$...$$`, sin líneas en blanco interiores.
 - No usar `\(...\)` ni `\[...\]` en QMD.
-- En fuentes TeX autónomas se conservan los delimitadores propios de LaTeX.
 
 ## Conjuntos numéricos
 
@@ -49,7 +48,7 @@ $80\,\mathrm{km\,h^{-1}}$
 $25\,\%$
 ~~~
 
-`scripts/math_notation.py --write` normaliza las fuentes existentes y `--check` valida la convención antes de cada render. En QMD, la transformación preserva metadatos, código, enlaces y comas que separan coordenadas, argumentos o elementos de conjuntos. En los fragmentos TeX de PAES también se normalizan las cantidades que aparecen sin delimitadores matemáticos. Los rótulos originales de imágenes externas conservan la escritura de la fuente; las figuras originales generadas por el proyecto usan estas convenciones.
+`scripts/math_notation.py --write` normaliza las fuentes existentes y `--check` valida la convención antes de cada render. En QMD, la transformación preserva metadatos, código, enlaces y comas que separan coordenadas, argumentos o elementos de conjuntos. Los rótulos originales de imágenes externas conservan la escritura de la fuente; las figuras originales generadas por el proyecto usan estas convenciones.
 
 ## Distribuciones de probabilidad
 
@@ -64,4 +63,4 @@ La misma convención se aplica a otras distribuciones: `\operatorname{Bernoulli}
 
 ## Compatibilidad
 
-La notación utiliza únicamente construcciones TeX comprendidas directamente por MathJax y LaTeX. No depende de macros locales ni de `siunitx`, de modo que el mismo contenido puede publicarse en GitHub Pages y compilarse como PDF.
+Las fórmulas en Markdown usan sintaxis TeX compatible con MathJax para su presentación en HTML.

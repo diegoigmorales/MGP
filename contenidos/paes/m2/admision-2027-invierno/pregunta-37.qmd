@@ -1,0 +1,65 @@
+---
+title: "Pregunta 37 · PAES M2 Invierno — Admisión 2027"
+paes-question: 37
+knowledge-tag: "00IQ"
+---
+
+Considera siete círculos, cuyos radios miden $r$, $2r$, $3r$, $4r$, $5r$, $6r$ y $7r$, con todas las medidas en centímetros.
+
+Si la suma del área de todos los círculos es $35\pi x^2\,\mathrm{cm^2}$, ¿cuál de las siguientes expresiones es igual a $x$?
+
+::: {.answer-options}
+1. $r$
+1. $2r$
+1. $7r$
+1. $28r$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+El área de cada círculo es $\pi$ por el cuadrado de su radio. La suma es:
+
+$$
+\pi r^2(1+4+9+16+25+36+49)=140\pi r^2
+$$
+
+Al igualar con $35\pi x^2$ resulta $x^2=4r^2$. Como $x$ y $r$ son positivos, $x=2r$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se reemplaza cada alternativa en $35\pi x^2$. Para $r$, $2r$, $7r$ y $28r$ se obtienen $35\pi r^2$, $140\pi r^2$, $1715\pi r^2$ y $27\,440\pi r^2$. La suma de las áreas, $140\pi r^2$, coincide con la segunda.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** No se reconoce una ruta clara; identifica $x$ con el radio menor.
+- **C:** Identifica $x$ con el radio mayor.
+- **D:** Suma los radios, $1+2+\cdots+7=28$, en lugar de las áreas.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** área del círculo, suma de cuadrados, ecuación con cuadrados.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd). El libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D suma longitudes donde corresponde sumar áreas. El cuadrado de cada coeficiente es el punto donde más se espera que falle el cálculo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 33, pregunta 37. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

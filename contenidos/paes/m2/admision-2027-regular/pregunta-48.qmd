@@ -1,0 +1,76 @@
+---
+title: "Pregunta 48 · PAES M2 Regular — Admisión 2027"
+paes-question: 48
+knowledge-tag: "00LC"
+---
+
+Un mazo está formado por $24$ cartas organizadas en cuatro grupos. Cada carta tiene un color y está numerada tal como se presenta en la siguiente tabla:
+
+| Grupo | Color | Cartas |
+|:---:|:---:|:---:|
+| P | Negro | $1$, $2$, $3$, $4$, $5$, $6$ |
+| Q | Negro | $7$, $8$, $9$, $10$, $11$, $12$ |
+| R | Rojo | $1$, $2$, $3$, $4$, $5$, $6$ |
+| S | Rojo | $7$, $8$, $9$, $10$, $11$, $12$ |
+
+Considera que se extraen al azar dos cartas del mazo, una tras otra, y se devuelven al mazo luego de cada extracción.
+
+¿Cuál de las siguientes expresiones representa la probabilidad de que la primera carta sea del grupo R dado que es de color rojo, y la segunda sea del grupo P dado que es de color negro?
+
+::: {.answer-options}
+1. $\dfrac{6}{12}+\dfrac{6}{12}$
+1. $\dfrac{6}{24}+\dfrac{6}{24}$
+1. $\dfrac{6}{12}\cdot\dfrac{6}{12}$
+1. $\dfrac{6}{24}\cdot\dfrac{6}{24}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Saber el color reduce los casos posibles. Hay $12$ cartas rojas y $6$ de ellas son del grupo R; hay $12$ cartas negras y $6$ de ellas son del grupo P:
+
+$$
+P(\mathrm{R}\mid\text{rojo})=\frac{6}{12},\qquad P(\mathrm{P}\mid\text{negro})=\frac{6}{12}
+$$
+
+Como la carta se devuelve al mazo, las extracciones son independientes y las probabilidades se multiplican: $\frac{6}{12}\cdot\frac{6}{12}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuentan pares ordenados. Si la primera carta es roja y la segunda es negra, hay $12\cdot12=144$ pares posibles. En $6\cdot6=36$ de ellos, la primera es del grupo R y la segunda, del grupo P.
+
+La probabilidad es $\frac{36}{144}$, que es lo mismo que $\frac{6}{12}\cdot\frac{6}{12}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula bien las probabilidades condicionales, pero las suma. El resultado sería $1$, un suceso seguro.
+- **B:** No considera la información del color y además suma.
+- **D:** Multiplica correctamente, pero usa las $24$ cartas como total e ignora el «dado que».
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Probabilidad condicional.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** dado que, espacio muestral reducido, independencia, reposición.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Las alternativas cruzan dos decisiones: el total ($12$ o $24$) y la operación (suma o producto). La elección de cada estudiante muestra cuál de las dos no domina.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 25, pregunta 48. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

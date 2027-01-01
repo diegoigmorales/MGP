@@ -1,0 +1,8 @@
+---
+title: "Otras evaluaciones"
+description: "Esta sección se sumará más adelante."
+toc: false
+number-sections: false
+---
+
+Por ahora MGP solo tiene preguntas de la [PAES](paes/index.qmd). También puedes consultar los [contenidos escolares](index.qmd) o el [currículo chileno](curriculum/index.qmd).

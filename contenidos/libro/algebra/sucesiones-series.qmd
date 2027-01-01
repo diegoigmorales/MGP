@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '11'
@@ -501,4 +500,4 @@ legend("topleft", c("Diferencia 2", "Razón 2"), pch = c(16, 17),
 
 ## Conexiones y procedencia
 
-Se desarrollan las secciones del capítulo 36 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). La exposición y los ejemplos son una elaboración original para MGP. Los patrones se fundamentan en [Álgebra elemental](algebra-elemental.qmd), el crecimiento multiplicativo en [Potencias, raíces y logaritmos](potencias-raices-logaritmos.qmd), y la interpretación de sucesiones como funciones de dominio discreto en [Funciones](funciones.qmd).
+La exposición y los ejemplos son una elaboración original para MGP. Los patrones se fundamentan en [Álgebra elemental](algebra-elemental.qmd), el crecimiento multiplicativo en [Potencias, raíces y logaritmos](potencias-raices-logaritmos.qmd), y la interpretación de sucesiones como funciones de dominio discreto en [Funciones](funciones.qmd).

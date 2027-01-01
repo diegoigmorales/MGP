@@ -1,0 +1,75 @@
+---
+title: "Pregunta 37 · PAES M2 Regular — Admisión 2027"
+paes-question: 37
+knowledge-tag: "00L5"
+---
+
+En una pizzería, se venden pizzas que tienen el borde relleno de queso. La caja en que se entrega cada pizza tiene forma de un paralelepípedo cuya base cuadrada tiene $n^{2}\,\mathrm{cm}^{2}$ de área.
+
+Al ubicar una pizza circular dentro de una caja, los bordes de la pizza son tangentes a las caras laterales de la caja, como se representa en la figura adjunta.
+
+::: {.text-center}
+![](figuras/pregunta-37-figura-1.png){fig-alt="Pizza inscrita en la caja" width=40%}
+:::
+
+¿Cuál de las siguientes expresiones representa los centímetros de largo que tiene el borde relleno de queso de cada pizza de esa pizzería?
+
+::: {.answer-options}
+1. $\dfrac{n\cdot\pi}{2}$
+1. $\dfrac{n^{2}\cdot\pi}{4}$
+1. $n^{2}\cdot\pi$
+1. $n\cdot\pi$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+La pizza es un círculo que toca las cuatro caras laterales de la caja.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La base es un cuadrado de área $n^{2}\,\mathrm{cm}^{2}$, así que su lado mide $n\,\mathrm{cm}$. Como la pizza toca las caras opuestas, su diámetro también mide $n\,\mathrm{cm}$.
+
+El borde es la circunferencia: $\pi\cdot n$ centímetros.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa una caja concreta con $n=10$: el lado mide $10\,\mathrm{cm}$, el radio de la pizza mide $5\,\mathrm{cm}$ y el borde, $2\pi\cdot5=10\pi\,\mathrm{cm}$.
+
+Con $n=10$, las alternativas valen $5\pi$, $25\pi$, $100\pi$ y $10\pi$. Corresponde D.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Usa el radio $\frac{n}{2}$ en la fórmula $\pi\cdot d$, que requiere el diámetro.
+- **B:** Calcula el área de la pizza, $\pi\left(\frac{n}{2}\right)^{2}$, en lugar del largo de su borde.
+- **C:** Calcula un área y además toma $n$ como radio.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Figuras geométricas.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** circunferencia, perímetro, diámetro, cuadrado circunscrito.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd); el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+El largo del borde se mide en centímetros, no en centímetros cuadrados. Esa revisión de unidades descarta B y C de inmediato, porque contienen $n^{2}$.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 19, pregunta 37. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,71 @@
+---
+title: "Pregunta 28 · PAES M2 Invierno — Admisión 2027"
+paes-question: 28
+knowledge-tag: "00IH"
+---
+
+La rapidez de escape terrestre $v_e$ de un objeto se define como aquella rapidez inicial que necesita un objeto para lograr escapar de la gravedad terrestre.
+
+La $v_e$ se obtiene de la siguiente relación entre la energía cinética $E_c$ y la energía potencial $E_p$.
+
+$$
+E_c+E_p=0
+$$
+
+Si $E_c=\dfrac{1}{2}mv_e^2$ y $E_p=-G\cdot\dfrac{Mm}{r}$, ¿cuál de las siguientes expresiones permite calcular $v_e$?
+
+::: {.answer-options}
+1. $\dfrac{-2GM}{r}$
+1. $\dfrac{\sqrt{GM}}{2r}$
+1. $\sqrt{\dfrac{2GM}{r}}$
+1. $\left(\dfrac{2GM}{r}\right)^2$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+Se reemplaza en la relación y se despeja:
+
+$$
+\frac{1}{2}mv_e^2=G\cdot\frac{Mm}{r}
+$$
+
+Al dividir por $m$ y multiplicar por $2$ queda $v_e^2=\frac{2GM}{r}$. Como la rapidez es positiva, $v_e=\sqrt{\frac{2GM}{r}}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con números sencillos: $G=M=m=1$ y $r=2$. La relación queda $\frac{1}{2}v_e^2-\frac{1}{2}=0$, de donde $v_e=1$. Las alternativas entregan $-1$, $\frac{1}{4}$, $1$ y $1$, lo que deja C y D. Con $r=1$ se cumple $v_e^2=2$; C entrega $\sqrt{2}$ y D, $4$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** No cambia el signo al despejar y olvida extraer la raíz.
+- **B:** Ubica el $2$ en el denominador y aplica la raíz solo al numerador.
+- **D:** Eleva al cuadrado en lugar de extraer la raíz.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función cuadrática y ecuaciones de segundo grado.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** despeje, ecuación cuadrática incompleta, raíz cuadrada, fórmula.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd) y [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+No se necesitan conocimientos de física. El contexto y la cantidad de letras pueden intimidar más que el despeje mismo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 25, pregunta 28. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

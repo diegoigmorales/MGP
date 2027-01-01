@@ -1,0 +1,75 @@
+---
+title: "Pregunta 25 · PAES M2 Regular — Admisión 2027"
+paes-question: 25
+knowledge-tag: "00KZ"
+---
+
+Un automóvil se aleja a rapidez constante y en línea recta de una ciudad. En el gráfico se representa la distancia entre el automóvil y la ciudad a medida que transcurre el tiempo.
+
+::: {.text-center}
+![](figuras/pregunta-25-figura-1.png){fig-alt="Distancia a la ciudad en el tiempo" width=56%}
+:::
+
+¿Cuánto tiempo tarda este automóvil en recorrer $480\,\mathrm{km}$?
+
+::: {.answer-options}
+1. $2$ horas
+1. $3$ horas
+1. $4$ horas
+1. $6$ horas
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+El eje horizontal es el tiempo, en horas, y el vertical es la distancia a la ciudad, en kilómetros. La gráfica es una semirrecta que parte en $(0, 240)$ y pasa por $(1, 320)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+En una hora la distancia a la ciudad pasa de $240$ a $320\,\mathrm{km}$. El automóvil recorre $80\,\mathrm{km}$ por hora.
+
+Para recorrer $480\,\mathrm{km}$ tarda $480:80=6$ horas.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+La distancia a la ciudad es $d(t)=240+80t$. Cuando el automóvil ha recorrido $480\,\mathrm{km}$, está a $240+480=720\,\mathrm{km}$ de la ciudad:
+
+$$
+240+80t=720 \quad\Rightarrow\quad t=6
+$$
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Divide $480$ por la distancia inicial, $240$, como si fuera la rapidez.
+- **B:** Calcula cuándo el automóvil está a $480\,\mathrm{km}$ de la ciudad: $240+80t=480$.
+- **C:** Divide $320$ por $80$: usa un valor del gráfico en lugar de la distancia pedida.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función lineal y afín.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** pendiente, intercepto, distancia recorrida, rapidez.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+La pregunta depende de una palabra: «recorrer». B responde cuándo está a $480\,\mathrm{km}$ de la ciudad, y es probable que atraiga a quien maneja bien la función afín.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 14, pregunta 25. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

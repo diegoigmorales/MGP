@@ -1,0 +1,66 @@
+---
+title: "Pregunta 22 · PAES M2 Invierno — Admisión 2027"
+paes-question: 22
+knowledge-tag: "00IB"
+---
+
+Considera el siguiente sistema de ecuaciones en $x$ e $y$, con $a$, $b$, $c$ y $d$ números reales.
+
+$$
+\begin{cases}
+ax+by=c\\
+x+y=d
+\end{cases}
+$$
+
+¿Cuál de las siguientes condiciones garantiza que este sistema tiene solución?
+
+::: {.answer-options}
+1. Que $a$ sea distinto de $b$.
+1. Que $a+b$ sea distinto de $c$.
+1. Que $c$ sea distinto de $d$.
+1. Que $a$ sea proporcional a $b$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave oficial del DEMRE.
+
+De la segunda ecuación, $y=d-x$. Al reemplazar en la primera resulta $ax+b(d-x)=c$, es decir, $(a-b)x=c-bd$. Si $a\neq b$, se puede dividir por $a-b$ y existe una única solución, cualesquiera sean $c$ y $d$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se piensa en rectas. La segunda tiene pendiente $-1$. Si $a\neq b$, la primera no es paralela a la segunda, por lo que se cortan en un punto. Si $a=b$, pueden ser paralelas distintas; por ejemplo, $x+y=1$ y $x+y=2$ no tienen solución común.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Relaciona coeficientes con el término libre. Con $a=b=1$, $c=1$ y $d=2$ se cumple $a+b\neq c$ y no hay solución.
+- **C:** Atiende solo a los términos libres. El mismo ejemplo cumple $c\neq d$ y no tiene solución.
+- **D:** Asocia proporcionalidad con existencia de solución. Con $a=b$ son proporcionales y el sistema puede no tener solución.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Sistemas de ecuaciones lineales ($2\times2$).
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** existencia de solución, parámetros, rectas paralelas.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+La condición pedida es suficiente, no necesaria: con $a=b$ también puede haber infinitas soluciones. D recuerda que la proporcionalidad importa, pero la aplica al revés.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 19, pregunta 22. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

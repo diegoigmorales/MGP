@@ -1,0 +1,68 @@
+---
+title: "Pregunta 53 · PAES M1 Regular — Admisión 2027"
+paes-question: 53
+knowledge-tag: "00KB"
+---
+
+Un grupo de usuarios instala una aplicación en su teléfono, la cual sirve para contar la cantidad de pasos dados en un día.
+
+En la tabla adjunta se presentan algunos de los datos de estos usuarios, con respecto a los pasos dados cierto día de la semana. Las frecuencias relativas porcentuales que faltan son iguales y cada una de ellas representa a $8$ usuarios.
+
+| Cantidad de pasos | Frecuencia relativa porcentual |
+|---|---:|
+| Menos de $3000$ | $50\,\%$ |
+| Desde $3000$ y menos de $6000$ | |
+| Desde $6000$ y menos de $9000$ | $30\,\%$ |
+| Desde $9000$ y menos de $12\,000$ | |
+
+¿Cuál es la cantidad de usuarios que instaló la aplicación en esta ocasión?
+
+::: {.answer-options}
+1. $10$
+1. $20$
+1. $80$
+1. $100$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Las frecuencias que faltan suman $100\,\%-50\,\%-30\,\%=20\,\%$. Como son iguales, cada una es $10\,\%$. Si el $10\,\%$ son $8$ usuarios, el total es $10\cdot8=80$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Las dos filas incompletas reúnen $8+8=16$ usuarios, que son el $20\,\%$, es decir, la quinta parte. El total es $5\cdot16=80$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega el porcentaje de una fila incompleta, $10$, como cantidad de usuarios.
+- **B:** Entrega la suma de los porcentajes que faltan, $20$.
+- **D:** Supone que el total de usuarios es $100$ porque los porcentajes suman $100\,\%$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** frecuencia relativa porcentual, tabla incompleta, porcentaje inverso.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd) y [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A y B se detienen en un porcentaje intermedio. D confunde el total de la columna con el tamaño del grupo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 34, pregunta 53. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

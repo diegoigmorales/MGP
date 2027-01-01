@@ -1,0 +1,69 @@
+---
+title: "Pregunta 45 · PAES M1 Regular — Admisión 2027"
+paes-question: 45
+knowledge-tag: "00K3"
+---
+
+María y Sergio discuten respecto a cuál de ellos vive más cerca del colegio, por lo que deciden representar cada una de sus casas y el colegio con puntos y las distancias del colegio a cada casa con vectores. El dibujo se realiza en un plano cartesiano dibujado sobre una cuadrícula, como se representa en la siguiente figura.
+
+::: {.text-center}
+![](figuras/pregunta-45-figura-1.png){fig-alt="Colegio y casas en la cuadrícula" width=52%}
+:::
+
+¿Cuál de los siguientes argumentos justifica que la casa de María se encuentra a la misma distancia del colegio que la casa de Sergio?
+
+::: {.answer-options}
+1. Que ambas casas se encuentran hacia la derecha y hacia arriba del colegio.
+1. Que ambas casas se encuentran dibujadas en el primer cuadrante.
+1. Que ambos vectores dibujados tienen el mismo tamaño.
+1. Que las tres ubicaciones forman un triángulo.
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Cada cuadrado mide $1\,\mathrm{cm}$ de lado. El colegio está en el origen, la casa de María en $(2,5)$ y la de Sergio en $(5,2)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La distancia del colegio a cada casa es la magnitud del vector que las une. Ambas magnitudes son iguales: $\sqrt{2^2+5^2}=\sqrt{29}$ y $\sqrt{5^2+2^2}=\sqrt{29}$. Que los vectores midan lo mismo es precisamente el argumento que se pide.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se busca un contraejemplo. Si las casas estuvieran en $(1,2)$ y $(5,3)$, se cumplirían A, B y D, pero las distancias al colegio serían $\sqrt{5}$ y $\sqrt{34}$. Ninguna de esas condiciones asegura igual distancia; solo C lo hace.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Describe la dirección de los vectores, que no determina su longitud.
+- **B:** Dice lo mismo en términos de cuadrantes; es verdadero, pero no justifica la igualdad.
+- **D:** Es verdadero, pero un triángulo cualquiera no tiene dos lados iguales.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** vector, magnitud, distancia, plano cartesiano.
+- **Teoría necesaria:** [Números reales](../../../libro/numeros/numeros-reales.qmd); el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Las cuatro afirmaciones son verdaderas según la figura. La pregunta mide si se distingue un hecho verdadero de uno que justifica la conclusión.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 26, pregunta 45. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

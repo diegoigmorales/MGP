@@ -1,0 +1,73 @@
+---
+title: "PAES M2 Invierno — Admisión 2027"
+---
+
+El cuadernillo incluye las 55 preguntas. Se conserva la numeración de la forma 191.
+
+Cada pregunta incluye el enunciado en texto, la clave oficial del DEMRE, la resolución, un método alternativo y el análisis de sus alternativas. La pregunta 40 fue eliminada por el DEMRE y no tiene clave oficial. El conjunto se resume en la [lectura IRT de las 55 preguntas](analisis-irt.qmd).
+
+::: {.callout-note collapse="true"}
+## Instrucciones para las preguntas de suficiencia de datos
+
+![](figuras/instrucciones.png){fig-alt="Instrucciones de suficiencia de datos del DEMRE, página 4."}
+:::
+
+::: {.question-grid}
+- [1](pregunta-01.qmd){aria-label="Pregunta 1"}
+- [2](pregunta-02.qmd){aria-label="Pregunta 2"}
+- [3](pregunta-03.qmd){aria-label="Pregunta 3"}
+- [4](pregunta-04.qmd){aria-label="Pregunta 4"}
+- [5](pregunta-05.qmd){aria-label="Pregunta 5"}
+- [6](pregunta-06.qmd){aria-label="Pregunta 6"}
+- [7](pregunta-07.qmd){aria-label="Pregunta 7"}
+- [8](pregunta-08.qmd){aria-label="Pregunta 8"}
+- [9](pregunta-09.qmd){aria-label="Pregunta 9"}
+- [10](pregunta-10.qmd){aria-label="Pregunta 10"}
+- [11](pregunta-11.qmd){aria-label="Pregunta 11"}
+- [12](pregunta-12.qmd){aria-label="Pregunta 12"}
+- [13](pregunta-13.qmd){aria-label="Pregunta 13"}
+- [14](pregunta-14.qmd){aria-label="Pregunta 14"}
+- [15](pregunta-15.qmd){aria-label="Pregunta 15"}
+- [16](pregunta-16.qmd){aria-label="Pregunta 16"}
+- [17](pregunta-17.qmd){aria-label="Pregunta 17"}
+- [18](pregunta-18.qmd){aria-label="Pregunta 18"}
+- [19](pregunta-19.qmd){aria-label="Pregunta 19"}
+- [20](pregunta-20.qmd){aria-label="Pregunta 20"}
+- [21](pregunta-21.qmd){aria-label="Pregunta 21"}
+- [22](pregunta-22.qmd){aria-label="Pregunta 22"}
+- [23](pregunta-23.qmd){aria-label="Pregunta 23"}
+- [24](pregunta-24.qmd){aria-label="Pregunta 24"}
+- [25](pregunta-25.qmd){aria-label="Pregunta 25"}
+- [26](pregunta-26.qmd){aria-label="Pregunta 26"}
+- [27](pregunta-27.qmd){aria-label="Pregunta 27"}
+- [28](pregunta-28.qmd){aria-label="Pregunta 28"}
+- [29](pregunta-29.qmd){aria-label="Pregunta 29"}
+- [30](pregunta-30.qmd){aria-label="Pregunta 30"}
+- [31](pregunta-31.qmd){aria-label="Pregunta 31"}
+- [32](pregunta-32.qmd){aria-label="Pregunta 32"}
+- [33](pregunta-33.qmd){aria-label="Pregunta 33"}
+- [34](pregunta-34.qmd){aria-label="Pregunta 34"}
+- [35](pregunta-35.qmd){aria-label="Pregunta 35"}
+- [36](pregunta-36.qmd){aria-label="Pregunta 36"}
+- [37](pregunta-37.qmd){aria-label="Pregunta 37"}
+- [38](pregunta-38.qmd){aria-label="Pregunta 38"}
+- [39](pregunta-39.qmd){aria-label="Pregunta 39"}
+- [40](pregunta-40.qmd){aria-label="Pregunta 40"}
+- [41](pregunta-41.qmd){aria-label="Pregunta 41"}
+- [42](pregunta-42.qmd){aria-label="Pregunta 42"}
+- [43](pregunta-43.qmd){aria-label="Pregunta 43"}
+- [44](pregunta-44.qmd){aria-label="Pregunta 44"}
+- [45](pregunta-45.qmd){aria-label="Pregunta 45"}
+- [46](pregunta-46.qmd){aria-label="Pregunta 46"}
+- [47](pregunta-47.qmd){aria-label="Pregunta 47"}
+- [48](pregunta-48.qmd){aria-label="Pregunta 48"}
+- [49](pregunta-49.qmd){aria-label="Pregunta 49"}
+- [50](pregunta-50.qmd){aria-label="Pregunta 50"}
+- [51](pregunta-51.qmd){aria-label="Pregunta 51"}
+- [52](pregunta-52.qmd){aria-label="Pregunta 52"}
+- [53](pregunta-53.qmd){aria-label="Pregunta 53"}
+- [54](pregunta-54.qmd){aria-label="Pregunta 54"}
+- [55](pregunta-55.qmd){aria-label="Pregunta 55"}
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. PAES M2 Invierno — Admisión 2027. Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,67 @@
+---
+title: "Pregunta 28 · PAES M2 Regular — Admisión 2027"
+paes-question: 28
+knowledge-tag: "00L0"
+---
+
+Considera la ecuación $x^{2}+2ax+4=0$, en $x$.
+
+¿Para cuál de los siguientes valores de $a$ la ecuación tiene dos soluciones reales y distintas?
+
+::: {.answer-options}
+1. Para $0$
+1. Para $1$
+1. Para $2$
+1. Para $3$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Hay dos soluciones reales y distintas cuando el discriminante es positivo:
+
+$$
+(2a)^{2}-4\cdot1\cdot4>0 \quad\Rightarrow\quad 4a^{2}>16 \quad\Rightarrow\quad a^{2}>4
+$$
+
+De los valores propuestos, solo $a=3$ cumple $a^{2}>4$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se completa el cuadrado: $(x+a)^{2}=a^{2}-4$. El lado derecho vale $-4$, $-3$, $0$ y $5$ para $a=0$, $1$, $2$ y $3$.
+
+Un cuadrado da dos soluciones solo si es igual a un número positivo. Eso ocurre con $a=3$: $x=-3\pm\sqrt{5}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Resuelve $x^{2}+4=0$ como si fuera $x^{2}=4$ y obtiene $x=2$ y $x=-2$.
+- **B:** Invierte la desigualdad o pierde un signo en el discriminante. Con $a=1$ no hay soluciones reales.
+- **C:** Iguala el discriminante a cero. Con $a=2$ hay una sola solución, $x=-2$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Función cuadrática y ecuaciones de segundo grado.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** discriminante, soluciones reales, parámetro, ecuación cuadrática.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Además del criterio, hay que notar que el coeficiente lineal es $2a$ y no $a$. C distingue entre «dos soluciones» y «dos soluciones distintas».
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 14, pregunta 28. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

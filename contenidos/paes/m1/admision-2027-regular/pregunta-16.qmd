@@ -1,0 +1,57 @@
+---
+title: "Pregunta 16 · PAES M1 Regular — Admisión 2027"
+paes-question: 16
+knowledge-tag: "00JL"
+---
+
+El $25\,\%$ de un número es $15\,000$, ¿cuál es el $150\,\%$ del mismo número?
+
+::: {.answer-options}
+1. $3750$
+1. $5625$
+1. $60\,000$
+1. $90\,000$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El $25\,\%$ es la cuarta parte, así que el número es $4\cdot15\,000=60\,000$. Su $150\,\%$ es $1.5\cdot60\,000=90\,000$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+No hace falta hallar el número. Como $150\,\%$ es $6$ veces $25\,\%$, el valor buscado es $6\cdot15\,000=90\,000$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula el $25\,\%$ de $15\,000$, como si $15\,000$ fuera el número.
+- **B:** Calcula el $25\,\%$ de $15\,000$ y luego el $150\,\%$ de ese resultado.
+- **C:** Halla el número y no continúa con el $150\,\%$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** porcentaje inverso, porcentaje mayor que cien, proporcionalidad.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+C resuelve la parte inversa, la más exigente, y entrega un resultado intermedio. A y B toman el dato como total y deberían atraer a habilidades menores.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 12, pregunta 16. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,79 @@
+---
+title: "Pregunta 57 · PAES M1 Regular — Admisión 2027"
+paes-question: 57
+knowledge-tag: "00KC"
+---
+
+En un cine se registró durante una semana la cantidad de personas que asistió a ver una película. Los resultados obtenidos se presentan en el gráfico.
+
+::: {.text-center}
+![](figuras/pregunta-57-figura-1.png){fig-alt="Asistencia al cine por día" width=94%}
+:::
+
+De acuerdo con la información entregada, ¿cuál de las siguientes afirmaciones es verdadera?
+
+::: {.answer-options}
+1. El día viernes es el día que tuvo mayor cantidad de asistentes entre adultos y niños.
+1. Asistieron más adultos que niños durante la semana.
+1. La menor diferencia entre la cantidad de adultos y de niños se da el día martes.
+1. El promedio diario de asistencia de lunes a jueves es menor que el promedio diario de asistencia de viernes a domingo.
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Gráfico de barras dobles:
+
+| Día | Niños | Adultos |
+|---|---:|---:|
+| Lunes | $15$ | $10$ |
+| Martes | $10$ | $5$ |
+| Miércoles | $12$ | $8$ |
+| Jueves | $18$ | $20$ |
+| Viernes | $20$ | $30$ |
+| Sábado | $25$ | $26$ |
+| Domingo | $25$ | $26$ |
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+De lunes a jueves asistieron $25$, $15$, $20$ y $38$ personas, con promedio $\frac{98}{4}=24.5$. De viernes a domingo asistieron $50$, $51$ y $51$, con promedio $\frac{152}{3}\approx50.7$. El primero es menor.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+No hace falta calcular promedios. Todos los totales de lunes a jueves son a lo más $38$ y todos los de viernes a domingo son al menos $50$. El primer promedio tiene que ser menor.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Mira la barra más alta, $30$ adultos, sin sumar; sábado y domingo tuvieron $51$ personas y viernes, $50$.
+- **B:** Se guía por las barras del fin de semana; en total asistieron $125$ niños y $125$ adultos.
+- **C:** Mira las barras más bajas; la diferencia del martes es $5$ y la del sábado es $1$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** gráfico de barras dobles, promedio, comparación, total.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Los distractores aprovechan impresiones visuales. Viernes y sábado difieren en una sola persona, y los totales de niños y adultos son iguales, por lo que A y B exigen calcular.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 35, pregunta 57. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

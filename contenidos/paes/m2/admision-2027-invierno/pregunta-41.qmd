@@ -1,0 +1,71 @@
+---
+title: "Pregunta 41 · PAES M2 Invierno — Admisión 2027"
+paes-question: 41
+knowledge-tag: "00IU"
+---
+
+Un funicular es un tipo especial de ferrocarril usado para subir caminos con pendientes pronunciadas.
+
+El funicular de la figura adjunta recorre $60\,\mathrm{m}$ en línea recta entre la estación inferior y superior.
+
+::: {.text-center}
+![](figuras/pregunta-41-figura-1.png){fig-alt="Trayecto del funicular" width=31%}
+:::
+
+¿Cuál de las siguientes expresiones representa la diferencia de altura, en metros, entre ambas estaciones?
+
+::: {.answer-options}
+1. $\dfrac{\operatorname{sen}(20^\circ)}{60}$
+1. $\dfrac{\cos(20^\circ)}{60}$
+1. $60\operatorname{sen}(20^\circ)$
+1. $60\cos(20^\circ)$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Un triángulo rectángulo cuya hipotenusa es el recorrido del funicular. El ángulo entre la hipotenusa y la base horizontal, en la estación inferior, mide $70^\circ$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+El ángulo en la estación superior mide $90^\circ-70^\circ=20^\circ$. La diferencia de altura es el cateto adyacente a ese ángulo y la hipotenusa mide $60\,\mathrm{m}$. Entonces $\cos(20^\circ)=\frac{h}{60}$ y $h=60\cos(20^\circ)$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Con el ángulo de $70^\circ$, la altura es el cateto opuesto: $h=60\operatorname{sen}(70^\circ)$. El seno de un ángulo es el coseno de su complemento, así que $60\operatorname{sen}(70^\circ)=60\cos(20^\circ)$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Confunde la razón trigonométrica y además divide por la hipotenusa.
+- **B:** Elige bien el coseno, pero despeja dividiendo por $60$.
+- **C:** Cambia el ángulo a $20^\circ$ y mantiene el seno; obtiene la distancia horizontal.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Razones trigonométricas en triángulos rectángulos.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** coseno, ángulo complementario, hipotenusa, cateto adyacente.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+La figura muestra $70^\circ$ y las alternativas usan $20^\circ$. Ese cambio agrega un paso y da fuerza a C, que conserva el seno del planteamiento directo.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 35, pregunta 41. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

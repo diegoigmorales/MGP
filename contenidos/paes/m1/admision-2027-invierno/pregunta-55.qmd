@@ -8,7 +8,7 @@ En el siguiente gráfico se presentan los resultados de una encuesta realizada e
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-55.png){fig-alt="Opiniones sobre alimentos en dos grupos. Véase Datos de la figura." width=98%}
 :::
 
 
@@ -22,7 +22,7 @@ En el siguiente gráfico se presentan los resultados de una encuesta realizada e
 1. Barra de cereal
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 Gráfico de dispersión con el porcentaje de estadounidenses en el eje horizontal y el de nutricionistas en el vertical. Una diagonal marca la igualdad. Los valores aproximados son: helado, $20\,\%$ y $12\,\%$; quinoa, $56\,\%$ y $89\,\%$; manzana, $95\,\%$ y $96\,\%$; barra de cereal, $78\,\%$ y $23\,\%$.
@@ -68,4 +68,4 @@ B interpreta la distancia a la diagonal en una sola dirección y supone comprens
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 55. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

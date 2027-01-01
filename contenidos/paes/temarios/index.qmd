@@ -2,19 +2,7 @@
 description: Criterios para interpretar y comparar los temarios oficiales de Competencia Matemática M1 y M2.
 title: Cómo interpretar los temarios
 mgp-linked-section: true
-number-sections: true
-number-depth: 6
-format:
-  html:
-    title: 16.2.1 Cómo interpretar los temarios
-    number-offset:
-    - 15
-    - 1
-    - 0
-    - 0
-    - 0
-    - 0
-mgp-number-prefix: 16.2.1
+number-sections: false
 ---
 
 
@@ -66,7 +54,7 @@ El cuerpo principal conserva las diferencias que cambian cobertura, organizació
 
 ## Continuación de la lectura
 
-- [16.3 Temario vigente](vigente.qmd)
-- [16.4 Evolución histórica](evolucion/index.qmd)
-- [16.5 Síntesis comparada](comparacion.qmd)
-- [16.6 Fuentes oficiales](fuentes.qmd)
+- [Temario vigente](vigente.qmd)
+- [Evolución histórica](evolucion/index.qmd)
+- [Síntesis comparada](comparacion.qmd)
+- [Fuentes oficiales](fuentes.qmd)

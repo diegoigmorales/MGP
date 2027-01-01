@@ -1,0 +1,65 @@
+---
+title: "Pregunta 4 · PAES M2 Regular — Admisión 2027"
+paes-question: 4
+knowledge-tag: "00KK"
+---
+
+Considera la siguiente información:
+
+> Sabías. Los murciélagos son tan numerosos que corresponden a la quinta parte de la población total de mamíferos del planeta.
+
+Si $P$ corresponde a la población de murciélagos del planeta, ¿cuál de las siguientes expresiones representa a la población de mamíferos que no son murciélagos?
+
+::: {.answer-options}
+1. $4\cdot P$
+1. $5\cdot P$
+1. $\dfrac{P}{5}$
+1. $\dfrac{P}{4}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Si los murciélagos son la quinta parte del total $T$, entonces $P=\frac{T}{5}$ y $T=5P$. Los mamíferos que no son murciélagos son el resto:
+
+$$
+5P-P=4P
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se divide la población de mamíferos en cinco partes iguales. Los murciélagos ocupan una, de tamaño $P$. Las otras cuatro partes suman $4P$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Calcula el total de mamíferos y no descuenta a los murciélagos.
+- **C:** Aplica la quinta parte a $P$, como si $P$ fuera el total.
+- **D:** Reconoce la relación de $1$ a $4$, pero la invierte.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** parte y todo, fracción, complemento, expresión algebraica.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd) y [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+La letra $P$ nombra la parte y no el total. Quien la lee como total se inclina por C; quien responde el total en vez del complemento, por B.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 6, pregunta 4. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

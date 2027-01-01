@@ -10,21 +10,18 @@ En Mercurio, el valor de $g$ es aproximadamente $3.7\,\mathrm{m\,s^{-2}}$, de ma
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-38.png){fig-alt="Peso en función de la masa en Mercurio. Véase Datos de la figura." width=40%}
 :::
 
 
 Si el valor de $g$ en la Tierra es aproximadamente $10\,\mathrm{m\,s^{-2}}$, ¿cuál de los siguientes gráficos podría representar el peso en función de la masa en Mercurio y en la Tierra?
 
 
-::: {.answer-options}
-1. (imagen)
-1. (imagen)
-1. (imagen)
-1. (imagen)
+::: {.text-center}
+![](figuras/pregunta-38-alternativas.png){fig-alt="Alternativas gráficas A a D. Véase Datos de la figura." width=98%}
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 El gráfico inicial muestra para Mercurio una recta desde el origen que pasa por $10\,\mathrm{kg}$ y $37\,\mathrm{N}$. La recta de la Tierra aparece así: en A, desde el origen y menos inclinada; en B, desde el origen y más inclinada; en C, con intercepto positivo y menos inclinada; en D, con intercepto positivo y más inclinada.
@@ -70,4 +67,4 @@ D separa a quienes comparan pendientes de quienes además exigen pasar por el or
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 38. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

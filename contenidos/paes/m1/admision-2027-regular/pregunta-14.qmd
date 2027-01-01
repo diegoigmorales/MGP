@@ -1,0 +1,57 @@
+---
+title: "Pregunta 14 · PAES M1 Regular — Admisión 2027"
+paes-question: 14
+knowledge-tag: "00JJ"
+---
+
+¿Qué porcentaje es $90$ de $450$?
+
+::: {.answer-options}
+1. $5\,\%$
+1. $20\,\%$
+1. $50\,\%$
+1. $500\,\%$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se divide la parte por el total: $\frac{90}{450}=\frac{1}{5}=0.2$, que equivale al $20\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El $10\,\%$ de $450$ es $45$. Como $90$ es el doble, corresponde al $20\,\%$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Divide al revés, $450:90=5$, y agrega el signo de porcentaje.
+- **C:** No se reconoce una ruta clara; puede venir de una estimación sin cálculo.
+- **D:** Divide al revés y convierte el resultado: $5=500\,\%$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** porcentaje, parte y total, participación.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A y D comparten la razón invertida. D se descarta al notar que la parte es menor que el total, por lo que A debería persistir más.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 10, pregunta 14. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

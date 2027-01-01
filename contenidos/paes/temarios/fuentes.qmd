@@ -1,21 +1,9 @@
 ---
-number-sections: true
+number-sections: false
 description: Inventario documental DEMRE utilizado para reconstruir la evolución de M1 y M2.
 toc: false
 title: Fuentes y criterios documentales
 mgp-linked-section: true
-number-depth: 6
-format:
-  html:
-    title: 16.2.5 Fuentes y criterios documentales
-    number-offset:
-    - 15
-    - 1
-    - 4
-    - 0
-    - 0
-    - 0
-mgp-number-prefix: 16.2.5
 ---
 
 

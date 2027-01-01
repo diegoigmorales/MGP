@@ -1,0 +1,73 @@
+---
+title: "Pregunta 20 · PAES M1 Regular — Admisión 2027"
+paes-question: 20
+knowledge-tag: "00JN"
+---
+
+En ingeniería vial se diseñan vías con curvas circulares, para las cuales se calcula el radio de la curva $R$, en metros, utilizando el siguiente modelo:
+
+$$
+R=\frac{v^2}{127\cdot(p+t)},
+$$
+
+tal que $v$ es la rapidez de circulación en esta vía en $\mathrm{km\,h^{-1}}$, $p$ es la inclinación transversal máxima de la vía y $t$ es el coeficiente de fricción transversal que depende de $v$. Los valores de $p$ y $t$ están expresados en decimales.
+
+Considera los siguientes valores de la tabla:
+
+| Magnitud | Valor |
+|---|---:|
+| Rapidez de circulación | $25\,\mathrm{km\,h^{-1}}$ |
+| Coeficiente de fricción transversal | $31\,\%$ |
+| Inclinación transversal máxima | $4\,\%$ |
+
+¿Cuál de las siguientes expresiones corresponde al radio, en metros, de una curva diseñada para una rapidez de circulación de $25\,\mathrm{km\,h^{-1}}$?
+
+::: {.answer-options}
+1. $\dfrac{625}{127\cdot0.71}$
+1. $\dfrac{625}{127\cdot0.35}$
+1. $\dfrac{50}{127\cdot0.71}$
+1. $\dfrac{60}{127\cdot0.35}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Los porcentajes se escriben como decimales: $t=0.31$ y $p=0.04$, de modo que $p+t=0.35$. Además, $v^2=25^2=625$. Entonces $R=\frac{625}{127\cdot0.35}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se suman primero los porcentajes, $31\,\%+4\,\%=35\,\%=0.35$, lo que descarta A y C. Entre B y D decide el numerador: $25^2=625$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Escribe $4\,\%$ como $0.4$ y obtiene $0.31+0.4=0.71$.
+- **C:** Comete el error anterior y además calcula $25^2$ como $25\cdot2$.
+- **D:** Suma bien los porcentajes, pero calcula mal el cuadrado; no se reconoce una ruta clara hacia $60$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** porcentaje como decimal, potencia, sustituir, modelo.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd) y [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A maneja el modelo y la potencia, y falla solo en la conversión de un porcentaje de una cifra. C acumula dos errores y debería elegirse menos.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 13, pregunta 20. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

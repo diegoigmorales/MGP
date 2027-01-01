@@ -1,0 +1,63 @@
+---
+title: "Pregunta 19 · PAES M2 Invierno — Admisión 2027"
+paes-question: 19
+knowledge-tag: "00I8"
+---
+
+Considera un rectángulo de largo $4x(x+1)$ metros y ancho $2x(x-1)$ metros.
+
+¿Cuál de las siguientes expresiones representa la cantidad de cuadrados de lado $\dfrac{2x}{5}$ metros que se necesitan como mínimo para cubrir este rectángulo?
+
+::: {.answer-options}
+1. $20x(x^2+1)$
+1. $20x(x^2-1)$
+1. $50(x^2+1)$
+1. $50(x^2-1)$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Se divide el área del rectángulo por el área de un cuadrado:
+
+$$
+\frac{4x(x+1)\cdot2x(x-1)}{\left(\frac{2x}{5}\right)^2}=\frac{8x^2(x^2-1)}{\frac{4x^2}{25}}=50(x^2-1)
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuentan los cuadrados por lado. En el largo caben $4x(x+1):\frac{2x}{5}=10(x+1)$ y en el ancho, $2x(x-1):\frac{2x}{5}=5(x-1)$. El total es $10(x+1)\cdot5(x-1)=50(x^2-1)$. Para $x$ entero mayor que $1$, ambas cantidades son enteras y el rectángulo se cubre sin cortar cuadrados.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Divide por el lado del cuadrado y no por su área, y además desarrolla mal $(x+1)(x-1)$.
+- **B:** Divide el área del rectángulo por el lado del cuadrado.
+- **C:** Procede bien, pero escribe $(x+1)(x-1)=x^2+1$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** suma por diferencia, división de expresiones, área.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** no, según la clave oficial.
+
+Las alternativas cruzan dos errores: dividir por el lado o por el área, y desarrollar mal el producto notable. La exclusión del puntaje no permite concluir que la pregunta tenga un defecto.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 16, pregunta 19. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

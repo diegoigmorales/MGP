@@ -1,0 +1,73 @@
+---
+title: "Pregunta 15 · PAES M1 Regular — Admisión 2027"
+paes-question: 15
+knowledge-tag: "00JK"
+---
+
+El porcentaje de muerte celular es una medida que representa el porcentaje del total de células de un tejido que están muertas.
+
+Para identificar si las células de un tejido están vivas o muertas, se aplica un colorante que solo es absorbido por las células muertas, las cuales se oscurecen.
+
+En la figura adjunta se representa un tejido al que ya se le aplicó el colorante, y cada celda representa una célula.
+
+::: {.text-center}
+![](figuras/pregunta-15-figura-1.png){fig-alt="Tejido con células teñidas" width=54%}
+:::
+
+¿Cuál es el porcentaje de muerte celular de este tejido?
+
+::: {.answer-options}
+1. $4\,\%$
+1. $16\,\%$
+1. $20\,\%$
+1. $25\,\%$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+El tejido tiene $4$ filas de $5$ células. Hay $4$ oscurecidas: una en la primera fila, una en la tercera y dos en la cuarta.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Hay $20$ células y $4$ están oscurecidas. El porcentaje de muerte celular es $\frac{4}{20}=\frac{20}{100}=20\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Como el total es $20$, cada célula representa el $5\,\%$ del tejido. Las $4$ células muertas corresponden a $4\cdot5\,\%=20\,\%$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Cuenta $4$ células muertas y agrega el signo de porcentaje.
+- **B:** Cuenta las $16$ células vivas y las expresa como porcentaje.
+- **D:** Compara muertas con vivas, $\frac{4}{16}=25\,\%$, en vez de muertas con el total.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** porcentaje, conteo, parte y total, células.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+D calcula un porcentaje correcto sobre una base equivocada, la razón entre partes. A y B no llegan a comparar cantidades.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 11, pregunta 15. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

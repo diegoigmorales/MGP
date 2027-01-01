@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '9'
@@ -534,4 +533,4 @@ Multiplicar combina factores; dividir por $C/D$ requiere además $C\ne0$. Toda e
 
 ## Conexiones y procedencia
 
-Se desarrollan las secciones del capítulo 34 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). La exposición y los ejemplos son una elaboración original para MGP. Las reglas de exponentes están en [Potencias, raíces y logaritmos](potencias-raices-logaritmos.qmd); determinar valores admisibles pertenece a [Ecuaciones e inecuaciones](ecuaciones-inecuaciones.qmd); los patrones discretos se amplían en [Sucesiones y series elementales](sucesiones-series.qmd).
+La exposición y los ejemplos son una elaboración original para MGP. Las reglas de exponentes están en [Potencias, raíces y logaritmos](potencias-raices-logaritmos.qmd); determinar valores admisibles pertenece a [Ecuaciones e inecuaciones](ecuaciones-inecuaciones.qmd); los patrones discretos se amplían en [Sucesiones y series elementales](sucesiones-series.qmd).

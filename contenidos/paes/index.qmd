@@ -1,54 +1,31 @@
 ---
-description: Capítulo sobre las pruebas de Competencia Matemática, sus temarios y sus colecciones de objetos.
-toc: true
-toc-depth: 2
-title: PAES de Matemática
-number-sections: true
-number-depth: 6
-format:
-  html:
-    title: Capítulo 16. PAES de Matemática
-    number-offset:
-    - 15
-    - 0
-    - 0
-    - 0
-    - 0
-    - 0
-mgp-number-prefix: '16'
+pagetitle: "PAES, Admisión 2027"
+description: "Las 203 preguntas de las cuatro PAES de la Admisión 2027, por eje y habilidad."
+page-layout: full
+body-classes: mgp-ancha
+title-block-banner: false
+toc: false
+number-sections: false
 ---
 
+```{=html}
+<h1 class="mgp-titulo">PAES, Admisión 2027</h1>
+<div id="mgp-tablero"><noscript>El tablero necesita JavaScript. Las pruebas completas están más abajo.</noscript></div>
+```
 
-La Prueba de Acceso a la Educación Superior contempla dos pruebas de Competencia Matemática: **M1** y **M2**. Las expresiones *regular* e *invierno* identifican oportunidades de rendición y series documentales; no designan pruebas matemáticas adicionales.
+## Pruebas completas
 
-## Las pruebas de Competencia Matemática
+- [M1 Invierno](m1/admision-2027-invierno/index.qmd): 65 preguntas
+- [M1 Regular](m1/admision-2027-regular/index.qmd): 45 preguntas
+- [M2 Invierno](m2/admision-2027-invierno/index.qmd): 55 preguntas
+- [M2 Regular](m2/admision-2027-regular/index.qmd): 38 preguntas
 
-### M1
+## Temarios
 
-M1 evalúa la competencia matemática general requerida para las carreras que la solicitan. Sus conocimientos se organizan en Números, Álgebra y funciones, Geometría, y Probabilidad y estadística.
+- [Temario vigente de M1 y M2](temarios/vigente.qmd)
+- [Cómo interpretar los temarios](temarios/index.qmd)
+- [Evolución histórica](temarios/evolucion/index.qmd)
+- [Síntesis comparada](temarios/comparacion.qmd)
+- [Fuentes oficiales](temarios/fuentes.qmd)
 
-- [Descripción de M1](m1/index.qmd)
-- [Colección oficial M1 Invierno — Admisión 2027](m1/admision-2027-invierno/index.qmd)
-
-### M2
-
-M2 se exige para determinadas carreras y considera toda la base de M1 más conocimientos adicionales. No es una versión “intensiva” de M1, sino la segunda prueba oficial de Competencia Matemática.
-
-- [Descripción de M2](m2/index.qmd)
-
-## Estudio de los temarios
-
-El estudio se presenta como una secuencia de lectura, desde los criterios metodológicos hasta la documentación de respaldo:
-
-1. [Cómo interpretar los temarios](temarios/index.qmd).
-2. [Temario vigente para M1 y M2](temarios/vigente.qmd).
-3. [Evolución histórica](temarios/evolucion/index.qmd).
-4. [Síntesis comparada](temarios/comparacion.qmd).
-5. [Fuentes oficiales](temarios/fuentes.qmd).
-
-## Colecciones vinculadas
-
-Las colecciones reúnen objetos consultables y permanecen subordinadas al capítulo; no reciben numeración de capítulo.
-
-- [Preguntas oficiales M1](m1/admision-2027-invierno/index.qmd)
-- [Preguntas originales vinculadas con PAES](m1/preguntas-originales/porcentajes.qmd)
+Más sobre cada prueba: [Competencia Matemática M1](m1/index.qmd) y [Competencia Matemática M2](m2/index.qmd).

@@ -8,21 +8,18 @@ En la siguiente infografía se presenta información respecto a la rapidez máxi
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-31.png){fig-alt="Infografía de velocidad en zona escolar. Véase Datos de la figura." width=83%}
 :::
 
 
 ¿En cuál de las siguientes gráficas se representan únicamente todas las posibles rapideces de un vehículo, en $\mathrm{km\,h^{-1}}$, con las que puede transitar en zona de escuela en horario de entrada y salida de clases?
 
 
-::: {.answer-options}
-1. (imagen)
-1. (imagen)
-1. (imagen)
-1. (imagen)
+::: {.text-center}
+![](figuras/pregunta-31-alternativas.png){fig-alt="Alternativas gráficas A a D. Véase Datos de la figura." width=36%}
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 La infografía indica que los vehículos no deben circular a más de $30\,\mathrm{km\,h^{-1}}$ en los horarios de entrada y salida. Las gráficas son: A, entre $0$ y $30$ con ambos extremos abiertos; B, entre $0$ y $30$ con $0$ abierto y $30$ cerrado; C, desde $30$ abierto hacia la derecha; D, desde $30$ cerrado hacia la derecha.
@@ -68,4 +65,4 @@ A domina el sentido de la desigualdad y falla solo en el extremo, por lo que deb
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 31. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

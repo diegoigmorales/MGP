@@ -1,0 +1,80 @@
+---
+title: "Pregunta 32 · PAES M2 Regular — Admisión 2027"
+paes-question: 32
+knowledge-tag: "00L3"
+---
+
+En la primera imagen se representa la gráfica de la función $f$ definida por $f(x)=a+b\cdot\operatorname{sen}(cx+d)$.
+
+::: {.text-center}
+![](figuras/pregunta-32-figura-1.png){fig-alt="Función sinusoidal inicial" width=62%}
+:::
+
+Luego, al modificar uno de los parámetros de la función $f$, se obtiene el segundo gráfico.
+
+::: {.text-center}
+![](figuras/pregunta-32-figura-2.png){fig-alt="Función sinusoidal modificada" width=60%}
+:::
+
+¿Cuál de los parámetros se modificó?
+
+::: {.answer-options}
+1. $a$
+1. $b$
+1. $c$
+1. $d$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Ambas curvas oscilan entre $2$ y $5$ y tienen un mínimo en $x=0$. En la primera, el máximo siguiente está en $x=1$. En la segunda, ese máximo está a la derecha de $x=1$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se compara qué cambia y qué se mantiene:
+
+- El valor central sigue siendo $3.5$, por lo que $a$ no cambió.
+- La amplitud sigue siendo $1.5$, por lo que $b$ no cambió.
+- El mínimo sigue en $x=0$, por lo que la fase $d$ no cambió.
+- El período aumentó. Como el período es $\frac{2\pi}{|c|}$, cambió $c$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+En el mismo tramo del eje $X$, el primer gráfico completa cerca de siete oscilaciones y el segundo, cerca de cuatro. El parámetro que multiplica a $x$ controla cuántas oscilaciones caben en un tramo, y ese parámetro es $c$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Atribuye el cambio al término constante, que desplazaría toda la gráfica hacia arriba o hacia abajo.
+- **B:** Confunde el ancho de la onda con su altura. El parámetro $b$ modifica la amplitud.
+- **D:** Interpreta que el máximo se movió hacia la derecha por un desplazamiento. En ese caso también se habría movido el mínimo de $x=0$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Funciones trigonométricas.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** seno, período, amplitud, fase, parámetros.
+- **Teoría necesaria:** [Funciones](../../../libro/algebra/funciones.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Solo cambia un rasgo visible, y no se pide su valor. D puede atraer a quien mira el máximo cercano a $x=1$ y no compara la curva completa.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 17, pregunta 32. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

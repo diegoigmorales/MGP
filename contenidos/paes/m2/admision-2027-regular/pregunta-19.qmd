@@ -1,0 +1,67 @@
+---
+title: "Pregunta 19 · PAES M2 Regular — Admisión 2027"
+paes-question: 19
+knowledge-tag: "00KU"
+---
+
+Un grupo de $12$ agricultores tarda $8$ días en sembrar un terreno de $600\,\mathrm{m}^{2}$.
+
+¿Cuánto tardarán $10$ agricultores en sembrar un terreno de $2000\,\mathrm{m}^{2}$ bajo las mismas condiciones?
+
+::: {.answer-options}
+1. $9.6$ días
+1. $22$ días
+1. $26.6$ días
+1. $32$ días
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El tiempo es directamente proporcional al área e inversamente proporcional a la cantidad de agricultores:
+
+$$
+8\cdot\frac{2000}{600}\cdot\frac{12}{10}=8\cdot\frac{10}{3}\cdot\frac{6}{5}=32
+$$
+
+Tardarán $32$ días.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se calcula lo que siembra una persona en un día: $600:(12\cdot8)=6.25\,\mathrm{m}^{2}$. Diez personas siembran $62.5\,\mathrm{m}^{2}$ por día.
+
+Para $2000\,\mathrm{m}^{2}$ necesitan $2000:62.5=32$ días.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Ajusta solo la cantidad de agricultores, $8\cdot\frac{12}{10}=9.6$, y olvida el cambio de área.
+- **B:** Trata ambas relaciones como directas: $8\cdot\frac{2000}{600}\cdot\frac{10}{12}\approx22.2$.
+- **C:** Ajusta solo el área, $8\cdot\frac{2000}{600}\approx26.7$, y olvida que hay menos agricultores.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Proporcionalidad.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** proporcionalidad compuesta, directa, inversa, rendimiento.
+- **Teoría necesaria:** [Razones y proporcionalidad](../../../libro/numeros/razones-proporcionalidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Los distractores separan con claridad tres ideas incompletas. Antes de calcular conviene preguntar si el tiempo debe subir o bajar por cada cambio: aquí ambos lo aumentan, así que debe superar los $26.7$ días.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 11, pregunta 19. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

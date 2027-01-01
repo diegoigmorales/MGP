@@ -1,0 +1,82 @@
+---
+title: "Pregunta 50 · PAES M2 Regular — Admisión 2027"
+paes-question: 50
+knowledge-tag: "00LE"
+---
+
+En un experimento, se lanzan $5$ veces dos dados comunes. Para calcular la probabilidad de que en al menos $1$ de esos $5$ lanzamientos la suma de los números obtenidos sea igual a $9$, se realiza el siguiente procedimiento, cometiéndose un error.
+
+**Paso 1:** se determina que los casos en los que la suma de los números obtenidos es $9$ corresponden a obtener los siguientes números en los dados:
+
+| Primer dado | Segundo dado |
+|:---:|:---:|
+| $3$ | $6$ |
+| $4$ | $5$ |
+| $5$ | $4$ |
+| $6$ | $3$ |
+
+**Paso 2:** se determina que la probabilidad de que la suma de los números obtenidos sea $9$ en un lanzamiento es $\frac{4}{36}=\frac{1}{9}$ y la probabilidad de que la suma no sea $9$ es $\frac{32}{36}=\frac{8}{9}$.
+
+**Paso 3:** se calcula la probabilidad de que en $1$ de los $5$ lanzamientos la suma de los números obtenidos de los dados sea $9$ es $\binom{5}{1}\cdot\left(\frac{1}{9}\right)\cdot\left(\frac{8}{9}\right)^{4}$.
+
+**Paso 4:** se concluye que, al lanzar $5$ veces dos dados comunes, la probabilidad de que en al menos $1$ de los $5$ lanzamientos la suma de los números obtenidos sea igual a $9$ es $1-\binom{5}{1}\cdot\left(\frac{1}{9}\right)\cdot\left(\frac{8}{9}\right)^{4}$.
+
+¿En cuál de los pasos se cometió el error?
+
+::: {.answer-options}
+1. En el Paso 1
+1. En el Paso 2
+1. En el Paso 3
+1. En el Paso 4
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Los tres primeros pasos son correctos: hay $4$ casos de $36$, las probabilidades son $\frac{1}{9}$ y $\frac{8}{9}$, y la expresión del Paso 3 es la probabilidad de **exactamente** un éxito.
+
+El Paso 4 usa el complemento de «exactamente $1$». El complemento de «al menos $1$» es «ninguno», así que la conclusión correcta es:
+
+$$
+1-\binom{5}{0}\left(\frac{1}{9}\right)^{0}\left(\frac{8}{9}\right)^{5}=1-\left(\frac{8}{9}\right)^{5}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se interpreta el resultado del Paso 4. Restar a $1$ la probabilidad de exactamente un éxito da la probabilidad de obtener $0$, $2$, $3$, $4$ o $5$ éxitos.
+
+Ese suceso incluye el caso sin éxitos y deja fuera el de un éxito. Es lo contrario de lo que pide «al menos $1$», así que el error está en el Paso 4.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Considera que $(3,6)$ y $(6,3)$ son el mismo caso y cree que la tabla tiene casos repetidos.
+- **B:** Duda del total de $36$ casos o de la probabilidad del complemento, que está bien calculada.
+- **C:** Espera que el Paso 3 calcule directamente «al menos $1$» y juzga incorrecta una expresión que es válida para «exactamente $1$».
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Modelos probabilísticos.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** distribución binomial, complemento, al menos uno, búsqueda de errores.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+C recoge una sospecha razonable: el Paso 3 no ayuda a responder. Sin embargo, el paso es verdadero por sí mismo; el error aparece al usarlo como complemento.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 27, pregunta 50. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

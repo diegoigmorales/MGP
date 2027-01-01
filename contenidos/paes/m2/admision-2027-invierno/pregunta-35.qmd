@@ -1,0 +1,75 @@
+---
+title: "Pregunta 35 · PAES M2 Invierno — Admisión 2027"
+paes-question: 35
+knowledge-tag: "00IO"
+---
+
+Al triángulo $\mathrm{ABC}$ se le aplica una homotecia $\mathrm{H}$, obteniéndose el triángulo $\mathrm{A'B'C'}$, tal que $\mathrm{A'}$ es la imagen de $\mathrm{A}$ y $\mathrm{B'}$ es la imagen de $\mathrm{B}$, tal como se representa en la figura adjunta. Luego, al triángulo $\mathrm{ABC}$ se le aplica otra homotecia con la misma razón de homotecia de $\mathrm{H}$, pero con centro el punto $(-1,2)$, obteniéndose el triángulo $\mathrm{PQR}$, tal que $\mathrm{R}$ es la imagen de $\mathrm{C}$.
+
+::: {.text-center}
+![](figuras/pregunta-35-figura-1.png){fig-alt="Triángulos antes y después de la homotecia" width=69%}
+:::
+
+¿Cuál de las siguientes coordenadas corresponde al punto $\mathrm{R}$?
+
+::: {.answer-options}
+1. $\left(-\dfrac{7}{2},\dfrac{3}{2}\right)$
+1. $\left(1,\dfrac{7}{2}\right)$
+1. $\left(-3,\dfrac{1}{2}\right)$
+1. $\left(-\dfrac{5}{2},-\dfrac{3}{2}\right)$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+$\mathrm{A}(0,3)$, $\mathrm{B}(4,0)$, $\mathrm{C}(4,3)$, $\mathrm{A'}\left(0,-\frac{3}{2}\right)$ y $\mathrm{B'}(-2,0)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave oficial del DEMRE.
+
+La homotecia $\mathrm{H}$ tiene centro en el origen y lleva $(4,0)$ a $(-2,0)$, así que su razón es $-\frac{1}{2}$.
+
+Desde el nuevo centro $(-1,2)$ hasta $\mathrm{C}(4,3)$ hay un desplazamiento $(5,1)$. Al multiplicarlo por $-\frac{1}{2}$ resulta $\left(-\frac{5}{2},-\frac{1}{2}\right)$. Al sumarlo al centro:
+
+$$
+\mathrm{R}=\left(-1-\frac{5}{2},2-\frac{1}{2}\right)=\left(-\frac{7}{2},\frac{3}{2}\right)
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Con razón negativa, el centro queda entre $\mathrm{C}$ y su imagen. Por eso $\mathrm{R}$ debe estar a la izquierda de $-1$ y debajo de $2$, lo que descarta B. Además, $\mathrm{R}$ pertenece a la recta que une $\mathrm{C}$ con el centro, de pendiente $\frac{1}{5}$. Entre las restantes, solo A cumple $\frac{\frac{3}{2}-2}{-\frac{7}{2}+1}=\frac{1}{5}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Usa la razón $\frac{1}{2}$, sin signo, desde el origen y luego suma el nuevo centro.
+- **C:** Aplica la razón $-\frac{1}{2}$ desde el origen y luego suma el nuevo centro.
+- **D:** No se reconoce una ruta completa; su abscisa es la del desplazamiento, sin sumar el centro.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Homotecia de figuras planas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** homotecia, razón negativa, centro distinto del origen, vector.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C obtiene bien la razón y cree que cambiar el centro equivale a trasladar la imagen por ese punto. Debería atraer a estudiantes que solo han trabajado homotecias con centro en el origen.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 31, pregunta 35. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

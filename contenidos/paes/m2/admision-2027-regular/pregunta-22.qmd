@@ -1,0 +1,69 @@
+---
+title: "Pregunta 22 · PAES M2 Regular — Admisión 2027"
+paes-question: 22
+knowledge-tag: "00KX"
+---
+
+Una persona envió mermeladas en frascos de $500\,\mathrm{g}$ y de $250\,\mathrm{g}$ al extranjero.
+
+La persona envió el triple de mermeladas de $250\,\mathrm{g}$ que las de $500\,\mathrm{g}$, todas en un mismo paquete de envío y además se consideró $5\,\mathrm{kg}$ adicionales correspondientes al embalaje de todos los frascos.
+
+Si el envío total tiene una masa de $20\,\mathrm{kg}$, ¿cuántas mermeladas de $250\,\mathrm{g}$ envió?
+
+::: {.answer-options}
+1. $12$
+1. $20$
+1. $36$
+1. $60$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Sin el embalaje, las mermeladas suman $20-5=15\,\mathrm{kg}$, es decir, $15\,000\,\mathrm{g}$. Sea $x$ la cantidad de frascos de $500\,\mathrm{g}$; los de $250\,\mathrm{g}$ son $3x$:
+
+$$
+500x+250\cdot3x=15\,000 \quad\Rightarrow\quad 1250x=15\,000 \quad\Rightarrow\quad x=12
+$$
+
+Envió $3\cdot12=36$ mermeladas de $250\,\mathrm{g}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se forman grupos con un frasco de $500\,\mathrm{g}$ y tres de $250\,\mathrm{g}$. Cada grupo tiene una masa de $1.25\,\mathrm{kg}$.
+
+En $15\,\mathrm{kg}$ caben $15:1.25=12$ grupos, con $12\cdot3=36$ frascos de $250\,\mathrm{g}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Entrega la cantidad de frascos de $500\,\mathrm{g}$, que es la incógnita de la ecuación.
+- **B:** Supone igual cantidad de frascos de cada tipo: $15\,000:750=20$.
+- **D:** Supone que toda la mermelada está en frascos de $250\,\mathrm{g}$: $15\,000:250=60$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Ecuaciones e inecuaciones de primer grado.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** triple, masa, conversión de unidades, ecuación lineal.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd) y [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A lo elige quien resuelve bien la ecuación y no vuelve a leer la pregunta. Debería atraer incluso a estudiantes de habilidad media o alta.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 13, pregunta 22. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,64 @@
+---
+title: "Pregunta 23 · PAES M1 Regular — Admisión 2027"
+paes-question: 23
+knowledge-tag: "00JP"
+---
+
+Para calcular $\sqrt{32}+\sqrt{80}$ se efectúa el siguiente procedimiento, en el cual se comete un error.
+
+- Paso 1: se escribe la suma de las raíces como la raíz de la suma, obteniéndose $\sqrt{112}$.
+- Paso 2: se reescribe $112$ como producto de dos números, obteniéndose $\sqrt{16\cdot7}$.
+- Paso 3: se escribe la raíz del producto como el producto de las raíces, obteniéndose $\sqrt{16}\cdot\sqrt{7}$.
+- Paso 4: como $\sqrt{16}=4$ se obtiene que la expresión $\sqrt{32}+\sqrt{80}$ es igual a $4\cdot\sqrt{7}$.
+
+¿En cuál de los pasos se cometió el error?
+
+::: {.answer-options}
+1. En el Paso 1
+1. En el Paso 2
+1. En el Paso 3
+1. En el Paso 4
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+La raíz de una suma no es la suma de las raíces, así que el Paso 1 es falso. Los demás transforman bien $\sqrt{112}$: $112=16\cdot7$, la raíz sí se distribuye en el producto y $\sqrt{16}=4$. El desarrollo correcto es $\sqrt{32}+\sqrt{80}=4\sqrt{2}+4\sqrt{5}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se estima. $\sqrt{32}$ está entre $5$ y $6$, y $\sqrt{80}$, entre $8$ y $9$; la suma supera $13$. En cambio, $\sqrt{112}$ es menor que $11$. La igualdad se rompe ya en el Paso 1.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Espera otra descomposición de $112$ y no reconoce que $16\cdot7$ es válida.
+- **C:** Cree que la raíz tampoco se distribuye en un producto.
+- **D:** Sabe que el resultado final es incorrecto y culpa al último paso.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** raíz de una suma, raíz de un producto, detección de errores.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+El Paso 1 usa una igualdad falsa muy extendida. Quien la acepta busca el error más adelante y C aparece como la otra propiedad de raíces del procedimiento.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 14, pregunta 23. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

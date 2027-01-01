@@ -1,0 +1,63 @@
+---
+title: "Pregunta 40 · PAES M2 Invierno — Admisión 2027"
+paes-question: 40
+knowledge-tag: "00IT"
+---
+
+Se dibuja un círculo con centro en el punto $\mathrm{A}(a,b)$, luego se traslada según el vector $\mathrm{T}(x,y)$ y, finalmente, se le aplica una reflexión respecto al eje $X$, obteniéndose un círculo con centro en el punto $\mathrm{B}$.
+
+¿Cuál de las siguientes expresiones representa la distancia entre $\mathrm{A}$ y $\mathrm{B}$?
+
+::: {.answer-options}
+1. $\sqrt{x^2+4b^2+4by+y^2}$
+1. $\sqrt{x^2+4b^2-4by+y^2}$
+1. $\sqrt{x^2+4a^2+4ay+y^2}$
+1. $\sqrt{x^2-4a^2+4ay+y^2}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Pregunta eliminada por el DEMRE.** El clavijero oficial no le asigna una clave. El cálculo de MGP lleva a la alternativa A.
+
+Al trasladar, el centro pasa a $(a+x,b+y)$. Al reflejar respecto del eje $X$ cambia el signo de la ordenada: $\mathrm{B}=(a+x,-b-y)$. La distancia a $\mathrm{A}(a,b)$ es:
+
+$$
+\sqrt{x^2+(-b-y-b)^2}=\sqrt{x^2+(2b+y)^2}=\sqrt{x^2+4b^2+4by+y^2}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con $\mathrm{A}(0,1)$ y $\mathrm{T}(3,2)$. El centro pasa a $(3,3)$ y, al reflejarlo, a $(3,-3)$. La distancia a $(0,1)$ es $\sqrt{9+16}=5$. La expresión de A entrega $\sqrt{9+4+8+4}=5$. Las otras entregan $3$, $\sqrt{13}$ y $\sqrt{13}$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa distinta de la que obtiene MGP:
+
+- **B:** Comete un error de signo al restar las ordenadas y desarrolla $(2b-y)^2$.
+- **C:** Usa la abscisa $a$ donde corresponde la ordenada $b$.
+- **D:** Agrega a ese error un signo equivocado en $4a^2$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** traslación, reflexión, distancia entre puntos, cuadrado de binomio.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd). El libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** no; el DEMRE la eliminó.
+
+El clavijero no explica el motivo de la eliminación. Conviene usarla solo como ejercicio y avisar a los estudiantes que no tiene clave oficial.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 34, pregunta 40. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clavijero oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,65 @@
+---
+title: "Pregunta 38 · PAES M2 Regular — Admisión 2027"
+paes-question: 38
+knowledge-tag: "00L6"
+---
+
+Considera el triángulo $PQR$, en el que uno de sus vértices es $Q(-6,-2)$.
+
+Si se rota el triángulo $PQR$ en $450^\circ$ en sentido antihorario con centro en el punto $(-6,-6)$, ¿cuál es la imagen de $Q$?
+
+::: {.answer-options}
+1. $(-10,-6)$
+1. $(-6,-10)$
+1. $(-2,-6)$
+1. $(-6,-2)$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Una vuelta completa son $360^\circ$, así que rotar $450^\circ$ equivale a rotar $450^\circ-360^\circ=90^\circ$.
+
+El vector que va del centro a $Q$ es $(-6-(-6),\,-2-(-6))=(0,4)$. Una rotación de $90^\circ$ antihoraria transforma $(x,y)$ en $(-y,x)$, por lo que $(0,4)$ pasa a $(-4,0)$.
+
+Se suma al centro: $(-6-4,\,-6+0)=(-10,-6)$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+$Q$ está $4$ unidades sobre el centro. Un cuarto de vuelta antihorario lleva lo que está arriba hacia la izquierda.
+
+La imagen queda $4$ unidades a la izquierda de $(-6,-6)$, es decir, en $(-10,-6)$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Rota $180^\circ$ y deja el punto bajo el centro.
+- **C:** Rota $90^\circ$ en sentido horario y deja el punto a la derecha del centro.
+- **D:** Deja $Q$ en su lugar, como si la rotación completara vueltas exactas.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría.
+- **Contenido:** Transformaciones isométricas y plano cartesiano.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** rotación, ángulo mayor que una vuelta, centro, vector.
+- **Teoría necesaria:** el libro todavía no tiene un capítulo de geometría.
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Las cuatro alternativas están a la misma distancia del centro, así que solo cambia el ángulo. Un dibujo rápido evita aplicar la regla de rotación como si el centro fuera el origen.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 20, pregunta 38. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

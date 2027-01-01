@@ -1,0 +1,61 @@
+---
+title: "Pregunta 5 · PAES M2 Invierno — Admisión 2027"
+paes-question: 5
+knowledge-tag: "00HU"
+---
+
+En una tienda comercial, el precio de cierto artículo es de $\$100\,000$, el cual se rebaja por error en un $p\,\%$. Alguien lo nota y da aviso, por lo que se intenta volver al precio original aumentando el precio rebajado en un $p\,\%$.
+
+Luego de aumentar el precio, se dieron cuenta de que la diferencia entre el precio original y el precio final es de $\$4000$.
+
+¿Cuál de las siguientes ecuaciones permite determinar el porcentaje $p$ de rebaja?
+
+::: {.answer-options}
+1. $100\,000-100\,000\left(1-\dfrac{p}{100}\right)\left(1+\dfrac{p}{100}\right)=4000$
+1. $100\,000-\left(1-\dfrac{p}{100}\right)\left(1+\dfrac{p}{100}\right)=4000$
+1. $100\,000-100\,000\left(\dfrac{p}{100}\right)\left(\dfrac{p}{100}\right)=4000$
+1. $100\,000\left(1-\dfrac{p}{100}\right)\left(1+\dfrac{p}{100}\right)=4000$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave oficial del DEMRE.
+
+La rebaja multiplica el precio por $1-\frac{p}{100}$ y el aumento posterior, por $1+\frac{p}{100}$. El precio final es $100\,000\left(1-\frac{p}{100}\right)\left(1+\frac{p}{100}\right)$. La diferencia entre el original y el final es $4000$, lo que entrega la ecuación de A.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con $p=20$. El precio baja a $80\,000$ y luego sube a $96\,000$, con diferencia $4000$. Al reemplazar $p=20$, A se cumple. B no multiplica por el precio, C entrega $96\,000$ y D también entrega $96\,000$, en lugar de $4000$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Resta los factores al precio sin aplicarlos a $100\,000$.
+- **C:** Multiplica los porcentajes en lugar de los factores de variación.
+- **D:** Iguala el precio final a la diferencia.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** porcentajes sucesivos, factor de variación, ecuación.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd) y [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** sí.
+
+D construye bien el precio final y se equivoca en lo que representa $4000$. La situación muestra que una rebaja y un aumento del mismo porcentaje no se anulan.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 7, pregunta 5. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

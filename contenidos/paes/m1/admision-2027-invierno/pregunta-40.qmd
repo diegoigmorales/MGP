@@ -8,7 +8,7 @@ Un proyector de imágenes tiene una proporción de $9 : 16$ entre la altura y el
 
 
 ::: {.text-center}
-(imagen)
+![](figuras/pregunta-40.png){fig-alt="Diagonal de la proyección. Véase Datos de la figura." width=35%}
 :::
 
 
@@ -27,7 +27,7 @@ $$
 1. La distancia desde el proyector hasta la pared
 :::
 
-::: {.callout-important}
+::: {.callout-important collapse="true"}
 ### Datos de la figura
 
 Un rectángulo más ancho que alto, con una diagonal de $100$ pulgadas.
@@ -73,4 +73,4 @@ C se apoya en que el enunciado dice que el modelo sirve para calcular la altura.
 [Cómo leer este análisis](analisis-irt.qmd)
 :::
 
-**Procedencia.** Pregunta y [clave](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf): DEMRE, Forma 111. Resoluciones y análisis: elaboración de MGP.
+**Fuente.** Universidad de Chile, Departamento de Evaluación, Medición y Registro Educacional (DEMRE). *Competencia Matemática 1 (M1). Prueba de Acceso a la Educación Superior (PAES)*, Invierno, Proceso de Admisión 2027, Forma 111, pregunta 40. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-06-17-paes-invierno-oficial-matematica1-p2027.pdf) y [clave oficial](https://demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m1.pdf). Pregunta: © Universidad de Chile. Resoluciones y análisis: elaboración de MGP.

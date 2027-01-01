@@ -1,0 +1,89 @@
+---
+title: "Pregunta 44 · PAES M2 Invierno — Admisión 2027"
+paes-question: 44
+knowledge-tag: "00IX"
+---
+
+Para comparar la dispersión de dos muestras distintas, se puede usar el coeficiente de dispersión por cuartiles, el cual se calcula mediante la siguiente expresión:
+
+$$
+\frac{Q_3-Q_1}{Q_3+Q_1},
+$$
+
+tal que $Q_1$ y $Q_3$ corresponden al primer y al tercer cuartil, respectivamente.
+
+Considera el siguiente diagrama de cajón de una muestra de datos:
+
+::: {.text-center}
+![](figuras/pregunta-44-figura-1.png){fig-alt="Diagrama de cajón de referencia" width=91%}
+:::
+
+¿Cuál de los siguientes diagramas de cajón representa una muestra de datos con menor coeficiente de dispersión por cuartiles que la muestra anterior?
+
+::: {.answer-options}
+1. ![](figuras/pregunta-44-figura-2.png){fig-alt="Opción A. Descripción en Datos de la figura." width=91%}
+1. ![](figuras/pregunta-44-figura-3.png){fig-alt="Opción B. Descripción en Datos de la figura." width=91%}
+1. ![](figuras/pregunta-44-figura-4.png){fig-alt="Opción C. Descripción en Datos de la figura." width=91%}
+1. ![](figuras/pregunta-44-figura-5.png){fig-alt="Opción D. Descripción en Datos de la figura." width=91%}
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Considera una muestra de datos con un diagrama de cajón de mínimo $1$, primer cuartil $7$, mediana $9$, tercer cuartil $13$ y máximo $21$.
+
+- **A.** Mínimo $3$, $Q_1=7$, mediana $8$, $Q_3=13$ y máximo $15$.
+- **B.** Mínimo $1$, $Q_1=2$, mediana $4$, $Q_3=8$ y máximo $13$.
+- **C.** Mínimo $1$, $Q_1=3$, mediana $16$, $Q_3=18$ y máximo $21$.
+- **D.** Mínimo $7$, $Q_1=11$, mediana $13$, $Q_3=15$ y máximo $18$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+El coeficiente de la muestra dada es $\frac{13-7}{13+7}=\frac{6}{20}=0.3$. Los de las alternativas son:
+
+- A: $\frac{6}{20}=0.3$.
+- B: $\frac{6}{10}=0.6$.
+- C: $\frac{15}{21}\approx0.71$.
+- D: $\frac{4}{26}\approx0.15$.
+
+Solo D es menor que $0.3$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se compara sin dividir. El coeficiente disminuye si el numerador baja y el denominador sube. En D, la caja es más angosta ($4$ en lugar de $6$) y los cuartiles suman más ($26$ en lugar de $20$), así que el cociente es menor. En B y C ocurre lo contrario o solo crece el numerador.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Compara el rango total, que es menor; sus cuartiles son los mismos y el coeficiente es igual.
+- **B:** Compara el rango o el tamaño de los datos; la caja mide lo mismo, pero los cuartiles suman menos.
+- **C:** Puede venir de elegir el diagrama con mayor dispersión.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Medidas de posición.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** diagrama de cajón, cuartiles, rango intercuartílico, fórmula nueva.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+La fórmula se entrega, por lo que no hay que conocerla. La exigencia está en leer los cuartiles y no los extremos del diagrama.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 38, pregunta 44. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

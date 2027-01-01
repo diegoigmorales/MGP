@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '8'
@@ -611,4 +610,4 @@ Estas conexiones permiten comprobar fórmulas de áreas, volúmenes y escalas. E
 
 ## Conexiones y procedencia
 
-Este capítulo desarrolla las secciones del capítulo 33 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). La exposición y los ejemplos son una elaboración original para MGP. La factorización prima se fundamenta en [Números naturales](../numeros/numeros-naturales.qmd); las cantidades y unidades, en [Magnitudes, medición y unidades](../numeros/magnitudes-medicion-unidades.qmd). Las [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md) documentan la referencia local para esta ampliación. Las relaciones inversas se amplían en [Funciones](funciones.qmd), las restricciones en [Ecuaciones e inecuaciones](ecuaciones-inecuaciones.qmd) y los procesos discretos en [Sucesiones y series elementales](sucesiones-series.qmd).
+La exposición y los ejemplos son una elaboración original para MGP. La factorización prima se fundamenta en [Números naturales](../numeros/numeros-naturales.qmd); las cantidades y unidades, en [Magnitudes, medición y unidades](../numeros/magnitudes-medicion-unidades.qmd). Las [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md) documentan la referencia local para esta ampliación. Las relaciones inversas se amplían en [Funciones](funciones.qmd), las restricciones en [Ecuaciones e inecuaciones](ecuaciones-inecuaciones.qmd) y los procesos discretos en [Sucesiones y series elementales](sucesiones-series.qmd).

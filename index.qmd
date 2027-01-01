@@ -1,92 +1,66 @@
 ---
-pagetitle: "Inicio"
-description: "Obra de referencia sobre matemática y conocimiento profesional para la enseñanza."
+pagetitle: "Matemática para Gañanes y Patanes"
+description: "Preguntas de la PAES resueltas y analizadas, con el contenido a mano para cuando necesites recordarlo."
+page-layout: full
+body-classes: mgp-ancha
+title-block-banner: false
 toc: false
 number-sections: false
 ---
 
-# Matemática para Gañanes y Patanes {.unnumbered}
+```{=html}
+<h1 class="mgp-nombre">Matemática para<br>Gañanes y Patanes</h1>
+<p class="mgp-bajada">Preguntas de la PAES resueltas y analizadas, con el contenido a mano para cuando necesites recordarlo. Es gratis y está abierto a todo profesor.</p>
 
-::: {.mgp-home-hero}
-## Matemática y conocimiento profesional para la enseñanza {.unnumbered}
+<section class="mgp-bloque" aria-labelledby="mgp-paes">
+<div class="mgp-encabezado">
+<h2 id="mgp-paes">Elige una prueba PAES, Admisión 2027</h2>
+<div class="mgp-leyenda"><span class="mgp-eje-0">Números</span><span class="mgp-eje-1">Álgebra y funciones</span><span class="mgp-eje-2">Geometría</span><span class="mgp-eje-3">Probabilidad y estadística</span></div>
+</div>
+<a class="mgp-prueba" href="contenidos/paes/index.html?prueba=M1+Invierno" aria-label="M1 Invierno, 65 preguntas: 22 de Números, 17 de Álgebra y funciones, 11 de Geometría, 15 de Probabilidad y estadística">
+<span class="mgp-prueba-nombre"><strong>M1 Invierno</strong>65 preguntas</span>
+<span class="mgp-prueba-barra"><span style="width:100%"><span class="mgp-eje-0" style="flex-grow:22">22</span><span class="mgp-eje-1" style="flex-grow:17">17</span><span class="mgp-eje-2" style="flex-grow:11">11</span><span class="mgp-eje-3" style="flex-grow:15">15</span></span></span>
+</a>
+<a class="mgp-prueba" href="contenidos/paes/index.html?prueba=M1+Regular" aria-label="M1 Regular, 45 preguntas: 19 de Números, 7 de Álgebra y funciones, 10 de Geometría, 9 de Probabilidad y estadística">
+<span class="mgp-prueba-nombre"><strong>M1 Regular</strong>45 preguntas</span>
+<span class="mgp-prueba-barra"><span style="width:69.2%"><span class="mgp-eje-0" style="flex-grow:19">19</span><span class="mgp-eje-1" style="flex-grow:7">7</span><span class="mgp-eje-2" style="flex-grow:10">10</span><span class="mgp-eje-3" style="flex-grow:9">9</span></span></span>
+</a>
+<a class="mgp-prueba" href="contenidos/paes/index.html?prueba=M2+Invierno" aria-label="M2 Invierno, 55 preguntas: 17 de Números, 18 de Álgebra y funciones, 9 de Geometría, 11 de Probabilidad y estadística">
+<span class="mgp-prueba-nombre"><strong>M2 Invierno</strong>55 preguntas</span>
+<span class="mgp-prueba-barra"><span style="width:84.6%"><span class="mgp-eje-0" style="flex-grow:17">17</span><span class="mgp-eje-1" style="flex-grow:18">18</span><span class="mgp-eje-2" style="flex-grow:9">9</span><span class="mgp-eje-3" style="flex-grow:11">11</span></span></span>
+</a>
+<a class="mgp-prueba" href="contenidos/paes/index.html?prueba=M2+Regular" aria-label="M2 Regular, 38 preguntas: 8 de Números, 16 de Álgebra y funciones, 6 de Geometría, 8 de Probabilidad y estadística">
+<span class="mgp-prueba-nombre"><strong>M2 Regular</strong>38 preguntas</span>
+<span class="mgp-prueba-barra"><span style="width:58.5%"><span class="mgp-eje-0" style="flex-grow:8">8</span><span class="mgp-eje-1" style="flex-grow:16">16</span><span class="mgp-eje-2" style="flex-grow:6">6</span><span class="mgp-eje-3" style="flex-grow:8">8</span></span></span>
+</a>
+</section>
 
-**MGP es una obra de referencia para profesores de matemática que conecta conocimiento matemático, enseñanza, resolución de problemas, currículo, evaluación e investigación.**
+<section class="mgp-bloque" aria-labelledby="mgp-contenidos">
+<h2 id="mgp-contenidos">O ve directo al contenido</h2>
+<div class="mgp-columnas">
+<div class="mgp-eje-0"><h3>Números</h3><ul>
+<li><a href="contenidos/libro/numeros/magnitudes-medicion-unidades.html">Magnitudes y unidades</a></li>
+<li><a href="contenidos/libro/numeros/numeros-naturales.html">Números naturales</a></li>
+<li><a href="contenidos/libro/numeros/numeros-enteros.html">Números enteros</a></li>
+<li><a href="contenidos/libro/numeros/numeros-racionales.html">Números racionales</a></li>
+<li><a href="contenidos/libro/numeros/numeros-reales.html">Números reales</a></li>
+<li><a href="contenidos/libro/numeros/razones-proporcionalidad.html">Razones y proporcionalidad</a></li>
+<li><a href="contenidos/libro/numeros/porcentajes.html">Porcentajes</a></li>
+</ul></div>
+<div class="mgp-eje-1"><h3>Álgebra y funciones</h3><ul>
+<li><a href="contenidos/libro/algebra/potencias-raices-logaritmos.html">Potencias, raíces y logaritmos</a></li>
+<li><a href="contenidos/libro/algebra/algebra-elemental.html">Álgebra elemental</a></li>
+<li><a href="contenidos/libro/algebra/ecuaciones-inecuaciones.html">Ecuaciones e inecuaciones</a></li>
+<li><a href="contenidos/libro/algebra/sucesiones-series.html">Sucesiones y series</a></li>
+<li><a href="contenidos/libro/algebra/funciones.html">Funciones</a></li>
+</ul></div>
+<div class="mgp-eje-2"><h3>Geometría</h3><p class="mgp-nota">Todavía sin capítulos</p></div>
+<div class="mgp-eje-3"><h3>Probabilidad y estadística</h3><ul>
+<li><a href="contenidos/libro/probabilidad/combinatoria-probabilidad.html">Combinatoria y probabilidad</a></li>
+<li><a href="contenidos/libro/estadistica/index.html">Estadística escolar</a></li>
+</ul></div>
+</div>
+</section>
 
-Su propósito es facilitar la consulta, recuperación y profundización de conocimientos que suelen encontrarse dispersos entre libros, artículos, documentos oficiales, evaluaciones y experiencias profesionales.
-:::
-
-## Alcance de la obra {.unnumbered}
-
-La arquitectura proyectada comprende cinco grandes dominios. Esta organización expresa el horizonte de MGP, no el estado actual de publicación.
-
-::: {.mgp-domain-grid}
-::: {.mgp-domain-card}
-### Conocimiento profesional y enseñanza
-
-Conocimiento docente, tareas, representaciones, argumentación, resolución de problemas, heurismos y análisis de errores.
-:::
-
-::: {.mgp-domain-card}
-### Matemática escolar
-
-Fundamentos y profundización de los contenidos matemáticos escolares, incluida la formación diferenciada.
-:::
-
-::: {.mgp-domain-card}
-### Fundamentos universitarios y aplicaciones
-
-Conocimientos que permiten fundamentar, recuperar y ampliar la matemática relevante para el trabajo profesional.
-:::
-
-::: {.mgp-domain-card}
-### Currículo, evaluación y desarrollo profesional
-
-Currículo chileno, PAES, SIMCE, END, ECEP, estándares y formación docente.
-:::
-
-::: {.mgp-domain-card}
-### Psicometría, observatorio e investigación
-
-Medición educativa, análisis de resultados y métodos para investigar evaluaciones, materiales y necesidades profesionales.
-:::
-:::
-
-## Contenido disponible {.unnumbered}
-
-MGP se encuentra en desarrollo. El contenido disponible sigue el orden de la [tabla de contenidos maestra](docs/tabla-contenidos-maestra.md) y se numera consecutivamente. La numeración pública es provisional y se ajustará al incorporar capítulos pendientes.
-
-::: {.published-toc}
-### Parte I. Matemática escolar para la enseñanza
-
-- [Capítulo 1. Magnitudes, medición y unidades](contenidos/libro/numeros/magnitudes-medicion-unidades.qmd)
-- [Capítulo 2. Números naturales](contenidos/libro/numeros/numeros-naturales.qmd)
-- [Capítulo 3. Números enteros](contenidos/libro/numeros/numeros-enteros.qmd)
-- [Capítulo 4. Números racionales](contenidos/libro/numeros/numeros-racionales.qmd)
-- [Capítulo 5. Números reales](contenidos/libro/numeros/numeros-reales.qmd)
-- [Capítulo 6. Razones y proporcionalidad](contenidos/libro/numeros/razones-proporcionalidad.qmd)
-- [Capítulo 7. Porcentajes](contenidos/libro/numeros/porcentajes.qmd)
-- [Capítulo 8. Potencias, raíces y logaritmos](contenidos/libro/algebra/potencias-raices-logaritmos.qmd)
-- [Capítulo 9. Álgebra elemental](contenidos/libro/algebra/algebra-elemental.qmd)
-- [Capítulo 10. Ecuaciones e inecuaciones](contenidos/libro/algebra/ecuaciones-inecuaciones.qmd)
-- [Capítulo 11. Sucesiones y series elementales](contenidos/libro/algebra/sucesiones-series.qmd)
-- [Capítulo 12. Funciones](contenidos/libro/algebra/funciones.qmd)
-- [Capítulo 13. Combinatoria y probabilidad](contenidos/libro/probabilidad/combinatoria-probabilidad.qmd)
-- [Capítulo 14. Estadística escolar](contenidos/libro/estadistica/index.qmd)
-
-### Parte II. Currículo, evaluación y desarrollo profesional
-
-- [Capítulo 15. Sistema curricular chileno](contenidos/curriculum/index.qmd)
-- [Capítulo 16. PAES de Matemática](contenidos/paes/index.qmd)
-:::
-
-## Colecciones disponibles {.unnumbered}
-
-- [Preguntas oficiales de PAES M1 Invierno — Admisión 2027](contenidos/paes/m1/admision-2027-invierno/index.qmd)
-- [Preguntas originales](contenidos/paes/m1/preguntas-originales/porcentajes.qmd)
-- [Problemas matemáticos](contenidos/universitario/estadistica/media-ponderada.qmd)
-
-## Consultar MGP {.unnumbered}
-
-Utiliza la búsqueda del sitio para localizar conceptos, pruebas y objetos, o abre la [tabla completa del contenido publicado](contenidos/index.qmd).
-
-[Qué es MGP y por qué existe →](acerca.qmd)
+<p class="mgp-cierre"><span>MGP es un proyecto independiente, sin afiliación con el DEMRE ni con la Universidad de Chile. SIMCE y otras evaluaciones se sumarán más adelante.</span> <a href="acerca.html">Conoce el proyecto</a></p>
+```

@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '3'
@@ -301,4 +300,4 @@ Cambiar el signo de un divisor no cambia la divisibilidad. El cero es múltiplo 
 
 ## Conexiones y procedencia
 
-Desarrolla el capítulo 28 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). Continúa [Números naturales](numeros-naturales.qmd) y prepara [Números racionales](numeros-racionales.qmd), [Potencias, raíces y logaritmos](../algebra/potencias-raices-logaritmos.qmd) y [Ecuaciones e inecuaciones](../algebra/ecuaciones-inecuaciones.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).
+Continúa [Números naturales](numeros-naturales.qmd) y prepara [Números racionales](numeros-racionales.qmd), [Potencias, raíces y logaritmos](../algebra/potencias-raices-logaritmos.qmd) y [Ecuaciones e inecuaciones](../algebra/ecuaciones-inecuaciones.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).

@@ -1,0 +1,76 @@
+---
+title: "Pregunta 9 · PAES M2 Regular — Admisión 2027"
+paes-question: 9
+knowledge-tag: "00KM"
+---
+
+Cada término de la secuencia $3$, $12$, $48$, $192$, ... se obtiene al multiplicar el término anterior por $4$. Para determinar la suma de los $n$ primeros términos de la secuencia se utiliza la siguiente expresión:
+
+$$
+3\cdot\frac{4^{n}-1}{4-1}
+$$
+
+¿Cuál de las siguientes expresiones es igual a la suma de los $n$ primeros términos de esta secuencia?
+
+::: {.answer-options}
+1. $2^{2n}-3$
+1. $3\cdot4^{(n-1)}$
+1. $2^{2n-1}$
+1. $2^{2n}-1$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+El denominador es $4-1=3$ y se simplifica con el factor $3$:
+
+$$
+3\cdot\frac{4^{n}-1}{3}=4^{n}-1
+$$
+
+Como $4=2^{2}$, se tiene $4^{n}=\left(2^{2}\right)^{n}=2^{2n}$. La suma es $2^{2n}-1$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con $n=2$: la suma es $3+12=15$. Las alternativas dan:
+
+- A: $2^{4}-3=13$.
+- B: $3\cdot4=12$.
+- C: $2^{3}=8$.
+- D: $2^{4}-1=15$.
+
+Solo D coincide.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Distribuye el $3$ en el numerador y luego simplifica solo el primer término: $\frac{3\cdot4^{n}-3}{3}$ pasa a ser $4^{n}-3$.
+- **B:** Entrega el término que ocupa el lugar $n$, no la suma de los $n$ primeros.
+- **C:** Ubica el $-1$ en el exponente, en lugar de restarlo a la potencia.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Potencias y raíces enésimas.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** progresión geométrica, suma, potencia de una potencia, simplificación.
+- **Teoría necesaria:** [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd) y [Sucesiones y series](../../../libro/algebra/sucesiones-series.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+La fórmula está dada, así que la pregunta mide manejo algebraico y no memoria. C y D se escriben casi igual: conviene pedir que se lean en voz alta.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 7, pregunta 9. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

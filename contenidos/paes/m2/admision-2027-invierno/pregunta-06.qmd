@@ -1,0 +1,59 @@
+---
+title: "Pregunta 6 · PAES M2 Invierno — Admisión 2027"
+paes-question: 6
+knowledge-tag: "00HV"
+---
+
+En una tienda se aplica un descuento del $20\,\%$ al precio original de un producto. Al notar que las ventas no aumentaron, se volvió a aplicar un descuento del $20\,\%$ sobre el nuevo precio.
+
+¿Por qué factor se debe multiplicar el precio original para obtener el precio final del producto?
+
+::: {.answer-options}
+1. Por $0.04$
+1. Por $0.40$
+1. Por $0.60$
+1. Por $0.64$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Cada descuento del $20\,\%$ deja el $80\,\%$ del precio, es decir, multiplica por $0.8$. Dos descuentos sucesivos multiplican por $0.8\cdot0.8=0.64$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con un precio de $100$. El primer descuento lo deja en $80$. El segundo descuenta $16$ y lo deja en $64$. El factor es $\frac{64}{100}=0.64$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Multiplica los porcentajes de descuento: $0.2\cdot0.2$.
+- **B:** Suma los descuentos y entrega lo descontado.
+- **C:** Suma los descuentos y los resta del total: $1-0.4$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Porcentaje.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** descuentos sucesivos, factor, base del porcentaje.
+- **Teoría necesaria:** [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+C aplica ambos descuentos al precio original, el error más común en porcentajes sucesivos. Es el mismo que busca corregir la frase "sobre el nuevo precio".
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 8, pregunta 6. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

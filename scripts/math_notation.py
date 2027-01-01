@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normaliza y valida la notación matemática compartida por QMD y TeX.
+"""Normaliza y valida la notación matemática de los archivos QMD.
 
 Uso:
     python scripts/math_notation.py           enumera los archivos por normalizar
@@ -76,11 +76,6 @@ SHARED_RULES = {
 QMD_RULES = {
     r"\\\(|\\\)": "use $...$ para matemática en línea",
     r"\\\[|\\\]": "use $$...$$ para matemática desplegada",
-    **SHARED_RULES,
-}
-TEX_RULES = {
-    r"\\(?:SI|si|num|qty|unit)\{": "use LaTeX estándar explícito",
-    r"\\usepackage(?:\[[^]]*\])?\{siunitx\}": "siunitx no está permitido",
     **SHARED_RULES,
 }
 
@@ -182,7 +177,7 @@ def normalize_math(body: str) -> str:
     body = NUMBER.sub(lambda m: format_number(m[0]), body)
     body = re.sub(r"\\(?:times|dot)(?=\s*10\s*\^)", r"\\cdot", body)
 
-    # Unidades y porcentajes. El espacio fino es común a HTML/MathJax y PDF/LaTeX.
+    # Unidades y porcentajes. Espacio fino en MathJax.
     body = re.sub(
         r"\\mathrm\{((?:[^{}]|\{[^{}]*\})*)\}",
         lambda m: rf"\mathrm{{{normalize_unit(m[1])}}}",
@@ -214,50 +209,17 @@ def normalize_qmd(text: str) -> str:
     return "".join(result)
 
 
-def normalize_tex(text: str) -> str:
-    """Reemplaza comandos de siunitx y normaliza el fragmento completo.
-
-    Los fragmentos PAES contienen también cantidades sin delimitadores.
-    """
-    text = re.sub(
-        r"\\SI\{(-?\d+(?:\.\d+)?)\}\[\\\$\]\{\}",
-        lambda m: rf"\${format_number(m[1])}",
-        text,
-    )
-    text = re.sub(
-        r"\\(?:SI|qty)\{([^{}]+)\}\{([^{}]+)\}",
-        lambda m: rf"{format_number(m[1])}\,\mathrm{{{m[2]}}}",
-        text,
-    )
-    text = re.sub(r"\\(?:si|unit)\{([^{}]+)\}", lambda m: rf"\mathrm{{{m[1]}}}", text)
-    text = re.sub(r"\\num\{([^{}]+)\}", lambda m: format_number(m[1]), text)
-    return normalize_math(text)
-
-
-# --- Órdenes ---------------------------------------------------------------
-
-
-def tex_fragments() -> list[Path]:
-    """Archivos TeX de contenido; excluye la configuración de includes/."""
-    includes = ROOT / "includes"
-    return [path for path in source_files(".tex") if not path.is_relative_to(includes)]
-
-
 def normalize(write: bool) -> int:
     """Enumera los archivos que cambiarían y, con `write`, los reescribe."""
     changed: list[Path] = []
-    for paths, transform in (
-        (source_files(".qmd"), normalize_qmd),
-        (tex_fragments(), normalize_tex),
-    ):
-        for path in paths:
-            old = path.read_text(encoding="utf-8-sig")
-            new = transform(old)
-            if new == old:
-                continue
-            changed.append(path)
-            if write:
-                path.write_text(new, encoding="utf-8", newline="\n")
+    for path in source_files(".qmd"):
+        old = path.read_text(encoding="utf-8-sig")
+        new = normalize_qmd(old)
+        if new == old:
+            continue
+        changed.append(path)
+        if write:
+            path.write_text(new, encoding="utf-8", newline="\n")
 
     action = "normalizados" if write else "por normalizar"
     print(f"Archivos {action}: {len(changed)}")
@@ -284,10 +246,6 @@ def check() -> int:
     errors = find_errors(
         source_files(".qmd"), QMD_RULES, normalize_qmd,
         "quedan números o magnitudes por normalizar",
-    )
-    errors += find_errors(
-        tex_fragments(), TEX_RULES, normalize_tex,
-        "queda notación matemática por normalizar",
     )
     if errors:
         print("\n".join(f"ERROR: {item}" for item in errors), file=sys.stderr)

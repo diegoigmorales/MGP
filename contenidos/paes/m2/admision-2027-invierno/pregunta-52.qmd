@@ -1,0 +1,64 @@
+---
+title: "Pregunta 52 · PAES M2 Invierno — Admisión 2027"
+paes-question: 52
+knowledge-tag: "00J5"
+---
+
+Se puede determinar que $\sqrt[n]{x}$ representa un número irracional, si se sabe que:
+
+- $(1)$ $x$ es un número primo y $n$ es un número entero positivo mayor que $1$.
+- $(2)$ $x\cdot n$ es un número impar.
+
+::: {.answer-options}
+1. $(1)$ por sí sola
+1. $(2)$ por sí sola
+1. Ambas juntas, (1) y (2)
+1. Cada una por sí sola, (1) ó (2)
+1. Se requiere información adicional
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave oficial del DEMRE.
+
+Con (1): si $\sqrt[n]{x}$ fuera racional, como $x$ es entero, la raíz tendría que ser un entero $k$ con $k^n=x$. Pero un número primo no es potencia de exponente mayor que $1$ de ningún entero. Entonces la raíz es irracional y (1) basta.
+
+Con (2): si $x=27$ y $n=3$, el producto es impar y $\sqrt[3]{27}=3$ es racional. Si $x=3$ y $n=3$, el producto también es impar y $\sqrt[3]{3}$ es irracional. Entonces (2) no basta.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se intenta refutar cada condición. Para (1) se buscan primos con raíz exacta y no aparecen, porque una raíz entera daría al número un divisor distinto de $1$ y de sí mismo. Para (2) basta un ejemplo con raíz exacta, como $x=27$ y $n=3$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Asocia los números impares con raíces no exactas.
+- **C:** Reconoce (1), pero cree que necesita descartar los casos pares, como $x=2$.
+- **D:** No busca un contraejemplo para (2).
+- **E:** Cree que se necesita el valor de $x$ o de $n$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Conjunto de los números reales.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** número irracional, número primo, raíz enésima, suficiencia de datos.
+- **Teoría necesaria:** [Números reales](../../../libro/numeros/numeros-reales.qmd) y [Potencias, raíces y logaritmos](../../../libro/algebra/potencias-raices-logaritmos.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** sí.
+
+Hay que decidir si la información basta, no calcular una raíz. En este formato, un contraejemplo descarta una condición y una demostración breve confirma la otra.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 45, pregunta 52. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

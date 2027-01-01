@@ -1,0 +1,74 @@
+---
+title: "Pregunta 55 · PAES M2 Regular — Admisión 2027"
+paes-question: 55
+knowledge-tag: "00LJ"
+---
+
+Un laboratorio de fertilidad está estudiando la efectividad de una prueba de embarazo. Para hacerlo, aplicó la prueba a un grupo de $N$ mujeres, de las cuales la mitad está embarazada.
+
+Si se selecciona a una mujer embarazada de este grupo al azar, se puede determinar la probabilidad de que su prueba de embarazo sea un positivo, si:
+
+- $(1)$ al seleccionar a una mujer al azar, la probabilidad de que esté embarazada y que su resultado sea un positivo es $0.4$.
+- $(2)$ se conoce la cantidad de mujeres embarazadas.
+
+::: {.answer-options}
+1. $(1)$ por sí sola
+1. $(2)$ por sí sola
+1. Ambas juntas, (1) y (2)
+1. Cada una por sí sola, (1) ó (2)
+1. Se requiere información adicional
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se pide una probabilidad condicional: que la prueba sea positiva, dado que la mujer está embarazada. El enunciado ya informa que la probabilidad de que esté embarazada es $0.5$.
+
+- **(1) por sí sola:** basta.
+
+$$
+P(\text{positivo}\mid\text{embarazada})=\frac{P(\text{embarazada y positivo})}{P(\text{embarazada})}=\frac{0.4}{0.5}=0.8
+$$
+
+- **(2) por sí sola:** no basta. Permite conocer $N$, pero no cuántas de las mujeres embarazadas obtuvieron un positivo.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa un grupo de $100$ mujeres, con $50$ embarazadas. Según (1), $40$ mujeres están embarazadas y tienen un resultado positivo.
+
+Entre las $50$ embarazadas, $40$ tienen un positivo: $\frac{40}{50}=0.8$. El resultado no cambia con otro valor de $N$, porque ambas cantidades crecen en la misma proporción.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Cree que basta conocer el tamaño del grupo de mujeres embarazadas.
+- **C:** Cree que se necesita la cantidad de embarazadas para convertir el $0.4$ en casos y no usa que son la mitad del grupo.
+- **D:** Reconoce que (1) basta, pero extiende la conclusión a (2).
+- **E:** Cree que faltan los resultados de las mujeres no embarazadas, que no influyen en lo pedido.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Probabilidad condicional.
+- **Habilidad principal:** Argumentar.
+- **Palabras clave:** probabilidad condicional, intersección, suficiencia de datos, prueba diagnóstica.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** C.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+El dato decisivo, «la mitad está embarazada», está en el enunciado y no en las condiciones. Quien lo pasa por alto siente que (1) queda incompleta y elige C.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 31, pregunta 55. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,8 @@
+---
+title: "SIMCE"
+description: "Esta sección se sumará más adelante."
+toc: false
+number-sections: false
+---
+
+MGP todavía no tiene preguntas del SIMCE. Mientras tanto, puedes consultar los [contenidos escolares](index.qmd), los [objetivos de aprendizaje por curso](curriculum/index.qmd) o las [preguntas de la PAES](paes/index.qmd).

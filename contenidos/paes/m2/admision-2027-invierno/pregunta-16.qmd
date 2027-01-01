@@ -1,0 +1,61 @@
+---
+title: "Pregunta 16 · PAES M2 Invierno — Admisión 2027"
+paes-question: 16
+knowledge-tag: "00I5"
+---
+
+Un objeto macizo flota si su densidad es menor que la del fluido en el que se encuentra.
+
+Considera que la densidad es el cociente entre la masa y el volumen de un objeto y que la densidad del agua es $1000\,\mathrm{kg\,m^{-3}}$.
+
+Si un objeto macizo tiene una masa de $p\,\mathrm{kg}$ y un volumen de $730\,000\,\mathrm{cm^3}$, ¿cuál de las siguientes inecuaciones representa únicamente todos los posibles valores de $p$ que permiten que el objeto flote en el agua?
+
+::: {.answer-options}
+1. $\dfrac{100p}{730\,000}<1000$
+1. $\dfrac{1000p}{730\,000}<1000$
+1. $\dfrac{10\,000p}{730\,000}<1000$
+1. $\dfrac{1\,000\,000p}{730\,000}<1000$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: D.** Clave oficial del DEMRE.
+
+Un metro cúbico tiene $100^3=1\,000\,000$ centímetros cúbicos, así que el volumen es $\frac{730\,000}{1\,000\,000}\,\mathrm{m^3}$. La densidad del objeto, en $\mathrm{kg\,m^{-3}}$, es $p$ dividido por ese volumen, $\frac{1\,000\,000p}{730\,000}$, y debe ser menor que $1000$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El volumen es $0.73\,\mathrm{m^3}$. Esa cantidad de agua tiene una masa de $730\,\mathrm{kg}$, por lo que el objeto flota si $p<730$. Al despejar cada inecuación, solo D entrega $p<730$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Usa la conversión de longitud: $1\,\mathrm{m}=100\,\mathrm{cm}$.
+- **B:** Usa $1000$ como factor; puede venir de la conversión entre litros y metros cúbicos.
+- **C:** Usa la conversión de área: $1\,\mathrm{m^2}=10\,000\,\mathrm{cm^2}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Ecuaciones e inecuaciones de primer grado.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** inecuación, densidad, conversión de unidades de volumen.
+- **Teoría necesaria:** [Magnitudes, medición y unidades](../../../libro/numeros/magnitudes-medicion-unidades.qmd) y [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+Las cuatro alternativas comparten la misma estructura y difieren en el factor de conversión. La pregunta mide sobre todo la conversión de unidades cúbicas.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 14, pregunta 16. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

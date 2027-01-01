@@ -1,0 +1,15 @@
+chapters:
+  - contenidos/libro/numeros/magnitudes-medicion-unidades.qmd
+  - contenidos/libro/numeros/numeros-naturales.qmd
+  - contenidos/libro/numeros/numeros-enteros.qmd
+  - contenidos/libro/numeros/numeros-racionales.qmd
+  - contenidos/libro/numeros/numeros-reales.qmd
+  - contenidos/libro/numeros/razones-proporcionalidad.qmd
+  - contenidos/libro/numeros/porcentajes.qmd
+  - contenidos/libro/algebra/potencias-raices-logaritmos.qmd
+  - contenidos/libro/algebra/algebra-elemental.qmd
+  - contenidos/libro/algebra/ecuaciones-inecuaciones.qmd
+  - contenidos/libro/algebra/sucesiones-series.qmd
+  - contenidos/libro/algebra/funciones.qmd
+  - contenidos/libro/probabilidad/combinatoria-probabilidad.qmd
+  - contenidos/libro/estadistica/index.qmd

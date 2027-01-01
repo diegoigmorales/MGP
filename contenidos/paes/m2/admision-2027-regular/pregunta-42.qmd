@@ -1,0 +1,105 @@
+---
+title: "Pregunta 42 · PAES M2 Regular — Admisión 2027"
+paes-question: 42
+knowledge-tag: "00L9"
+---
+
+A partir de una encuesta aplicada a algunos cursos de un establecimiento, se obtuvo la siguiente información:
+
+- Un $22\,\%$ de los estudiantes no leyó ningún libro en las vacaciones de invierno.
+- $\dfrac{18}{100}$ de los estudiantes leyeron más de dos libros en las vacaciones de invierno.
+- $30$ estudiantes leyeron $1$ o $2$ libros en las vacaciones de invierno.
+
+Si solo una de las siguientes tablas representa la información entregada, ¿cuál es?
+
+::: {.answer-options}
+1.  Cantidad de libros leídos durante las vacaciones de invierno
+
+    | Cantidad de libros | Frecuencia |
+    |---|---:|
+    | $0$ | $12$ |
+    | $1$ | $20$ |
+    | $2$ | $10$ |
+    | Más de dos | $12$ |
+
+1.  Cantidad de libros leídos durante las vacaciones de invierno
+
+    | Cantidad de libros | Frecuencia |
+    |---|---:|
+    | $0$ | $11$ |
+    | $1$ | $18$ |
+    | $2$ | $12$ |
+    | Más de dos | $9$ |
+
+1.  Cantidad de libros leídos durante las vacaciones de invierno
+
+    | Cantidad de libros | Frecuencia |
+    |---|---:|
+    | $0$ | $22$ |
+    | $1$ | $10$ |
+    | $2$ | $20$ |
+    | Más de dos | $22$ |
+
+1.  Cantidad de libros leídos durante las vacaciones de invierno
+
+    | Cantidad de libros | Frecuencia |
+    |---|---:|
+    | $0$ | $22$ |
+    | $1$ | $9$ |
+    | $2$ | $21$ |
+    | Más de dos | $48$ |
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Los $30$ estudiantes que leyeron $1$ o $2$ libros son el $100-22-18=60\,\%$ del total. Entonces el total es:
+
+$$
+30:0.60=50
+$$
+
+No leyeron ningún libro $0.22\cdot50=11$ estudiantes, y más de dos, $0.18\cdot50=9$. La tabla B tiene esas frecuencias y además $18+12=30$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Las cuatro tablas suman $30$ entre $1$ y $2$ libros, así que ese dato no sirve para elegir. Se revisan los totales:
+
+- A: el total es $54$ y las frecuencias extremas son iguales, pero $22\,\%$ y $18\,\%$ son distintos.
+- C: las frecuencias extremas también son iguales.
+- D: el total es $100$ y más de dos libros corresponde al $48\,\%$.
+- B: el total es $50$, con $\frac{11}{50}=22\,\%$ y $\frac{9}{50}=18\,\%$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Comprueba los $30$ estudiantes y el $22\,\%$, que es cercano a $\frac{12}{54}$, pero no el último grupo.
+- **C:** Lee el $22\,\%$ como $22$ estudiantes y no revisa el grupo de más de dos libros.
+- **D:** Lee el $22\,\%$ como $22$ estudiantes, supone un total de $100$ y completa con $48$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Tablas, gráficos y promedio.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** frecuencia absoluta, frecuencia relativa, porcentaje, total.
+- **Teoría necesaria:** [Estadística](../../../libro/estadistica/index.qmd) y [Porcentajes](../../../libro/numeros/porcentajes.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** D.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+El total no está dado y hay que deducirlo del grupo restante. D parece consistente porque suma $100$, lo que puede confundirse con sumar $100\,\%$.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 23, pregunta 42. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

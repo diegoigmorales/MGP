@@ -1,0 +1,69 @@
+---
+title: "Pregunta 50 · PAES M2 Invierno — Admisión 2027"
+paes-question: 50
+knowledge-tag: "00J3"
+---
+
+Un grupo de cinco personas está compuesto por tres niños y dos adultos. Este grupo se quiere tomar una fotografía en alguna de las poses de la figura.
+
+::: {.text-center}
+![](figuras/pregunta-50-figura-1.png){fig-alt="Poses para la fotografía" width=88%}
+:::
+
+¿De cuántas formas distintas se pueden ordenar para tomarse la fotografía?
+
+::: {.answer-options}
+1. $2\cdot3!$
+1. $4\cdot3!$
+1. $2\cdot6!$
+1. $4\cdot6!$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+En la pose 1, los adultos están en los extremos y los tres niños en el centro. En la pose 2 se alternan: niño, adulto, niño, adulto y niño.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+En cada pose, los lugares de los adultos y de los niños están fijos. Los dos adultos se ordenan de $2!=2$ formas y los tres niños, de $3!$ formas. Cada pose permite $2\cdot3!$ órdenes. Como hay dos poses, el total es $2\cdot(2\cdot3!)=4\cdot3!$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuenta lugar por lugar en la pose 1: $2$ opciones para el primer adulto, $3$, $2$ y $1$ para los niños, y $1$ para el segundo adulto. Son $12$ órdenes. La pose 2 también permite $12$. El total es $24$, igual a $4\cdot3!=4\cdot6$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Cuenta una sola pose, o cuenta las dos poses y olvida el orden de los adultos.
+- **C:** Multiplica los factoriales como $2!\cdot3!=6!$ y luego considera las dos poses.
+- **D:** No se reconoce una ruta clara; conserva el factor $4$ y usa $6!$ en lugar de $3!$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Permutación y combinatoria.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** permutación, factorial, principio multiplicativo, principio aditivo.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A se alcanza por dos caminos distintos, ambos con un solo olvido. C y D se descartan con una estimación: cinco personas solo admiten $5!=120$ órdenes en total.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 43, pregunta 50. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

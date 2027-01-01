@@ -1,0 +1,59 @@
+---
+title: "Pregunta 49 · PAES M2 Invierno — Admisión 2027"
+paes-question: 49
+knowledge-tag: "00J2"
+---
+
+El centro de estudiantes de un colegio quiere tener un comité conformado por dos personas, escogiéndolas de entre todas las personas que forman parte del centro de estudiantes.
+
+Si se sabe que se pueden formar en total $21$ comités diferentes, ¿cuántas personas en total conforman el centro de estudiantes?
+
+::: {.answer-options}
+1. $210$
+1. $42$
+1. $7$
+1. $6$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+En un comité no importa el orden, así que con $n$ personas se forman $\binom{n}{2}=\frac{n(n-1)}{2}$ comités. Entonces $\frac{n(n-1)}{2}=21$ y $n(n-1)=42=7\cdot6$. Por lo tanto, $n=7$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se cuenta de manera ordenada. Con $7$ personas, la primera puede formar pareja con $6$, la segunda con $5$ nuevas, y así hasta $1$: $6+5+4+3+2+1=21$. Con $6$ personas serían solo $15$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Calcula los pares que se forman con $21$ personas, $\binom{21}{2}=210$; invierte el dato y la incógnita.
+- **B:** Calcula $21\cdot2$, el producto $n(n-1)$, y lo toma como respuesta.
+- **D:** Resuelve $n(n-1)=42$ y elige el factor menor.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Permutación y combinatoria.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** combinación, comité, ecuación cuadrática, conteo inverso.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+Se entrega el resultado de la combinación y se pide el total de personas. A es la respuesta de quien reconoce la fórmula y la aplica en el sentido habitual.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 42, pregunta 49. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

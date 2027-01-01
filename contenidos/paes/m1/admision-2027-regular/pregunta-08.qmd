@@ -1,0 +1,67 @@
+---
+title: "Pregunta 8 · PAES M1 Regular — Admisión 2027"
+paes-question: 8
+knowledge-tag: "00JG"
+---
+
+Una empresa se dedica al arriendo de mesas y sillas para eventos.
+
+Para calcular el presupuesto para sus clientes, la empresa utiliza la expresión $600s+2500m+t$, tal que $s$ es la cantidad de sillas, $m$ es la cantidad de mesas y $t$ es el costo por traslado e instalación.
+
+Uno de sus clientes solicita el arriendo de $250$ sillas y $18$ mesas, con un costo por traslado e instalación de $\$68\,500$.
+
+¿Cuál es el presupuesto presentado al cliente por esta empresa?
+
+::: {.answer-options}
+1. $\$195\,000$
+1. $\$263\,500$
+1. $\$635\,800$
+1. $\$704\,300$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se reemplaza $s=250$, $m=18$ y $t=68\,500$:
+
+$$
+600\cdot250+2500\cdot18+68\,500=150\,000+45\,000+68\,500=263\,500
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se estima y se descarta. Las sillas cuestan $\$150\,000$ y las mesas, menos de $2500\cdot20=50\,000$ pesos. Con el traslado, el total queda por debajo de $\$268\,500$ y por sobre $\$218\,500$. Solo B está en ese rango.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Omite el costo por traslado e instalación.
+- **C:** Intercambia sillas y mesas, $600\cdot18+2500\cdot250$, y además omite el traslado.
+- **D:** Intercambia sillas y mesas, y suma correctamente el traslado.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Expresiones algebraicas.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** sustituir, expresión algebraica, costo fijo, presupuesto.
+- **Teoría necesaria:** [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** baja. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+A entrega un resultado intermedio. C y D revelan una asignación equivocada de las variables, un error distinto que conviene tratar por separado.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 7, pregunta 8. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

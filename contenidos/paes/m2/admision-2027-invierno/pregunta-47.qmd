@@ -1,0 +1,75 @@
+---
+title: "Pregunta 47 · PAES M2 Invierno — Admisión 2027"
+paes-question: 47
+knowledge-tag: "00J0"
+---
+
+En una superficie de área $S$, la probabilidad de que un dardo acierte en una región totalmente incluida en la región de área $S$ se puede calcular como $\dfrac{A}{S}$, tal que $A$ es el área de la región incluida.
+
+Considera dos círculos, cada uno de área $M$, de modo que la superficie de la intersección tiene un área $Q$, tal como se representa en la figura adjunta.
+
+::: {.text-center}
+![](figuras/pregunta-47-figura-1.png){fig-alt="Intersección de círculos" width=51%}
+:::
+
+En la superficie formada por los dos círculos, ¿cuál es la probabilidad de que un dardo no acierte en la intersección?
+
+::: {.answer-options}
+1. $\dfrac{M-Q}{M}$
+1. $2\cdot\left(\dfrac{M-Q}{M}\right)$
+1. $2\cdot\left(\dfrac{M-Q}{2M-Q}\right)$
+1. $2\cdot\left(\dfrac{M-Q}{2M-2Q}\right)$
+:::
+
+::: {.callout-note collapse="true"}
+### Datos de la figura
+
+Dos círculos iguales que se superponen en parte; la región común está sombreada con un tono más oscuro.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+Al sumar las áreas de los círculos, la intersección se cuenta dos veces. El área total es $2M-Q$. La región fuera de la intersección está formada por dos partes de área $M-Q$, es decir, $2(M-Q)$. La probabilidad es $2\cdot\left(\frac{M-Q}{2M-Q}\right)$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se usa el complemento. La probabilidad de acertar en la intersección es $\frac{Q}{2M-Q}$. Entonces:
+
+$$
+1-\frac{Q}{2M-Q}=\frac{2M-2Q}{2M-Q}=2\cdot\left(\frac{M-Q}{2M-Q}\right)
+$$
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Considera un solo círculo.
+- **B:** Duplica el resultado de un círculo sin actualizar el área total; puede superar $1$.
+- **D:** Resta la intersección dos veces en el total; la expresión siempre vale $1$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Reglas de las probabilidades.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** probabilidad geométrica, unión, intersección, complemento.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+Revisar si la expresión tiene sentido como probabilidad descarta B y D. A parece razonable porque los círculos son iguales, pero el total de referencia es la unión.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 41, pregunta 47. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

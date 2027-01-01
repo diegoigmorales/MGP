@@ -1,0 +1,67 @@
+---
+title: "Pregunta 21 · PAES M2 Regular — Admisión 2027"
+paes-question: 21
+knowledge-tag: "00KW"
+---
+
+Una persona vendió $36$ artículos de un mismo tipo. Para calcular el ingreso total obtenido por la venta, solo debe multiplicar el precio de un artículo por $36$, pero por error al digitar en la calculadora, multiplica por $63$. Debido a esto, al comparar el monto obtenido con el dinero total que recibió por la venta, llega a la conclusión de que le faltan $\$378\,000$.
+
+¿Cuál es el monto real correspondiente a los ingresos por venta?
+
+::: {.answer-options}
+1. $\$216\,000$
+1. $\$504\,000$
+1. $\$594\,000$
+1. $\$1\,386\,000$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Sea $p$ el precio de un artículo. El monto erróneo supera al real en $\$378\,000$:
+
+$$
+63p-36p=378\,000 \quad\Rightarrow\quad 27p=378\,000 \quad\Rightarrow\quad p=14\,000
+$$
+
+El ingreso real es $36\cdot14\,000=\$504\,000$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+La diferencia corresponde a $27$ artículos y el ingreso real, a $36$. Su razón es $\frac{36}{27}=\frac{4}{3}$.
+
+Entonces el ingreso real es $378\,000\cdot\frac{4}{3}=\$504\,000$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Toma los $\$378\,000$ como el monto erróneo completo: obtiene $p=378\,000:63=6000$ y calcula $36\cdot6000$.
+- **C:** Parte del mismo error de A y luego suma los $\$378\,000$ a los $\$216\,000$.
+- **D:** Obtiene bien el precio de $\$14\,000$, pero lo multiplica por $63+36=99$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Ecuaciones e inecuaciones de primer grado.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** diferencia, precio unitario, ecuación, ingreso.
+- **Teoría necesaria:** [Ecuaciones e inecuaciones](../../../libro/algebra/ecuaciones-inecuaciones.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Lo decisivo es interpretar «le faltan»: es una diferencia entre dos montos, no uno de ellos. A y C provienen de la lectura equivocada.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 12, pregunta 21. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

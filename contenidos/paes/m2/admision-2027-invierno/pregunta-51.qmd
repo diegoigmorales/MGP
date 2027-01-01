@@ -1,0 +1,63 @@
+---
+title: "Pregunta 51 · PAES M2 Invierno — Admisión 2027"
+paes-question: 51
+knowledge-tag: "00J4"
+---
+
+Un laboratorio lleva a cabo el proceso de extracción de ADN en plantas chilenas. El proceso de extracción se considera exitoso si el ADN cumple con ciertos criterios de calidad luego de su extracción.
+
+Si se realizan $10$ extracciones independientes entre sí y la probabilidad de que una extracción de ADN **no** cumpla con los criterios de calidad durante la extracción es $0.2$, ¿cuál es la probabilidad de obtener exactamente $7$ extracciones exitosas?
+
+::: {.answer-options}
+1. $\dbinom{10}{7}0.2^7\cdot0.8^3$
+1. $\dbinom{10}{7}7^{0.2}\cdot3^{0.8}$
+1. $\dbinom{10}{7}0.8^7\cdot0.2^3$
+1. $\dbinom{10}{7}7^{0.8}\cdot3^{0.2}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: C.** Clave oficial del DEMRE.
+
+Si la probabilidad de no cumplir es $0.2$, la de éxito es $0.8$. La cantidad de éxitos sigue una distribución $\operatorname{Binomial}(10,0.8)$. Para $7$ éxitos y $3$ fracasos:
+
+$$
+P(X=7)=\binom{10}{7}0.8^7\cdot0.2^3
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se construye un caso. Que las primeras $7$ sean exitosas y las $3$ últimas no lo sean tiene probabilidad $0.8^7\cdot0.2^3$, por la independencia. Cualquier otra ubicación de los $7$ éxitos tiene la misma probabilidad y hay $\binom{10}{7}$ ubicaciones.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Usa $0.2$ como probabilidad de éxito y no atiende al "no" del enunciado.
+- **B:** Comete ese error e intercambia bases y exponentes.
+- **D:** Identifica bien el éxito, pero intercambia bases y exponentes.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Modelos probabilísticos.
+- **Habilidad principal:** Modelar.
+- **Palabras clave:** distribución binomial, éxito, independencia, complemento.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+A domina el modelo y usa el dato tal como aparece. B y D entregan valores mayores que $1$, que no pueden ser probabilidades.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 44, pregunta 51. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

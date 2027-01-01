@@ -1,0 +1,63 @@
+---
+title: "Pregunta 3 · PAES M2 Invierno — Admisión 2027"
+paes-question: 3
+knowledge-tag: "00HS"
+---
+
+Considera el número $\mathrm{A}=pq$, tal que $p$ es el dígito de las decenas y $q$ es el dígito de las unidades; y el número $\mathrm{B}=p.\overline{q}$, tal que $p$ es el dígito de las unidades y $q$ es el dígito decimal periódico.
+
+¿Cuál de las siguientes expresiones representa al número $\mathrm{A}-\mathrm{B}$?
+
+::: {.answer-options}
+1. $\dfrac{79p+10q}{9}$
+1. $\dfrac{81p+8q}{9}$
+1. $\dfrac{100p+9q}{9}$
+1. $\dfrac{30p+11q}{9}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: B.** Clave oficial del DEMRE.
+
+Aquí $pq$ es la escritura de un número de dos cifras, no un producto: $\mathrm{A}=10p+q$. Por otra parte, $\mathrm{B}=p+\frac{q}{9}$. Entonces:
+
+$$
+\mathrm{A}-\mathrm{B}=10p+q-p-\frac{q}{9}=9p+\frac{8q}{9}=\frac{81p+8q}{9}
+$$
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se prueba con dígitos. Si $p=1$ y $q=9$, entonces $\mathrm{A}=19$ y $\mathrm{B}=1.\overline{9}=2$, con diferencia $17$. Las expresiones entregan $\frac{169}{9}$, $\frac{153}{9}=17$, $\frac{181}{9}$ y $\frac{129}{9}$. Solo B coincide.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **A:** Puede venir de un error de signos al restar la fracción de $\mathrm{B}$; no se reconoce una ruta única.
+- **C:** Conserva $9q$, lo que indica que la parte periódica no se restó.
+- **D:** No se reconoce una ruta clara hacia esta expresión.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números.
+- **Contenido:** Enteros y racionales.
+- **Habilidad principal:** Representar.
+- **Palabras clave:** valor posicional, decimal periódico, fracción generatriz.
+- **Teoría necesaria:** [Números racionales](../../../libro/numeros/numeros-racionales.qmd) y [Álgebra elemental](../../../libro/algebra/algebra-elemental.qmd).
+- **Dificultad estimada:** alta. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** A.
+- **Se considera en el puntaje:** sí.
+
+Hay que escribir dos numerales en forma algebraica y operar con ellos. Sustituir dígitos permite evitar el álgebra y es una estrategia útil para quien domina el decimal periódico.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 6, pregunta 3. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

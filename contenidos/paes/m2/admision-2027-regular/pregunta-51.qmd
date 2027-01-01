@@ -1,0 +1,69 @@
+---
+title: "Pregunta 51 · PAES M2 Regular — Admisión 2027"
+paes-question: 51
+knowledge-tag: "00LF"
+---
+
+En una empresa, los sueldos se modelan mediante una distribución normal con media $\$1\,000\,000$ y desviación estándar $\$300\,000$.
+
+¿Cuál es el porcentaje aproximado de sueldos entre $\$400\,000$ y $\$700\,000$?
+
+::: {.answer-options}
+1. $14\,\%$
+1. $27\,\%$
+1. $34\,\%$
+1. $48\,\%$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Alternativa correcta: A.** Clave calculada por MGP; el DEMRE aún no publica la oficial.
+
+Se mide la distancia a la media en desviaciones estándar:
+
+$$
+\frac{700\,000-1\,000\,000}{300\,000}=-1,\qquad \frac{400\,000-1\,000\,000}{300\,000}=-2
+$$
+
+En una distribución normal, cerca del $68\,\%$ de los datos está a menos de una desviación estándar de la media y cerca del $95\,\%$, a menos de dos.
+
+Entre una y dos desviaciones, a ambos lados, está el $95-68=27\,\%$. Por simetría, a un solo lado está la mitad: $13.5\,\%$, que se aproxima a $14\,\%$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Se trabaja solo con la mitad izquierda de la curva. Entre la media y dos desviaciones hacia abajo está el $95:2=47.5\,\%$; entre la media y una desviación, el $68:2=34\,\%$.
+
+La diferencia es $47.5-34=13.5\,\%$, cercana a $14\,\%$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+Error probable detrás de cada alternativa incorrecta:
+
+- **B:** Calcula $95-68=27$ y no divide por $2$. Incluye también los sueldos entre $\$1\,300\,000$ y $\$1\,600\,000$.
+- **C:** Entrega el porcentaje entre $\$700\,000$ y la media, que es la mitad de $68\,\%$.
+- **D:** Entrega el porcentaje entre $\$400\,000$ y la media, que es cerca de la mitad de $95\,\%$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Modelos probabilísticos.
+- **Habilidad principal:** Resolver problemas.
+- **Palabras clave:** distribución normal, desviación estándar, simetría, regla empírica.
+- **Teoría necesaria:** [Combinatoria y probabilidad](../../../libro/probabilidad/combinatoria-probabilidad.qmd) y [Estadística](../../../libro/estadistica/index.qmd).
+- **Dificultad estimada:** media. Es un juicio de MGP, no un parámetro calibrado.
+- **Distractor que se espera más competitivo:** B.
+- **Se considera en el puntaje:** por confirmar con el clavijero oficial.
+
+Los cuatro porcentajes aparecen en el desarrollo correcto, así que reconocer los números no basta. Un dibujo de la curva con el intervalo sombreado ayuda a elegir.
+
+[Cómo leer este análisis](analisis-irt.qmd)
+:::
+
+**Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 28, pregunta 51. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

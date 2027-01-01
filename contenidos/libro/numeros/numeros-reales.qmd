@@ -12,7 +12,6 @@ format:
     - 0
     - 0
     - 0
-  pdf: default
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '5'
@@ -295,4 +294,4 @@ La definición y las leyes de exponentes se desarrollan en [Potencias, raíces y
 
 ## Conexiones y procedencia
 
-Desarrolla el capítulo 30 de la [tabla maestra](../../../docs/tabla-contenidos-maestra.md). Se conecta con [Racionales](numeros-racionales.qmd), [Magnitudes y medición](magnitudes-medicion-unidades.qmd), [Ecuaciones e inecuaciones](../algebra/ecuaciones-inecuaciones.qmd) y [Funciones](../algebra/funciones.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).
+Se conecta con [Racionales](numeros-racionales.qmd), [Magnitudes y medición](magnitudes-medicion-unidades.qmd), [Ecuaciones e inecuaciones](../algebra/ecuaciones-inecuaciones.qmd) y [Funciones](../algebra/funciones.qmd). Redacción y ejemplos originales; [Fuentes consultadas](../../../docs/referencias-numeros-medicion.md).
