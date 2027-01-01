@@ -1,0 +1,73 @@
+---
+title: "Cómo leer el análisis"
+description: "Cómo se estiman la dificultad y los errores probables de las preguntas PAES, y cuáles son los límites de ese análisis."
+toc: true
+number-sections: false
+---
+
+La teoría de respuesta al ítem (IRT, por su sigla en inglés) relaciona la habilidad de una persona con la probabilidad de que responda bien una pregunta. Esta página explica cómo se usa esa idea en el análisis de cada ejercicio. Los resultados están en la página de cada prueba: [M1 Invierno](m1/admision-2027-invierno/index.qmd), [M1 Regular](m1/admision-2027-regular/index.qmd), [M2 Invierno](m2/admision-2027-invierno/index.qmd) y [M2 Regular](m2/admision-2027-regular/index.qmd).
+
+::: {.callout-important}
+### Qué es un juicio de MGP
+
+La dificultad estimada, el error probable detrás de cada alternativa, el distractor más competitivo y la clasificación por contenido y habilidad son juicios de MGP. Ninguna estimación es un parámetro calibrado. Cada prueba indica de dónde vienen sus claves.
+:::
+
+## El modelo de la PAES
+
+El [informe técnico de DEMRE](https://portaldemre.demre.cl/investigacion/documentos/informes/informe-tecnico-paes-capitulo-04.pdf) señala que la PAES usa el modelo de Rasch:
+
+$$
+P(\theta)=\frac{e^{\theta-\delta}}{1+e^{\theta-\delta}}
+$$
+
+Aquí $\theta$ es la habilidad de la persona y $\delta$ es la dificultad de la pregunta. Ambas se expresan en la misma escala.
+
+| $\theta-\delta$ | Situación | Probabilidad de acertar |
+|-----------:|--------------------------------|---------------:|
+| $-2$ | La pregunta es muy difícil para la persona | $0.12$ |
+| $-1$ | La pregunta es algo difícil | $0.27$ |
+| $0$ | Habilidad y dificultad coinciden | $0.50$ |
+| $1$ | La pregunta es algo fácil | $0.73$ |
+| $2$ | La pregunta es muy fácil | $0.88$ |
+
+Tres consecuencias ayudan a leer el análisis:
+
+- El modelo estima solo la dificultad de cada pregunta. No estima una discriminación propia ni un parámetro de azar.
+- Una pregunta informa más sobre las personas cuya habilidad es cercana a su dificultad, porque $P(1-P)$ es máximo cuando $P=0.5$.
+- Todas las preguntas consideradas valen lo mismo en el puntaje, aunque su dificultad sea distinta.
+
+## Cómo se analizan los errores
+
+El modelo de Rasch distingue solo entre respuesta correcta e incorrecta. No dice qué alternativa incorrecta se elige. Para estudiar eso se observa cuántas personas marcan cada alternativa en distintos niveles de habilidad. En una pregunta que funciona bien, la clave se elige más a medida que aumenta la habilidad y los distractores se eligen menos.
+
+En cada ejercicio, el análisis propone qué error lleva a cada distractor y en qué niveles se espera que atraiga respuestas. Son hipótesis que se pueden comprobar con datos. Cuando no se reconoce una ruta clara hacia una alternativa, se dice expresamente.
+
+Algunos distractores de preguntas distintas parecen responder al mismo error. Cada prueba los reúne en una tabla, porque esos grupos sirven para diagnosticar mejor que una pregunta aislada.
+
+## Cómo se estima la dificultad
+
+La dificultad estimada considera la cantidad de pasos, la carga de lectura, la presencia de distractores que contienen razonamiento parcialmente correcto y la posibilidad de resolver probando alternativas. Se resume en tres niveles:
+
+- **Baja:** uno o dos pasos directos y distractores fáciles de descartar.
+- **Media:** hay que elegir los datos, coordinar pasos o superar un error frecuente.
+- **Alta:** hay que coordinar varias condiciones o razonar de manera inversa.
+
+## Cómo calibrar estas estimaciones
+
+Para reemplazar los juicios por estadísticas se necesitan respuestas reales:
+
+1. Reunir la alternativa marcada por cada persona en cada pregunta, sin datos que la identifiquen.
+2. Calcular el porcentaje de acierto y la frecuencia de cada alternativa por nivel de puntaje.
+3. Ajustar el modelo de Rasch para estimar $\delta$ y revisar el ajuste de cada pregunta.
+4. Comparar los resultados con las hipótesis del análisis y corregir las que no se cumplan.
+
+Los datos pueden provenir de una aplicación propia o de una solicitud a DEMRE. Con un curso se pueden revisar los errores frecuentes. Para obtener dificultades estables se necesita una muestra mucho mayor, habitualmente de cientos de personas. Las dificultades de un grupo propio, además, no quedan en la escala oficial.
+
+## Fuentes
+
+- DEMRE, [informe técnico PAES, capítulo 4: procesamiento y análisis de datos](https://portaldemre.demre.cl/investigacion/documentos/informes/informe-tecnico-paes-capitulo-04.pdf).
+
+Los cuadernillos y clavijeros se citan en la página de cada prueba.
+
+[Volver a PAES](index.qmd)

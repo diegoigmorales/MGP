@@ -1,0 +1,20 @@
+---
+title: "Progresión curricular"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+## 1.º a 6.º básico
+
+- [Anexo 1 · Objetivos de aprendizaje de las Habilidades](fuente:programa-1#page=164)
+- [Anexo 2 · Objetivos de aprendizaje de los Ejes temáticos](fuente:programa-1#page=168)
+
+## 7.º básico a 2.º medio
+
+- [Anexo 2 · Progresión de Habilidades de 7° Básico a 2° Medio](fuente:programa-7#page=214)
+- [Anexo 3 · Progresión de Objetivos de Aprendizaje Temáticos de 7° BÁSICO A 2° MEDIO](fuente:programa-7#page=218)
+
+{{< include _visor.qmd >}}

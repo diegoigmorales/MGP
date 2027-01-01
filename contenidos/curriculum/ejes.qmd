@@ -1,19 +1,84 @@
 ---
+title: Ejes y progresión
+description: Cómo se organizan los conocimientos y cómo avanzan de un curso a otro.
 number-sections: false
+body-classes: mgp-ejes mgp-curriculo
 toc: false
-title: Ejes y materias
 mgp-linked-section: true
+aliases:
+- /contenidos/curriculum/progresion.html
 ---
 
+::: {.mgp-ir}
+[Números](#números) [Álgebra y funciones](#álgebra-y-funciones) [Geometría](#geometría) [Probabilidad y estadística](#probabilidad-y-estadística) [Por etapa](#por-etapa) [Progresión](#progresion)
+:::
 
-
-## Ejes escolares y PAES
+De 7.º básico a 2.º medio hay cuatro ejes, los mismos de la PAES. Las descripciones son citas de las [Bases Curriculares de 7.º básico a 2.º medio, pp. 101](fuente:bases-media#page=101) y [102](fuente:bases-media#page=102).
 
 ::: {.knowledge-object #tag-0000 tag="0000" type="materia" title="Números"}
-### Números
+## Números {.mgp-eje-0}
 
-Comprende sistemas numéricos, razones, proporciones, porcentajes, potencias y raíces, según el nivel curricular correspondiente.
+En este eje, las y los estudiantes trabajan la comprensión de nuevos números y las operaciones entre ellos.
 :::
+
+[Capítulos de Números](../index.qmd#números) · [Preguntas por eje](../paes/index.qmd)
+
+## Álgebra y funciones {.mgp-eje-1}
+
+En este eje, se espera que los y las estudiantes comprendan la importancia del lenguaje algebraico para expresarse en matemática y las posibilidades que ese lenguaje les ofrece.
+
+[Capítulos de Álgebra y funciones](../index.qmd#álgebra-y-funciones) · [Preguntas por eje](../paes/index.qmd)
+
+## Geometría {.mgp-eje-2}
+
+En este eje, se espera que las y los estudiantes desarrollen sus capacidades espaciales y que entiendan que ellas les permiten comprender el espacio y sus formas.
+
+Capítulos en preparación · [Preguntas por eje](../paes/index.qmd)
+
+## Probabilidad y estadística {.mgp-eje-3}
+
+Este eje responde a la necesidad de que todos los y todas las estudiantes aprendan a realizar análisis, inferencias y obtengan información a partir de datos estadísticos.
+
+[Capítulos de Probabilidad y estadística](../index.qmd#probabilidad-y-estadística) · [Preguntas por eje](../paes/index.qmd)
+
+## Ejes por etapa {#por-etapa}
+
+**1.º a 6.º básico**
+
+- Números y operaciones
+- Patrones y álgebra
+- Geometría
+- Medición
+- Datos y probabilidades
+
+[Bases de 1.º a 6.º básico, p. 220](fuente:bases-basica#page=220) · [Programa de 1.º básico, p. 35](fuente:programa-1#page=35)
+
+**7.º básico a 2.º medio**
+
+> En este ciclo, los conocimientos se organizan en cuatro ejes temáticos: Números, Álgebra y funciones, Geometría y Probabilidad y estadística.
+
+[Bases de 7.º básico a 2.º medio, p. 101](fuente:bases-media#page=101)
+
+**3.º y 4.º medio**
+
+Los objetivos se organizan por unidades: [3.º medio](objetivos.qmd#oa-tercero-medio) y [4.º medio](objetivos.qmd#oa-cuarto-medio).
+
+## Progresión entre cursos {#progresion}
+
+El Ministerio muestra en estos anexos cómo avanza cada habilidad y cada eje:
+
+- 1.º a 6.º básico: [habilidades, p. 164](fuente:programa-1#page=164) y [ejes temáticos, p. 168](fuente:programa-1#page=168).
+- 7.º básico a 2.º medio: [habilidades, p. 214](fuente:programa-7#page=214) y [objetivos de aprendizaje temáticos, p. 218](fuente:programa-7#page=218).
+
+Al pasar de 6.º a 7.º básico, los cinco ejes se convierten en cuatro. Esta correspondencia es una propuesta de MGP:
+
+| 1.º a 6.º básico | Desde 7.º básico |
+|---|---|
+| Números y operaciones | Números |
+| Patrones y álgebra | Álgebra y funciones |
+| Geometría | Geometría |
+| Medición | Geometría y otros |
+| Datos y probabilidades | Probabilidad y estadística |
 
 <!-- Contenido conservado para el grafo interno, aún no publicado.
 ## Áreas universitarias
@@ -24,3 +89,5 @@ Comprende sistemas numéricos, razones, proporciones, porcentajes, potencias y r
 Estudio de la recolección, descripción, modelamiento e inferencia a partir de datos.
 :::
 -->
+
+{{< include _visor.qmd >}}

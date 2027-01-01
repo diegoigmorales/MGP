@@ -1,9 +1,0 @@
----
-description: "Esta página se integró en Cómo interpretar los temarios."
-toc: false
-number-sections: false
----
-
-# Criterios de lectura {.unnumbered}
-
-Los criterios metodológicos se integraron en [Cómo interpretar los temarios](index.qmd), para evitar una página preliminar redundante.

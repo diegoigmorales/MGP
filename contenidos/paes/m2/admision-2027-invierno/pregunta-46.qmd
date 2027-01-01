@@ -67,7 +67,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 Cada distractor es una medida real de los mismos datos, calculada en lugar de la pedida. Se divide por $5$ porque se pide la desviación de estos clientes, sin estimar la de una población.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 40, pregunta 46. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

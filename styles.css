@@ -275,6 +275,13 @@
 }
 
 @media (max-width: 991.98px) {
+  /* Una tabla ancha se desplaza dentro de su espacio, sin ensanchar la página. */
+  main :not(.temario-table) > table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
   #quarto-margin-sidebar,
   .sidebar.toc-left {
     display: none !important;

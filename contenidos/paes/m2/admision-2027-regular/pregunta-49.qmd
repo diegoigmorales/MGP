@@ -63,7 +63,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 «No se pueden repetir» puede inducir a pensar en orden. Son ideas distintas: tanto las variaciones como las combinaciones de la pregunta son sin repetición.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 26, pregunta 49. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

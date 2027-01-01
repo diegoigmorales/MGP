@@ -69,7 +69,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 La pregunta depende de una palabra: «recorrer». B responde cuándo está a $480\,\mathrm{km}$ de la ciudad, y es probable que atraiga a quien maneja bien la función afín.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 14, pregunta 25. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

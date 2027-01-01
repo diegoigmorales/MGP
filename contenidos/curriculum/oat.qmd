@@ -1,0 +1,22 @@
+---
+title: "Objetivos de Aprendizaje Transversales"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+## 1.º a 6.º básico
+
+> Los Objetivos de Aprendizaje Transversales establecen metas de carácter comprensivo y general para la educación escolar, referidas al desarrollo personal, intelectual, moral y social de los estudiantes.
+
+[p. 30](fuente:bases-basica#page=30) · [p. 31](fuente:bases-basica#page=31) · [p. 32](fuente:bases-basica#page=32) · [p. 33](fuente:bases-basica#page=33)
+
+## 7.º básico a 2.º medio
+
+> Los Objetivos de Aprendizaje Transversales establecen metas de carácter comprensivo y general para la educación escolar, referidas al desarrollo personal, intelectual, moral y social de las y los estudiantes.
+
+[p. 27](fuente:bases-media#page=27) · [p. 28](fuente:bases-media#page=28) · [p. 29](fuente:bases-media#page=29) · [p. 30](fuente:bases-media#page=30)
+
+{{< include _visor.qmd >}}

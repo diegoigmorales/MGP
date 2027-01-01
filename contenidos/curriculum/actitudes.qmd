@@ -1,0 +1,73 @@
+---
+title: "Actitudes y objetivos transversales"
+description: "Las actitudes que se trabajan en la asignatura y los objetivos comunes a toda la escuela."
+body-classes: mgp-curriculo
+toc: false
+number-sections: false
+aliases:
+  - /contenidos/curriculum/oaa.html
+  - /contenidos/curriculum/oat.html
+---
+
+::: {.mgp-ir}
+[1.º a 6.º básico](#actitudes-basica) [7.º básico a 2.º medio](#actitudes-media) [Por curso](#por-curso) [Objetivos transversales](#transversales)
+:::
+
+## Actitudes de 1.º a 6.º básico {#actitudes-basica}
+
+> Los Objetivos de Aprendizaje de Matemática promueven un conjunto de actitudes para todo el ciclo básico, que derivan de los Objetivos de Aprendizaje Transversales (OAT). Dada su relevancia para el aprendizaje en el contexto de cada disciplina, estas se deben desarrollar de manera integrada con los conocimientos y las habilidades propios de la asignatura. Las actitudes aquí definidas son Objetivos de Aprendizaje que deben ser promovidos para la formación integral de los estudiantes en la asignatura.
+
+Son seis:
+
+- Manifestar un estilo de trabajo ordenado y metódico.
+- Abordar de manera flexible y creativa la búsqueda de soluciones a problemas.
+- Manifestar curiosidad e interés por el aprendizaje de las matemáticas.
+- Manifestar una actitud positiva frente a sí mismo y sus capacidades.
+- Demostrar una actitud de esfuerzo y perseverancia.
+- Expresar y escuchar ideas de forma respetuosa.
+
+[Bases de 1.º a 6.º básico, p. 222](fuente:bases-basica#page=222)
+
+## Actitudes de 7.º básico a 2.º medio {#actitudes-media}
+
+> Las actitudes a desarrollar en la asignatura de Matemática son las siguientes:
+>
+> A. Abordar de manera flexible y creativa la búsqueda de soluciones a problemas de la vida diaria, de la sociedad en general, o propios de otras asignaturas.
+>
+> B. Demostrar curiosidad e interés por resolver desafíos matemáticos, con confianza en las propias capacidades, incluso cuando no se consigue un resultado inmediato.
+>
+> C. Demostrar interés, esfuerzo, perseverancia y rigor en la resolución de problemas y la búsqueda de nuevas soluciones para problemas reales.
+>
+> D. Trabajar en equipo en forma responsable y proactiva, ayudando a los otros, considerando y respetando los aportes de todos, y manifestando disposición a entender sus argumentos en las soluciones de los problemas.
+>
+> E. Mostrar una actitud crítica al evaluar las evidencias e informaciones matemáticas y valorar el aporte de los datos cuantitativos en la comprensión de la realidad social.
+>
+> F. Usar de manera responsable y efectiva las tecnologías de la comunicación en la obtención de información, dando crédito al trabajo de otros y respetando la propiedad y la privacidad de las personas.
+
+[Bases de 7.º básico a 2.º medio, p. 103](fuente:bases-media#page=103)
+
+## Objetivos de actitud por curso {#por-curso}
+
+Cada enlace abre la página del programa donde están los objetivos de aprendizaje de actitudes (OAA). En 3.º medio, 4.º medio y los electivos aparecen en la visión global del año.
+
+**Educación básica:** [1.º, p. 45](fuente:programa-1#page=45) · [2.º, p. 45](fuente:programa-2#page=45) · [3.º, p. 46](fuente:programa-3#page=46) · [4.º, p. 46](fuente:programa-4#page=46) · [5.º, p. 46](fuente:programa-5#page=46) · [6.º, p. 45](fuente:programa-6#page=45) · [7.º, p. 55](fuente:programa-7#page=55) · [8.º, p. 56](fuente:programa-8#page=56)
+
+**Educación media:** [1.º, p. 60](fuente:programa-9#page=60) · [2.º, p. 58](fuente:programa-10#page=58) · [3.º, p. 32](fuente:programa-11#page=32) · [4.º, p. 32](fuente:programa-12#page=32)
+
+**Formación diferenciada:** [Geometría 3D, p. 32](fuente:programa-geo#page=32) · [Límites, Derivadas e Integrales, p. 32](fuente:programa-limites#page=32) · [Pensamiento Computacional y Programación, p. 32](fuente:programa-computacion#page=32) · [Probabilidades y Estadística Descriptiva e Inferencial, p. 31](fuente:programa-estadistica#page=31)
+
+## Objetivos de Aprendizaje Transversales {#transversales}
+
+**1.º a 6.º básico**
+
+> Los Objetivos de Aprendizaje Transversales establecen metas de carácter comprensivo y general para la educación escolar, referidas al desarrollo personal, intelectual, moral y social de los estudiantes.
+
+Bases de 1.º a 6.º básico, [p. 30](fuente:bases-basica#page=30) · [p. 31](fuente:bases-basica#page=31) · [p. 32](fuente:bases-basica#page=32) · [p. 33](fuente:bases-basica#page=33)
+
+**7.º básico a 2.º medio**
+
+La definición es la misma, referida a «las y los estudiantes».
+
+Bases de 7.º básico a 2.º medio, [p. 27](fuente:bases-media#page=27) · [p. 28](fuente:bases-media#page=28) · [p. 29](fuente:bases-media#page=29) · [p. 30](fuente:bases-media#page=30)
+
+{{< include _visor.qmd >}}

@@ -5,7 +5,7 @@
       "type": "materia",
       "title": "Números",
       "source": "contenidos/curriculum/ejes.qmd",
-      "line": 12,
+      "line": 18,
       "href": "../contenidos/curriculum/ejes.qmd#tag-0000",
       "relations": {}
     },
@@ -14,7 +14,7 @@
       "type": "materia",
       "title": "Estadística",
       "source": "contenidos/curriculum/ejes.qmd",
-      "line": 21,
+      "line": 86,
       "href": "../contenidos/curriculum/ejes.qmd#tag-0001",
       "relations": {}
     },
@@ -23,7 +23,7 @@
       "type": "habilidad",
       "title": "Resolver problemas",
       "source": "contenidos/curriculum/habilidades.qmd",
-      "line": 10,
+      "line": 18,
       "href": "../contenidos/curriculum/habilidades.qmd#tag-0002",
       "relations": {}
     },

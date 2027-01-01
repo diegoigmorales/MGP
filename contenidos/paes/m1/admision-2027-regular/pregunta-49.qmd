@@ -4,7 +4,7 @@ paes-question: 49
 knowledge-tag: "00K7"
 ---
 
-Una persona practica el *papper cutting*, una técnica artística que consiste en cortar diseños en papel. Para ello, comienza dibujando un diseño sobre una hoja y luego la dobla por la mitad siguiendo una línea segmentada, quedando una sección A y una sección B como se representa en la figura.
+Una persona practica el *papper cutting*, una técnica artística que consiste en cortar diseños en papel. Para ello, comienza dibujando un diseño sobre una hoja y luego la dobla por la mitad siguiendo una línea segmentada, quedando una sección A y una sección B como se representa en la siguiente figura:
 
 ::: {.text-center}
 ![](figuras/pregunta-49-figura-1.png){fig-alt="Doblado y recortes del papel" width=79%}
@@ -15,10 +15,10 @@ Luego, corta cada uno de los diseños por la sección B, cortando también en la
 ¿Cuál de las siguientes opciones representa el diseño obtenido en la sección A?
 
 ::: {.answer-options}
-1. ![](figuras/pregunta-49-figura-2.png){fig-alt="Opción A. Descripción en Datos de la figura." width=35%}
-1. ![](figuras/pregunta-49-figura-3.png){fig-alt="Opción B. Descripción en Datos de la figura." width=36%}
-1. ![](figuras/pregunta-49-figura-4.png){fig-alt="Opción C. Descripción en Datos de la figura." width=35%}
-1. ![](figuras/pregunta-49-figura-5.png){fig-alt="Opción D. Descripción en Datos de la figura." width=35%}
+1. ![](figuras/pregunta-49-figura-2.png){fig-alt="Opción A: de arriba hacia abajo, triángulo, cruz y estrella, en su posición original." width=35%}
+1. ![](figuras/pregunta-49-figura-3.png){fig-alt="Opción B: de arriba hacia abajo, estrella, cruz y triángulo, invertidos." width=36%}
+1. ![](figuras/pregunta-49-figura-4.png){fig-alt="Opción C: de arriba hacia abajo, estrella, cruz y triángulo, en su posición original." width=35%}
+1. ![](figuras/pregunta-49-figura-5.png){fig-alt="Opción D: de arriba hacia abajo, triángulo, cruz y estrella, invertidos." width=35%}
 :::
 
 ::: {.callout-note collapse="true"}
@@ -70,7 +70,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 Hay que controlar a la vez la posición y la orientación. A y B atienden solo una de ellas, y C ninguna.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 30, pregunta 49. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

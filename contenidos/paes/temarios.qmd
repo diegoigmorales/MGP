@@ -1,0 +1,39 @@
+---
+title: "PAES · Temarios de Competencia Matemática"
+number-sections: false
+---
+
+[PAES](index.qmd)
+
+## Admisión 2027
+
+- [PAES Admisión 2027 - Invierno M1 (Temario)](fuente:paes-2027-invierno-m1#page=3)
+- [PAES Admisión 2027 - Invierno M2 (Temario)](fuente:paes-2027-invierno-m2#page=3)
+- [PAES Admisión 2027 - Regular M1 (Temario)](fuente:paes-2027-regular-m1#page=3)
+- [PAES Admisión 2027 - Regular M2 (Temario)](fuente:paes-2027-regular-m2#page=3)
+
+## Admisión 2026
+
+- [PAES Admisión 2026 - Invierno M1 (Temario)](fuente:paes-2026-invierno-m1#page=3)
+- [PAES Admisión 2026 - Invierno M2 (Temario)](fuente:paes-2026-invierno-m2#page=3)
+- [PAES Admisión 2026 - Regular M1 (Temario)](fuente:paes-2026-regular-m1#page=3)
+- [PAES Admisión 2026 - Regular M2 (Temario)](fuente:paes-2026-regular-m2#page=3)
+
+## Admisión 2025
+
+- [PAES Admisión 2025 - Invierno M1 (Temario)](fuente:paes-2025-invierno-m1#page=3)
+- [PAES Admisión 2025 - Invierno M2 (Temario)](fuente:paes-2025-invierno-m2#page=3)
+- [PAES Admisión 2025 - Regular M1 (Temario)](fuente:paes-2025-regular-m1#page=3)
+- [PAES Admisión 2025 - Regular M2 (Temario)](fuente:paes-2025-regular-m2#page=3)
+
+## Admisión 2024
+
+- [PAES Admisión 2024 - Invierno M1 (Temario)](fuente:paes-2024-invierno-m1#page=3)
+- [PAES Admisión 2024 - Invierno M2 (Temario)](fuente:paes-2024-invierno-m2#page=3)
+- [PAES Admisión 2024 - Regular M1 (Temario)](fuente:paes-2024-regular-m1#page=3)
+- [PAES Admisión 2024 - Regular M2 (Temario)](fuente:paes-2024-regular-m2#page=3)
+
+## Admisión 2023
+
+- [PAES Admisión 2023 - Regular M1 (Temario)](fuente:paes-2023-regular-m1#page=3)
+- [PAES Admisión 2023 - Regular M2 (Temario)](fuente:paes-2023-regular-m2#page=3)

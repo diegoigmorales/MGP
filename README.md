@@ -2,7 +2,7 @@
 
 **Preguntas de la PAES resueltas y analizadas, con el contenido a mano para recordarlo**
 
-[Leer el sitio publicado](https://diegoigmorales.github.io/MGP/) · [Sobre MGP](acerca.qmd)
+[Leer el sitio publicado](https://diegoigmorales.github.io/MGP/) · [Sobre MGP](acerca.qmd) · [Licencia](#licencia)
 
 MGP es una obra abierta de referencia para profesores de matemática. Su objetivo es organizar, desarrollar y conectar conocimiento matemático, didáctico, curricular, evaluativo y metodológico para facilitar su consulta, recuperación y profundización profesional.
 
@@ -108,3 +108,7 @@ Las páginas de sección que cuelgan de un capítulo se numeran a partir del enc
 3. Enlázala desde su capítulo o desde una sección ya vinculada.
 
 La compilación calcula el prefijo y ajusta el nivel de los encabezados en HTML.
+
+## Licencia
+
+El código y el contenido propio de MGP se publican con la [licencia MIT](LICENSE). No cubre el material de terceros: las preguntas y figuras de la PAES, los temarios del DEMRE y los documentos del Ministerio de Educación conservan los derechos de sus titulares.

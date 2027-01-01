@@ -59,7 +59,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 La letra $P$ nombra la parte y no el total. Quien la lee como total se inclina por C; quien responde el total en vez del complemento, por B.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 6, pregunta 4. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

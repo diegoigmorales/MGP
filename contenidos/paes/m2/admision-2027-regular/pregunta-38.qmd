@@ -59,7 +59,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 Las cuatro alternativas están a la misma distancia del centro, así que solo cambia el ángulo. Un dibujo rápido evita aplicar la regla de rotación como si el centro fuera el origen.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 20, pregunta 38. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

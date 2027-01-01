@@ -1,0 +1,103 @@
+---
+title: "Objetivos por curso"
+description: "Objetivos de aprendizaje de 1.º básico a 4.º medio y electivos, con sus unidades, palabras clave, conocimientos previos e indicadores."
+body-classes: "mgp-ejes mgp-curriculo"
+toc: false
+number-sections: false
+mgp-objetivos: true
+aliases:
+  - /contenidos/curriculum/unidades.html
+  - /contenidos/curriculum/indicadores.html
+  - /contenidos/curriculum/previos.html
+  - /contenidos/curriculum/palabras.html
+  - /contenidos/curriculum/orientaciones.html
+  - /contenidos/curriculum/basica-ciclo-1.html
+  - /contenidos/curriculum/basica-ciclo-2.html
+  - /contenidos/curriculum/ensenanza-media.html
+  - /contenidos/curriculum/formacion-diferenciada.html
+---
+
+::: {.mgp-ir}
+[1.º básico](#oa-primero-basico) [2.º básico](#oa-segundo-basico) [3.º básico](#oa-tercero-basico) [4.º básico](#oa-cuarto-basico) [5.º básico](#oa-quinto-basico) [6.º básico](#oa-sexto-basico) [7.º básico](#oa-septimo-basico) [8.º básico](#oa-octavo-basico)
+
+[1.º medio](#oa-primero-medio) [2.º medio](#oa-segundo-medio) [3.º medio](#oa-tercero-medio) [4.º medio](#oa-cuarto-medio) [Electivos](#diferenciada)
+:::
+
+[Prioritario]{.change-badge .change-priority} identifica los objetivos que la fuente original marcaba mediante color como parte de la priorización curricular chilena. La etiqueta se aplica al objetivo particular y no al eje completo.
+
+Bajo algunos objetivos hay enlaces a [Contenidos](../index.qmd) y a preguntas de la [PAES](../paes/index.qmd). Son relaciones hechas por MGP, no por el Ministerio. Dicen «propuesta» las que dependen de una interpretación.
+
+{{< include _unidades.qmd >}}
+
+## Educación básica {#basica}
+
+{{< include _objetivos-basica-ciclo-1.qmd >}}
+
+{{< include _objetivos-basica-ciclo-2.qmd >}}
+
+## Educación media {#media}
+
+{{< include _objetivos-ensenanza-media.qmd >}}
+
+## Formación diferenciada {#diferenciada}
+
+{{< include _objetivos-formacion-diferenciada.qmd >}}
+
+## Fuentes {#fuentes}
+
+Ministerio de Educación, *Bases Curriculares* y *Programas de Estudio*. Los números de página corresponden al PDF.
+
+{{< include _visor.qmd >}}
+
+```{=html}
+<script>
+(() => {
+  // Abre el curso al que apunta la dirección: #oa-septimo-basico o #oa-septimo-basico-4.
+  const abrir = () => {
+    const destino = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    const caja = destino && destino.closest(".mgp-curso-caja");
+    if (!caja) return;
+    caja.querySelector("details").open = true;
+    destino.scrollIntoView();
+  };
+
+  // Agrega a cada objetivo las preguntas que lo tienen asignado en assets/datos.js.
+  const agregarPreguntas = () => {
+    if (!window.MGP) return;
+    const meta = document.querySelector('meta[name="quarto:offset"]');
+    const base = meta ? meta.content : "./";
+    const grupos = new Map();
+    window.MGP.preguntas.filter((q) => q.o).forEach((q) => {
+      const id = q.o.u.split("#")[1];
+      if (!grupos.has(id)) grupos.set(id, new Map());
+      const pruebas = grupos.get(id);
+      if (!pruebas.has(q.p)) pruebas.set(q.p, []);
+      pruebas.get(q.p).push(q);
+    });
+    grupos.forEach((pruebas, id) => {
+      const ancla = document.getElementById(id);
+      const objetivo = ancla && ancla.closest("li");
+      if (!objetivo) return;
+      const caja = document.createElement("div");
+      caja.className = "mgp-repasar";
+      pruebas.forEach((preguntas, nombre) => {
+        const fila = document.createElement("p");
+        fila.append(`Preguntas ${nombre} (propuesta): `);
+        preguntas.forEach((q, i) => {
+          const enlace = document.createElement("a");
+          enlace.href = base + q.u;
+          enlace.textContent = q.n;
+          enlace.setAttribute("aria-label", `${nombre}, pregunta ${q.n}`);
+          fila.append(i ? ", " : "", enlace);
+        });
+        caja.append(fila);
+      });
+      objetivo.append(caja);
+    });
+  };
+
+  window.addEventListener("hashchange", abrir);
+  window.addEventListener("load", () => { agregarPreguntas(); abrir(); });
+})();
+</script>
+```

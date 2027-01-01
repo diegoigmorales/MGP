@@ -13,10 +13,10 @@ El polígono $\mathrm{A'B'C'D'E'}$ de la imagen adjunta se obtiene al trasladar 
 ¿En cuál de los siguientes gráficos se representa el vector $\vec{v}$?
 
 ::: {.answer-options}
-1. ![](figuras/pregunta-48-figura-2.png){fig-alt="Opción A. Descripción en Datos de la figura." width=34%}
-1. ![](figuras/pregunta-48-figura-3.png){fig-alt="Opción B. Descripción en Datos de la figura." width=35%}
-1. ![](figuras/pregunta-48-figura-4.png){fig-alt="Opción C. Descripción en Datos de la figura." width=34%}
-1. ![](figuras/pregunta-48-figura-5.png){fig-alt="Opción D. Descripción en Datos de la figura." width=34%}
+1. ![](figuras/pregunta-48-figura-2.png){fig-alt="Opción A: vector desde el origen hasta el punto (4, 4)." width=34%}
+1. ![](figuras/pregunta-48-figura-3.png){fig-alt="Opción B: vector desde el origen hasta el punto (9, 6)." width=35%}
+1. ![](figuras/pregunta-48-figura-4.png){fig-alt="Opción C: vector desde el origen hasta el punto (6, 9)." width=34%}
+1. ![](figuras/pregunta-48-figura-5.png){fig-alt="Opción D: vector desde el origen hasta el punto (6, 4)." width=34%}
 :::
 
 ::: {.callout-note collapse="true"}
@@ -68,7 +68,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 C cuenta bien y falla en el orden de las componentes. A y D miden la figura en lugar de su movimiento.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 29, pregunta 48. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

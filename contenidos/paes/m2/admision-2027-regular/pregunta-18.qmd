@@ -61,7 +61,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 Un dibujo del segmento con el parlante resuelve casi toda la pregunta. D se descarta por tamaño: supera los seis segundos para una distancia menor que $343\,\mathrm{m}$.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 11, pregunta 18. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -1,0 +1,67 @@
+/* Páginas de Currículo: navegación corta y objetivos en desplegables por curso. */
+
+.mgp-curriculo .mgp-ir p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin: 0 0 .5rem;
+}
+
+.mgp-curriculo .mgp-ir a {
+  padding: .5rem 0;
+}
+
+.mgp-curriculo main {
+  overflow-wrap: break-word;
+}
+
+.mgp-curriculo main blockquote {
+  color: var(--mgp-tinta);
+}
+
+.mgp-curso {
+  border-top: 1px solid var(--mgp-linea);
+}
+
+.mgp-curso > summary {
+  cursor: pointer;
+  padding: .75rem 0;
+}
+
+.mgp-curso > summary h3 {
+  display: inline;
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.mgp-curso > summary:hover h3 {
+  text-decoration: underline;
+}
+
+.mgp-curso section[class*="mgp-eje-"] > h4 {
+  color: var(--mgp-eje);
+  margin-top: 0;
+}
+
+/* Al llegar desde una pregunta, el menú superior no tapa el objetivo. */
+.mgp-curso-caja,
+.mgp-oa,
+.mgp-curriculo main section {
+  scroll-margin-top: 6rem;
+}
+
+.mgp-curso li:has(> p > .mgp-oa:target) {
+  background: #f1f2f5;
+}
+
+.mgp-repasar p {
+  color: var(--mgp-gris);
+  font-size: .95rem;
+  margin-bottom: .5rem;
+}
+
+.mgp-curso mjx-container {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}

@@ -60,7 +60,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 B conoce el procedimiento y trata el $90$ repetido como un solo dato. D confunde dos medidas de tendencia central.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 36, pregunta 58. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

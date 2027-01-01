@@ -1,0 +1,43 @@
+---
+title: "Unidades de aprendizaje"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+Ministerio de Educación · Programas de Estudio · Páginas del PDF
+
+## Educación básica
+
+| Curso | Año | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|---|
+| 1.º básico | [p. 46](fuente:programa-1#page=46) | [p. 53](fuente:programa-1#page=53) | [p. 77](fuente:programa-1#page=77) | [p. 105](fuente:programa-1#page=105) | [p. 129](fuente:programa-1#page=129) |
+| 2.º básico | [p. 46](fuente:programa-2#page=46) | [p. 53](fuente:programa-2#page=53) | [p. 85](fuente:programa-2#page=85) | [p. 115](fuente:programa-2#page=115) | [p. 137](fuente:programa-2#page=137) |
+| 3.º básico | [p. 48](fuente:programa-3#page=48) | [p. 55](fuente:programa-3#page=55) | [p. 87](fuente:programa-3#page=87) | [p. 115](fuente:programa-3#page=115) | [p. 147](fuente:programa-3#page=147) |
+| 4.º básico | [p. 48](fuente:programa-4#page=48) | [p. 55](fuente:programa-4#page=55) | [p. 81](fuente:programa-4#page=81) | [p. 101](fuente:programa-4#page=101) | [p. 129](fuente:programa-4#page=129) |
+| 5.º básico | [p. 48](fuente:programa-5#page=48) | [p. 55](fuente:programa-5#page=55) | [p. 91](fuente:programa-5#page=91) | [p. 117](fuente:programa-5#page=117) | [p. 143](fuente:programa-5#page=143) |
+| 6.º básico | [p. 46](fuente:programa-6#page=46) | [p. 53](fuente:programa-6#page=53) | [p. 83](fuente:programa-6#page=83) | [p. 103](fuente:programa-6#page=103) | [p. 133](fuente:programa-6#page=133) |
+| 7.º básico | [p. 56](fuente:programa-7#page=56) | [p. 64](fuente:programa-7#page=64) | [p. 100](fuente:programa-7#page=100) | [p. 130](fuente:programa-7#page=130) | [p. 164](fuente:programa-7#page=164) |
+| 8.º básico | [p. 57](fuente:programa-8#page=57) | [p. 66](fuente:programa-8#page=66) | [p. 100](fuente:programa-8#page=100) | [p. 138](fuente:programa-8#page=138) | [p. 169](fuente:programa-8#page=169) |
+
+## Educación media
+
+| Curso | Año | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|---|
+| 1.º medio | [p. 61](fuente:programa-9#page=61) | [p. 68](fuente:programa-9#page=68) | [p. 102](fuente:programa-9#page=102) | [p. 132](fuente:programa-9#page=132) | [p. 161](fuente:programa-9#page=161) |
+| 2.º medio | [p. 59](fuente:programa-10#page=59) | [p. 66](fuente:programa-10#page=66) | [p. 96](fuente:programa-10#page=96) | [p. 124](fuente:programa-10#page=124) | [p. 154](fuente:programa-10#page=154) |
+| 3.º medio | [p. 31](fuente:programa-11#page=31) | [p. 34](fuente:programa-11#page=34) | [p. 62](fuente:programa-11#page=62) | [p. 97](fuente:programa-11#page=97) | [p. 126](fuente:programa-11#page=126) |
+| 4.º medio | [p. 31](fuente:programa-12#page=31) | [p. 34](fuente:programa-12#page=34) | [p. 70](fuente:programa-12#page=70) | [p. 97](fuente:programa-12#page=97) | [p. 131](fuente:programa-12#page=131) |
+
+## Formación diferenciada
+
+| Asignatura | Año | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|---|
+| Geometría 3D | [p. 31](fuente:programa-geo#page=31) | [p. 34](fuente:programa-geo#page=34) | [p. 65](fuente:programa-geo#page=65) | [p. 109](fuente:programa-geo#page=109) | [p. 139](fuente:programa-geo#page=139) |
+| Límites, Derivadas e Integrales | [p. 31](fuente:programa-limites#page=31) | [p. 34](fuente:programa-limites#page=34) | [p. 71](fuente:programa-limites#page=71) | [p. 105](fuente:programa-limites#page=105) | [p. 147](fuente:programa-limites#page=147) |
+| Pensamiento Computacional y Programación | [p. 31](fuente:programa-computacion#page=31) | [p. 34](fuente:programa-computacion#page=34) | [p. 59](fuente:programa-computacion#page=59) | [p. 88](fuente:programa-computacion#page=88) | [p. 121](fuente:programa-computacion#page=121) |
+| Probabilidades y Estadística Descriptiva e Inferencial | [p. 30](fuente:programa-estadistica#page=30) | [p. 33](fuente:programa-estadistica#page=33) | [p. 79](fuente:programa-estadistica#page=79) | [p. 123](fuente:programa-estadistica#page=123) | [p. 160](fuente:programa-estadistica#page=160) |
+
+{{< include _visor.qmd >}}

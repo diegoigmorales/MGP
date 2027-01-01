@@ -13,10 +13,10 @@ En Berlín, hay un reloj que representa la hora mediante luces de colores, con e
 Si los espacios de color gris representan las luces encendidas y se comienza a medir el tiempo a las 00:00 horas, ¿cuál de los siguientes relojes representa las 19:26 horas?
 
 ::: {.answer-options}
-1. ![](figuras/pregunta-04-figura-2.png){fig-alt="Opción A. Descripción en Datos de la figura." width=30%}
-1. ![](figuras/pregunta-04-figura-3.png){fig-alt="Opción B. Descripción en Datos de la figura." width=30%}
-1. ![](figuras/pregunta-04-figura-4.png){fig-alt="Opción C. Descripción en Datos de la figura." width=30%}
-1. ![](figuras/pregunta-04-figura-5.png){fig-alt="Opción D. Descripción en Datos de la figura." width=30%}
+1. ![](figuras/pregunta-04-figura-2.png){fig-alt="Opción A: círculo superior apagado. Espacios encendidos de la primera a la cuarta fila: 3, 4, 5 y 1." width=30%}
+1. ![](figuras/pregunta-04-figura-3.png){fig-alt="Opción B: círculo superior encendido. Espacios encendidos de la primera a la cuarta fila: 4, 4, 11 y 2." width=30%}
+1. ![](figuras/pregunta-04-figura-4.png){fig-alt="Opción C: círculo superior apagado. Espacios encendidos de la primera a la cuarta fila: 1, 4, 5 y 1." width=30%}
+1. ![](figuras/pregunta-04-figura-5.png){fig-alt="Opción D: círculo superior apagado. Espacios encendidos de la primera a la cuarta fila: 3, 4, 3 y 4." width=30%}
 :::
 
 ::: {.callout-note collapse="true"}
@@ -84,7 +84,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 La dificultad está en la lectura de la representación, no en el cálculo. C y D tienen la mitad del reloj correcta y atraen a quien verifica solo una parte.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 5, pregunta 4. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

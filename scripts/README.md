@@ -51,3 +51,6 @@ el nombre de archivo y en `paes-question`.
 
 Después de ejecutar `quarto render contenidos/paes --to html`, comprueba
 los índices, la navegación y las imágenes con `python scripts/check_paes_html.py`.
+
+Después de generar el sitio completo, comprueba los enlaces internos con
+`python scripts/check_links.py`. Solo lee `_site/` y no visita los enlaces externos.

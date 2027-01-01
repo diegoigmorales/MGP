@@ -7,7 +7,7 @@ knowledge-tag: "00K5"
 Un diseñador gráfico elaboró para una empresa de fruta el logotipo que se representa a continuación.
 
 ::: {.text-center}
-![](figuras/pregunta-47-figura-1.png){fig-alt="Logotipo original de la pera" width=30%}
+![](figuras/pregunta-47-figura-1.png){fig-alt="Logotipo original: una pera en posición vertical, con el tallo arriba y la hoja hacia la derecha." width=30%}
 :::
 
 Luego de ir por un café, se da cuenta de que su gato apretó por accidente el teclado, aplicando una reflexión al logotipo, respecto a una recta vertical.
@@ -15,10 +15,10 @@ Luego de ir por un café, se da cuenta de que su gato apretó por accidente el t
 ¿Cuál de las siguientes imágenes podría corresponder a esta reflexión?
 
 ::: {.answer-options}
-1. ![](figuras/pregunta-47-figura-2.png){fig-alt="Opción A. Descripción en Datos de la figura." width=30%}
-1. ![](figuras/pregunta-47-figura-3.png){fig-alt="Opción B. Descripción en Datos de la figura." width=30%}
-1. ![](figuras/pregunta-47-figura-4.png){fig-alt="Opción C. Descripción en Datos de la figura." width=30%}
-1. ![](figuras/pregunta-47-figura-5.png){fig-alt="Opción D. Descripción en Datos de la figura." width=30%}
+1. ![](figuras/pregunta-47-figura-2.png){fig-alt="Opción A: pera en posición vertical, con el tallo arriba y la hoja hacia la izquierda." width=30%}
+1. ![](figuras/pregunta-47-figura-3.png){fig-alt="Opción B: pera invertida, con el tallo abajo y la hoja hacia la izquierda." width=30%}
+1. ![](figuras/pregunta-47-figura-4.png){fig-alt="Opción C: pera invertida, con el tallo abajo y la hoja hacia la derecha." width=30%}
+1. ![](figuras/pregunta-47-figura-5.png){fig-alt="Opción D: pera inclinada hacia la derecha, con la hoja hacia la derecha." width=30%}
 :::
 
 ::: {.callout-note collapse="true"}
@@ -70,7 +70,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 C aplica una reflexión correcta respecto al eje equivocado. Suele venir de asociar "vertical" con el movimiento de la figura y no con la recta.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 28, pregunta 47. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

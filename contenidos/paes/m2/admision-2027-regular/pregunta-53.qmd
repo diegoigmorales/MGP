@@ -69,7 +69,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 A recoge uno de los errores más frecuentes del álgebra escolar: omitir el doble producto. E aparece más bien en quien conoce la identidad y no la combina.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 29, pregunta 53. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

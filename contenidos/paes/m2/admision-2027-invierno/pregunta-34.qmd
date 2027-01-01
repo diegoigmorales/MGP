@@ -53,7 +53,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 D identifica que el centro está entre la figura y su imagen y lo ubica en la mitad. Como la razón es $-2$, está más cerca del triángulo original. La exclusión del puntaje no permite concluir que la pregunta tenga un defecto.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 30, pregunta 34. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

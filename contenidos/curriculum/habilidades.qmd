@@ -1,14 +1,124 @@
 ---
+title: Habilidades
+description: Qué debe hacer el estudiante con lo que sabe. Son las cuatro habilidades del currículo que también evalúa la PAES.
 number-sections: false
+body-classes: mgp-curriculo
 toc: false
-title: Habilidades matemáticas
 mgp-linked-section: true
+aliases:
+- /contenidos/curriculum/oah.html
 ---
 
+::: {.mgp-ir}
+[Resolver problemas](#resolver-problemas) [Representar](#representar) [Modelar](#modelar) [Argumentar](#argumentar) [Por etapa](#por-etapa) [Por curso](#por-curso)
+:::
 
+En cada habilidad, la definición y las citas son del Ministerio de Educación. Los apartados «En la PAES» y «Ejemplo» son redacción de MGP. Los ejemplos usan siempre la misma situación: **un servicio de reparto cobra $1000$ pesos por pedido más $300$ pesos por kilómetro recorrido.**
 
 ::: {.knowledge-object #tag-0002 tag="0002" type="habilidad" title="Resolver problemas"}
-## Resolver problemas
+## Resolver problemas {#resolver-problemas}
 
-Reconocer la información relevante, seleccionar una estrategia, ejecutar procedimientos y evaluar si la respuesta es coherente con el contexto.
+Resolver problemas es tanto un medio como un fin para lograr una buena educación matemática. Se habla de resolución de problemas, en lugar de simples ejercicios, cuando el estudiante logra solucionar una situación problemática dada, sin que se le haya indicado un procedimiento a seguir.
 :::
+
+[Programa de 1.º básico, p. 33](fuente:programa-1#page=33)
+
+**En la PAES:** reconocer la información relevante, elegir una estrategia, ejecutarla y revisar si el resultado tiene sentido. También incluye problemas rutinarios, que se resuelven con un procedimiento conocido.
+
+**Ejemplo:** ¿cuántos kilómetros se pueden recorrer con $2500$ pesos? Al descontar el cargo fijo quedan $1500$ pesos. Al dividir por $300$ se obtienen $5$ km. Se comprueba que $1000+300\cdot5=2500$.
+
+**Preguntas:** [M1 Invierno](../paes/index.html?prueba=M1+Invierno&habilidad=Resolver+problemas) · [M1 Regular](../paes/index.html?prueba=M1+Regular&habilidad=Resolver+problemas) · [M2 Invierno](../paes/index.html?prueba=M2+Invierno&habilidad=Resolver+problemas) · [M2 Regular](../paes/index.html?prueba=M2+Regular&habilidad=Resolver+problemas)
+
+## Representar {#representar}
+
+Corresponde a la habilidad de traspasar la realidad desde un ámbito más concreto y familiar para el alumno hacia otro más abstracto.
+
+[Programa de 1.º básico, p. 34](fuente:programa-1#page=34)
+
+De 7.º básico a 2.º medio se espera, entre otras cosas, que los estudiantes:
+
+> usen e interpreten representaciones concretas, pictóricas y/o simbólicas para resolver problemas; y que identifiquen la validez y las limitaciones de esas representaciones según el contexto.
+
+[Bases de 7.º básico a 2.º medio, pp. 99](fuente:bases-media#page=99) y [100](fuente:bases-media#page=100)
+
+**En la PAES:** leer información en palabras, tablas, gráficos, diagramas o símbolos, y pasarla de una forma a otra.
+
+**Ejemplo:** ¿cómo se ve la tarifa en un gráfico? Con la distancia en el eje horizontal y el costo en el vertical, los puntos $(0,1000)$, $(1,1300)$ y $(2,1600)$ muestran el cargo inicial y el aumento por kilómetro.
+
+**Preguntas:** [M1 Invierno](../paes/index.html?prueba=M1+Invierno&habilidad=Representar) · [M1 Regular](../paes/index.html?prueba=M1+Regular&habilidad=Representar) · [M2 Invierno](../paes/index.html?prueba=M2+Invierno&habilidad=Representar) · [M2 Regular](../paes/index.html?prueba=M2+Regular&habilidad=Representar)
+
+## Modelar {#modelar}
+
+Modelar constituye el proceso de utilizar y aplicar modelos, seleccionarlos, modificarlos y construir modelos matemáticos, identificando patrones característicos de situaciones, objetos o fenómenos que se desea estudiar o resolver, para finalmente evaluarlos.
+
+[Programa de 1.º básico, p. 33](fuente:programa-1#page=33)
+
+De 7.º básico a 2.º medio se espera que el o la estudiante:
+
+> - Use modelos y entienda y aplique correctamente las reglas que los definen.
+> - Seleccione modelos, comparándolos según su capacidad de capturar fenómenos de la realidad.
+> - Ajuste modelos, cambiando sus parámetros o considerando buenos parámetros de un modelo dado.
+
+[Bases de 7.º básico a 2.º medio, p. 100](fuente:bases-media#page=100)
+
+**En la PAES:** usar una expresión que describe una situación, interpretar sus parámetros y supuestos, ajustarla y decidir si sirve.
+
+**Ejemplo:** ¿qué expresión permite calcular la tarifa? Si $d$ es la distancia en kilómetros, el costo en pesos es $C(d)=1000+300d$. El $1000$ es el cargo fijo y el $300$, lo que aumenta por kilómetro. Si el servicio cobrara por kilómetro iniciado, habría que ajustar la expresión para las distancias que no son enteras.
+
+**Preguntas:** [M1 Invierno](../paes/index.html?prueba=M1+Invierno&habilidad=Modelar) · [M1 Regular](../paes/index.html?prueba=M1+Regular&habilidad=Modelar) · [M2 Invierno](../paes/index.html?prueba=M2+Invierno&habilidad=Modelar) · [M2 Regular](../paes/index.html?prueba=M2+Regular&habilidad=Modelar)
+
+## Argumentar {#argumentar}
+
+La habilidad de argumentar se expresa al descubrir inductivamente regularidades y patrones en sistemas naturales y matemáticos y tratar de convencer a otros de su validez.
+
+[Programa de 1.º básico, p. 34](fuente:programa-1#page=34)
+
+El currículo la llama **Argumentar y comunicar**. De 7.º básico a 2.º medio:
+
+> La habilidad de argumentar se desarrolla principalmente al tratar de convencer a otros de la validez de los resultados obtenidos.
+
+[Bases de 7.º básico a 2.º medio, p. 100](fuente:bases-media#page=100)
+
+**En la PAES:** evaluar si un argumento es válido, encontrar el error en un procedimiento y decidir si una afirmación se concluye de otras. Para refutar una afirmación general basta un contraejemplo.
+
+**Ejemplo:** ¿duplicar la distancia duplica el costo? Un recorrido de $2$ km cuesta $1600$ pesos y uno de $4$ km cuesta $2200$ pesos, no $3200$. Este contraejemplo refuta la afirmación. Solo se duplica el cargo por distancia.
+
+**Preguntas:** [M1 Invierno](../paes/index.html?prueba=M1+Invierno&habilidad=Argumentar) · [M1 Regular](../paes/index.html?prueba=M1+Regular&habilidad=Argumentar) · [M2 Invierno](../paes/index.html?prueba=M2+Invierno&habilidad=Argumentar) · [M2 Regular](../paes/index.html?prueba=M2+Regular&habilidad=Argumentar)
+
+## Habilidades por etapa {#por-etapa}
+
+**1.º a 6.º básico**
+
+> En la educación básica se busca desarrollar el pensamiento matemático. En este desarrollo, están involucradas cuatro habilidades interrelacionadas: resolver problemas, representar, modelar y argumentar y comunicar.
+
+[Bases de 1.º a 6.º básico, p. 219](fuente:bases-basica#page=219)
+
+**7.º básico a 2.º medio**
+
+> En este ciclo, se desarrollan cuatro habilidades (Resolver problemas, Representar, Modelar y Argumentar y comunicar) que se interrelacionan y juegan un papel fundamental en la adquisición de nuevas destrezas y conceptos y en la aplicación de conocimientos en contextos diversos.
+
+[Bases de 7.º básico a 2.º medio, p. 99](fuente:bases-media#page=99)
+
+**3.º y 4.º medio**
+
+- Resolver problemas
+- Argumentar y Comunicar
+- Modelar
+- Representar
+- Habilidades digitales
+
+[Programa de 3.º medio, p. 29](fuente:programa-11#page=29) · [Programa de 4.º medio, p. 29](fuente:programa-12#page=29)
+
+La PAES evalúa las cuatro primeras. Sus criterios están en el [temario vigente](../paes/temarios/vigente.qmd#habilidades-y-criterios-de-evaluación).
+
+## Objetivos de habilidad por curso {#por-curso}
+
+Cada enlace abre la página del programa donde están los objetivos de aprendizaje de habilidades (OAH).
+
+**Educación básica:** [1.º, p. 43](fuente:programa-1#page=43) · [2.º, p. 43](fuente:programa-2#page=43) · [3.º, p. 43](fuente:programa-3#page=43) · [4.º, p. 43](fuente:programa-4#page=43) · [5.º, p. 43](fuente:programa-5#page=43) · [6.º, p. 43](fuente:programa-6#page=43) · [7.º, p. 51](fuente:programa-7#page=51) · [8.º, p. 52](fuente:programa-8#page=52)
+
+**Educación media:** [1.º, p. 56](fuente:programa-9#page=56) · [2.º, p. 54](fuente:programa-10#page=54) · [3.º, p. 29](fuente:programa-11#page=29) · [4.º, p. 29](fuente:programa-12#page=29)
+
+**Formación diferenciada:** [Geometría 3D, p. 29](fuente:programa-geo#page=29) · [Límites, Derivadas e Integrales, p. 29](fuente:programa-limites#page=29) · [Pensamiento Computacional y Programación, p. 29](fuente:programa-computacion#page=29) · [Probabilidades y Estadística Descriptiva e Inferencial, p. 28](fuente:programa-estadistica#page=28)
+
+{{< include _visor.qmd >}}

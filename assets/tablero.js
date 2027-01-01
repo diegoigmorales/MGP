@@ -206,7 +206,8 @@
       if (concept) show(concept);
       else if (window.location.hash === "#capitulo" || (target && column.contains(target))) show(null);
       else if (first) show(concepts[0]);
-      if (target) target.scrollIntoView();
+      // Un enlace al concepto parte desde su título, no desde el texto en detalle.
+      if (target) (concept && target === concept.object ? column : target).scrollIntoView();
     }
 
     const layout = el("div", { class: "mgp-dos-columnas" }, panel, column);
@@ -240,7 +241,11 @@
   /** Agrega las preguntas que usan el capítulo y devuelve cada una con su enlace. */
   function relatedQuestions(chapter) {
     const tiles = [];
-    const related = datos.preguntas.filter((q) => q.t.some(([, url]) => url.split("#")[0] === chapter.u));
+    const summaries = window.MGP_CONCEPTOS || {};
+    const listed = [...main.querySelectorAll('.knowledge-object[id^="tag-"]')]
+      .flatMap((object) => (summaries[object.id.slice(4)] || { q: [] }).q);
+    const related = datos.preguntas.filter((q) => q.t.some(([, url]) => url.split("#")[0] === chapter.u)
+      || (q.p === "M1 Invierno" && listed.includes(q.n)));
     if (!related.length) return tiles;
     const section = el("section", { class: "mgp-relacionadas", "aria-labelledby": "mgp-relacionadas" },
       el("h2", { id: "mgp-relacionadas" }, "Preguntas que usan este capítulo"));
@@ -288,7 +293,8 @@
       ...group("Palabras clave", question.k.map((k) => link(k, paes({ prueba: question.p, palabra: k })))),
       ...group("Contenidos", question.t.map(([text, url]) => link(text, url))),
       ...group("Objetivo de aprendizaje", [question.o ? link(question.o.t, question.o.u) : "Por asignar"]),
-      ...group("Habilidad", [link(question.h, "contenidos/curriculum/habilidades.html")]));
+      ...group("Habilidad", [link(question.h,
+        "contenidos/curriculum/habilidades.html#" + question.h.toLowerCase().replace(/ /g, "-"))]));
 
     const column = el("div", { class: "mgp-columna" });
     column.append(...[...main.childNodes].filter((node) => node.id !== "title-block-header"));

@@ -1,0 +1,35 @@
+---
+title: "Objetivos de aprendizaje de actitudes"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+## Formación general
+
+- [1.º básico · PDF, p. 45](fuente:programa-1#page=45)
+- [2.º básico · PDF, p. 45](fuente:programa-2#page=45)
+- [3.º básico · PDF, p. 46](fuente:programa-3#page=46)
+- [4.º básico · PDF, p. 46](fuente:programa-4#page=46)
+- [5.º básico · PDF, p. 46](fuente:programa-5#page=46)
+- [6.º básico · PDF, p. 45](fuente:programa-6#page=45)
+- [7.º básico · PDF, p. 55](fuente:programa-7#page=55)
+- [8.º básico · PDF, p. 56](fuente:programa-8#page=56)
+- [1.º medio · PDF, p. 60](fuente:programa-9#page=60)
+- [2.º medio · PDF, p. 58](fuente:programa-10#page=58)
+
+## Actitudes · Visión global del año
+
+- [3.º medio · PDF, p. 32](fuente:programa-11#page=32)
+- [4.º medio · PDF, p. 32](fuente:programa-12#page=32)
+
+## Formación diferenciada
+
+- [Geometría 3D · PDF, p. 32](fuente:programa-geo#page=32)
+- [Límites, Derivadas e Integrales · PDF, p. 32](fuente:programa-limites#page=32)
+- [Pensamiento Computacional y Programación · PDF, p. 32](fuente:programa-computacion#page=32)
+- [Probabilidades y Estadística Descriptiva e Inferencial · PDF, p. 31](fuente:programa-estadistica#page=31)
+
+{{< include _visor.qmd >}}

@@ -13,10 +13,13 @@ Este examen se aprueba si se alcanza un $60\,\%$ del puntaje máximo.
 
 Un estudiante respondió correctamente $5$ de las preguntas de desarrollo y la mitad de las preguntas de selección múltiple. Para determinar si aprobó o no el examen, realiza el siguiente procedimiento, en el cual comete un error.
 
-- Paso 1: determina que la cantidad de preguntas de desarrollo y de selección múltiple son $20$ y $60$, respectivamente, estableciendo que el puntaje máximo de la prueba es $20\cdot3+60\cdot2=180$ puntos.
-- Paso 2: calcula el puntaje que obtuvo en las preguntas de desarrollo y en las de selección múltiple que fueron respondidas correctamente como $5\cdot3$ y $30\cdot2$, respectivamente, obteniendo $15$ y $60$ puntos.
-- Paso 3: calcula que para aprobar el examen requiere un puntaje equivalente a $0.6\cdot80$, es decir, $48$ puntos.
-- Paso 4: determina que su puntaje es de $75$ puntos y, como es mayor que $48$ puntos, concluye que aprobó el examen.
+**Paso 1:** determina que la cantidad de preguntas de desarrollo y de selección múltiple son $20$ y $60$, respectivamente, estableciendo que el puntaje máximo de la prueba es $20\cdot3+60\cdot2=180$ puntos.
+
+**Paso 2:** calcula el puntaje que obtuvo en las preguntas de desarrollo y en las de selección múltiple que fueron respondidas correctamente como $5\cdot3$ y $30\cdot2$, respectivamente, obteniendo $15$ y $60$ puntos.
+
+**Paso 3:** calcula que para aprobar el examen requiere un puntaje equivalente a $0.6\cdot80$, es decir, $48$ puntos.
+
+**Paso 4:** determina que su puntaje es de $75$ puntos y, como es mayor que $48$ puntos, concluye que aprobó el examen.
 
 ¿En cuál de los pasos el estudiante cometió el error?
 
@@ -70,7 +73,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 D distingue entre detectar una conclusión falsa y localizar su origen. Se espera en habilidades cercanas a la media.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 8, pregunta 9. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

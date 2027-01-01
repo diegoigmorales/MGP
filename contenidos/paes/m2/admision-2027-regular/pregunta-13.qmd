@@ -55,7 +55,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 Las cuatro alternativas comparten el modelo $1000\cdot2^{\square}$. Por eso la pregunta no mide si se reconoce el crecimiento exponencial, sino el significado del exponente.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 9, pregunta 13. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

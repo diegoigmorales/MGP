@@ -3,7 +3,7 @@
 (() => {
   const meta = document.querySelector('meta[name="quarto:offset"]');
   const base = meta ? meta.content : "./";
-  ["datos.js", "conceptos.js", "tablero.js"].forEach((file) => {
+  ["barra.js", "datos.js", "conceptos.js", "tablero.js"].forEach((file) => {
     const script = document.createElement("script");
     script.src = base + "assets/" + file;
     script.async = false;

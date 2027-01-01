@@ -6,10 +6,13 @@ knowledge-tag: "00JP"
 
 Para calcular $\sqrt{32}+\sqrt{80}$ se efectúa el siguiente procedimiento, en el cual se comete un error.
 
-- Paso 1: se escribe la suma de las raíces como la raíz de la suma, obteniéndose $\sqrt{112}$.
-- Paso 2: se reescribe $112$ como producto de dos números, obteniéndose $\sqrt{16\cdot7}$.
-- Paso 3: se escribe la raíz del producto como el producto de las raíces, obteniéndose $\sqrt{16}\cdot\sqrt{7}$.
-- Paso 4: como $\sqrt{16}=4$ se obtiene que la expresión $\sqrt{32}+\sqrt{80}$ es igual a $4\cdot\sqrt{7}$.
+**Paso 1:** se escribe la suma de las raíces como la raíz de la suma, obteniéndose $\sqrt{112}$.
+
+**Paso 2:** se reescribe $112$ como producto de dos números, obteniéndose $\sqrt{16\cdot7}$.
+
+**Paso 3:** se escribe la raíz del producto como el producto de las raíces, obteniéndose $\sqrt{16}\cdot\sqrt{7}$.
+
+**Paso 4:** como $\sqrt{16}=4$ se obtiene que la expresión $\sqrt{32}+\sqrt{80}$ es igual a $4\cdot\sqrt{7}$.
 
 ¿En cuál de los pasos se cometió el error?
 
@@ -58,7 +61,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 El Paso 1 usa una igualdad falsa muy extendida. Quien la acepta busca el error más adelante y C aparece como la otra propiedad de raíces del procedimiento.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 14, pregunta 23. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -66,7 +66,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 B usa las dos fracciones correctas y falla en la operación. Quien cuenta los rectángulos puede responder sin reconocer el producto.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 9, pregunta 12. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

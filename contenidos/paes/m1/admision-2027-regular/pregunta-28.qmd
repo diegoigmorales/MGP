@@ -59,7 +59,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 B reconoce que la variable cuenta personas y olvida el otro sumando. A y C atribuyen pesos a una suma de cantidades.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 17, pregunta 28. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

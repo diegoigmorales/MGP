@@ -59,7 +59,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 A es el único distractor con un error identificable, leer el producto como suma. El contexto ayuda a descartarlo, porque una estatura adulta de $109\,\mathrm{cm}$ es poco razonable.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 19, pregunta 35. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -61,7 +61,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 A entrega un resultado intermedio. C y D revelan una asignación equivocada de las variables, un error distinto que conviene tratar por separado.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 7, pregunta 8. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

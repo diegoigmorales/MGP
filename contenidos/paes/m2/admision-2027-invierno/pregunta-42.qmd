@@ -16,10 +16,10 @@ En la tabla adjunta se presenta la frecuencia acumulada para un grupo de datos.
 ¿Cuál de los siguientes gráficos representa de mejor manera la frecuencia de los datos?
 
 ::: {.answer-options}
-1. ![](figuras/pregunta-42-figura-1.png){fig-alt="Opción A. Descripción en Datos de la figura." width=46%}
-1. ![](figuras/pregunta-42-figura-2.png){fig-alt="Opción B. Descripción en Datos de la figura." width=44%}
-1. ![](figuras/pregunta-42-figura-3.png){fig-alt="Opción C. Descripción en Datos de la figura." width=45%}
-1. ![](figuras/pregunta-42-figura-4.png){fig-alt="Opción D. Descripción en Datos de la figura." width=46%}
+1. ![](figuras/pregunta-42-figura-1.png){fig-alt="Opción A: gráfico de barras para los datos 1, 2, 3 y 4, con frecuencias 5, 7, 9 y 12." width=46%}
+1. ![](figuras/pregunta-42-figura-2.png){fig-alt="Opción B: gráfico de barras para los datos 1, 2, 3 y 4, con frecuencias 5, 2, 2 y 3." width=44%}
+1. ![](figuras/pregunta-42-figura-3.png){fig-alt="Opción C: gráfico de barras para los datos 5, 7, 9 y 12, con frecuencias 1, 2, 3 y 4." width=45%}
+1. ![](figuras/pregunta-42-figura-4.png){fig-alt="Opción D: gráfico de barras para los datos 5, 7, 9 y 12, con frecuencias 1, 3, 6 y 10." width=46%}
 :::
 
 ::: {.callout-note collapse="true"}
@@ -69,7 +69,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 A reproduce los números de la tabla. Atrae a quien no distingue entre frecuencia y frecuencia acumulada.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 36, pregunta 42. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

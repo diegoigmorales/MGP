@@ -34,7 +34,7 @@ AXES = {
     "estadistica": "Probabilidad y estadística",
 }
 
-# Curso -> ancla de sus objetivos en contenidos/curriculum/index.qmd.
+# Curso -> ancla de sus objetivos en contenidos/curriculum/objetivos.qmd.
 COURSES = {
     "4.º": ("4.º básico", "oa-cuarto-basico"),
     "5.º": ("5.º básico", "oa-quinto-basico"),
@@ -70,7 +70,9 @@ def objective(text: str) -> dict:
     """Convierte "7.º, OA 4" en su rótulo y su enlace al currículo."""
     course, number = (part.strip() for part in text.split(",", 1))
     label, anchor = COURSES[course]
-    return {"t": f"{label}, {number}", "u": f"contenidos/curriculum/index.html#{anchor}"}
+    # El ancla de cada objetivo la pone filters/objetivos.lua.
+    target = f"{anchor}-{number.removeprefix('OA ')}"
+    return {"t": f"{label}, {number}", "u": f"contenidos/curriculum/objetivos.html#{target}"}
 
 
 def read_questions(errors: list[str]) -> list[dict]:

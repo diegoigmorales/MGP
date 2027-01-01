@@ -32,8 +32,6 @@ Costo en dólares por kilogramo de hidrógeno:
 | 2040 | $1.3$ | $1.0$ | $1.1$ |
 | 2045 | $1.2$ | $0.9$ | $1.1$ |
 | 2050 | $1.1$ | $0.8$ | $1.0$ |
-
-El cuadernillo cita: adaptada de Estrategia Nacional de Hidrógeno Verde Chile (2020), Ministerio de Energía de Chile. Fuente del gráfico: McKinsey & Company. Datos del Gobierno de Chile.
 :::
 
 ::: {.callout-note collapse="true"}
@@ -74,7 +72,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 La clave se obtiene con una lectura directa del último año. B confunde nivel con cambio, un error frecuente al leer gráficos de líneas.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 33, pregunta 52. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

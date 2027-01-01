@@ -53,7 +53,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 A es un resultado intermedio de la vía más corta. B conoce el procedimiento completo y falla en el valor posicional.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 6, pregunta 5. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

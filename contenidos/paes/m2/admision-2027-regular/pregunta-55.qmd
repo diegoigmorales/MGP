@@ -68,7 +68,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 El dato decisivo, «la mitad está embarazada», está en el enunciado y no en las condiciones. Quien lo pasa por alto siente que (1) queda incompleta y elige C.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 31, pregunta 55. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

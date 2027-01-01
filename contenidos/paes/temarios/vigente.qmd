@@ -1,24 +1,28 @@
 ---
+title: "Temario vigente: Admisión 2027"
+description: "Temario consolidado de M1 y M2 para las PAES Regular y de Invierno del proceso de Admisión 2027."
 number-sections: false
-description: Temario consolidado de M1 y M2 para las PAES regular y de invierno del proceso de Admisión 2027.
-title: 'Temario vigente: Admisión 2027'
-mgp-linked-section: true
+aliases:
+  - /contenidos/paes/temarios/index.html
+  - /contenidos/paes/temarios/como-leer.html
+  - /contenidos/paes/m1/index.html
+  - /contenidos/paes/m2/index.html
 ---
-
-
 
 ::: {.temario-hero}
 ## Alcance documental
 
 La edición regular fue publicada el **19 de marzo de 2026** para rendirse a fines de 2026. La edición de invierno fue publicada el **23 de enero de 2026** y se rindió entre el 15 y el 17 de junio de 2026.
 
-[Fuentes regulares](https://demre.cl/la-prueba/pruebas-y-temarios/presentacion-pruebas-temarios-paes-regular) · [Fuentes de invierno](https://demre.cl/la-prueba/pruebas-y-temarios/presentacion-pruebas-temarios-paes-invierno)
+[Temarios oficiales de M1 y M2 por admisión y aplicación](comparacion.qmd#fuentes-oficiales)
 :::
 
 ::: {.callout-important}
-## Criterio de presentación
+## Cómo leer este temario
 
-**M1 y M2 son las dos pruebas de Competencia Matemática.** “Regular” e “invierno” nombran oportunidades de aplicación con temarios oficiales propios; no son formatos adicionales de M1 o M2. Los contenidos comunes se presentan una sola vez y las diferencias se atribuyen explícitamente a la aplicación correspondiente. M2 siempre incluye todo el M1 de esa misma aplicación.
+- **M1 y M2 son las dos pruebas de Competencia Matemática.** “Regular” e “Invierno” nombran oportunidades de aplicación con temarios oficiales propios; no son formatos adicionales de M1 o M2. Los contenidos comunes se presentan una sola vez y las diferencias se atribuyen a la aplicación correspondiente.
+- **M2 siempre incluye todo el M1 de esa misma aplicación** y agrega contenidos que requieren una comprensión conceptual más profunda.
+- **El año es el del proceso de admisión**, por regla general posterior al año en que se publica y rinde la prueba regular. La PAES Regular de Admisión 2027 se publica y se rinde durante 2026.
 :::
 
 ## Características generales
@@ -301,4 +305,4 @@ Para orientar a postulantes o analizar cobertura, debe utilizarse el temario de 
 
 <p class="source-note">Síntesis completa del alcance documental de conocimientos. Para redacción normativa y diagramación original, consulta los PDF de DEMRE.</p>
 
-[Ver la evolución hasta 2027](evolucion/admision-2027.qmd) · [Comparar todos los procesos](comparacion.qmd) · [Volver a Temarios PAES](index.qmd)
+[Cómo ha cambiado el temario](comparacion.qmd) · [Volver a PAES](../index.qmd)

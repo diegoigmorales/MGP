@@ -99,7 +99,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 El total no está dado y hay que deducirlo del grupo restante. D parece consistente porque suma $100$, lo que puede confundirse con sumar $100\,\%$.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 23, pregunta 42. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

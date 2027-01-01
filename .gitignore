@@ -1,5 +1,6 @@
 /.quarto/
 /_site/
+/_generated/mineduc/
 /_book/
 /docs/*
 !/docs/organizacion-editorial.md
@@ -14,4 +15,8 @@ __pycache__/
 /_nuevo/
 /archive/
 /BITACORA.md
+/CHALLENGER.md
 /AGENTS.md
+/BITACORA.html
+/CHALLENGER.html
+/lectura-interna/

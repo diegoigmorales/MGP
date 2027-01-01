@@ -52,9 +52,13 @@ La dificultad que se indica es un juicio de MGP, no un resultado estadístico. L
 
 ## Fuentes y derechos
 
-Los enunciados de la PAES pertenecen a la Universidad de Chile y al DEMRE, y cada uno lleva su fuente. Las resoluciones y los análisis son de MGP. Si hay diferencias, prevalece la fuente original.
+Los enunciados y las figuras de la PAES pertenecen a la Universidad de Chile y al DEMRE, y cada pregunta lleva su fuente. Las resoluciones y los análisis son de MGP. Si hay diferencias, prevalece la fuente original.
 
-MGP todavía no declara una licencia de reutilización. Mientras no exista, no debe suponerse autorización para copiar, adaptar o redistribuir su contenido más allá de lo que permite la ley.
+## Licencia
+
+Lo que es propio de MGP, es decir, las resoluciones, los análisis, los capítulos y el código del sitio, se publica con la [licencia MIT](https://github.com/diegoigmorales/MGP/blob/main/LICENSE). Puedes copiarlo, adaptarlo y redistribuirlo, también con fines comerciales, si conservas el aviso de derechos y el texto de la licencia.
+
+**La licencia no cubre el material de terceros.** Los enunciados y las figuras de la PAES, los temarios del DEMRE, los documentos del Ministerio de Educación y los textos citados de ellos conservan los derechos de sus titulares. Para reutilizarlos, consulta las condiciones de cada fuente.
 
 ## Autoría y colaboración
 

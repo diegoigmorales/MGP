@@ -1,0 +1,43 @@
+---
+title: "Indicadores de evaluación"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+Ministerio de Educación · Programas de Estudio · Páginas del PDF
+
+## Educación básica
+
+| Curso | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|
+| 1.º básico | [p. 54](fuente:programa-1#page=54) | [p. 78](fuente:programa-1#page=78) | [p. 106](fuente:programa-1#page=106) | [p. 130](fuente:programa-1#page=130) |
+| 2.º básico | [p. 54](fuente:programa-2#page=54) | [p. 86](fuente:programa-2#page=86) | [p. 116](fuente:programa-2#page=116) | [p. 138](fuente:programa-2#page=138) |
+| 3.º básico | [p. 56](fuente:programa-3#page=56) | [p. 88](fuente:programa-3#page=88) | [p. 116](fuente:programa-3#page=116) | [p. 148](fuente:programa-3#page=148) |
+| 4.º básico | [p. 56](fuente:programa-4#page=56) | [p. 82](fuente:programa-4#page=82) | [p. 102](fuente:programa-4#page=102) | [p. 130](fuente:programa-4#page=130) |
+| 5.º básico | [p. 56](fuente:programa-5#page=56) | [p. 92](fuente:programa-5#page=92) | [p. 118](fuente:programa-5#page=118) | [p. 144](fuente:programa-5#page=144) |
+| 6.º básico | [p. 54](fuente:programa-6#page=54) | [p. 84](fuente:programa-6#page=84) | [p. 104](fuente:programa-6#page=104) | [p. 134](fuente:programa-6#page=134) |
+| 7.º básico | [p. 66](fuente:programa-7#page=66) | [p. 102](fuente:programa-7#page=102) | [p. 132](fuente:programa-7#page=132) | [p. 166](fuente:programa-7#page=166) |
+| 8.º básico | [p. 68](fuente:programa-8#page=68) | [p. 102](fuente:programa-8#page=102) | [p. 140](fuente:programa-8#page=140) | [p. 171](fuente:programa-8#page=171) |
+
+## Educación media
+
+| Curso | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|
+| 1.º medio | [p. 70](fuente:programa-9#page=70) | [p. 104](fuente:programa-9#page=104) | [p. 134](fuente:programa-9#page=134) | [p. 163](fuente:programa-9#page=163) |
+| 2.º medio | [p. 68](fuente:programa-10#page=68) | [p. 98](fuente:programa-10#page=98) | [p. 126](fuente:programa-10#page=126) | [p. 156](fuente:programa-10#page=156) |
+| 3.º medio | [p. 56](fuente:programa-11#page=56) | [p. 91](fuente:programa-11#page=91) | [p. 119](fuente:programa-11#page=119) | [p. 150](fuente:programa-11#page=150) |
+| 4.º medio | [p. 62](fuente:programa-12#page=62) | [p. 90](fuente:programa-12#page=90) | [p. 122](fuente:programa-12#page=122) | [p. 148](fuente:programa-12#page=148) |
+
+## Formación diferenciada
+
+| Asignatura | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|
+| Geometría 3D | [p. 59](fuente:programa-geo#page=59) | [p. 101](fuente:programa-geo#page=101) | [p. 134](fuente:programa-geo#page=134) | [p. 170](fuente:programa-geo#page=170) |
+| Límites, Derivadas e Integrales | [p. 61](fuente:programa-limites#page=61) | [p. 100](fuente:programa-limites#page=100) | [p. 135](fuente:programa-limites#page=135) | [p. 180](fuente:programa-limites#page=180) |
+| Pensamiento Computacional y Programación | [p. 55](fuente:programa-computacion#page=55) | [p. 82](fuente:programa-computacion#page=82) | [p. 114](fuente:programa-computacion#page=114) | [p. 143](fuente:programa-computacion#page=143) |
+| Probabilidades y Estadística Descriptiva e Inferencial | [p. 71](fuente:programa-estadistica#page=71) | [p. 115](fuente:programa-estadistica#page=115) | [p. 154](fuente:programa-estadistica#page=154) | [p. 184](fuente:programa-estadistica#page=184) |
+
+{{< include _visor.qmd >}}

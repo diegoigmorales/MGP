@@ -81,7 +81,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 La clave es reconocer la altura como única incógnita. Quien intenta calcular el área completa trabaja de más, porque la pregunta solo pide decidir.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 30, pregunta 54. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

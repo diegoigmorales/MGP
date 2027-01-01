@@ -1,0 +1,32 @@
+---
+title: "Objetivos de aprendizaje de habilidades"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+## Formación general
+
+- [1.º básico · PDF, p. 43](fuente:programa-1#page=43)
+- [2.º básico · PDF, p. 43](fuente:programa-2#page=43)
+- [3.º básico · PDF, p. 43](fuente:programa-3#page=43)
+- [4.º básico · PDF, p. 43](fuente:programa-4#page=43)
+- [5.º básico · PDF, p. 43](fuente:programa-5#page=43)
+- [6.º básico · PDF, p. 43](fuente:programa-6#page=43)
+- [7.º básico · PDF, p. 51](fuente:programa-7#page=51)
+- [8.º básico · PDF, p. 52](fuente:programa-8#page=52)
+- [1.º medio · PDF, p. 56](fuente:programa-9#page=56)
+- [2.º medio · PDF, p. 54](fuente:programa-10#page=54)
+- [3.º medio · PDF, p. 29](fuente:programa-11#page=29)
+- [4.º medio · PDF, p. 29](fuente:programa-12#page=29)
+
+## Formación diferenciada
+
+- [Geometría 3D · PDF, p. 29](fuente:programa-geo#page=29)
+- [Límites, Derivadas e Integrales · PDF, p. 29](fuente:programa-limites#page=29)
+- [Pensamiento Computacional y Programación · PDF, p. 29](fuente:programa-computacion#page=29)
+- [Probabilidades y Estadística Descriptiva e Inferencial · PDF, p. 28](fuente:programa-estadistica#page=28)
+
+{{< include _visor.qmd >}}

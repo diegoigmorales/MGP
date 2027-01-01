@@ -63,7 +63,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 A usa los dos números correctos con una operación equivocada. El enunciado describe la descomposición completa, lo que reduce la dificultad.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 23, pregunta 42. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

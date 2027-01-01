@@ -1,0 +1,32 @@
+---
+title: "Orientaciones didácticas"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+## Formación general
+
+- [1.º básico · PDF, p. 38](fuente:programa-1#page=38)
+- [2.º básico · PDF, p. 38](fuente:programa-2#page=38)
+- [3.º básico · PDF, p. 38](fuente:programa-3#page=38)
+- [4.º básico · PDF, p. 38](fuente:programa-4#page=38)
+- [5.º básico · PDF, p. 38](fuente:programa-5#page=38)
+- [6.º básico · PDF, p. 38](fuente:programa-6#page=38)
+- [7.º básico · PDF, p. 44](fuente:programa-7#page=44)
+- [8.º básico · PDF, p. 44](fuente:programa-8#page=44)
+- [1.º medio · PDF, p. 47](fuente:programa-9#page=47)
+- [2.º medio · PDF, p. 45](fuente:programa-10#page=45)
+- [3.º medio · PDF, p. 26](fuente:programa-11#page=26)
+- [4.º medio · PDF, p. 26](fuente:programa-12#page=26)
+
+## Formación diferenciada
+
+- [Geometría 3D · PDF, p. 26](fuente:programa-geo#page=26)
+- [Límites, Derivadas e Integrales · PDF, p. 26](fuente:programa-limites#page=26)
+- [Pensamiento Computacional y Programación · PDF, p. 26](fuente:programa-computacion#page=26)
+- [Probabilidades y Estadística Descriptiva e Inferencial · PDF, p. 26](fuente:programa-estadistica#page=26)
+
+{{< include _visor.qmd >}}

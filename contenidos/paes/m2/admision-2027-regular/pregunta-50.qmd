@@ -76,7 +76,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 C recoge una sospecha razonable: el Paso 3 no ayuda a responder. Sin embargo, el paso es verdadero por sí mismo; el error aparece al usarlo como complemento.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 27, pregunta 50. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

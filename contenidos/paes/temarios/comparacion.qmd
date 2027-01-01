@@ -1,41 +1,59 @@
 ---
+title: "Cómo ha cambiado el temario"
+description: "Cambios de los temarios PAES M1 y M2 entre las admisiones 2023 y 2027, con sus fuentes oficiales."
 number-sections: false
-description: Matrices cronológicas de M1 y M2 para PAES regular e invierno, Admisión 2023–2027.
-title: Síntesis comparada de los temarios
-mgp-linked-section: true
+aliases:
+  - /contenidos/paes/temarios.html
+  - /contenidos/paes/temarios/fuentes.html
+  - /contenidos/paes/temarios/evolucion/index.html
+  - /contenidos/paes/temarios/evolucion/admision-2023.html
+  - /contenidos/paes/temarios/evolucion/admision-2024.html
+  - /contenidos/paes/temarios/evolucion/admision-2025.html
+  - /contenidos/paes/temarios/evolucion/admision-2026.html
+  - /contenidos/paes/temarios/evolucion/admision-2027.html
 ---
 
+Entre las admisiones 2023 y 2027, M1 mantuvo casi todo su contenido y M2 sumó seis unidades. Para preparar una prueba usa el [temario vigente](vigente.qmd): esta página muestra qué cambió, no qué es más probable que se pregunte.
 
+## Resumen por eje
 
-## Cómo usar las tablas
+Cambio acumulado de la serie Regular, de Admisión 2023 a 2027:
 
-Cada celda describe lo ocurrido **en ese proceso respecto de la edición anterior de la misma aplicación**. “Ausente” indica que una unidad ya no figuraba; no constituye una nueva eliminación. Consulta los [criterios editoriales](index.qmd) antes de interpretar una reformulación.
+| Eje | Evolución acumulada |
+|---|---|
+| Números | M1 separa enteros/racionales. M2 agrega matemática financiera y condensa logaritmos. |
+| Álgebra y funciones | M1 explicita desarrollo algebraico. M2 reemplaza su extensión de ecuaciones cuadráticas por funciones potencia, exponencial y logarítmica, y suma seno/coseno. |
+| Geometría | M1 pierde conos, segmentos/sectores y Thales; recupera cilindros y semejanza aplicada. M2 suma circunferencia, esfera y rectas. |
+| Probabilidad y estadística | M1 conserva promedio reubicado pero deja de explicitar mediana, moda y rango. M2 suma modelos binomial y normal. |
 
-### Conteo de estructura documental
+## Invierno va un año detrás
 
-El formato `unidades / enunciados` cuenta unidades temáticas y las descripciones explícitas que las desarrollan. M2 propio cuenta solo lo adicional a M1.
+Hasta ahora, cada temario de Invierno ha declarado los mismos conocimientos que el Regular de la admisión anterior: Invierno 2024 coincide con Regular 2023, y así hasta Invierno 2027, que coincide con Regular 2026. Por eso las tablas siguientes muestran solo la serie Regular.
+
+Hay dos diferencias que conviene tener presentes:
+
+- **En Admisión 2027**, Regular incluye contenidos que Invierno no declara: cilindros y semejanza aplicada en M1, y esferas y rectas en el plano en M2.
+- **En la ficha de M2**, Regular 2023 declaraba como referencia 1.º a 3.º medio, mientras que Invierno 2024 declaraba 7.º básico a 3.º medio.
+
+## Unidades y enunciados
+
+El formato `unidades / enunciados` cuenta las unidades temáticas y las descripciones que las desarrollan. M2 propio cuenta solo lo adicional a M1.
 
 ::: {.temario-table}
-| Serie regular | 2023 | 2024 | 2025 | 2026 | 2027 |
+| Serie Regular | 2023 | 2024 | 2025 | 2026 | 2027 |
 |---|---:|---:|---:|---:|---:|
 | M1 | 17 / 49 | 16 / 45 | 16 / 46 | 15 / 45 | 16 / 46* |
 | M2 propio | 9 / 16 | 10 / 17 | 11 / 17 | 13 / 23 | 15 / 25 |
 | M2 efectivo, incluido M1 | 26 / 65 | 26 / 62 | 27 / 63 | 28 / 68 | 31 / 71* |
 :::
 
-\* En M1 regular 2027 hay 46 enunciados semánticos, aunque solo 45 viñetas: un enunciado de función lineal y afín quedó unido tipográficamente al anterior.
+\* En M1 Regular 2027 hay 46 enunciados, aunque solo 45 viñetas: en el PDF, los problemas con función lineal y afín quedaron unidos a la viñeta anterior.
 
-::: {.temario-table}
-| Serie invierno | 2024 | 2025 | 2026 | 2027 |
-|---|---:|---:|---:|---:|
-| M1 | 17 / 49 | 16 / 45 | 16 / 46 | 15 / 45 |
-| M2 propio | 9 / 16 | 10 / 17 | 11 / 17 | 13 / 23 |
-| M2 efectivo, incluido M1 | 26 / 65 | 26 / 62 | 27 / 63 | 28 / 68 |
-:::
+## Cambios por unidad, serie Regular
 
-## Aplicaciones regulares
+Cada celda describe lo ocurrido **respecto de la admisión anterior**. “Ausente” indica que la unidad ya no figuraba; no es una nueva eliminación.
 
-### M1 por unidad temática
+### M1
 
 ::: {.temario-table}
 | Unidad | 2023 | 2024 | 2025 | 2026 | 2027 |
@@ -47,7 +65,7 @@ El formato `unidades / enunciados` cuenta unidades temáticas y las descripcione
 | Proporcionalidad | Incluido | Sin cambios | Sin cambios | Sin cambios | Sin cambios |
 | Ecuaciones e inecuaciones lineales | Incluido | Sin cambios | Sin cambios | Sin cambios | Sin cambios |
 | Sistemas lineales (2 × 2) | Incluido | Sin cambios | Sin cambios | Sin cambios | Sin cambios |
-| Función lineal y afín | Incluido | Sin cambios | Sin cambios | Sin cambios | Sin cambios* |
+| Función lineal y afín | Incluido | Sin cambios | Sin cambios | Sin cambios | Sin cambios |
 | Función cuadrática | Incluido | Sin cambios | Sin cambios | Sin cambios | Sin cambios |
 | Figuras geométricas | Incluido | Sin cambios | Reformulado | Sin cambios | Sin cambios |
 | Cuerpos geométricos | Incluido | Reformulado | Sin cambios | Reformulado | Reformulado |
@@ -59,9 +77,7 @@ El formato `unidades / enunciados` cuenta unidades temáticas y las descripcione
 | Reglas de probabilidades | Incluido | Sin cambios | Sin cambios | Sin cambios | Sin cambios |
 :::
 
-\* El contenido continúa; existe un defecto de viñeta en el PDF 2027.
-
-### M2 propio por unidad temática
+### M2, contenidos adicionales a M1
 
 ::: {.temario-table}
 | Unidad adicional a M1 | 2023 | 2024 | 2025 | 2026 | 2027 |
@@ -84,84 +100,165 @@ El formato `unidades / enunciados` cuenta unidades temáticas y las descripcione
 | Modelos probabilísticos | Ausente | Ausente | Incorporado: binomial | Reformulado: + normal | Sin cambios |
 :::
 
-## Aplicaciones de invierno
+## Detalle por año, serie Regular
 
-### M1 por unidad temática
+Los cambios de M1 también afectan a M2, porque M2 incluye todo M1.
+
+### Admisión 2023 {#admision-2023}
+
+Es el primer temario y la base de la comparación. Se rindió el 29 de noviembre de 2022 (M2) y el 30 de noviembre de 2022 (M1).
+
+:::: {.callout-note collapse="true"}
+## Ficha y rangos de preguntas de 2023
+
+| Característica | M1 | M2 |
+|---|---|---|
+| Referencia curricular | 7.º básico a 2.º medio | 1.º a 3.º medio, más todo M1 |
+| Preguntas | 65: 60 con puntaje y 5 experimentales | 55: 50 con puntaje y 5 experimentales |
+| Alternativas | 4 | 4 o 5; incluía suficiencia de datos |
+| Duración | 2 horas y 20 minutos | 2 horas y 20 minutos |
+
+El documento informaba cuántas preguntas podía haber por eje y por habilidad. Eran rangos posibles, no un reparto fijo. El temario Regular de 2024 dejó de incluirlos.
+
+| Eje | M1 | M2 |
+|---|---:|---:|
+| Números | 12 a 24 | 6 a 15 |
+| Álgebra y funciones | 9 a 18 | 12 a 24 |
+| Geometría | 6 a 15 | 6 a 15 |
+| Probabilidad y estadística | 6 a 15 | 6 a 15 |
+
+| Habilidad | M1 | M2 |
+|---|---:|---:|
+| Resolver problemas | 21 a 38 | 22 a 33 |
+| Representar | 9 a 24 | 7 a 18 |
+| Modelar | 3 a 15 | 4 a 15 |
+| Argumentar | 3 a 9 | 2 a 10 |
+::::
+
+### Admisión 2024 {#admision-2024}
+
+M1 reduce geometría: salen los conos y la unidad de semejanza. M2 incorpora matemática financiera.
+
+:::: {.callout-note collapse="true"}
+## Antes y después, 2023 a 2024
 
 ::: {.temario-table}
-| Unidad | 2024 | 2025 | 2026 | 2027 |
+| Prueba | Cambio | Ubicación | Versión 2023 | Versión 2024 |
 |---|---|---|---|---|
-| Enteros y racionales | Incluido | Sin cambios | Reformulado | Sin cambios |
-| Porcentaje | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Potencias y raíces | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Expresiones algebraicas | Incluido | Sin cambios | Reformulado | Sin cambios |
-| Proporcionalidad | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Ecuaciones e inecuaciones lineales | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Sistemas lineales (2 × 2) | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Función lineal y afín | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Función cuadrática | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Figuras geométricas | Incluido | Sin cambios | Reformulado | Sin cambios |
-| Cuerpos geométricos | Incluido | Reformulado | Sin cambios | Reformulado |
-| Transformaciones isométricas | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Semejanza y proporcionalidad | Incluido | Eliminado | Ausente | Ausente |
-| Representación de datos | Incluido | Sin cambios | Sin cambios | Reubicado/promedio |
-| Tendencia central y rango | Incluido | Sin cambios | Sin cambios | Eliminado |
-| Medidas de posición | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Reglas de probabilidades | Incluido | Sin cambios | Sin cambios | Sin cambios |
+| M1 | [Eliminado]{.change-badge .change-removed} | Geometría · Semejanza y proporcionalidad | Concepto y propiedades de semejanza; modelos a escala; problemas de semejanza y teorema de Thales. | La unidad completa deja de figurar. |
+| M1 | [Reformulado]{.change-badge .change-reworded} | Geometría · Cuerpos geométricos | Superficie, volumen y problemas con prismas rectos, cilindros y **conos**. | Se conservan prismas rectos y cilindros; los conos dejan de figurar en los tres enunciados. |
+| M2 | [Incorporado]{.change-badge .change-added} | Números · Matemática financiera | No figuraba. | Problemas de AFP y jubilación, créditos hipotecarios y créditos de consumo. |
 :::
 
-### M2 propio por unidad temática
+**Ficha**
+
+- Se mantienen cantidad de preguntas, preguntas puntuadas, opciones y duración.
+- Dejan de publicarse los rangos por habilidad y eje.
+- El texto ya no identifica expresamente como experimentales las cinco preguntas no puntuadas. Es una omisión documental, no evidencia de un cambio de función.
+- La referencia curricular declarada de M2 pasa de **1.º a 3.º medio** a **7.º básico a 4.º medio**. Así aclara que su base incluye todo el recorrido de M1.
+::::
+
+### Admisión 2025 {#admision-2025}
+
+M1 precisa su redacción. M2 pasa de métodos específicos para ecuaciones cuadráticas a funciones y modelos: aparecen la función potencia y el modelo binomial.
+
+:::: {.callout-note collapse="true"}
+## Antes y después, 2024 a 2025
 
 ::: {.temario-table}
-| Unidad adicional a M1 | 2024 | 2025 | 2026 | 2027 |
+| Prueba | Cambio | Ubicación | Versión 2024 | Versión 2025 |
 |---|---|---|---|---|
-| Números reales | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Matemática financiera | Ausente | Incorporado | Sin cambios | Sin cambios |
-| Logaritmos | Incluido | Sin cambios | Reformulado | Sin cambios |
-| Casos de sistemas lineales | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Ecuaciones de segundo grado, extensión M2 | Incluido | Sin cambios | Eliminado | Ausente |
-| Función potencia/exponencial/logarítmica | Ausente | Ausente | Incorporado: potencia | Reformulado/ampliado |
-| Funciones trigonométricas | Ausente | Ausente | Ausente | Incorporado |
-| Homotecia | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Razones trigonométricas | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Relaciones métricas en circunferencia | Ausente | Ausente | Ausente | Incorporado |
-| Medidas de dispersión | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Probabilidad condicional | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Permutación y combinatoria | Incluido | Sin cambios | Sin cambios | Sin cambios |
-| Modelos probabilísticos | Ausente | Ausente | Incorporado: binomial | Reformulado: + normal |
+| M1 | [Reformulado]{.change-badge .change-reworded} | Números · Enteros y racionales | Un enunciado común: operaciones y orden en enteros y racionales. | Se separa en operaciones y orden con enteros, y operaciones y comparación con racionales. Es una precisión, no una ampliación inequívoca. |
+| M1 | [Reformulado]{.change-badge .change-reworded} | Álgebra · Expresiones algebraicas | “Factorizaciones de expresiones algebraicas”. | “Factorizaciones **y desarrollo** de expresiones algebraicas”. El desarrollo queda explícito. |
+| M1 | [Reformulado]{.change-badge .change-reworded} | Geometría · Figuras geométricas | Perímetros, áreas y problemas con triángulos, paralelogramos, trapecios, círculos, segmentos y sectores circulares. | Segmentos y sectores circulares dejan de figurar en ambos enunciados. |
+| M2 | [Reformulado]{.change-badge .change-reworded} | Números · Logaritmos | Concepto y propiedades; relación entre potencias, raíces y logaritmos. | Se condensa en la relación entre potencias, raíces y logaritmos, **y sus propiedades**. “Concepto” deja de figurar por separado. |
+| M2 | [Eliminado]{.change-badge .change-removed} | Álgebra · Ecuaciones de segundo grado, extensión M2 | Métodos específicos —completación de cuadrados, factorización, gráficos y fórmula general— y clasificación de soluciones reales. | Sale la extensión propia de M2. La resolución general sigue evaluable por herencia de M1. |
+| M2 | [Incorporado]{.change-badge .change-added} | Álgebra · Función potencia | No figuraba. | Gráfico y problemas con la función potencia. |
+| M2 | [Incorporado]{.change-badge .change-added} | Probabilidad · Modelos probabilísticos | No figuraba. | Problemas con modelos binomiales. |
 :::
 
-## Cambios acumulados por eje
+**Habilidades.** Se añaden **13 criterios de evaluación** a las cuatro habilidades ya existentes: 3 para resolver problemas, 4 para modelar, 3 para representar y 3 para argumentar. No son habilidades nuevas; hacen observables las acciones esperadas.
+::::
 
-### Regular, Admisión 2023 → 2027
+### Admisión 2026 {#admision-2026}
 
-| Eje | Evolución acumulada |
-|---|---|
-| Números | M1 separa enteros/racionales. M2 agrega matemática financiera y condensa logaritmos. |
-| Álgebra y funciones | M1 explicita desarrollo algebraico. M2 reemplaza su extensión de ecuaciones cuadráticas por funciones potencia, exponencial y logarítmica, y suma seno/coseno. |
-| Geometría | M1 pierde conos, segmentos/sectores y Thales; recupera cilindros y semejanza aplicada. M2 suma circunferencia, esfera y rectas. |
-| Probabilidad y estadística | M1 conserva promedio reubicado pero deja de explicitar mediana, moda y rango. M2 suma modelos binomial y normal. |
+M1 reduce los cuerpos geométricos y la estadística descriptiva, aunque conserva el promedio. M2 se amplía hacia nuevas familias de funciones, seno y coseno, circunferencia y distribución normal.
 
-### Invierno, Admisión 2024 → 2027
+:::: {.callout-note collapse="true"}
+## Antes y después, 2025 a 2026
 
-| Eje | Evolución acumulada |
-|---|---|
-| Números | M1 separa enteros/racionales; M2 agrega matemática financiera y consolida logaritmos. |
-| Álgebra y funciones | M1 explicita desarrollo; M2 reemplaza la extensión cuadrática por nuevas familias de funciones y seno/coseno. |
-| Geometría | M1 pasa de prismas/cilindros/conos a paralelepípedos/cubos y pierde semejanza; M2 suma circunferencia. |
-| Probabilidad y estadística | M1 reubica promedio y deja de explicitar las demás medidas centrales/rango; M2 suma binomial y normal. |
-
-## Comparaciones anuales
-
-- [2023 → 2024 regular y base de invierno](evolucion/admision-2024.qmd)
-- [2024 → 2025](evolucion/admision-2025.qmd)
-- [2025 → 2026](evolucion/admision-2026.qmd)
-- [2026 → 2027](evolucion/admision-2027.qmd)
-
-::: {.callout-tip}
-### Uso profesional de la síntesis
-
-La matriz muestra evolución documental, no prioridad estadística. Para preparar una rendición concreta, usa el [temario vigente completo](vigente.qmd) y no solo la lista de incorporaciones.
+::: {.temario-table}
+| Prueba | Cambio | Ubicación | Versión 2025 | Versión 2026 |
+|---|---|---|---|---|
+| M1 | [Reformulado]{.change-badge .change-reworded} | Geometría · Cuerpos geométricos | Prismas rectos de distintas bases y cilindros en superficie, volumen y problemas. | Paralelepípedos y cubos. Salen cilindros y los demás prismas rectos. |
+| M1 | [Eliminado]{.change-badge .change-removed} | Estadística · Medidas de tendencia central y rango | Unidad con medidas de tendencia central, rango y problemas asociados. | La unidad deja de figurar; mediana, moda y rango ya no están explícitos. |
+| M1 | [Reubicado]{.change-badge .change-moved} | Estadística · Promedio | Estaba comprendido en “medidas de tendencia central”. | “Promedio de un conjunto de datos” pasa a Representación de datos mediante tablas y gráficos. |
+| M2 | [Reformulado]{.change-badge .change-reworded} | Álgebra · Función potencia | Gráfico y problemas de función potencia. | Se amplía a funciones potencia, exponencial y logarítmica, tanto en gráficos como en problemas. |
+| M2 | [Incorporado]{.change-badge .change-added} | Álgebra · Funciones trigonométricas | No figuraba. | Gráficos y problemas con seno y coseno. |
+| M2 | [Incorporado]{.change-badge .change-added} | Geometría · Relaciones métricas en la circunferencia | No figuraba. | Ángulos y arcos; cuerdas y secantes; problemas contextualizados. |
+| M2 | [Reformulado]{.change-badge .change-reworded} | Probabilidad · Modelos probabilísticos | Modelos binomiales. | Conserva binomial y agrega distribución normal. |
 :::
 
-[Ver fuentes](fuentes.qmd) · [Volver a Temarios PAES](index.qmd)
+**Ficha y habilidades**
+
+- Se conservan cantidad de preguntas, opciones, preguntas puntuadas, duración y los 13 criterios.
+- El texto de contexto agrega “conocimientos y habilidades” y actualiza la cohorte de referencia al egreso 2025.
+- Se avisa que un conocimiento listado no necesariamente será preguntado y se añade que **la totalidad de las preguntas se desprende del temario**.
+::::
+
+### Admisión 2027 {#admision-2027}
+
+Vuelve a ampliarse geometría: M1 recupera cilindros y una forma aplicada de semejanza, y M2 suma esferas y rectas en el plano. Conos, Thales y prismas de otras bases siguen sin declararse.
+
+:::: {.callout-note collapse="true"}
+## Antes y después, 2026 a 2027
+
+::: {.temario-table}
+| Prueba | Cambio | Ubicación | Versión 2026 | Versión 2027 |
+|---|---|---|---|---|
+| M1 | [Reformulado]{.change-badge .change-reworded} | Geometría · Cuerpos geométricos | Paralelepípedos y cubos. | Se agregan cilindros a superficie, volumen y problemas. No regresan otros prismas ni conos. |
+| M1 | [Incorporado]{.change-badge .change-added} | Geometría · Semejanza y proporcionalidad de figuras | No figuraba desde 2024. | Aplicación de semejanza y proporcionalidad a modelos a escala y situaciones cotidianas o de otras asignaturas. Es un retorno parcial y condensado; Thales no vuelve a explicitarse. |
+| M2 | [Incorporado]{.change-badge .change-added} | Geometría · Esferas, superficie y volumen | No figuraba. | Problemas con área de superficie y volumen de la esfera. |
+| M2 | [Incorporado]{.change-badge .change-added} | Geometría · Rectas en el plano | No figuraba. | Problemas con rectas y posiciones relativas. |
+:::
+
+**Ficha y habilidades.** Las cuatro habilidades, los 13 criterios, la cantidad de preguntas y la duración no cambian. Hay nueve ajustes de redacción —por ejemplo, “suposiciones” pasa a “supuestos” y se simplifica la definición de argumentar— sin cambio operacional claro.
+::::
+
+## Criterios de comparación
+
+- **Cada aplicación se compara con su propia serie.** La serie Regular comienza con Admisión 2023 y la de Invierno, con Admisión 2024. Una diferencia entre aplicaciones del mismo proceso no se interpreta como una reforma anual.
+- **Se distinguen tres alcances:** M1, M2 propio (los contenidos adicionales) y M2 efectivo (la suma de ambos). Es una distinción para el análisis, no pruebas nuevas.
+- **Los cambios se clasifican en cinco tipos:**
+  - **incorporado**: aparece contenido sin equivalente anterior;
+  - **eliminado**: deja de aparecer explícitamente;
+  - **reformulado**: cambia la formulación o el alcance;
+  - **reubicado**: cambia de unidad sin desaparecer;
+  - **sin cambios**: mantiene contenido y ubicación sustantiva.
+- **Que un contenido no aparezca** significa únicamente que dejó de declararse en el temario. No demuestra, por sí solo, una decisión curricular más amplia.
+
+## Fuentes oficiales
+
+Todos los temarios fueron publicados por el **Departamento de Evaluación, Medición y Registro Educacional (DEMRE) de la Universidad de Chile**. Los enlaces llevan a la página 3 de cada PDF oficial del DEMRE.
+
+::: {.temario-table}
+| Admisión | Aplicación | Publicación | Rendición | M1 | M2 |
+|---:|---|---|---|---|---|
+| 2023 | Regular | 26 ene 2022; actualización 9 jun 2022 | 29 y 30 nov 2022 | [M1](fuente:paes-2023-regular-m1#page=3) | [M2](fuente:paes-2023-regular-m2#page=3) |
+| 2024 | Invierno | 26 ene 2023 | primer semestre de 2023 | [M1](fuente:paes-2024-invierno-m1#page=3) | [M2](fuente:paes-2024-invierno-m2#page=3) |
+| 2024 | Regular | 23 mar 2023 | fines del segundo semestre de 2023 | [M1](fuente:paes-2024-regular-m1#page=3) | [M2](fuente:paes-2024-regular-m2#page=3) |
+| 2025 | Invierno | 25 ene 2024 | 17–19 jun 2024 | [M1](fuente:paes-2025-invierno-m1#page=3) | [M2](fuente:paes-2025-invierno-m2#page=3) |
+| 2025 | Regular | 21 mar 2024 | 2–4 dic 2024 | [M1](fuente:paes-2025-regular-m1#page=3) | [M2](fuente:paes-2025-regular-m2#page=3) |
+| 2026 | Invierno | 24 ene 2025 | 16–18 jun 2025 | [M1](fuente:paes-2026-invierno-m1#page=3) | [M2](fuente:paes-2026-invierno-m2#page=3) |
+| 2026 | Regular | 20 mar 2025 | 1–3 dic 2025 | [M1](fuente:paes-2026-regular-m1#page=3) | [M2](fuente:paes-2026-regular-m2#page=3) |
+| 2027 | Invierno | 23 ene 2026 | 15–17 jun 2026 | [M1](fuente:paes-2027-invierno-m1#page=3) | [M2](fuente:paes-2027-invierno-m2#page=3) |
+| 2027 | Regular | 19 mar 2026 | fines de 2026 | [M1](fuente:paes-2027-regular-m1#page=3) | [M2](fuente:paes-2027-regular-m2#page=3) |
+:::
+
+::: {.callout-note}
+## Procedencia y alcance de la transcripción
+
+**Autor y titular indicados por la fuente:** DEMRE, Universidad de Chile. **Alcance:** unidades temáticas, descripciones y características necesarias para comparación documental; se omite el diseño gráfico original. **Finalidad editorial:** análisis histórico y orientación pedagógica. Para citar normativamente el temario, consulta siempre el PDF oficial.
+:::
+
+[Temario vigente](vigente.qmd) · [Volver a PAES](../index.qmd)

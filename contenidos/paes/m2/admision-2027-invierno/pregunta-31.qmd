@@ -6,14 +6,19 @@ knowledge-tag: "00IK"
 
 Las siguientes tablas presentan puntos de dos funciones cuadráticas, $f$ y $g$, tal que $g(x)$ corresponde a una variación de uno de los parámetros $h$ o $k$ de $f(x)=(x+h)^2+k$.
 
-| $x$ | $f(x)$ | $g(x)$ |
-|---:|---:|---:|
-| $-1$ | $6$ | $5$ |
-| $0$ | $3$ | $2$ |
-| $1$ | $2$ | $1$ |
-| $2$ | $3$ | $2$ |
+| $x$ | $f(x)$ |
+|---:|---:|
+| $-1$ | $6$ |
+| $0$ | $3$ |
+| $1$ | $2$ |
+| $2$ | $3$ |
 
-En el cuadernillo, los valores de $f$ y $g$ aparecen en dos tablas separadas.
+| $x$ | $g(x)$ |
+|---:|---:|
+| $-1$ | $5$ |
+| $0$ | $2$ |
+| $1$ | $1$ |
+| $2$ | $2$ |
 
 ¿Cuál fue el cambio en los parámetros que se reflejó en las tablas?
 
@@ -29,7 +34,7 @@ En el cuadernillo, los valores de $f$ y $g$ aparecen en dos tablas separadas.
 
 **Alternativa correcta: D.** Clave oficial del DEMRE.
 
-Para cada $x$ de la tabla, $g(x)=f(x)-1$. Todas las imágenes bajan una unidad sin que cambien los valores de $x$. Ese es el efecto de disminuir $k$ en $1$.
+Para cada $x$ de las tablas, $g(x)=f(x)-1$. Todas las imágenes bajan una unidad sin que cambien los valores de $x$. Ese es el efecto de disminuir $k$ en $1$.
 :::
 
 ::: {.callout-tip collapse="true"}
@@ -62,7 +67,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 Las alternativas separan dos decisiones: qué parámetro cambió y en qué sentido. C acierta solo la segunda.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Invierno — Admisión 2027*, forma 191, página 27, pregunta 31. [Cuadernillo oficial](https://demre.cl/publicaciones/pdf/2027-26-06-15-paes-invierno-oficial-matematica2-p2027.pdf) y [clave oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-07-17-clavijero-paes-invierno-m2.pdf). Resoluciones y análisis: elaboración de MGP.

@@ -28,7 +28,10 @@ Luego, al modificar uno de los parámetros de la función $f$, se obtiene el seg
 ::: {.callout-note collapse="true"}
 ### Datos de la figura
 
-Ambas curvas oscilan entre $2$ y $5$ y tienen un mínimo en $x=0$. En la primera, el máximo siguiente está en $x=1$. En la segunda, ese máximo está a la derecha de $x=1$.
+Puntos de cada curva:
+
+- **Primer gráfico.** Mínimo en $(0,2)$ y máximo en $(1,5)$.
+- **Segundo gráfico.** Mínimo en $(0,2)$ y primer máximo a la derecha del eje $Y$ cerca de $(1.7,5)$. Esa abscisa se estima de la imagen.
 :::
 
 ::: {.callout-note collapse="true"}
@@ -74,7 +77,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 Solo cambia un rasgo visible, y no se pide su valor. D puede atraer a quien mira el máximo cercano a $x=1$ y no compara la curva completa.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 17, pregunta 32. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

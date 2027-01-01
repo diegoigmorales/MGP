@@ -1,0 +1,62 @@
+/* Menús de la barra superior. Los colores vienen de tablero.css. */
+
+.navbar .navbar-nav .dropdown-menu {
+  background: #fff;
+  border: 1px solid var(--mgp-linea);
+  border-radius: 4px;
+  box-shadow: none;
+  font-size: 1rem;
+  left: 0;
+  margin: 0;
+  min-width: 15rem;
+  padding: .35rem 0;
+  top: 100%;
+}
+
+/* La clase la pone barra.js al pasar el mouse. */
+.navbar .navbar-nav .mgp-abierto > .dropdown-menu {
+  display: block;
+}
+
+.navbar .navbar-nav .dropdown-item {
+  align-items: center;
+  color: var(--mgp-tinta);
+  display: flex;
+  min-height: 44px;
+  padding: .5rem 1rem;
+  white-space: normal;
+}
+
+.navbar .navbar-nav .dropdown-item:is(:hover, :focus, :active) {
+  background: #f1f2f5;
+  color: var(--mgp-tinta);
+}
+
+.navbar .navbar-nav .dropdown-item.active {
+  background: none;
+  font-weight: 700;
+}
+
+.navbar .navbar-nav .dropdown-item.active:is(:hover, :focus) {
+  background: #f1f2f5;
+}
+
+/* Hacia adentro, para que el borde del menú no corte el foco. */
+.navbar .navbar-nav .dropdown-item:focus-visible {
+  outline-offset: -3px;
+}
+
+/* En el celular las opciones se abren dentro del menú principal. */
+@media (max-width: 991.98px) {
+  .navbar .navbar-nav .nav-link {
+    min-height: 44px;
+  }
+
+  .navbar .navbar-nav .dropdown-menu {
+    border: 0;
+    border-left: 2px solid var(--mgp-linea);
+    border-radius: 0;
+    margin: 0 0 .5rem .5rem;
+    padding: 0;
+  }
+}

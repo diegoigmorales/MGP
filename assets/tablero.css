@@ -743,7 +743,7 @@ nav#TOC ul li > a.active {
 .mgp-pregunta .answer-options > ol {
   display: grid;
   gap: 10px;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   list-style-position: inside;
   padding: 0;
 }
@@ -763,14 +763,35 @@ nav#TOC ul li > a.active {
   display: inline;
 }
 
-/* Alternativas con gráficos: cada uno ocupa su tarjeta completa. */
-.mgp-pregunta .answer-options > ol:has(img) {
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+/* Nada se sale de su espacio: lo que no cabe se desplaza dentro de él. */
+.mgp-pregunta .answer-options > ol > li {
+  overflow-wrap: anywhere;
+  overflow-x: auto;
+  overflow-y: hidden;
 }
 
-.mgp-pregunta .answer-options img {
+/* Margen en cada fracción para que no se toquen al pasar a otro renglón. */
+.mgp-pregunta .answer-options mjx-mfrac:not(mjx-mfrac mjx-mfrac) {
+  margin-block: .3em;
+}
+
+main .math.display,
+main mjx-container[display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.mgp-pregunta .mgp-columna img {
   height: auto;
   max-width: 100%;
+}
+
+/* Alternativas con gráficos: grandes y alineados con su letra. */
+.mgp-pregunta .answer-options img {
+  max-height: 18rem;
+  object-fit: contain;
+  object-position: left;
   width: 100% !important;
 }
 

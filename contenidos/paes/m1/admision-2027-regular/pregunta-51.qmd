@@ -15,10 +15,13 @@ A un concierto asisten $6000$ personas. En la siguiente tabla se presenta la fre
 
 Una persona calcula el dinero total que se recaudó por la compra de entradas que cuestan $\$80\,000$ mediante los siguientes pasos, cometiendo un error.
 
-- Paso 1: expresa la ecuación $\mathrm{P}+0.42+0.26+0.12=1$, tal que $\mathrm{P}$ es la frecuencia relativa de las entradas que cuestan $\$80\,000$.
-- Paso 2: despeja $\mathrm{P}$, obteniendo $\mathrm{P}=0.2$.
-- Paso 3: calcula la cantidad de entradas vendidas de $\$80\,000$ multiplicando $\$80\,000\cdot0.2$, obteniendo $16\,000$.
-- Paso 4: para obtener lo recolectado en entradas de $\$80\,000$ multiplica el valor de las entradas por la cantidad que se vendieron, obteniendo $\$1\,280\,000\,000$.
+**Paso 1:** expresa la ecuación $\mathrm{P}+0.42+0.26+0.12=1$, tal que $\mathrm{P}$ es la frecuencia relativa de las entradas que cuestan $\$80\,000$.
+
+**Paso 2:** despeja $\mathrm{P}$, obteniendo $\mathrm{P}=0.2$.
+
+**Paso 3:** calcula la cantidad de entradas vendidas de $\$80\,000$ multiplicando $\$80\,000\cdot0.2$, obteniendo ${16\,000}$.
+
+**Paso 4:** para obtener lo recolectado en entradas de $\$80\,000$ multiplica el valor de las entradas por la cantidad que se vendieron, obteniendo $\$1\,280\,000\,000$.
 
 ¿En cuál de los pasos la persona cometió el error?
 
@@ -67,7 +70,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 D percibe el resultado absurdo y no localiza su origen. La pregunta distingue a quien sabe a qué total se aplica una frecuencia relativa.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 32, pregunta 51. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

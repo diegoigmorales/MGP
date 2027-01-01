@@ -61,7 +61,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 Los dos descuentos se refieren al precio original, pero la respuesta se pide en términos de $P$. A recoge justamente ese cambio de referencia no advertido.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 7, pregunta 7. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

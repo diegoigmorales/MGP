@@ -5,7 +5,23 @@ project:
   - docs/referencias-numeros-medicion.md
   - "!archive/"
   - "!_generated/"
+  # Páginas unidas a otras. Pendientes de mover a archive/.
+  - "!contenidos/curriculum/unidades.qmd"
+  - "!contenidos/curriculum/indicadores.qmd"
+  - "!contenidos/curriculum/previos.qmd"
+  - "!contenidos/curriculum/palabras.qmd"
+  - "!contenidos/curriculum/orientaciones.qmd"
+  - "!contenidos/curriculum/basica-ciclo-1.qmd"
+  - "!contenidos/curriculum/basica-ciclo-2.qmd"
+  - "!contenidos/curriculum/ensenanza-media.qmd"
+  - "!contenidos/curriculum/formacion-diferenciada.qmd"
+  - "!contenidos/curriculum/oah.qmd"
+  - "!contenidos/curriculum/oaa.qmd"
+  - "!contenidos/curriculum/oat.qmd"
+  - "!contenidos/curriculum/progresion.qmd"
+  - "!contenidos/paes/temarios.qmd"
   resources:
+  - assets/barra.js
   - assets/datos.js
   - assets/tablero.js
   - assets/conceptos.js
@@ -31,16 +47,38 @@ website:
     background: "#ffffff"
     foreground: "#14181f"
     left:
-    - text: PAES
-      href: contenidos/paes/index.qmd
-    - text: SIMCE
-      href: contenidos/simce.qmd
-    - text: Otras evaluaciones
-      href: contenidos/otras-evaluaciones.qmd
-    - text: Contenidos escolares
-      href: contenidos/index.qmd
-    - text: Currículo chileno
-      href: contenidos/curriculum/index.qmd
+    - text: Evaluaciones
+      menu:
+      - text: PAES
+        href: contenidos/paes/index.qmd
+      - text: SIMCE
+        href: contenidos/simce.qmd
+      - text: Otras evaluaciones
+        href: contenidos/otras-evaluaciones.qmd
+    - text: Contenidos
+      menu:
+      - text: Todos los contenidos
+        href: contenidos/index.qmd
+      - text: Números
+        href: "contenidos/index.qmd#números"
+      - text: Álgebra y funciones
+        href: "contenidos/index.qmd#álgebra-y-funciones"
+      - text: Geometría (en preparación)
+        href: "contenidos/index.qmd#geometría"
+      - text: Probabilidad y estadística
+        href: "contenidos/index.qmd#probabilidad-y-estadística"
+    - text: Currículo
+      menu:
+      - text: Currículo chileno
+        href: contenidos/curriculum/index.qmd
+      - text: Objetivos por curso
+        href: contenidos/curriculum/objetivos.qmd
+      - text: Habilidades
+        href: contenidos/curriculum/habilidades.qmd
+      - text: Ejes y progresión
+        href: contenidos/curriculum/ejes.qmd
+      - text: Actitudes y objetivos transversales
+        href: contenidos/curriculum/actitudes.qmd
     - text: Sobre MGP
       href: acerca.qmd
   page-footer:
@@ -51,6 +89,8 @@ format:
     css:
     - styles.css
     - assets/tablero.css
+    - assets/barra.css
+    - assets/curriculo.css
     title-block-banner: "#14181f"
     title-block-banner-color: "#ffffff"
     toc: true
@@ -66,9 +106,11 @@ format:
     - includes/identifiers.html
     - includes/tablero.html
     filters:
+    - filters/referencias.lua
     - filters/chapter-numbering.lua
     - filters/paes-question.lua
     - filters/knowledge.lua
+    - filters/objetivos.lua
     number-sections: false
 lang: es
 execute:

@@ -1,0 +1,212 @@
+---
+title: "Conocimientos previos"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+Ministerio de Educación · Programas de Estudio · Páginas del PDF
+
+## Educación básica
+
+| Curso | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|
+| 1.º básico | [p. 53](fuente:programa-1#page=53) | [p. 77](fuente:programa-1#page=77) | [p. 105](fuente:programa-1#page=105) | [p. 129](fuente:programa-1#page=129) |
+| 2.º básico | [p. 53](fuente:programa-2#page=53) | [p. 85](fuente:programa-2#page=85) | [p. 115](fuente:programa-2#page=115) | [p. 137](fuente:programa-2#page=137) |
+| 3.º básico | [p. 55](fuente:programa-3#page=55) | [p. 87](fuente:programa-3#page=87) | [p. 115](fuente:programa-3#page=115) | [p. 147](fuente:programa-3#page=147) |
+| 4.º básico | [p. 55](fuente:programa-4#page=55) | [p. 81](fuente:programa-4#page=81) | [p. 101](fuente:programa-4#page=101) | [p. 129](fuente:programa-4#page=129) |
+| 5.º básico | [p. 55](fuente:programa-5#page=55) | [p. 91](fuente:programa-5#page=91) | [p. 117](fuente:programa-5#page=117) | [p. 143](fuente:programa-5#page=143) |
+| 6.º básico | [p. 53](fuente:programa-6#page=53) | [p. 83](fuente:programa-6#page=83) | [p. 103](fuente:programa-6#page=103) | [p. 133](fuente:programa-6#page=133) |
+| 7.º básico | [p. 64](fuente:programa-7#page=64) | [p. 100](fuente:programa-7#page=100) | [p. 130](fuente:programa-7#page=130) | [p. 164](fuente:programa-7#page=164) |
+| 8.º básico | [p. 66](fuente:programa-8#page=66) | [p. 100](fuente:programa-8#page=100) | [p. 138](fuente:programa-8#page=138) | [p. 169](fuente:programa-8#page=169) |
+
+## Educación media
+
+| Curso | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|
+| 1.º medio | [p. 68](fuente:programa-9#page=68) | [p. 102](fuente:programa-9#page=102) | [p. 132](fuente:programa-9#page=132) | [p. 161](fuente:programa-9#page=161) |
+| 2.º medio | [p. 66](fuente:programa-10#page=66) | [p. 96](fuente:programa-10#page=96) | [p. 124](fuente:programa-10#page=124) | [p. 154](fuente:programa-10#page=154) |
+
+## 1.º básico
+
+### [Unidad 1](fuente:programa-1#page=53)
+
+› Nombre de números del uno al veinte › Conteo rotacional hasta 20 › Clasificación y seriación de elementos de acuerdo a criterios comunes
+
+### [Unidad 2](fuente:programa-1#page=77)
+
+› Lectura y conteo de números hasta 50 › Composición y descomposición de números hasta 10 › Comparación y ordenamiento de números hasta 10 › Patrones repetitivos hasta 10, organización del tiempo.
+
+### [Unidad 3](fuente:programa-1#page=105)
+
+› Lectura y conteo de números hasta 100 › Composición y descomposición de números hasta 10 › Comparación y ordenamiento de números hasta 10 › Unidades y decenas hasta 20
+
+### [Unidad 4](fuente:programa-1#page=129)
+
+› Relación entre la adición y la sustracción › Estrategias de cálculo mental para sumar y restar › Unidades y decenas de un número › Registro de datos en tablas de conteo y en pictogramas
+
+## 2.º básico
+
+### [Unidad 1](fuente:programa-2#page=53)
+
+› Contar hasta el número 100 › Representar concretamente y pictóricamente hasta el número 20 › Leer y escribir hasta el número 20 › Usar estrategias personales para el cálculo mental › Representar concretamente una situación problemática que involucre una suma o diferencia (resta) › Identificar semanas, meses y año
+
+### [Unidad 2](fuente:programa-2#page=85)
+
+› Ubicación posicional relacionada con dirección y distancia, como adelante - atrás, arriba - abajo, adentro - afuera, entre - al lado, lejos - cerca. › Contar hasta el 1 000 › Representar en forma concreta y pictórica números naturales hasta el 100 › Leer oralmente y luego escribir y estimar en forma concreta, pictórica y simbólica, números naturales hasta el 100 › Usar las estrategias conocidas para practicar cálculo mental › Relacionar la adición y la sustracción para la resolución de problemas
+
+### [Unidad 3](fuente:programa-2#page=115)
+
+› Identificar figuras 2D y 3D en su entorno › Contar, leer, escribir, comparar , ordenar, componer y descomponer números hasta el 50 › Representar y usar relaciones entre la adición y sustracción, pictóricamente y simbólicamente para la resolución de problemas
+
+### [Unidad 4](fuente:programa-2#page=137)
+
+› Conocer los pictogramas › Hacer tablas de conteo › Estrategias de cálculo mental vistas en el año › Conocer números hasta el 1 000 › Representar de manera pictórica la adición y la sustracción y dibujar los problemas libremente, de modo que quede claro su razonamiento (hasta el 100)
+
+## 3.º básico
+
+### [Unidad 1](fuente:programa-3#page=55)
+
+› Contar, leer y escribir números del 0 al 100 › Descomponer números de 0 al 100 › Explicar las relaciones entre la adición y la sustracción (“familia de operaciones”) › Vocabulario: igual, desigual, operación inversa, números pares/impares
+
+### [Unidad 2](fuente:programa-3#page=87)
+
+› Explicar las relaciones entre la adición y la sustracción (“familia de operaciones”) › Nombrar y describir una o dos características de objetos 3D y formas 2D › Explicar cómo medir la “longitud” › Concepto de la multiplicación y la división › Vocabulario: igual, operación inversa, valor de la incógnita , lado, medidas de longitud (cm y m), figuras 3D y 2 D comunes
+
+### [Unidad 3](fuente:programa-3#page=115)
+
+› Representar patrones. › Concepto de la multiplicación y de la división. › Extraer información sobre sí mismo y su entorno. › Reunir y registrar datos en tablas de conteo. › Construir un pictograma.
+
+### [Unidad 4](fuente:programa-3#page=147)
+
+› Determinar formas geométricas estáticas › Leer la hora completa y medias horas › Conocer una pesa o balanza › Las 4 operaciones en cálculos hasta 100
+
+## 4.º básico
+
+### [Unidad 1](fuente:programa-4#page=55)
+
+› Contar, leer y escribir números del 0 al 1 000 › Descomponer números de 0 al 1 000 › Explicar las relaciones en “familias de operaciones” › Identificar las unidades, decenas y unidad de mil › Comprender el concepto de la multiplicación › Vocabulario: unidades, decenas, centenas, unidades de mil, suma, resta, menor que, mayor que, igual
+
+### [Unidad 2](fuente:programa-4#page=81)
+
+› Posición de un objeto en un mapa informal › Relación entre figuras 3D y figuras 2D › Descripción de cuerpos como esfera, cono, cilindro, pirámide y paralelepípedo › Elaboración y descripción de patrones numéricos › Resolución pictórica de ecuaciones de un paso › Identificación de días, semanas, meses y años en el calendario › Lectura y registro del tiempo en horas, medias horas y minutos en relojes análogos y digitales › Medición de perímetros en figuras regulares e irregulares › Medición del peso en g y kg › Vocabulario: patrón, múltiplos, vértices, aristas, caras, ecuación, igualdad, longitud
+
+### [Unidad 3](fuente:programa-4#page=101)
+
+› Fracciones de uso común: 1 2 , 1 3 , 2 3 , 1 4 , 3 4 › Tabla de 10 x 10 › Describir y registrar patrones numéricos › Resolver ecuaciones de un paso por comprobación de la igualdad › Reconocer figuras trasladadas, reflejadas o rotadas, identificando y estimando ángulos con ángulos de referencia de 45º y 90º › Vocabulario: denominador, numerador, múltiplos, recta numérica, expresión, ecuación, igualdad
+
+### [Unidad 4](fuente:programa-4#page=129)
+
+› Sumar y sustraer fracciones propias › Números mixtos › Tabla de posición de valores › Recta numérica › Gráficos de barra simple, pictogramas › Medición de longitudes en unidades estandarizadas de cm y m › Vocabulario: numerador, denominador, fracción, unidades, sistema decimal, tablas
+
+## 5.º básico
+
+### [Unidad 1](fuente:programa-5#page=55)
+
+› Conteo, lectura y escritura de números naturales de hasta 5 cifras › Representar y describir números de hasta 5 cifras › Comparar y ordenar números de hasta 5 cifras › Estimar productos de 3 dígitos por 2 dígitos y cocientes de hasta 4 dígitos por 1 dígito › Resolver problemas, aplicando las cuatro propiedades en el ámbito numérico hasta 100 000 › Creación y resolución de ecuaciones en el ámbito hasta el 1 000
+
+### [Unidad 2](fuente:programa-5#page=91)
+
+› Trayectoria y posiciones de objetos. › Concepto de área como cantidad de cuadrados de lados unidad. › Trabajo con transformaciones isométricas. › Descripción de triángulos y cuadriláteros. › Medición de longitudes.
+
+### [Unidad 3](fuente:programa-5#page=117)
+
+› Fracciones y decimales de uso común. › Áreas en rectángulos. › Modelación de situaciones simples. › Patrones.
+
+### [Unidad 4](fuente:programa-5#page=143)
+
+› Tablas simples › Gráficos › Interpretación y cálculo de fracciones y decimales › Comparan cantidades.
+
+## 6.º básico
+
+### [Unidad 1](fuente:programa-6#page=53)
+
+› Descomposición de números. › Concepto de fracción propia. › Adiciones y sustracciones con fracciones propias › Concepto de decimal. › Adiciones y sustracciones de fracciones propias y decimales.
+
+### [Unidad 2](fuente:programa-6#page=83)
+
+› Cálculos de áreas y perímetros › Formulación de reglas en patrones › Propiedad conmutativa › Patrones
+
+### [Unidad 3](fuente:programa-6#page=103)
+
+› Traslaciones, rotaciones y reflexiones de figuras 2D. › Traslación de ángulos. › Concepto de volumen. › Cálculo de áreas de rectángulos. › Concepto de ángulo.
+
+### [Unidad 4](fuente:programa-6#page=133)
+
+› Tablas simples › Gráficos de línea y de una barra › Posibilidad de ocurrencia de eventos
+
+## 7.º básico
+
+### [Unidad 1](fuente:programa-7#page=64)
+
+› Adición y sustracción de números naturales. › Adición y sustracción de fracciones. › Adición y sustracción de decimales. › Razón.
+
+### [Unidad 2](fuente:programa-7#page=100)
+
+› Suma y sustracción de números enteros › Operaciones de fracciones y de decimales positivos. › Ecuaciones e inecuaciones sencillas en N. › Concepto de porcentaje. › Potencias de base 10 y exponente natural.
+
+### [Unidad 3](fuente:programa-7#page=130)
+
+› Construcción de triángulos. › Área de superficie de cubos y paralelepípedos. › Traslaciones, reflexiones y rotaciones. › Ángulos agudos, obtusos, rectos extendidos y completos. › Suma de los ángulos interiores de un triángulo. › Suma de los ángulos interiores de un cuadrilátero.
+
+### [Unidad 4](fuente:programa-7#page=164)
+
+› Diagramas de punto, tallo y hoja. › Comparación de dos grupos. › Conocimiento intuitivo de tendencia de eventos. › Gráficos de barra doble y circulares.
+
+## 8.º básico
+
+### [Unidad 1](fuente:programa-8#page=66)
+
+› Adición y sustracción de números enteros. › Multiplicación y división de fracciones positivas. › Multiplicación y división de decimales positivos. › Porcentaje. › Potencias de base 10 con exponente natural.
+
+### [Unidad 2](fuente:programa-8#page=100)
+
+› Operaciones de números enteros. › Operaciones de números decimales y fracciones. › Variaciones porcentuales. › Reducción de expresiones algebraicas. › Concepto de proporción directa. › Ecuaciones e inecuaciones con números enteros.
+
+### [Unidad 3](fuente:programa-8#page=138)
+
+› Operaciones con números racionales. › Ecuaciones con soluciones racionales. › Construcción de triángulos. › Área de superficie de cubos y paralelepípedos. › Traslaciones, reflexiones y rotaciones.
+
+### [Unidad 4](fuente:programa-8#page=169)
+
+› Muestreo. › Tablas de frecuencias absolutas y relativas. › Medidas de tendencia central y rango. › Probabilidades de eventos.
+
+## 1.º medio
+
+### [Unidad 1](fuente:programa-9#page=68)
+
+› Multiplicación de números enteros. › División de números enteros. › Números racionales. › Multiplicación y división de potencias de base y exponente entero. › Raíces cuadradas de números naturales. › Factorización de expresiones algebraicas.
+
+### [Unidad 2](fuente:programa-9#page=102)
+
+› Concepto de función. › Función lineal. › Ecuaciones con números racionales. › Inecuaciones con números racionales. › Función afín. › Área y perímetro del círculo.
+
+### [Unidad 3](fuente:programa-9#page=132)
+
+› Operatoria con números racionales. › Razones y proporciones. › Ecuaciones lineales.
+
+### [Unidad 4](fuente:programa-9#page=161)
+
+› Operatoria con números racionales. › Muestreo. › Tablas de frecuencias absolutas y relativas. › Medidas de tendencia central y rango. › Probabilidades de eventos. › Medidas de posición, percentiles y cuartiles. › Principio combinatorio.
+
+## 2.º medio
+
+### [Unidad 1](fuente:programa-10#page=66)
+
+› Potencia de base racional y exponente entero. › Raíz cuadrada. › Área de una circunferencia. › Volumen de cilindro y cono. › Teorema de Pitágoras.
+
+### [Unidad 2](fuente:programa-10#page=96)
+
+› Funciones lineal y afín. › Representación gráfica de una función. › Ecuación de primer grado.
+
+### [Unidad 3](fuente:programa-10#page=124)
+
+› Porcentaje. › Potencia. › Logaritmo. › Triángulo rectángulo. › Teorema de Pitágoras. › Semejanza de triángulos. › Puntos en el plano cartesiano.
+
+### [Unidad 4](fuente:programa-10#page=154)
+
+› Función. › Experimento. › Variable. › Probabilidad (regla de Laplace). › Principio multiplicativo. › Regla aditiva.
+
+{{< include _visor.qmd >}}

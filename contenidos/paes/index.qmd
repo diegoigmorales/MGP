@@ -15,17 +15,14 @@ number-sections: false
 
 ## Pruebas completas
 
-- [M1 Invierno](m1/admision-2027-invierno/index.qmd): 65 preguntas
-- [M1 Regular](m1/admision-2027-regular/index.qmd): 45 preguntas
-- [M2 Invierno](m2/admision-2027-invierno/index.qmd): 55 preguntas
-- [M2 Regular](m2/admision-2027-regular/index.qmd): 38 preguntas
+- [M1 Invierno, con la lectura de resultados](m1/admision-2027-invierno/index.qmd): 65 preguntas
+- [M1 Regular, con la lectura de resultados](m1/admision-2027-regular/index.qmd): 45 preguntas
+- [M2 Invierno, con la lectura de resultados](m2/admision-2027-invierno/index.qmd): 55 preguntas
+- [M2 Regular, con la lectura de resultados](m2/admision-2027-regular/index.qmd): 38 preguntas
 
-## Temarios
+## Temario
 
-- [Temario vigente de M1 y M2](temarios/vigente.qmd)
-- [Cómo interpretar los temarios](temarios/index.qmd)
-- [Evolución histórica](temarios/evolucion/index.qmd)
-- [Síntesis comparada](temarios/comparacion.qmd)
-- [Fuentes oficiales](temarios/fuentes.qmd)
+- [Temario vigente](temarios/vigente.qmd)
+- [Cómo ha cambiado el temario](temarios/comparacion.qmd)
 
-Más sobre cada prueba: [Competencia Matemática M1](m1/index.qmd) y [Competencia Matemática M2](m2/index.qmd).
+Para entender la dificultad estimada y los errores probables, consulta [Cómo leer el análisis](como-leer.qmd).

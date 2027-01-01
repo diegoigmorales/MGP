@@ -1,0 +1,212 @@
+---
+title: "Palabras clave"
+number-sections: false
+toc: true
+toc-depth: 2
+---
+
+[Currículo chileno](index.qmd)
+
+Ministerio de Educación · Programas de Estudio · Páginas del PDF
+
+## Educación básica
+
+| Curso | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|
+| 1.º básico | [p. 53](fuente:programa-1#page=53) | [p. 77](fuente:programa-1#page=77) | [p. 105](fuente:programa-1#page=105) | [p. 129](fuente:programa-1#page=129) |
+| 2.º básico | [p. 53](fuente:programa-2#page=53) | [p. 85](fuente:programa-2#page=85) | [p. 115](fuente:programa-2#page=115) | [p. 137](fuente:programa-2#page=137) |
+| 3.º básico | [p. 55](fuente:programa-3#page=55) | [p. 87](fuente:programa-3#page=87) | [p. 115](fuente:programa-3#page=115) | [p. 147](fuente:programa-3#page=147) |
+| 4.º básico | [p. 55](fuente:programa-4#page=55) | [p. 81](fuente:programa-4#page=81) | [p. 101](fuente:programa-4#page=101) | [p. 129](fuente:programa-4#page=129) |
+| 5.º básico | [p. 55](fuente:programa-5#page=55) | [p. 91](fuente:programa-5#page=91) | [p. 117](fuente:programa-5#page=117) | [p. 143](fuente:programa-5#page=143) |
+| 6.º básico | [p. 53](fuente:programa-6#page=53) | [p. 83](fuente:programa-6#page=83) | [p. 103](fuente:programa-6#page=103) | [p. 133](fuente:programa-6#page=133) |
+| 7.º básico | [p. 64](fuente:programa-7#page=64) | [p. 101](fuente:programa-7#page=101) | [p. 130](fuente:programa-7#page=130) | [p. 164](fuente:programa-7#page=164) |
+| 8.º básico | [p. 66](fuente:programa-8#page=66) | [p. 101](fuente:programa-8#page=101) | [p. 138](fuente:programa-8#page=138) | [p. 169](fuente:programa-8#page=169) |
+
+## Educación media
+
+| Curso | Unidad 1 | Unidad 2 | Unidad 3 | Unidad 4 |
+|---|---|---|---|---|
+| 1.º medio | [p. 69](fuente:programa-9#page=69) | [p. 103](fuente:programa-9#page=103) | [p. 132](fuente:programa-9#page=132) | [p. 162](fuente:programa-9#page=162) |
+| 2.º medio | [p. 67](fuente:programa-10#page=67) | [p. 97](fuente:programa-10#page=97) | [p. 125](fuente:programa-10#page=125) | [p. 155](fuente:programa-10#page=155) |
+
+## 1.º básico
+
+### [Unidad 1](fuente:programa-1#page=53)
+
+Números - contar - ordenar - patrón - igualdad - largo - corto - bajo - alto - fechas
+
+### [Unidad 2](fuente:programa-1#page=77)
+
+Números hasta 100 - unidades - decenas - figuras 3D y 2D
+
+### [Unidad 3](fuente:programa-1#page=105)
+
+Conteo hacia adelante y hacia atrás - restar - cálculo mental - preguntas - tablas de conteo - pictogramas
+
+### [Unidad 4](fuente:programa-1#page=129)
+
+Líneas rectas y líneas curvas - pictogramas
+
+## 2.º básico
+
+### [Unidad 1](fuente:programa-2#page=53)
+
+Más – menos – total – completar 10 - tabla de 100 – decena - unidad
+
+### [Unidad 2](fuente:programa-2#page=85)
+
+Posición (derecha e izquierda) - números hasta el mil - sumar y restar - unidad - decena
+
+### [Unidad 3](fuente:programa-2#page=115)
+
+Cubos- paralelepípedos- esferas – conos - el 0 en la suma y la resta – largo- centímetros (cm), metros (m)- datos
+
+### [Unidad 4](fuente:programa-2#page=137)
+
+Horas - medias horas - tabla de conteo – pictograma en escala - gráfico de barras - patrones numéricos - sumandos iguales
+
+## 3.º básico
+
+### [Unidad 1](fuente:programa-3#page=55)
+
+Sumando – suma – diferencia – estrategias de cálculo – tabla de valor posicional – reagrupar – sin y con reserva
+
+### [Unidad 2](fuente:programa-3#page=87)
+
+Ecuación – expresión numérica – símbolo – cubo – paralelepípedo – esfera – cono – pirámide – cilindro – cara – arista – vértice – red – valor posicional – tabla posicional – patrones multiplicativos – multiplicación – división – tabla de multiplicar - múltiplos
+
+### [Unidad 3](fuente:programa-3#page=115)
+
+Tablas de multiplicación – horario – calendario – duración de un evento – hora de un evento – relojes análogos – relojes digitales – tabla de conteo – gráfico de barra simple – rótulos de un gráfico
+
+### [Unidad 4](fuente:programa-3#page=147)
+
+Figuras reflejadas, rotadas y trasladadas – un entero – medios – cuartos – tercios – minutos – segundos – años – días – meses – peso – kilogramo – gramo – estrategias de resolución de problemas
+
+## 4.º básico
+
+### [Unidad 1](fuente:programa-4#page=55)
+
+Valor posicional – sumando – suma – diferencia – sustracción repetida –factor – producto – divisor
+
+### [Unidad 2](fuente:programa-4#page=81)
+
+Direcciones – redes – cuadrículas – transformar unidades
+
+### [Unidad 3](fuente:programa-4#page=101)
+
+Número mixto – número decimal – décima – centésima – milésima – línea de simetría – trasladar – reflejar – rotar – medir – transportar – ángulos
+
+### [Unidad 4](fuente:programa-4#page=129)
+
+Valor posicional – décima – centésima – número mixto – número decimal – gráfico de línea – evento – experimento – metro cuadrado – metro cúbico
+
+## 5.º básico
+
+### [Unidad 1](fuente:programa-5#page=55)
+
+Tabla de valor posicional - pictórico - simbólico - redondear - aproximar - comparar - ordenar - estimar - estrategias de cálculo - patrones - producto - cociente - resto - decena y centena de mil - resolución de ecuaciones - creación de ecuaciones - incógnita - problemas rutinarios - problemas no rutinarios
+
+### [Unidad 2](fuente:programa-5#page=91)
+
+Área - cuadrícula - cálculo de áreas - trasladar - transformar medidas - representar - estrategias de cálculo - ángulo - coordenadas - medir - cuadrícula - estimar
+
+### [Unidad 3](fuente:programa-5#page=117)
+
+Fracción propia - cuadrícula - fracciones en círculos - concepto de todo - recta numérica - relativo a - decimal - representación - plantear una ecuación - regla de un patrón
+
+### [Unidad 4](fuente:programa-5#page=143)
+
+Gráficos circulares – gráficos de barras – datos – conjunto de datos – promedio – interpretar información – leer información – evento – seguro – posible – imposible
+
+## 6.º básico
+
+### [Unidad 1](fuente:programa-6#page=53)
+
+Número primo - múltiplo - pictórico - simbólico - razón - porcentaje - números mixtos - fracciones impropias
+
+### [Unidad 2](fuente:programa-6#page=83)
+
+Tablas - valores en tablas - generalizaciones - propiedad conmutativa - expresión algebraica - variable
+
+### [Unidad 3](fuente:programa-6#page=103)
+
+Área de una superficie - cálculo de volúmenes - paralelepípedo - cubo - construcción de figuras - construcción de ángulos - construcción de triángulos
+
+### [Unidad 4](fuente:programa-6#page=133)
+
+Gráficos circulares – gráficos de barras dobles – datos – conjunto de datos – experimentos lúdicos – interpretar información – leer información – evento
+
+## 7.º básico
+
+### [Unidad 1](fuente:programa-7#page=64)
+
+Números enteros negativos, adición y sustracción de números enteros negativos, multiplicación y división de fracciones, multiplicación y división de decimales, porcentaje, base, exponente, notación científica.
+
+### [Unidad 2](fuente:programa-7#page=101)
+
+Variable, argumentación, expresión algebraica, reducción de expresiones algebraicas, proporcionalidad directa, proporcionalidad inversa, ecuaciones e inecuaciones.
+
+### [Unidad 3](fuente:programa-7#page=130)
+
+Suma de ángulos, polígonos, paralelogramos, trapecios, pi, perímetro del círculo, áreas de superficies, construcción, vectores.
+
+### [Unidad 4](fuente:programa-7#page=164)
+
+Encuestas, censo, aleatorio, muestreo, frecuencias absolutas, frecuencias relativas, histogramas, datos categóricos, medidas de tendencia central, media, moda, mediana, rango, experimentos aleatorios, equiprobables, no equiprobables.
+
+## 8.º básico
+
+### [Unidad 1](fuente:programa-8#page=66)
+
+Multiplicación de números enteros, división de números enteros, números racionales, potencias, raíces cuadradas, variaciones porcentuales.
+
+### [Unidad 2](fuente:programa-8#page=101)
+
+Factorización, función, cambio lineal, función lineal, ecuaciones, inecuaciones, función afín, interés simple.
+
+### [Unidad 3](fuente:programa-8#page=138)
+
+Prismas rectos, cilindros, redes de cuerpos, teorema de Pitágoras, plano cartesiano, espacio, rotación, traslación, reflexión, composición de movimientos.
+
+### [Unidad 4](fuente:programa-8#page=169)
+
+Medidas de posición, percentiles, cuartiles, datos agrupados, datos categóricos, datos numéricos, datos cuantitativos, principio combinatorio, evento compuesto.
+
+## 1.º medio
+
+### [Unidad 1](fuente:programa-9#page=69)
+
+Números racionales, potencias, crecimiento, decrecimiento, productos notables, reducción de expresiones algebraicas, área del cono, volumen del cono.
+
+### [Unidad 2](fuente:programa-9#page=103)
+
+Sistema de ecuaciones lineales (2 x 2), solución única, solución infinita, sin solución, linealidad en dos variables, parámetros, sectores circulares, segmentos circulares.
+
+### [Unidad 3](fuente:programa-9#page=132)
+
+Factor de una homotecia, amplificar, teoremas de Tales, semejanzas de figuras, homotecia, producto de un vector por un escalar.
+
+### [Unidad 4](fuente:programa-9#page=162)
+
+Distribuciones de características, tablas de doble entrada, nubes de puntos, diagrama de árbol, regla aditiva, regla multiplicativa, noción de azar, tabla de Galton.
+
+## 2.º medio
+
+### [Unidad 1](fuente:programa-10#page=67)
+
+Base, exponente, raíces, logaritmos, estimación, equidistante, área de la esfera, volumen de la esfera.
+
+### [Unidad 2](fuente:programa-10#page=97)
+
+Función cuadrática, ecuación de segundo grado, crecimiento, decrecimiento, punto de equilibrio, puntos de intersección, inversa de una función, preimagen.
+
+### [Unidad 3](fuente:programa-10#page=125)
+
+Cambio porcentual, porcentaje, intervalos de tiempo, vector, proyección, razones trigonométricas.
+
+### [Unidad 4](fuente:programa-10#page=155)
+
+Probabilidad, distribución, variable aleatoria, combinatoria, permutación, rol de la probabilidad.
+
+{{< include _visor.qmd >}}

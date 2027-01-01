@@ -118,7 +118,7 @@
 
 23. [Prioritario]{.change-badge .change-priority} Calcular el promedio de datos e interpretarlo en su contexto.
 
-24. [Prioritario]{.change-badge .change-priority} Describir la posibilidad de ocurrencia de un evento por sobre la base de un experimento aleatorio, empleando los términos seguro -- posible - poco posible - imposible.
+24. [Prioritario]{.change-badge .change-priority} Describir la posibilidad de ocurrencia de un evento por sobre la base de un experimento aleatorio, empleando los términos seguro - posible - poco posible - imposible.
 
 25. Comparar probabilidades de distintos eventos sin calcularlas.
 
@@ -184,7 +184,7 @@
 
 16. [Prioritario]{.change-badge .change-priority} Identificar los ángulos que se forman entre dos rectas que se cortan (pares de ángulos opuestos por el vértice y pares de ángulos complementarios).
 
-17. Demostrar de manera concreta, pictórica y simbólica que la suma de los ángulos interiores de un triángulo es $180^\circ$ y de un cuadrilátero es $360^\circ$
+17. Demostrar de manera concreta, pictórica y simbólica que la suma de los ángulos interiores de un triángulo es $180^\circ$ y de un cuadrilátero es $360^\circ$.
 
 #### Medición
 
@@ -242,6 +242,8 @@
 
     - Expresando números naturales en notación científica (sistema decimal).
 
+    - Resolviendo problemas, usando la notación científica.
+
 #### Álgebra y funciones
 
 6. [Prioritario]{.change-badge .change-priority} Utilizar el lenguaje algebraico para generalizar relaciones entre números, para establecer y formular reglas y propiedades y construir ecuaciones.
@@ -260,9 +262,9 @@
 
 9. Modelar y resolver problemas diversos de la vida diaria y de otras asignaturas que involucran ecuaciones e inecuaciones lineales de la forma:
 
-    - $ax=b$, $\frac{x}{a}=b$ ($a,b,c\in \mathbb{Z}$, $a\neq 0$)
+    - $ax=b$; $\frac{x}{a}=b$ ($a$, $b$ y $c\in \mathbb{Z}$; $a\neq 0$)
 
-    - $ax<b$, $ax>b$, $\frac{x}{a}<b$, $\frac{x}{a}>b$ ($a,b,c\in \mathbb{N}$, $a\neq 0$)
+    - $ax<b$; $ax>b$; $\frac{x}{a}<b$; $\frac{x}{a}>b$ ($a$, $b$ y $c\in \mathbb{N}$; $a\neq 0$)
 
 #### Geometría
 
@@ -364,11 +366,11 @@
 
     - Usando metáforas de máquinas.
 
-    - Estableciendo reglas entre $x$ y $y$.
+    - Estableciendo reglas entre $x$ e $y$.
 
     - Representando de manera gráfica (plano cartesiano, diagramas de Venn), de manera manual y/o con *software* educativo.
 
-8. [Prioritario]{.change-badge .change-priority} Modelar situaciones de la vida diaria y de otras asignaturas, usando ecuaciones lineales de la forma: $ax=b$, $\frac{x}{a}=b$ ($a\neq 0$), $ax+b=c$, $ax+b=c$, $\frac{x}{a}+b=c$ ($a\neq 0$), $ax=b+cx$, $a(x+b)=c$, $ax+b=cx+d$; donde $a,b,c,d,e\in \mathbb{Q}$.
+8. [Prioritario]{.change-badge .change-priority} Modelar situaciones de la vida diaria y de otras asignaturas, usando ecuaciones lineales de la forma: $ax=b$; $\frac{x}{a}=b$, $a\neq 0$; $ax+b=c$; $\frac{x}{a}+b=c$; $ax=b+cx$; $a(x+b)=c$; $ax+b=cx+d$ ($a,b,c,d,e\in \mathbb{Q}$).
 
 9. Resolver inecuaciones lineales con coeficientes racionales en el contexto de la resolución de problemas, por medio de representaciones gráficas, simbólicas, de manera manual y/o con *software* educativo.
 

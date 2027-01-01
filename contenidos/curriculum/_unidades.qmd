@@ -1,0 +1,325 @@
+::: {.mgp-unidades curso="oa-primero-basico"}
+#### Unidades del programa
+
+[Visión global del año, p. 46](fuente:programa-1#page=46) · [Orientaciones didácticas, p. 38](fuente:programa-1#page=38)
+
+[Unidad 1, p. 53](fuente:programa-1#page=53) · [Indicadores, p. 54](fuente:programa-1#page=54)
+
+- **Palabras clave:** números, contar, ordenar, patrón, igualdad, largo, corto, bajo, alto, fechas.
+- **Conocimientos previos:** nombre de números del uno al veinte; conteo rotacional hasta 20; clasificación y seriación de elementos de acuerdo a criterios comunes.
+
+[Unidad 2, p. 77](fuente:programa-1#page=77) · [Indicadores, p. 78](fuente:programa-1#page=78)
+
+- **Palabras clave:** números hasta 100, unidades, decenas, figuras 3D y 2D.
+- **Conocimientos previos:** lectura y conteo de números hasta 50; composición y descomposición de números hasta 10; comparación y ordenamiento de números hasta 10; patrones repetitivos hasta 10, organización del tiempo.
+
+[Unidad 3, p. 105](fuente:programa-1#page=105) · [Indicadores, p. 106](fuente:programa-1#page=106)
+
+- **Palabras clave:** conteo hacia adelante y hacia atrás, restar, cálculo mental, preguntas, tablas de conteo, pictogramas.
+- **Conocimientos previos:** lectura y conteo de números hasta 100; composición y descomposición de números hasta 10; comparación y ordenamiento de números hasta 10; unidades y decenas hasta 20.
+
+[Unidad 4, p. 129](fuente:programa-1#page=129) · [Indicadores, p. 130](fuente:programa-1#page=130)
+
+- **Palabras clave:** líneas rectas y líneas curvas, pictogramas.
+- **Conocimientos previos:** relación entre la adición y la sustracción; estrategias de cálculo mental para sumar y restar; unidades y decenas de un número; registro de datos en tablas de conteo y en pictogramas.
+:::
+
+::: {.mgp-unidades curso="oa-segundo-basico"}
+#### Unidades del programa
+
+[Visión global del año, p. 46](fuente:programa-2#page=46) · [Orientaciones didácticas, p. 38](fuente:programa-2#page=38)
+
+[Unidad 1, p. 53](fuente:programa-2#page=53) · [Indicadores, p. 54](fuente:programa-2#page=54)
+
+- **Palabras clave:** más, menos, total, completar 10, tabla de 100, decena, unidad.
+- **Conocimientos previos:** contar hasta el número 100; representar concretamente y pictóricamente hasta el número 20; leer y escribir hasta el número 20; usar estrategias personales para el cálculo mental; representar concretamente una situación problemática que involucre una suma o diferencia (resta); identificar semanas, meses y año.
+
+[Unidad 2, p. 85](fuente:programa-2#page=85) · [Indicadores, p. 86](fuente:programa-2#page=86)
+
+- **Palabras clave:** posición (derecha e izquierda), números hasta el mil, sumar y restar, unidad, decena.
+- **Conocimientos previos:** ubicación posicional relacionada con dirección y distancia, como adelante - atrás, arriba - abajo, adentro - afuera, entre - al lado, lejos - cerca; contar hasta el 1000; representar en forma concreta y pictórica números naturales hasta el 100; leer oralmente y luego escribir y estimar en forma concreta, pictórica y simbólica, números naturales hasta el 100; usar las estrategias conocidas para practicar cálculo mental; relacionar la adición y la sustracción para la resolución de problemas.
+
+[Unidad 3, p. 115](fuente:programa-2#page=115) · [Indicadores, p. 116](fuente:programa-2#page=116)
+
+- **Palabras clave:** cubos, paralelepípedos, esferas, conos, el 0 en la suma y la resta, largo, centímetros (cm), metros (m), datos.
+- **Conocimientos previos:** identificar figuras 2D y 3D en su entorno; contar, leer, escribir, comparar, ordenar, componer y descomponer números hasta el 50; representar y usar relaciones entre la adición y sustracción, pictóricamente y simbólicamente para la resolución de problemas.
+
+[Unidad 4, p. 137](fuente:programa-2#page=137) · [Indicadores, p. 138](fuente:programa-2#page=138)
+
+- **Palabras clave:** horas, medias horas, tabla de conteo, pictograma en escala, gráfico de barras, patrones numéricos, sumandos iguales.
+- **Conocimientos previos:** conocer los pictogramas; hacer tablas de conteo; estrategias de cálculo mental vistas en el año; conocer números hasta el 1000; representar de manera pictórica la adición y la sustracción y dibujar los problemas libremente, de modo que quede claro su razonamiento (hasta el 100).
+:::
+
+::: {.mgp-unidades curso="oa-tercero-basico"}
+#### Unidades del programa
+
+[Visión global del año, p. 48](fuente:programa-3#page=48) · [Orientaciones didácticas, p. 38](fuente:programa-3#page=38)
+
+[Unidad 1, p. 55](fuente:programa-3#page=55) · [Indicadores, p. 56](fuente:programa-3#page=56)
+
+- **Palabras clave:** sumando, suma, diferencia, estrategias de cálculo, tabla de valor posicional, reagrupar, sin y con reserva.
+- **Conocimientos previos:** contar, leer y escribir números del 0 al 100; descomponer números de 0 al 100; explicar las relaciones entre la adición y la sustracción (“familia de operaciones”). Vocabulario: igual, desigual, operación inversa, números pares/impares.
+
+[Unidad 2, p. 87](fuente:programa-3#page=87) · [Indicadores, p. 88](fuente:programa-3#page=88)
+
+- **Palabras clave:** ecuación, expresión numérica, símbolo, cubo, paralelepípedo, esfera, cono, pirámide, cilindro, cara, arista, vértice, red, valor posicional, tabla posicional, patrones multiplicativos, multiplicación, división, tabla de multiplicar, múltiplos.
+- **Conocimientos previos:** explicar las relaciones entre la adición y la sustracción (“familia de operaciones”); nombrar y describir una o dos características de objetos 3D y formas 2D; explicar cómo medir la “longitud”; concepto de la multiplicación y la división. Vocabulario: igual, operación inversa, valor de la incógnita, lado, medidas de longitud (cm y m), figuras 3D y 2D comunes.
+
+[Unidad 3, p. 115](fuente:programa-3#page=115) · [Indicadores, p. 116](fuente:programa-3#page=116)
+
+- **Palabras clave:** tablas de multiplicación, horario, calendario, duración de un evento, hora de un evento, relojes análogos, relojes digitales, tabla de conteo, gráfico de barra simple, rótulos de un gráfico.
+- **Conocimientos previos:** representar patrones; concepto de la multiplicación y de la división; extraer información sobre sí mismo y su entorno; reunir y registrar datos en tablas de conteo; construir un pictograma.
+
+[Unidad 4, p. 147](fuente:programa-3#page=147) · [Indicadores, p. 148](fuente:programa-3#page=148)
+
+- **Palabras clave:** figuras reflejadas, rotadas y trasladadas, un entero, medios, cuartos, tercios, minutos, segundos, años, días, meses, peso, kilogramo, gramo, estrategias de resolución de problemas.
+- **Conocimientos previos:** determinar formas geométricas estáticas; leer la hora completa y medias horas; conocer una pesa o balanza; las 4 operaciones en cálculos hasta 100.
+:::
+
+::: {.mgp-unidades curso="oa-cuarto-basico"}
+#### Unidades del programa
+
+[Visión global del año, p. 48](fuente:programa-4#page=48) · [Orientaciones didácticas, p. 38](fuente:programa-4#page=38)
+
+[Unidad 1, p. 55](fuente:programa-4#page=55) · [Indicadores, p. 56](fuente:programa-4#page=56)
+
+- **Palabras clave:** valor posicional, sumando, suma, diferencia, sustracción repetida, factor, producto, divisor.
+- **Conocimientos previos:** contar, leer y escribir números del 0 al 1000; descomponer números de 0 al 1000; explicar las relaciones en “familias de operaciones”; identificar las unidades, decenas y unidad de mil; comprender el concepto de la multiplicación. Vocabulario: unidades, decenas, centenas, unidades de mil, suma, resta, menor que, mayor que, igual.
+
+[Unidad 2, p. 81](fuente:programa-4#page=81) · [Indicadores, p. 82](fuente:programa-4#page=82)
+
+- **Palabras clave:** direcciones, redes, cuadrículas, transformar unidades.
+- **Conocimientos previos:** posición de un objeto en un mapa informal; relación entre figuras 3D y figuras 2D; descripción de cuerpos como esfera, cono, cilindro, pirámide y paralelepípedo; elaboración y descripción de patrones numéricos; resolución pictórica de ecuaciones de un paso; identificación de días, semanas, meses y años en el calendario; lectura y registro del tiempo en horas, medias horas y minutos en relojes análogos y digitales; medición de perímetros en figuras regulares e irregulares; medición del peso en g y kg. Vocabulario: patrón, múltiplos, vértices, aristas, caras, ecuación, igualdad, longitud.
+
+[Unidad 3, p. 101](fuente:programa-4#page=101) · [Indicadores, p. 102](fuente:programa-4#page=102)
+
+- **Palabras clave:** número mixto, número decimal, décima, centésima, milésima, línea de simetría, trasladar, reflejar, rotar, medir, transportar, ángulos.
+- **Conocimientos previos:** fracciones de uso común: $\frac{1}{2}$, $\frac{1}{3}$, $\frac{2}{3}$, $\frac{1}{4}$, $\frac{3}{4}$; tabla de 10 x 10; describir y registrar patrones numéricos; resolver ecuaciones de un paso por comprobación de la igualdad; reconocer figuras trasladadas, reflejadas o rotadas, identificando y estimando ángulos con ángulos de referencia de 45º y 90º. Vocabulario: denominador, numerador, múltiplos, recta numérica, expresión, ecuación, igualdad.
+
+[Unidad 4, p. 129](fuente:programa-4#page=129) · [Indicadores, p. 130](fuente:programa-4#page=130)
+
+- **Palabras clave:** valor posicional, décima, centésima, número mixto, número decimal, gráfico de línea, evento, experimento, metro cuadrado, metro cúbico.
+- **Conocimientos previos:** sumar y sustraer fracciones propias; números mixtos; tabla de posición de valores; recta numérica; gráficos de barra simple, pictogramas; medición de longitudes en unidades estandarizadas de cm y m. Vocabulario: numerador, denominador, fracción, unidades, sistema decimal, tablas.
+:::
+
+::: {.mgp-unidades curso="oa-quinto-basico"}
+#### Unidades del programa
+
+[Visión global del año, p. 48](fuente:programa-5#page=48) · [Orientaciones didácticas, p. 38](fuente:programa-5#page=38)
+
+[Unidad 1, p. 55](fuente:programa-5#page=55) · [Indicadores, p. 56](fuente:programa-5#page=56)
+
+- **Palabras clave:** tabla de valor posicional, pictórico, simbólico, redondear, aproximar, comparar, ordenar, estimar, estrategias de cálculo, patrones, producto, cociente, resto, decena y centena de mil, resolución de ecuaciones, creación de ecuaciones, incógnita, problemas rutinarios, problemas no rutinarios.
+- **Conocimientos previos:** conteo, lectura y escritura de números naturales de hasta 5 cifras; representar y describir números de hasta 5 cifras; comparar y ordenar números de hasta 5 cifras; estimar productos de 3 dígitos por 2 dígitos y cocientes de hasta 4 dígitos por 1 dígito; resolver problemas, aplicando las cuatro propiedades en el ámbito numérico hasta $100\,000$; creación y resolución de ecuaciones en el ámbito hasta el 1000.
+
+[Unidad 2, p. 91](fuente:programa-5#page=91) · [Indicadores, p. 92](fuente:programa-5#page=92)
+
+- **Palabras clave:** área, cuadrícula, cálculo de áreas, trasladar, transformar medidas, representar, estrategias de cálculo, ángulo, coordenadas, medir, estimar.
+- **Conocimientos previos:** trayectoria y posiciones de objetos; concepto de área como cantidad de cuadrados de lados unidad; trabajo con transformaciones isométricas; descripción de triángulos y cuadriláteros; medición de longitudes.
+
+[Unidad 3, p. 117](fuente:programa-5#page=117) · [Indicadores, p. 118](fuente:programa-5#page=118)
+
+- **Palabras clave:** fracción propia, cuadrícula, fracciones en círculos, concepto de todo, recta numérica, relativo a, decimal, representación, plantear una ecuación, regla de un patrón.
+- **Conocimientos previos:** fracciones y decimales de uso común; áreas en rectángulos; modelación de situaciones simples; patrones.
+
+[Unidad 4, p. 143](fuente:programa-5#page=143) · [Indicadores, p. 144](fuente:programa-5#page=144)
+
+- **Palabras clave:** gráficos circulares, gráficos de barras, datos, conjunto de datos, promedio, interpretar información, leer información, evento, seguro, posible, imposible.
+- **Conocimientos previos:** tablas simples; gráficos; interpretación y cálculo de fracciones y decimales; comparan cantidades.
+:::
+
+::: {.mgp-unidades curso="oa-sexto-basico"}
+#### Unidades del programa
+
+[Visión global del año, p. 46](fuente:programa-6#page=46) · [Orientaciones didácticas, p. 38](fuente:programa-6#page=38)
+
+[Unidad 1, p. 53](fuente:programa-6#page=53) · [Indicadores, p. 54](fuente:programa-6#page=54)
+
+- **Palabras clave:** número primo, múltiplo, pictórico, simbólico, razón, porcentaje, números mixtos, fracciones impropias.
+- **Conocimientos previos:** descomposición de números; concepto de fracción propia; adiciones y sustracciones con fracciones propias; concepto de decimal; adiciones y sustracciones de fracciones propias y decimales.
+
+[Unidad 2, p. 83](fuente:programa-6#page=83) · [Indicadores, p. 84](fuente:programa-6#page=84)
+
+- **Palabras clave:** tablas, valores en tablas, generalizaciones, propiedad conmutativa, expresión algebraica, variable.
+- **Conocimientos previos:** cálculos de áreas y perímetros; formulación de reglas en patrones; propiedad conmutativa; patrones.
+
+[Unidad 3, p. 103](fuente:programa-6#page=103) · [Indicadores, p. 104](fuente:programa-6#page=104)
+
+- **Palabras clave:** área de una superficie, cálculo de volúmenes, paralelepípedo, cubo, construcción de figuras, construcción de ángulos, construcción de triángulos.
+- **Conocimientos previos:** traslaciones, rotaciones y reflexiones de figuras 2D; traslación de ángulos; concepto de volumen; cálculo de áreas de rectángulos; concepto de ángulo.
+
+[Unidad 4, p. 133](fuente:programa-6#page=133) · [Indicadores, p. 134](fuente:programa-6#page=134)
+
+- **Palabras clave:** gráficos circulares, gráficos de barras dobles, datos, conjunto de datos, experimentos lúdicos, interpretar información, leer información, evento.
+- **Conocimientos previos:** tablas simples; gráficos de línea y de una barra; posibilidad de ocurrencia de eventos.
+:::
+
+::: {.mgp-unidades curso="oa-septimo-basico"}
+#### Unidades del programa
+
+[Visión global del año, p. 56](fuente:programa-7#page=56) · [Orientaciones didácticas, p. 44](fuente:programa-7#page=44)
+
+[Unidad 1, p. 64](fuente:programa-7#page=64) · [Indicadores, p. 66](fuente:programa-7#page=66)
+
+- **Palabras clave:** números enteros negativos, adición y sustracción de números enteros negativos, multiplicación y división de fracciones, multiplicación y división de decimales, porcentaje, base, exponente, notación científica.
+- **Conocimientos previos:** adición y sustracción de números naturales; adición y sustracción de fracciones; adición y sustracción de decimales; razón.
+
+[Unidad 2, p. 100](fuente:programa-7#page=100) · [Indicadores, p. 102](fuente:programa-7#page=102)
+
+- **Palabras clave** ([p. 101](fuente:programa-7#page=101))**:** variable, argumentación, expresión algebraica, reducción de expresiones algebraicas, proporcionalidad directa, proporcionalidad inversa, ecuaciones e inecuaciones.
+- **Conocimientos previos:** suma y sustracción de números enteros; operaciones de fracciones y de decimales positivos; ecuaciones e inecuaciones sencillas en N; concepto de porcentaje; potencias de base 10 y exponente natural.
+
+[Unidad 3, p. 130](fuente:programa-7#page=130) · [Indicadores, p. 132](fuente:programa-7#page=132)
+
+- **Palabras clave:** suma de ángulos, polígonos, paralelogramos, trapecios, pi, perímetro del círculo, áreas de superficies, construcción, vectores.
+- **Conocimientos previos:** construcción de triángulos; área de superficie de cubos y paralelepípedos; traslaciones, reflexiones y rotaciones; ángulos agudos, obtusos, rectos extendidos y completos; suma de los ángulos interiores de un triángulo; suma de los ángulos interiores de un cuadrilátero.
+
+[Unidad 4, p. 164](fuente:programa-7#page=164) · [Indicadores, p. 166](fuente:programa-7#page=166)
+
+- **Palabras clave:** encuestas, censo, aleatorio, muestreo, frecuencias absolutas, frecuencias relativas, histogramas, datos categóricos, medidas de tendencia central, media, moda, mediana, rango, experimentos aleatorios, equiprobables, no equiprobables.
+- **Conocimientos previos:** diagramas de punto, tallo y hoja; comparación de dos grupos; conocimiento intuitivo de tendencia de eventos; gráficos de barra doble y circulares.
+:::
+
+::: {.mgp-unidades curso="oa-octavo-basico"}
+#### Unidades del programa
+
+[Visión global del año, p. 57](fuente:programa-8#page=57) · [Orientaciones didácticas, p. 44](fuente:programa-8#page=44)
+
+[Unidad 1, p. 66](fuente:programa-8#page=66) · [Indicadores, p. 68](fuente:programa-8#page=68)
+
+- **Palabras clave:** multiplicación de números enteros, división de números enteros, números racionales, potencias, raíces cuadradas, variaciones porcentuales.
+- **Conocimientos previos:** adición y sustracción de números enteros; multiplicación y división de fracciones positivas; multiplicación y división de decimales positivos; porcentaje; potencias de base 10 con exponente natural.
+
+[Unidad 2, p. 100](fuente:programa-8#page=100) · [Indicadores, p. 102](fuente:programa-8#page=102)
+
+- **Palabras clave** ([p. 101](fuente:programa-8#page=101))**:** factorización, función, cambio lineal, función lineal, ecuaciones, inecuaciones, función afín, interés simple.
+- **Conocimientos previos:** operaciones de números enteros; operaciones de números decimales y fracciones; variaciones porcentuales; reducción de expresiones algebraicas; concepto de proporción directa; ecuaciones e inecuaciones con números enteros.
+
+[Unidad 3, p. 138](fuente:programa-8#page=138) · [Indicadores, p. 140](fuente:programa-8#page=140)
+
+- **Palabras clave:** prismas rectos, cilindros, redes de cuerpos, teorema de Pitágoras, plano cartesiano, espacio, rotación, traslación, reflexión, composición de movimientos.
+- **Conocimientos previos:** operaciones con números racionales; ecuaciones con soluciones racionales; construcción de triángulos; área de superficie de cubos y paralelepípedos; traslaciones, reflexiones y rotaciones.
+
+[Unidad 4, p. 169](fuente:programa-8#page=169) · [Indicadores, p. 171](fuente:programa-8#page=171)
+
+- **Palabras clave:** medidas de posición, percentiles, cuartiles, datos agrupados, datos categóricos, datos numéricos, datos cuantitativos, principio combinatorio, evento compuesto.
+- **Conocimientos previos:** muestreo; tablas de frecuencias absolutas y relativas; medidas de tendencia central y rango; probabilidades de eventos.
+:::
+
+::: {.mgp-unidades curso="oa-primero-medio"}
+#### Unidades del programa
+
+[Visión global del año, p. 61](fuente:programa-9#page=61) · [Orientaciones didácticas, p. 47](fuente:programa-9#page=47)
+
+[Unidad 1, p. 68](fuente:programa-9#page=68) · [Indicadores, p. 70](fuente:programa-9#page=70)
+
+- **Palabras clave** ([p. 69](fuente:programa-9#page=69))**:** números racionales, potencias, crecimiento, decrecimiento, productos notables, reducción de expresiones algebraicas, área del cono, volumen del cono.
+- **Conocimientos previos:** multiplicación de números enteros; división de números enteros; números racionales; multiplicación y división de potencias de base y exponente entero; raíces cuadradas de números naturales; factorización de expresiones algebraicas.
+
+[Unidad 2, p. 102](fuente:programa-9#page=102) · [Indicadores, p. 104](fuente:programa-9#page=104)
+
+- **Palabras clave** ([p. 103](fuente:programa-9#page=103))**:** sistema de ecuaciones lineales (2 x 2), solución única, solución infinita, sin solución, linealidad en dos variables, parámetros, sectores circulares, segmentos circulares.
+- **Conocimientos previos:** concepto de función; función lineal; ecuaciones con números racionales; inecuaciones con números racionales; función afín; área y perímetro del círculo.
+
+[Unidad 3, p. 132](fuente:programa-9#page=132) · [Indicadores, p. 134](fuente:programa-9#page=134)
+
+- **Palabras clave:** factor de una homotecia, amplificar, teoremas de Tales, semejanzas de figuras, homotecia, producto de un vector por un escalar.
+- **Conocimientos previos:** operatoria con números racionales; razones y proporciones; ecuaciones lineales.
+
+[Unidad 4, p. 161](fuente:programa-9#page=161) · [Indicadores, p. 163](fuente:programa-9#page=163)
+
+- **Palabras clave** ([p. 162](fuente:programa-9#page=162))**:** distribuciones de características, tablas de doble entrada, nubes de puntos, diagrama de árbol, regla aditiva, regla multiplicativa, noción de azar, tabla de Galton.
+- **Conocimientos previos:** operatoria con números racionales; muestreo; tablas de frecuencias absolutas y relativas; medidas de tendencia central y rango; probabilidades de eventos; medidas de posición, percentiles y cuartiles; principio combinatorio.
+:::
+
+::: {.mgp-unidades curso="oa-segundo-medio"}
+#### Unidades del programa
+
+[Visión global del año, p. 59](fuente:programa-10#page=59) · [Orientaciones didácticas, p. 45](fuente:programa-10#page=45)
+
+[Unidad 1, p. 66](fuente:programa-10#page=66) · [Indicadores, p. 68](fuente:programa-10#page=68)
+
+- **Palabras clave** ([p. 67](fuente:programa-10#page=67))**:** base, exponente, raíces, logaritmos, estimación, equidistante, área de la esfera, volumen de la esfera.
+- **Conocimientos previos:** potencia de base racional y exponente entero; raíz cuadrada; área de una circunferencia; volumen de cilindro y cono; teorema de Pitágoras.
+
+[Unidad 2, p. 96](fuente:programa-10#page=96) · [Indicadores, p. 98](fuente:programa-10#page=98)
+
+- **Palabras clave** ([p. 97](fuente:programa-10#page=97))**:** función cuadrática, ecuación de segundo grado, crecimiento, decrecimiento, punto de equilibrio, puntos de intersección, inversa de una función, preimagen.
+- **Conocimientos previos:** funciones lineal y afín; representación gráfica de una función; ecuación de primer grado.
+
+[Unidad 3, p. 124](fuente:programa-10#page=124) · [Indicadores, p. 126](fuente:programa-10#page=126)
+
+- **Palabras clave** ([p. 125](fuente:programa-10#page=125))**:** cambio porcentual, porcentaje, intervalos de tiempo, vector, proyección, razones trigonométricas.
+- **Conocimientos previos:** porcentaje; potencia; logaritmo; triángulo rectángulo; teorema de Pitágoras; semejanza de triángulos; puntos en el plano cartesiano.
+
+[Unidad 4, p. 154](fuente:programa-10#page=154) · [Indicadores, p. 156](fuente:programa-10#page=156)
+
+- **Palabras clave** ([p. 155](fuente:programa-10#page=155))**:** probabilidad, distribución, variable aleatoria, combinatoria, permutación, rol de la probabilidad.
+- **Conocimientos previos:** función; experimento; variable; probabilidad (regla de Laplace); principio multiplicativo; regla aditiva.
+:::
+
+::: {.mgp-unidades curso="oa-tercero-medio"}
+#### Unidades del programa
+
+[Visión global del año, p. 31](fuente:programa-11#page=31) · [Orientaciones didácticas, p. 26](fuente:programa-11#page=26)
+
+- [Unidad 1, p. 34](fuente:programa-11#page=34) · [Indicadores, p. 56](fuente:programa-11#page=56)
+- [Unidad 2, p. 62](fuente:programa-11#page=62) · [Indicadores, p. 91](fuente:programa-11#page=91)
+- [Unidad 3, p. 97](fuente:programa-11#page=97) · [Indicadores, p. 119](fuente:programa-11#page=119)
+- [Unidad 4, p. 126](fuente:programa-11#page=126) · [Indicadores, p. 150](fuente:programa-11#page=150)
+:::
+
+::: {.mgp-unidades curso="oa-cuarto-medio"}
+#### Unidades del programa
+
+[Visión global del año, p. 31](fuente:programa-12#page=31) · [Orientaciones didácticas, p. 26](fuente:programa-12#page=26)
+
+- [Unidad 1, p. 34](fuente:programa-12#page=34) · [Indicadores, p. 62](fuente:programa-12#page=62)
+- [Unidad 2, p. 70](fuente:programa-12#page=70) · [Indicadores, p. 90](fuente:programa-12#page=90)
+- [Unidad 3, p. 97](fuente:programa-12#page=97) · [Indicadores, p. 122](fuente:programa-12#page=122)
+- [Unidad 4, p. 131](fuente:programa-12#page=131) · [Indicadores, p. 148](fuente:programa-12#page=148)
+:::
+
+::: {.mgp-unidades curso="oa-limites-derivadas-integrales"}
+#### Unidades del programa
+
+[Visión global del año, p. 31](fuente:programa-limites#page=31) · [Orientaciones didácticas, p. 26](fuente:programa-limites#page=26)
+
+- [Unidad 1, p. 34](fuente:programa-limites#page=34) · [Indicadores, p. 61](fuente:programa-limites#page=61)
+- [Unidad 2, p. 71](fuente:programa-limites#page=71) · [Indicadores, p. 100](fuente:programa-limites#page=100)
+- [Unidad 3, p. 105](fuente:programa-limites#page=105) · [Indicadores, p. 135](fuente:programa-limites#page=135)
+- [Unidad 4, p. 147](fuente:programa-limites#page=147) · [Indicadores, p. 180](fuente:programa-limites#page=180)
+:::
+
+::: {.mgp-unidades curso="oa-probabilidades-estadistica"}
+#### Unidades del programa
+
+[Visión global del año, p. 30](fuente:programa-estadistica#page=30) · [Orientaciones didácticas, p. 26](fuente:programa-estadistica#page=26)
+
+- [Unidad 1, p. 33](fuente:programa-estadistica#page=33) · [Indicadores, p. 71](fuente:programa-estadistica#page=71)
+- [Unidad 2, p. 79](fuente:programa-estadistica#page=79) · [Indicadores, p. 115](fuente:programa-estadistica#page=115)
+- [Unidad 3, p. 123](fuente:programa-estadistica#page=123) · [Indicadores, p. 154](fuente:programa-estadistica#page=154)
+- [Unidad 4, p. 160](fuente:programa-estadistica#page=160) · [Indicadores, p. 184](fuente:programa-estadistica#page=184)
+:::
+
+::: {.mgp-unidades curso="oa-pensamiento-computacional"}
+#### Unidades del programa
+
+[Visión global del año, p. 31](fuente:programa-computacion#page=31) · [Orientaciones didácticas, p. 26](fuente:programa-computacion#page=26)
+
+- [Unidad 1, p. 34](fuente:programa-computacion#page=34) · [Indicadores, p. 55](fuente:programa-computacion#page=55)
+- [Unidad 2, p. 59](fuente:programa-computacion#page=59) · [Indicadores, p. 82](fuente:programa-computacion#page=82)
+- [Unidad 3, p. 88](fuente:programa-computacion#page=88) · [Indicadores, p. 114](fuente:programa-computacion#page=114)
+- [Unidad 4, p. 121](fuente:programa-computacion#page=121) · [Indicadores, p. 143](fuente:programa-computacion#page=143)
+:::
+
+::: {.mgp-unidades curso="oa-geometria-3d"}
+#### Unidades del programa
+
+[Visión global del año, p. 31](fuente:programa-geo#page=31) · [Orientaciones didácticas, p. 26](fuente:programa-geo#page=26)
+
+- [Unidad 1, p. 34](fuente:programa-geo#page=34) · [Indicadores, p. 59](fuente:programa-geo#page=59)
+- [Unidad 2, p. 65](fuente:programa-geo#page=65) · [Indicadores, p. 101](fuente:programa-geo#page=101)
+- [Unidad 3, p. 109](fuente:programa-geo#page=109) · [Indicadores, p. 134](fuente:programa-geo#page=134)
+- [Unidad 4, p. 139](fuente:programa-geo#page=139) · [Indicadores, p. 170](fuente:programa-geo#page=170)
+:::

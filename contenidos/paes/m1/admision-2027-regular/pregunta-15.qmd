@@ -67,7 +67,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 D calcula un porcentaje correcto sobre una base equivocada, la razón entre partes. A y B no llegan a comparar cantidades.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M1 Regular — Admisión 2027*, forma 113, página 11, pregunta 15. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-12-02-paes-regular-matematica1-p2027.pdf). Resoluciones y análisis: elaboración de MGP.

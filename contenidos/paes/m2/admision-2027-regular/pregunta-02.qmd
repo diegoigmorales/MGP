@@ -65,7 +65,7 @@ Error probable detrás de cada alternativa incorrecta:
 
 A y D comparten un mismo error: tratar la raíz como si se distribuyera en la suma. C muestra otra dificultad: operar bien y no volver a la expresión pedida.
 
-[Cómo leer este análisis](analisis-irt.qmd)
+[Cómo leer este análisis](../../como-leer.qmd)
 :::
 
 **Fuente.** © Universidad de Chile, DEMRE. *PAES M2 Regular — Admisión 2027*, forma 193, página 5, pregunta 2. [Cuadernillo oficial](https://portaldemre.demre.cl/publicaciones/pdf/2027-26-11-30-paes-regular-matematica2-p2027.pdf). Resoluciones y análisis: elaboración de MGP.
