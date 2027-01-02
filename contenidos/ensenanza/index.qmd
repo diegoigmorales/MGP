@@ -1,0 +1,51 @@
+---
+title: "Enseñanza"
+description: "Responderá cómo reconocer un error, cómo abordar un problema y cómo elegir una tarea. La estructura es preliminar."
+page-layout: full
+body-classes: mgp-portada
+toc: false
+number-sections: false
+# Cada ## es un capítulo y cada fila, el nombre de una de sus secciones.
+# Cuando un capítulo tenga página, enlaza su nombre y quita «En preparación».
+# El menú de _quarto.yml usa las anclas {#...}: si cambias una, cambia la otra.
+---
+
+## Errores posibles {#errores-posibles}
+
+**En preparación.** Los errores que pueden explicar una respuesta incorrecta y qué hacer con ellos.
+
+- Errores de concepto
+
+- Errores de procedimiento
+
+- Errores de interpretación y lenguaje
+
+- Diagnóstico e intervención
+
+## Resolución de problemas {#resolucion-de-problemas}
+
+**En preparación.** El trabajo con un problema, desde la primera lectura hasta la revisión.
+
+- Fases de la resolución
+
+- Elección y comparación de representaciones
+
+- Elección de estrategias heurísticas
+
+- Seguimiento del plan y cambio de estrategia
+
+- Comparación, justificación y verificación de soluciones
+
+## Diseño y selección de tareas {#diseno-y-seleccion-de-tareas}
+
+**En preparación.** La elección, la adaptación y el orden de las tareas para una clase.
+
+- Selección según el objetivo y los conocimientos previos
+
+- Variación de datos y condiciones
+
+- Preguntas abiertas y problemas inversos
+
+- Secuencia y dificultad
+
+- Evidencias de aprendizaje y retroalimentación formativa

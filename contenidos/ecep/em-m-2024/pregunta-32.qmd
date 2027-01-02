@@ -1,0 +1,68 @@
+---
+title: "Pregunta 32 · ECEP Matemática 2024"
+description: "Simetrías · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MF tag="00MF" type="pregunta" title="Pregunta 32 · ECEP Matemática 2024"}
+## Pregunta 32
+
+¿Cuál de las siguientes afirmaciones es verdadera?
+
+::: {.answer-options}
+1. Toda función par es simétrica respecto al eje de las abscisas.
+1. Toda función impar es simétrica respecto del origen.
+1. Toda función real $f:\mathbb R\to\mathbb R$ definida por $f(x)=a+|x-b|$, con $a,b\in\mathbb R$ es simétrica respecto a la recta $x=a$.
+1. Toda función real $f:\mathbb R\to\mathbb R$ definida por $f(x)=ax^2+bx+c$, con $a\ne0$ y $b,c\in\mathbb R$ es simétrica respecto a la recta $x=\frac b{2a}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+Para una función impar, $f(-x)=-f(x)$. Así, junto a $(x,y)$ aparece $(-x,-y)$, que es su simétrico respecto del origen.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Aplicar un giro de $180^\circ$ a la gráfica. La gráfica girada tiene ecuación $y=-f(-x)$, que coincide con $y=f(x)$ exactamente cuando hay imparidad.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** La paridad produce simetría respecto del eje vertical.
+
+- **C:** El vértice de $a+\lvert x-b\rvert$ está en $(b,a)$ y el eje es $x=b$.
+
+- **D:** Falta el signo negativo en $x=-b/(2a)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Simetrías.
+- **Habilidad principal:** Identificar transformaciones.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** A.
+- **Lectura relacionada:** [Funciones](../../libro/algebra/funciones.qmd).
+
+A asocia correctamente paridad y simetría, pero intercambia los ejes.
+
+¿Qué coordenadas cambian de signo en una simetría central?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 32, p. 23 del cuadernillo. Clave de la hoja EM-M, celda B33. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 31](pregunta-31.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 33 →](pregunta-33.qmd){.question-next}
+:::

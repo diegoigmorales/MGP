@@ -1,0 +1,82 @@
+---
+title: "Pregunta 15 · ECEP Matemática 2024"
+description: "Operaciones con racionales · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LY tag="00LY" type="pregunta" title="Pregunta 15 · ECEP Matemática 2024"}
+## Pregunta 15
+
+En primero medio, un docente de Matemática comenzará a trabajar con el siguiente Objetivo de Aprendizaje: “Calcular operaciones con números racionales en forma simbólica”.
+
+¿Qué indicadores de evaluación son los adecuados para cubrir el objetivo en su totalidad?
+
+::: {.answer-options}
+1. Identifican el tipo de número: racional, entero y natural; y las operaciones involucradas.   
+   Realizan operaciones mixtas con números racionales.   
+   Reducen expresiones numéricas de números racionales, aplicando propiedades que cumple este conjunto.   
+   Transforman expresiones del lenguaje natural a expresiones matemáticas y viceversa.
+1. Identifican el tipo de número: racional, entero y natural; y las operaciones involucradas.   
+   Realizan operaciones mixtas con números racionales.   
+   Reducen expresiones numéricas racionales, aplicando las propiedades que cumple este conjunto numérico.   
+   Reconocen el significado del exponente 0 y calculan operaciones con números racionales utilizando dicho resultado.
+1. Identifican el tipo de número: racional, entero y natural, y las operaciones involucradas.   
+   Realizan operaciones mixtas con números racionales.   
+   Resuelven problemas rutinarios y no rutinarios, mediante la composición y descomposición de cuadrados y rectángulos, de manera algebraica.   
+   Representan la multiplicación de números enteros y racionales, positivos y negativos de forma pictórica (recta numérica) o simbólica.
+1. Identifican el tipo de número: racional, entero y natural; y las operaciones involucradas.   
+   Realizan operaciones mixtas con números racionales.   
+   Representan, de forma concreta o pictórica, la división de un número negativo por un número natural.   
+   Transforman expresiones del lenguaje natural a expresiones matemáticas y viceversa.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+A reúne identificación, operaciones combinadas, simplificación mediante propiedades y traducción entre lenguaje verbal y simbólico. Permite observar cómo se construye y calcula una expresión racional.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Pedir que escriban y calculen «la mitad de la suma de un tercio y tres cuartos». La expresión $\frac12(\frac13+\frac34)=\frac{13}{24}$ permite revisar la traducción y las operaciones.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Dedica el indicador diferencial al caso particular del exponente cero.
+
+- **C:** Desvía la evaluación hacia descomposición geométrica y representación pictórica.
+
+- **D:** Restringe la división a un caso concreto y pierde la reducción general de expresiones.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Operaciones con racionales.
+- **Habilidad principal:** Evaluar cobertura.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Números racionales](../../libro/numeros/numeros-racionales.qmd).
+
+Los tres primeros indicadores de B coinciden en lo esencial con A. La decisión depende del alcance del último.
+
+¿Qué evidencia permite distinguir un error de traducción de uno de cálculo?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 15, p. 14 del cuadernillo. Clave de la hoja EM-M, celda B16. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 14](pregunta-14.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 16 →](pregunta-16.qmd){.question-next}
+:::

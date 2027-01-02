@@ -1,0 +1,70 @@
+---
+title: "Pregunta 50 · ECEP Matemática 2024"
+description: "Vector posición · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MX tag="00MX" type="pregunta" title="Pregunta 50 · ECEP Matemática 2024"}
+## Pregunta 50
+
+El extremo inicial de un vector $\vec v$ es el punto $(2,4)$. Respecto de su extremo final, la coordenada de las abscisas duplica la coordenada de las ordenadas y la suma de ambas es 9.
+
+Considerando la descripción anterior, ¿cuál es el vector posición de $\vec v$?
+
+::: {.answer-options}
+1. ![Vector desde el origen hasta (4, −1)](figuras/50a.png){width=260px fig-alt="Vector desde el origen hasta (4, −1)" fig-align="center"}
+1. ![Vector desde el origen hasta (4, 1)](figuras/50b.png){width=260px fig-alt="Vector desde el origen hasta (4, 1)" fig-align="center"}
+1. ![Vector desde el origen hasta (1, 2)](figuras/50c.png){width=260px fig-alt="Vector desde el origen hasta (1, 2)" fig-align="center"}
+1. ![Vector desde el origen hasta (2, −1)](figuras/50d.png){width=260px fig-alt="Vector desde el origen hasta (2, −1)" fig-align="center"}
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+Si el extremo final es $(x,y)$, entonces $x=2y$ y $x+y=9$. Resulta $(6,3)$. Restar el punto inicial da $(6-2,3-4)=(4,-1)$. El vector posición parte del origen.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Trasladar cada flecha al punto $(2,4)$. Solo A llega a un punto cuyas coordenadas suman 9 y cuya primera coordenada duplica a la segunda.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Pierde el signo del desplazamiento vertical y termina en $(6,5)$.
+
+- **C:** Confunde la relación entre coordenadas finales con las componentes del desplazamiento. Termina en $(3,6)$.
+
+- **D:** Conserva el descenso pero avanza dos unidades y termina en $(4,3)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría y vectores.
+- **Contenido:** Vector posición.
+- **Habilidad principal:** Diferenciar punto y vector.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Ecuaciones e inecuaciones](../../libro/algebra/ecuaciones-inecuaciones.qmd).
+
+B acierta en las magnitudes de las componentes. El sentido vertical permite aislar la dificultad.
+
+¿Qué se debe sumar al punto inicial para llegar a la meta?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 50, p. 36 del cuadernillo. Clave de la hoja EM-M, celda B51. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 49](pregunta-49.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 51 →](pregunta-51.qmd){.question-next}
+:::

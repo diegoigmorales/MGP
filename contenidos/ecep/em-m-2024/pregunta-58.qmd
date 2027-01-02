@@ -1,0 +1,68 @@
+---
+title: "Pregunta 58 · ECEP Matemática 2024"
+description: "Probabilidad condicional en una encuesta · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00N5 tag="00N5" type="pregunta" title="Pregunta 58 · ECEP Matemática 2024"}
+## Pregunta 58
+
+De un total de 33 socios de una junta de vecinos, 21 quieren ir a un paseo y 12 prefieren un regalo. De los socios que quieren ir de paseo, 11 quieren ir a la piscina y 10 a otro lugar. Si se escoge al azar a una persona dentro de los socios, ¿cuál es la probabilidad de que **NO** quiera ir a la piscina, sabiendo que sí va al paseo?
+
+::: {.answer-options}
+1. $\frac{11}{21}$
+1. $\frac{10}{21}$
+1. $\frac{10}{33}$
+1. $\frac{11}{33}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+La condición «sí va al paseo» restringe el universo a 21 socios. De ellos, 10 prefieren otro lugar. La probabilidad condicional es $10/21$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Dentro del grupo que sale, la probabilidad de ir a la piscina es $11/21$. El complemento es $1-11/21=10/21$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Mantiene la condición correcta pero calcula el evento opuesto.
+
+- **C:** Cuenta los casos favorables entre todos los socios.
+
+- **D:** Cuenta quienes eligen piscina entre todos los socios y pierde tanto la condición como la negación.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Probabilidad condicional en una encuesta.
+- **Habilidad principal:** Separar condición y evento.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** C.
+- **Lectura relacionada:** [Combinatoria y probabilidad](../../libro/probabilidad/combinatoria-probabilidad.qmd).
+
+C conserva los diez casos favorables. El denominador muestra si se aplicó la condición.
+
+¿Por qué los 12 que prefieren regalo no intervienen?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 58, p. 41 del cuadernillo. Clave de la hoja EM-M, celda B59. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 57](pregunta-57.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 59 →](pregunta-59.qmd){.question-next}
+:::

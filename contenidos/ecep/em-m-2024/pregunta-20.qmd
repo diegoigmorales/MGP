@@ -1,0 +1,74 @@
+---
+title: "Pregunta 20 · ECEP Matemática 2024"
+description: "Aproximaciones a la milésima · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M3 tag="00M3" type="pregunta" title="Pregunta 20 · ECEP Matemática 2024"}
+## Pregunta 20
+
+Sean $a$ y $b$ las aproximaciones a la milésima, por exceso y por defecto de $-2.7182818245\ldots$, respectivamente. ¿Cuál es el valor de $a-b$?
+
+::: {.answer-options}
+1. $-0.01$
+1. $-0.001$
+1. $0$
+1. $0.001$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+Las milésimas vecinas cumplen $-2.719<-2.7182818245\ldots<-2.718$. Por exceso se toma $a=-2.718$ y por defecto $b=-2.719$. Entonces $a-b=0.001$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Dos marcas consecutivas de milésimas distan $10^{-3}$. Como se resta la aproximación inferior de la superior, el resultado es positivo.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Usa centésimas e invierte el orden.
+
+- **B:** Confunde mayor valor absoluto con mayor número en la recta negativa.
+
+- **C:** Emplea el mismo redondeo para las dos aproximaciones dirigidas.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números y operaciones.
+- **Contenido:** Aproximaciones a la milésima.
+- **Habilidad principal:** Ordenar números negativos.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Números reales](../../libro/numeros/numeros-reales.qmd).
+
+B conserva la distancia correcta, lo que permite distinguir un error de orden de uno de valor posicional.
+
+¿Cuál de las dos marcas queda a la derecha?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+El original antepone la igualdad $e=-2.7182818245\ldots$. Se conserva el número negativo impreso para aproximarlo, sin identificarlo con la constante positiva $e$. Tampoco coincide en todas sus cifras con $-e$.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 20, p. 18 del cuadernillo. Clave de la hoja EM-M, celda B21. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 19](pregunta-19.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 21 →](pregunta-21.qmd){.question-next}
+:::

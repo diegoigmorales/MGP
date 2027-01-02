@@ -15,13 +15,20 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '2'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Los naturales organizan el conteo, las posiciones y buena parte de la aritmética escolar. Se estudian tanto sus propiedades como los significados que permiten aprenderlas: representar una cantidad, componer unidades, repartir y agrupar. La divisibilidad elemental se integra aquí; sus demostraciones y métodos generales se profundizan en la parte universitaria.
 
-## Conteo, cardinalidad y ordinalidad
+## Los números naturales y su escritura
+
+[]{#conteo-cardinalidad-y-ordinalidad}Contar una cantidad y escribirla son dos aprendizajes distintos. Un estudiante puede recitar hasta cien sin coordinar cada palabra con un objeto, o contar bien y no saber cuánto vale el $7$ de $704$. Separar ambas cosas ayuda a decidir qué reforzar: el conteo, la posición o la escritura.
+
+### Naturales y convención sobre el cero
+
+Antes de contar hay que acordar desde dónde se parte, porque no todos los textos eligen lo mismo.
 
 :::: {.knowledge-object #tag-00D5 tag="00D5" type="definicion" title="Naturales y convención sobre el cero"}
 ::: {#def-00D5 .theorem-style-definition data-environment-tag="00D5"}
@@ -44,6 +51,12 @@ Algunas fuentes incluyen el cero entre los naturales; aquí se mantiene la conve
 (c) El sucesor de $205$ es $206$. Aunque su escritura contiene la cifra $0$, ambos números pertenecen a $\mathbb N$.
 :::
 ::::
+
+**Para la clase.** La pregunta «¿cuál es el menor número natural?» tiene respuesta $1$ en este libro y $0$ en un texto que incluya el cero. No es un error de ninguno de los dos: al corregir una prueba o usar otro material, conviene revisar primero qué convención declara.
+
+### Cardinalidad, ordinalidad y conteo
+
+Los naturales responden dos preguntas diferentes: cuántos hay y en qué lugar está uno de ellos.
 
 :::: {.knowledge-object #tag-00D7 tag="00D7" type="definicion" title="Cardinalidad, ordinalidad y conteo" requiere="00D5"}
 ::: {#def-00D7 .theorem-style-definition data-environment-tag="00D7"}
@@ -69,7 +82,13 @@ Una correspondencia uno a uno entre dos colecciones finitas permite comparar sus
 :::
 ::::
 
-## Sistemas de numeración y valor posicional
+**Contar lugares.** Si se atiende desde la quinta hasta la novena persona de una fila, se atiende a cinco: quinta, sexta, séptima, octava y novena. La resta $9-5=4$ cuenta los pasos entre la primera y la última atendida; para contar personas hay que sumar una.
+
+**Error posible.** Decir que quien ocupa el quinto lugar tiene cinco personas delante. Tiene cuatro: el ordinal incluye su propio puesto.
+
+### Sistema decimal posicional
+
+[]{#sistemas-de-numeración-y-valor-posicional}Con solo diez cifras se puede escribir cualquier natural, porque el lugar que ocupa cada cifra también informa.
 
 :::: {.knowledge-object #tag-00D9 tag="00D9" type="definicion" title="Sistema decimal posicional" requiere="00D5"}
 ::: {#def-00D9 .theorem-style-definition data-environment-tag="00D9"}
@@ -93,10 +112,16 @@ Se distingue número de numeral: una cantidad admite distintas escrituras y repr
 :::
 ::::
 
-:::: {.knowledge-object #tag-00DB tag="00DB" type="tecnica" title="Numeración en otras bases y comparación" requiere="00D9"}
-::: {#concept-00DB .editorial-text}
+**Un número, varias descomposiciones.** El número $2350$ se puede ver como $2$ unidades de mil, $3$ centenas y $5$ decenas; como $23$ centenas y $5$ decenas, o como $235$ decenas. Elegir la descomposición adecuada simplifica un cálculo: para saber cuántos billetes de diez suman $2350$, sirve la última.
+
+**Error posible.** Responder que en $2350$ hay cinco decenas. Cinco es la cifra de las decenas; el total de decenas completas es $235$.
+
 ### Numeración en otras bases y comparación
 
+Agrupar de otra manera deja a la vista una regla que en base diez se usa por costumbre.
+
+:::: {.knowledge-object #tag-00DB tag="00DB" type="tecnica" title="Numeración en otras bases y comparación" requiere="00D9"}
+::: {#concept-00DB .editorial-text}
 Una base entera $b\ge2$ utiliza cifras desde $0$ hasta $b-1$ y posiciones con pesos $1,b,b^2,\ldots$. En base diez, para comparar numerales sin ceros iniciales se compara primero su cantidad de cifras y, si coincide, la primera posición en que difieren.
 :::
 
@@ -113,7 +138,19 @@ La base determina cómo se escribe el número, no la cantidad representada. Comp
 :::
 ::::
 
-## Significados y propiedades de las operaciones
+**De base diez a base cinco.** Para agrupar $38$ objetos en base cinco se usan grupos de $25$, de $5$ y unidades sueltas. Cabe un grupo de $25$ y quedan $13$; en $13$ caben dos grupos de $5$ y quedan $3$. Así, $38=1\cdot5^2+2\cdot5+3=(123)_5$.
+
+**Error posible.** Escribir la cifra $5$ en un numeral de base cinco. Cinco unidades ya forman un grupo, de modo que cinco se escribe $(10)_5$.
+
+**Para cerrar.** Si alguien compara bien dos montones, pero se equivoca con $4072$ y $4702$, la dificultad está en el valor posicional y no en la cantidad.
+
+## Operaciones con naturales
+
+[]{#significados-y-propiedades-de-las-operaciones}Una misma resta puede servir para quitar, comparar o completar, y una misma división, para repartir o agrupar. Esta sección parte por esos significados, sigue con las propiedades y termina en los algoritmos. Así, el profesor puede explicar qué operación conviene y por qué funciona el procedimiento que enseña.
+
+### Adición y sustracción en los naturales
+
+Juntar y quitar son las situaciones más conocidas, pero no las únicas que se resuelven con sumas y restas.
 
 :::: {.knowledge-object #tag-00DD tag="00DD" type="definicion" title="Adición y sustracción en los naturales" requiere="00D7"}
 ::: {#def-00DD .theorem-style-definition data-environment-tag="00DD"}
@@ -134,6 +171,18 @@ La adición puede modelar reunión, aumento o comparación; la sustracción pued
 (c) Si una colección tiene $18$ fichas y otra $11$, la primera tiene $18-11=7$ fichas más; la resta expresa una comparación.
 :::
 ::::
+
+**Dónde está la incógnita.** La misma historia cambia de dificultad según lo que se pregunta:
+
+- Resultado: tenía $18$ láminas y recibí $11$. ¿Cuántas tengo? $18+11=29$.
+- Cambio: tenía $18$ y ahora tengo $29$. ¿Cuántas recibí? $29-18=11$.
+- Inicio: recibí $11$ y ahora tengo $29$. ¿Cuántas tenía? $29-11=18$.
+
+**Error posible.** Sumar porque el enunciado dice «más». Si Ana tiene $18$ láminas y son $7$ más que las de Beto, Beto tiene $18-7=11$, no $25$.
+
+### Multiplicación y división exacta
+
+Cuando todos los sumandos son iguales, la suma se abrevia en un producto. La división hace el camino inverso.
 
 :::: {.knowledge-object #tag-00DF tag="00DF" type="definicion" title="Multiplicación y división exacta" requiere="00DD"}
 ::: {#def-00DF .theorem-style-definition data-environment-tag="00DF"}
@@ -156,6 +205,14 @@ Los arreglos rectangulares conectan multiplicación con área. En división por 
 (c) Formar grupos de seis fichas con $24$ fichas da $24/6=4$ grupos: el mismo cociente responde a otra pregunta.
 :::
 ::::
+
+**Girar el arreglo.** Cuatro filas de seis puntos se convierten, al girar la hoja, en seis filas de cuatro. Los puntos son los mismos $24$. El dibujo muestra que $4\cdot6=6\cdot4$, aunque «cuatro paquetes de seis» y «seis paquetes de cuatro» describan compras distintas.
+
+**Error posible.** Dividir siempre el número mayor por el menor. Repartir $6$ metros de cinta entre $24$ personas pide $6/24$ de metro para cada una; $24/6=4$ responde otra pregunta.
+
+### Propiedades de adición y multiplicación
+
+El arreglo que se gira sugiere una regularidad. Aquí se reúnen las que permiten transformar un cálculo sin cambiar su resultado.
 
 :::: {.knowledge-object #tag-00DH tag="00DH" type="propiedad" title="Propiedades de adición y multiplicación" requiere="00DF"}
 ::: {#prp-00DH .theorem-style-plain data-environment-tag="00DH"}
@@ -201,10 +258,16 @@ Sustracción y división no son operaciones cerradas en $\mathbb N$. La distribu
 :::
 ::::
 
-:::: {.knowledge-object #tag-00DJ tag="00DJ" type="tecnica" title="Algoritmos y cálculo mental" requiere="00D9,00DH"}
-::: {#concept-00DJ .editorial-text}
+**Un rectángulo partido.** Un rectángulo de $6$ por $14$ se corta en uno de $6$ por $10$ y otro de $6$ por $4$. Sus áreas suman $60+24=84$, igual que $6\cdot14$. La distributividad dice lo mismo sin el dibujo.
+
+**Error posible.** Distribuir un factor sobre otro producto: calcular $3(4\cdot5)$ como $(3\cdot4)(3\cdot5)=180$. El factor $3$ actúa una sola vez: $3\cdot20=60$.
+
 ### Algoritmos y cálculo mental
 
+Valor posicional y propiedades se encuentran aquí: un algoritmo los combina en pasos que se pueden justificar uno a uno.
+
+:::: {.knowledge-object #tag-00DJ tag="00DJ" type="tecnica" title="Algoritmos y cálculo mental" requiere="00D9,00DH"}
+::: {#concept-00DJ .editorial-text}
 Un **algoritmo** es un procedimiento finito con pasos especificados que produce una respuesta para cada entrada admisible. Los algoritmos de cálculo escolar se justifican mediante valor posicional, propiedades de las operaciones y reagrupación de unidades.
 :::
 
@@ -221,7 +284,19 @@ El cálculo mental también puede ser sistemático: descomposición, compensaci�
 :::
 ::::
 
-## División con resto y divisibilidad
+**Qué hay detrás de la segunda fila.** Al multiplicar $36\cdot24$ por columnas, la primera fila es $36\cdot4=144$ y la segunda, $36\cdot20=720$. El espacio que se deja a la derecha del $72$ reemplaza un cero: son $72$ decenas. La suma es $144+720=864$.
+
+**Error posible.** Restar en cada columna la cifra menor de la mayor: en $402-178$ se obtendría $376$. Una estimación lo delata, porque $400-180=220$.
+
+**Para cerrar.** Ante un problema, primero se decide qué relación hay entre las cantidades; después, qué procedimiento conviene, y al final se compara el resultado con una estimación.
+
+## Divisibilidad
+
+[]{#división-con-resto-y-divisibilidad}Al repartir en partes iguales a veces sobra algo. Ese resto organiza la sección: primero se interpreta, luego se estudia el caso en que vale cero y, por último, se reconoce ese caso mirando las cifras. Sirve para enlazar las divisiones de los primeros cursos con los problemas de múltiplos y factores.
+
+### División euclídea de naturales
+
+Toda división entre naturales se puede describir con dos números: cuántas veces cabe el divisor y cuánto queda.
 
 :::: {.knowledge-object #tag-00DL tag="00DL" type="teorema" title="División euclídea de naturales" requiere="00DF"}
 ::: {#thm-00DL .theorem-style-plain data-environment-tag="00DL"}
@@ -245,6 +320,18 @@ El cociente puede ser $0$ cuando $a<b$, y el resto es $0$ cuando la división es
 :::
 ::::
 
+**Una división, tres respuestas.** Un curso de $50$ personas viaja en furgones de $8$ asientos. Como $50=8\cdot6+2$:
+
+- se llenan $6$ furgones;
+- se necesitan $7$ para que viajen todos;
+- si los seis primeros van llenos, en el último viajan $2$ personas.
+
+**Error posible.** Aceptar $50=8\cdot5+10$ como división con resto. La igualdad es cierta, pero $10$ no es menor que $8$: todavía cabe otro grupo.
+
+### Divisibilidad, divisores y múltiplos
+
+Si no sobra nada, los dos números quedan relacionados, y esa relación se puede nombrar desde cualquiera de ellos.
+
 :::: {.knowledge-object #tag-00DN tag="00DN" type="definicion" title="Divisibilidad, divisores y múltiplos" requiere="00DL"}
 ::: {#def-00DN .theorem-style-definition data-environment-tag="00DN"}
 ## Divisibilidad, divisores y múltiplos
@@ -264,6 +351,14 @@ Equivale a que el resto al dividir $n$ por $d$ sea cero. Los divisores y múltip
 (c) Los primeros cuatro múltiplos naturales de $7$ son $7,14,21,28$; cada uno es $7$ por un natural.
 :::
 ::::
+
+**Cuándo dejar de buscar.** Los divisores de $36$ aparecen en parejas: $1$ y $36$, $2$ y $18$, $3$ y $12$, $4$ y $9$, $6$ y $6$. Al llegar a $6\cdot6$ las parejas empiezan a repetirse en orden contrario y la lista está completa. Son nueve divisores, porque el $6$ se cuenta una vez.
+
+**Error posible.** Invertir la relación. «$6$ divide a $42$» y «$42$ es múltiplo de $6$» dicen lo mismo; «$6$ es múltiplo de $42$» es falso.
+
+### Paridad y criterios de divisibilidad
+
+Con números grandes no siempre hace falta dividir: algunas cifras bastan para saber si el resto será cero.
 
 :::: {.knowledge-object #tag-00DP tag="00DP" type="propiedad" title="Paridad y criterios de divisibilidad" requiere="00DN,00D9"}
 ::: {#prp-00DP .theorem-style-plain data-environment-tag="00DP"}
@@ -293,7 +388,25 @@ Los criterios dependen del sistema de numeración. Para números de una cifra, e
 :::
 ::::
 
-## Primos, factorización y teorema fundamental
+**La suma de cifras, paso a paso.** En $372$ se separa de cada potencia de diez una unidad:
+
+$$
+372=3(99+1)+7(9+1)+2=(3\cdot99+7\cdot9)+(3+7+2).
+$$
+
+El primer paréntesis es múltiplo de $9$. Por eso $372$ y $12$ dejan el mismo resto al dividirlos por $3$ o por $9$: $372$ es divisible por $3$, pero no por $9$.
+
+**Error posible.** Mirar la última cifra para decidir si un número es múltiplo de $3$. El $13$ termina en $3$ y no lo es; el $12$ termina en $2$ y sí lo es.
+
+**Para cerrar.** Un criterio ahorra la división, pero solo dice si el resto es cero. Cuando el problema pregunta cuánto sobra o cuántos grupos hacen falta, hay que volver a $a=bq+r$.
+
+## Números primos, MCD y MCM
+
+[]{#primos-factorización-y-teorema-fundamental}Los primos son las piezas con que se construyen por multiplicación todos los naturales mayores que $1$. Conocer esas piezas permite comparar dos números y resolver problemas de cortes, paquetes y coincidencias. La sección va de reconocer un primo a elegir entre MCD y MCM según la situación.
+
+### Números primos y compuestos
+
+La cantidad de divisores separa a los naturales mayores que $1$ en dos grupos.
 
 :::: {.knowledge-object #tag-00DR tag="00DR" type="definicion" title="Números primos y compuestos" requiere="00DN"}
 ::: {#def-00DR .theorem-style-definition data-environment-tag="00DR"}
@@ -314,6 +427,14 @@ Ser impar no equivale a ser primo: 9 y 15 son compuestos. El número 2 es el ún
 (c) $1$ tiene un solo divisor natural, mientras que un primo tiene exactamente dos; por ello, $1$ no es primo.
 :::
 ::::
+
+**Una criba hasta 30.** Se escriben los números del $2$ al $30$ y se tachan los múltiplos de $2$, de $3$ y de $5$, salvo esos tres números. Quedan $2,3,5,7,11,13,17,19,23$ y $29$. No hace falta tachar los múltiplos de $7$, porque $7\cdot7=49$ ya supera $30$.
+
+**Error posible.** Dar por primo un número impar que no está en las tablas más conocidas. Conviene probar con $51=3\cdot17$, $87=3\cdot29$ y $91=7\cdot13$.
+
+### Teorema fundamental de la aritmética
+
+Un compuesto se puede seguir descomponiendo hasta que solo queden primos. El teorema asegura que todos llegan al mismo final.
 
 :::: {.knowledge-object #tag-00DT tag="00DT" type="teorema" title="Teorema fundamental de la aritmética" requiere="00DR"}
 ::: {#thm-00DT .theorem-style-plain data-environment-tag="00DT"}
@@ -337,7 +458,13 @@ Aquí se enuncia y se utiliza el resultado; la demostración de existencia y uni
 :::
 ::::
 
-## MCD, MCM y problemas de agrupación
+**Leer divisores en los exponentes.** Como $72=2^3\cdot3^2$, cada divisor de $72$ tiene la forma $2^a\cdot3^b$, con $a$ entre $0$ y $3$, y $b$ entre $0$ y $2$. Hay cuatro opciones para $a$ y tres para $b$: en total, $4\cdot3=12$ divisores. En cambio, $16=2^4$ no divide a $72$, porque pide un exponente mayor que $3$.
+
+**Error posible.** Detenerse antes de tiempo y entregar $60=4\cdot15$ como factorización prima. Ni $4$ ni $15$ son primos: falta llegar a $60=2^2\cdot3\cdot5$.
+
+### Máximo común divisor y mínimo común múltiplo
+
+[]{#mcd-mcm-y-problemas-de-agrupación}Dos números pueden compartir divisores y siempre comparten múltiplos. Cada coincidencia resuelve un tipo de problema.
 
 :::: {.knowledge-object #tag-00DV tag="00DV" type="definicion" title="Máximo común divisor y mínimo común múltiplo" requiere="00DN"}
 ::: {#def-00DV .theorem-style-definition data-environment-tag="00DV"}
@@ -362,6 +489,12 @@ El MCD se asocia a tamaños de grupos comunes sin sobrantes; el MCM, a coinciden
 (c) Para distribuir $20$ lápices y $30$ gomas en el mayor número de paquetes idénticos sin sobrantes, se forman $\operatorname{MCD}(20,30)=10$ paquetes.
 :::
 ::::
+
+**Cuando la palabra engaña.** Se quiere cubrir un piso de $18$ por $24$ decímetros con la *menor* cantidad de baldosas cuadradas iguales, sin cortarlas. La palabra «menor» sugiere el MCM, pero el lado de la baldosa debe dividir a $18$ y a $24$, y conviene que sea lo más grande posible: $\operatorname{MCD}(18,24)=6$. Se usan $3\cdot4=12$ baldosas de $6$ decímetros.
+
+### Cálculo de MCD y MCM por factores primos
+
+Decidido cuál de los dos hace falta, la factorización permite calcularlo sin listas largas.
 
 :::: {.knowledge-object #tag-00DX tag="00DX" type="propiedad" title="Cálculo de MCD y MCM por factores primos" requiere="00DT,00DV"}
 ::: {#prp-00DX .theorem-style-plain data-environment-tag="00DX"}
@@ -396,6 +529,17 @@ Listar divisores o múltiplos es útil para números pequeños. La factorizació
 (c) $45=3^2\cdot5$ y $75=3\cdot5^2$ dan MCD $15$ y MCM $225$.
 :::
 ::::
+
+**Ejemplo con un primo que falta.** Para $60=2^2\cdot3\cdot5$ y $72=2^3\cdot3^2$, el primo $5$ tiene exponente $0$ en $72$:
+
+- $\operatorname{MCD}(60,72)=2^2\cdot3\cdot5^0=12$.
+- $\operatorname{MCM}(60,72)=2^3\cdot3^2\cdot5=360$.
+
+**Error posible.** Omitir el $5$ en el MCM porque no aparece en los dos números. Se obtendría $72$, que no es múltiplo de $60$.
+
+**Un límite de la fórmula.** El producto del MCD por el MCM coincide con el producto de los números cuando son dos. Con tres puede fallar: para $2$, $4$ y $8$, el MCD es $2$ y el MCM es $8$, pero $2\cdot8=16$ y $2\cdot4\cdot8=64$.
+
+**Para cerrar.** En un problema de agrupación ayuda preguntar qué se busca: si el resultado debe caber exactamente en los datos, es un divisor común; si los datos deben caber exactamente en el resultado, es un múltiplo común.
 
 ## Conexiones y procedencia
 

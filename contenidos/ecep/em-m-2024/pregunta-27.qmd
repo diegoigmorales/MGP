@@ -1,0 +1,68 @@
+---
+title: "Pregunta 27 · ECEP Matemática 2024"
+description: "Notación científica · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MA tag="00MA" type="pregunta" title="Pregunta 27 · ECEP Matemática 2024"}
+## Pregunta 27
+
+Los volúmenes de la Luna y de la Tierra son aproximadamente $(2.19)(10^{10})\,\mathrm{km}^3$ y $(1.08)(10^{12})\,\mathrm{km}^3$, respectivamente. Con estos valores, ¿cuántas veces está contenido el volumen de la Luna en el volumen de la Tierra?
+
+::: {.answer-options}
+1. $\frac{36}{73}\cdot10^2$ veces.
+1. $\frac{36}{73}\cdot10^4$ veces.
+1. $\frac{73}{36}\cdot10^{-2}$ veces.
+1. $\frac{73}{36}\cdot10^{-4}$ veces.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+Dividir Tierra por Luna da $\frac{1.08}{2.19}10^{12-10}=\frac{108}{219}10^2=\frac{36}{73}10^2$. Las unidades de volumen se cancelan.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El volumen terrestre equivale aproximadamente a 50 volúmenes lunares. Multiplicar $2.19\cdot10^{10}$ por 50 da $1.095\cdot10^{12}$, muy cerca del dato.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** La diferencia de exponentes es 2, no 4.
+
+- **C:** Calcula la fracción del volumen terrestre ocupada por la Luna.
+
+- **D:** Invierte el cociente y exagera la diferencia de exponentes.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números y operaciones.
+- **Contenido:** Notación científica.
+- **Habilidad principal:** Interpretar una razón de magnitudes.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** C.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+C conserva correctamente las cifras del cociente inverso. Una estimación del tamaño relativo permite descartarla.
+
+¿Qué volumen debe ir en el denominador para contar lunas?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 27, p. 20 del cuadernillo. Clave de la hoja EM-M, celda B28. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 26](pregunta-26.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 28 →](pregunta-28.qmd){.question-next}
+:::

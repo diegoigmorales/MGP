@@ -2,66 +2,88 @@
 
 **Preguntas de la PAES resueltas y analizadas, con el contenido a mano para recordarlo**
 
-[Leer el sitio publicado](https://diegoigmorales.github.io/MGP/) · [Sobre MGP](acerca.qmd) · [Licencia](#licencia)
+[Leer el sitio publicado](https://diegoigmorales.github.io/MGP/) · [Sobre MGP](acerca.qmd) · [Licencia](#licencia-y-derechos)
 
-MGP es una obra abierta de referencia para profesores de matemática. Su objetivo es organizar, desarrollar y conectar conocimiento matemático, didáctico, curricular, evaluativo y metodológico para facilitar su consulta, recuperación y profundización profesional.
+MGP es una página gratuita, principalmente personal y abierta a todo profesor de matemática. Parte de las preguntas de las evaluaciones y las conecta con el contenido, el objetivo de aprendizaje y la habilidad que hay detrás. No es un preuniversitario ni una plataforma de estudio para escolares.
 
-No es un preuniversitario, un repositorio de ejercicios ni un manual exclusivamente didáctico. Las preguntas PAES y otros conjuntos de objetos forman colecciones vinculadas con contenidos y capítulos profesionales.
+Este archivo describe el contenido del repositorio. El sitio publicado puede ir más atrás.
 
-El sitio se organiza por evaluación. Cada pregunta enlaza a los contenidos escolares, al currículo chileno y a la habilidad que hay detrás. El plan anterior se conserva en `archive/`, fuera de la web.
+## Qué contiene
 
-## Estructura del proyecto
+| Parte | Estado |
+|---|---|
+| **Evaluaciones** | 203 preguntas de la PAES, Admisión 2027. SIMCE y otras evaluaciones, en preparación |
+| **Contenidos** | 14 capítulos agrupados por tema, con 269 conceptos. Falta geometría |
+| **Currículo** | Texto de los objetivos de aprendizaje, de habilidad y transversales, y de las actitudes, según los documentos del Ministerio de Educación. Los ejes llevan un resumen por curso, escrito por MGP |
+| **Enseñanza** | En preparación: solo tiene una estructura preliminar de tres capítulos |
+| **Sobre MGP** | Propósito, uso, fuentes y derechos |
+
+### Preguntas de la PAES
+
+| Prueba | Preguntas | Claves |
+|---|---:|---|
+| M1 Invierno | 65 | Oficiales del DEMRE |
+| M1 Regular | 45 | Calculadas por MGP |
+| M2 Invierno | 55 | Oficiales del DEMRE, salvo la 40, que fue eliminada |
+| M2 Regular | 38 | Calculadas por MGP |
+
+Las claves calculadas no son oficiales: falta contrastarlas con el clavijero del DEMRE. Las pruebas regulares conservan la numeración original, con saltos, porque solo se publicó una selección. La dificultad de cada pregunta es un juicio de MGP, no un dato estadístico.
+
+## Carpetas
 
 ~~~text
 MGP/
-├── index.qmd, acerca.qmd     Portada y presentación
-├── contenidos/               Todo el contenido publicado
-│   ├── libro/                  Contenidos escolares
-│   │   ├── numeros/              Capítulos 1 a 7
-│   │   ├── algebra/              Capítulos 8 a 12
-│   │   ├── probabilidad/         Capítulo 13
-│   │   └── estadistica/          Capítulo 14
-│   ├── curriculum/             Currículo chileno
-│   ├── paes/                   Tablero, temarios y preguntas PAES
-│   └── universitario/          Problema de media ponderada
-├── archive/                  Material anterior, fuera de la web
-├── assets/                   Tablero: estilos, funciones y datos generados
+├── index.qmd, acerca.qmd     Portada del sitio y Sobre MGP
+├── contenidos/
+│   ├── evaluaciones.qmd        Portada de Evaluaciones
+│   ├── paes/                   Tablero, temarios y preguntas
+│   ├── index.qmd               Portada de Contenidos
+│   ├── libro/                  Los 14 capítulos
+│   ├── universitario/          Un problema de media ponderada
+│   ├── curriculum/             Currículo
+│   └── ensenanza/              Enseñanza
+├── assets/                   Estilos, funciones y datos del buscador
 ├── docs/                     Normas editoriales y referencias
-├── _quarto.yml               Configuración del sitio y menú
-├── _capitulos.yml            Orden de los capítulos del sitio
-├── styles.css                Apariencia del sitio
-├── filters/                  Filtros Lua que aplica Quarto al compilar
-├── includes/                 Fragmentos HTML añadidos a las páginas
+├── filters/, includes/       Piezas que Quarto aplica a las páginas
 ├── scripts/                  Numeración, validación y pruebas
+├── _quarto.yml               Configuración del sitio y menú
+├── _capitulos.yml            Orden de los capítulos
+├── referencias.json          Direcciones de los documentos oficiales
 └── _generated/, _freeze/     Resultados generados: no se editan a mano
 ~~~
 
-## Compilar el proyecto
+## Generar y revisar el sitio
 
-Requisitos: Python 3.11 o superior, [Quarto](https://quarto.org/docs/get-started/) y R con los paquetes `knitr` y `rmarkdown`.
+Se necesita Python, [Quarto](https://quarto.org/docs/get-started/) y R con los paquetes `knitr` y `rmarkdown`. Todos los comandos se ejecutan desde la raíz.
 
 ~~~powershell
 python -m pip install -r scripts/requirements.txt
 quarto preview
 ~~~
 
-Cada compilación numera los capítulos, valida la notación y actualiza el catálogo de objetos. Los scripts se describen, junto con sus pruebas, en [scripts/README.md](scripts/README.md).
+Para generar el sitio completo en `_site/` y revisarlo:
 
-Para generar el sitio completo ejecuta `quarto render --to html` y abre `_site/index.html`. La exportación a PDF y LaTeX queda suspendida. El perfil anterior se conserva en `archive/2027-01-01-solo-html/`.
+~~~powershell
+quarto render --to html
+python scripts/check_paes_html.py
+python scripts/check_links.py
+~~~
 
-## Guía para autores
+- Antes de generar, Quarto numera los capítulos y valida la notación y los conceptos. Si algo falla, se detiene y `_site/` puede quedar vacía.
+- `check_paes_html.py` revisa las preguntas, y `check_links.py`, los enlaces internos. Ninguno cambia archivos.
+- Al subir cambios a `main`, GitHub Actions genera y publica el sitio.
+
+Los demás comandos y las pruebas están en [scripts/README.md](scripts/README.md).
+
+## Editar
 
 | Para | Consulta |
 |---|---|
-| Presentar definiciones, propiedades, ejemplos e incisos | [Organización editorial](docs/organizacion-editorial.md) |
-| Escribir números, unidades, porcentajes y moneda | [Convenciones de notación matemática](docs/convenciones-notacion-matematica.md) |
+| Escribir definiciones, propiedades y ejemplos | [Organización editorial](docs/organizacion-editorial.md) |
+| Escribir números, unidades, porcentajes y moneda | [Convenciones de notación](docs/convenciones-notacion-matematica.md) |
 | Conocer las fuentes de los capítulos numéricos | [Referencias](docs/referencias-numeros-medicion.md) |
 
-La notación matemática explícita funciona en HTML con MathJax sin depender de macros locales ni de `siunitx`.
-
-### Crear un objeto
-
-Un archivo QMD puede contener uno o más objetos:
+### Agregar un concepto
 
 ~~~markdown
 :::: {.knowledge-object #tag-00AF tag="00AF" type="teorema" title="Nombre" requiere="0001,0002"}
@@ -71,7 +93,7 @@ Un archivo QMD puede contener uno o más objetos:
 Hipótesis y conclusión del teorema.
 :::
 
-Explicación del autor fuera del enunciado.
+Explicación fuera del enunciado.
 
 ::: {#exm-00AF .theorem-style-remark data-environment-tag="00AG"}
 Un ejemplo de aplicación.
@@ -79,36 +101,23 @@ Un ejemplo de aplicación.
 ::::
 ~~~
 
-**Relaciones admitidas:** `usa`, `requiere`, `demuestra`, `generaliza`, `especializa`, `relacionado`, `error_asociado`, `alternativa`, `prerequisito`, `pertenece_a`, `evalua`, `profundiza`, `aplica` y `similar_a`.
+- Los códigos de este ejemplo son ilustrativos. El primero disponible se obtiene con `python scripts/build_registry.py --next-tag`.
+- Un código asignado no se cambia ni se reutiliza. Si se elimina un concepto, su código se anota en `scripts/retired_tags.json`.
+- Las relaciones admitidas, como `requiere` o `usa`, están en `scripts/build_registry.py`.
 
-**Identificadores.** Los códigos del ejemplo son ilustrativos. Para obtener el primero disponible:
+### Agregar o mover un capítulo
 
-~~~powershell
-python scripts/build_registry.py --next-tag
-~~~
+1. Edita la lista de `_capitulos.yml`, que es la única fuente del orden.
+2. Agrega el enlace en `contenidos/index.qmd`.
+3. Usa `##` para las secciones y `###` para las subsecciones, sin escribir números: se calculan solos.
+4. Con `body-classes: mgp-por-tema` en el encabezado, el capítulo muestra una sección completa a la vez.
 
-- Siguen una secuencia global de cuatro caracteres en base 36 (0-9, A-Z), desde `0000` y sin saltos.
-- Una vez asignados, no se renombran ni reutilizan.
-- Al eliminar un objeto, su código se reserva en `scripts/retired_tags.json`. El registro lo excluye del catálogo y evita que se reutilice.
+Una página que cuelga de un capítulo lleva `mgp-linked-section: true` y toma su número del encabezado que la enlaza.
 
-### Añadir o mover un capítulo
+## Licencia y derechos
 
-El orden de capítulos tiene una única fuente: `chapters` en `_capitulos.yml`. Para insertar o mover un capítulo, edita esa lista. Al compilar se actualizan los títulos, la numeración de los capítulos y el buscador. Agrega también el enlace en `index.qmd` y `contenidos/index.qmd`.
+Lo propio de MGP, es decir, las resoluciones, los análisis, los capítulos y el código, se publica con la [licencia MIT](LICENSE).
 
-- **No escribas números en los títulos:** usa `## Sección`, `### Subsección` y `#### Apartado`. Una sección del capítulo 6 se numera 6.1, y su subsección, 6.1.1. Al insertar un capítulo anterior pasan automáticamente a 7.1 y 7.1.1.
-- Las definiciones, propiedades y ejemplos conservan sus contadores propios. Los títulos expositivos `#concept-TAG` usan nivel 3 bajo la sección correspondiente.
-- Los identificadores permanentes no cambian con la numeración.
+**La licencia no cubre el material de terceros.** Las preguntas y figuras de la PAES pertenecen a la Universidad de Chile y al DEMRE. Los temarios del DEMRE y los documentos del Ministerio de Educación también conservan los derechos de sus titulares.
 
-### Añadir una página de sección
-
-Las páginas de sección que cuelgan de un capítulo se numeran a partir del encabezado que contiene su enlace en la página madre. Si un encabezado enlaza varias, se ordenan por sus enlaces.
-
-1. Incluye `mgp-linked-section: true` en el YAML de la página nueva.
-2. Escribe un título sin números y usa `##` para su primer nivel interior.
-3. Enlázala desde su capítulo o desde una sección ya vinculada.
-
-La compilación calcula el prefijo y ajusta el nivel de los encabezados en HTML.
-
-## Licencia
-
-El código y el contenido propio de MGP se publican con la [licencia MIT](LICENSE). No cubre el material de terceros: las preguntas y figuras de la PAES, los temarios del DEMRE y los documentos del Ministerio de Educación conservan los derechos de sus titulares.
+MGP es un proyecto independiente de Diego Morales, sin afiliación con esas instituciones.

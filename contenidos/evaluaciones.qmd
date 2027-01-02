@@ -1,0 +1,53 @@
+---
+title: "Evaluaciones"
+description: "Preguntas de la PAES con análisis y de la ECEP con sus claves."
+page-layout: full
+body-classes: mgp-portada
+toc: false
+number-sections: false
+# Para agregar una evaluación, copia una fila y cambia sus textos:
+#
+#   - [Nombre](ruta/de/la/pagina.qmd) [Cantidad]{.mgp-cantidad}
+#
+#     Una frase que la describa.
+#
+# Deja una línea en blanco entre filas. Si todavía no tiene página, escribe el
+# nombre sin enlace y «En preparación» como cantidad. Cada ## abre un grupo.
+# Los estilos están en assets/portadas.css.
+---
+
+## PAES
+
+- [Admisión 2027](paes/index.qmd) [4 pruebas, 203 preguntas]{.mgp-cantidad}
+
+  M1 Invierno, M1 Regular, M2 Invierno y M2 Regular, con sus preguntas por eje y habilidad.
+
+- [Temario vigente](paes/temarios/vigente.qmd)
+
+  Los contenidos de M1 y M2 para la Admisión 2027.
+
+- [Cómo ha cambiado el temario](paes/temarios/comparacion.qmd)
+
+  Los cambios entre las admisiones 2023 y 2027, con sus fuentes oficiales.
+
+- [Cómo leer el análisis](paes/como-leer.qmd)
+
+  Cómo se estiman la dificultad y los errores probables de cada pregunta.
+
+## ECEP
+
+- [Temarios de Matemática 2026](ecep/temarios/2026/index.qmd) [Básica y Media]{.mgp-cantidad}
+
+  Indicadores por dominio y nivel, con acceso a los dos documentos del CPEIP.
+
+- [Matemática · Educación Media Científico Humanista 2024](ecep/em-m-2024/index.qmd) [60 preguntas]{.mgp-cantidad}
+
+  Enunciados, figuras y claves del instrumento EM-M(24), con notas editoriales.
+
+## SIMCE
+
+- Preguntas del SIMCE [En preparación]{.mgp-cantidad}
+
+## Otras evaluaciones
+
+- Preguntas de otras pruebas [En preparación]{.mgp-cantidad}

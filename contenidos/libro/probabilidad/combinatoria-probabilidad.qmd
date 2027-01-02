@@ -19,15 +19,20 @@ execute:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '13'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Este capítulo reúne el conocimiento combinatorio y probabilístico que un profesor puede necesitar recuperar antes de una clase. Presenta definiciones, propiedades, técnicas, ejemplos y observaciones, pero omite demostraciones formales. En probabilidad, una definición muy general no siempre es la mejor puerta de entrada escolar: se distinguen cuidadosamente el modelo matemático, la experiencia repetida y el juicio subjetivo informado.
 
-## Por qué contar antes de calcular probabilidades
+## Principios de conteo
 
-En muchos experimentos equiprobables, calcular una probabilidad exige contar resultados posibles y favorables sin omitir ni repetir casos. Las listas, tablas y diagramas de árbol son suficientes en situaciones pequeñas; los principios y fórmulas combinatorias condensan esas representaciones cuando el número de casos crece.
+[]{#por-qué-contar-antes-de-calcular-probabilidades}En muchos experimentos equiprobables, calcular una probabilidad exige contar resultados posibles y favorables sin omitir ni repetir casos. Las listas, tablas y diagramas de árbol son suficientes en situaciones pequeñas; los principios y fórmulas combinatorias condensan esas representaciones cuando el número de casos crece. Esta sección ayuda al profesor a explicar cuándo se suma, cuándo se multiplica y por qué.
+
+### Principio aditivo de conteo
+
+Se suma cuando hay que escoger un camino entre varios y no se pueden seguir dos a la vez.
 
 :::: {.knowledge-object #tag-008S tag="008S" type="principio" title="Principio aditivo de conteo" pertenece_a="0001"}
 ::: {#prp-008S .theorem-style-plain data-environment-tag="008S"}
@@ -52,6 +57,12 @@ La exclusión es esencial: si una misma posibilidad pertenece a dos procedimient
 ::::
 
 
+**Cuando los grupos se cruzan.** En un curso, $12$ estudiantes juegan fútbol, $9$ básquetbol y $4$ practican ambos. Quienes practican al menos uno no son $21$. Los cuatro repetidos se descuentan una vez: $12+9-4=17$.
+
+### Principio multiplicativo de conteo
+
+Se multiplica cuando la tarea se completa por etapas.
+
 :::: {.knowledge-object #tag-008U tag="008U" type="principio" title="Principio multiplicativo de conteo" pertenece_a="0001"}
 ::: {#prp-008U .theorem-style-plain data-environment-tag="008U"}
 ## Principio multiplicativo de conteo
@@ -73,6 +84,14 @@ No es necesario que las opciones concretas sean las mismas en cada etapa; sí de
 (c) Un menú con dos entradas, tres fondos y dos postres ofrece $2\cdot3\cdot2=12$ combinaciones si se elige uno de cada tipo.
 :::
 ::::
+
+**Empezar por la restricción.** ¿Cuántos números pares de tres cifras distintas se forman con $1,2,3,4,5$? La unidad debe ser $2$ o $4$: hay $2$ opciones. Para la decena quedan $4$ y para la centena, $3$. Son $2\cdot4\cdot3=24$ números.
+
+**Error posible.** Comenzar por la centena. Entonces la cantidad de opciones para la unidad depende de si ya se usó una cifra par, y no se puede multiplicar directamente.
+
+### Enumeración sistemática, tablas y diagramas de árbol
+
+Antes de usar un principio conviene ver los casos, al menos en una versión pequeña del problema.
 
 :::: {.knowledge-object #tag-008W tag="008W" type="representacion" title="Enumeración sistemática, tablas y diagramas de árbol" requiere="008S,008U" pertenece_a="0001"}
 ::: {#def-008W .theorem-style-definition data-environment-tag="008W"}
@@ -117,6 +136,12 @@ for (i in seq_along(poleras)) {
 box()
 ```
 
+**Cuando falta una rama.** El árbol muestra $3\cdot2=6$ tenidas. Si la polera verde no se usa con el pantalón beige, queda una hoja menos: $5$ tenidas. La multiplicación ya no basta, porque no todas las poleras tienen la misma cantidad de opciones.
+
+### Factorial
+
+Cuando en cada etapa queda una opción menos, aparece un producto que tiene nombre propio.
+
 :::: {.knowledge-object #tag-008Y tag="008Y" type="definicion" title="Factorial" pertenece_a="0001"}
 ::: {#def-008Y .theorem-style-definition data-environment-tag="008Y"}
 ## Factorial
@@ -138,6 +163,21 @@ El factorial cuenta las ordenaciones de $n$ objetos distintos y aparece al simpl
 (c) $0!=1$ representa la única ordenación de una colección vacía y mantiene válidas las fórmulas combinatorias.
 :::
 ::::
+
+**Error posible.** Operar con el signo $!$ como si se pudiera repartir o simplificar:
+
+- $(3+2)!=120$, pero $3!+2!=8$;
+- $\frac{6!}{3!}=120$, no $2!$.
+
+**Para cerrar.** La palabra clave no decide la operación. Lo que decide es la estructura: alternativas que se excluyen se suman; etapas que se completan se multiplican.
+
+## Permutaciones, variaciones y combinaciones
+
+Estos nombres resumen respuestas a tres preguntas: ¿se usan todos los objetos?, ¿importa el orden?, ¿se puede repetir? La sección recorre los casos en ese orden y termina con una tabla para elegir. Sirve para que la fórmula llegue después de entender qué se cuenta.
+
+### Permutación simple
+
+Primero, se ordenan todos los objetos y todos son distintos.
 
 :::: {.knowledge-object #tag-0090 tag="0090" type="definicion" title="Permutación simple" requiere="008U,008Y" pertenece_a="0001"}
 ::: {#def-0090 .theorem-style-definition data-environment-tag="0090"}
@@ -161,6 +201,12 @@ Ordenar los libros A, B, C y D en una repisa produce $4!=24$ ordenaciones. Se us
 :::
 ::::
 
+**Dos personas juntas.** Cinco personas se sientan en una fila, y Ana y Beto quieren quedar juntos. Se los trata como un bloque: hay $4!=24$ maneras de ordenar el bloque con las otras tres personas. Dentro del bloque hay $2$ órdenes. En total, $24\cdot2=48$.
+
+### Permutaciones con elementos repetidos
+
+Si algunos objetos son iguales, intercambiarlos no produce nada nuevo.
+
 :::: {.knowledge-object #tag-0092 tag="0092" type="propiedad" title="Permutaciones con elementos repetidos" requiere="008Y,0090" pertenece_a="0001"}
 ::: {#prp-0092 .theorem-style-plain data-environment-tag="0092"}
 ## Permutaciones con repetición
@@ -183,6 +229,14 @@ Las letras de CASA producen $4!/2!=12$ palabras distinguibles, porque las dos le
 :::
 ::::
 
+**Por qué se divide.** En ANA se pintan las dos letras A de colores distintos. Ahora hay $3!=6$ ordenaciones. Al borrar los colores, cada palabra aparece dos veces, y quedan $6/2=3$.
+
+Con PATATA hay tres letras A y dos T: $\frac{6!}{3!\,2!}=\frac{720}{12}=60$ ordenaciones.
+
+### Permutaciones circulares
+
+Alrededor de una mesa redonda no hay un primer puesto. Eso también reduce la cuenta.
+
 :::: {.knowledge-object #tag-0094 tag="0094" type="propiedad" title="Permutaciones circulares" requiere="008Y,0090" pertenece_a="0001"}
 ::: {#prp-0094 .theorem-style-plain data-environment-tag="0094"}
 ## Permutaciones circulares
@@ -202,6 +256,14 @@ Esta fórmula no identifica automáticamente configuraciones reflejadas; esa equ
 (c) Fijar la posición de una persona en una mesa de cinco deja $4!=24$ disposiciones de las demás.
 :::
 ::::
+
+**De la fila a la mesa.** Las filas ABCD, BCDA, CDAB y DABC son distintas. Alrededor de una mesa representan el mismo orden, solo que girado. Por eso las $24$ filas se reúnen en grupos de $4$: hay $24/4=6$ mesas.
+
+**Error posible.** Usar esta fórmula cuando los puestos son distinguibles. Si una silla está junto a la ventana y eso importa, girar cambia la situación y se cuentan $4!$ disposiciones.
+
+### Variación sin repetición
+
+Ahora se escogen solo algunos objetos, y cada lugar tiene un papel distinto.
 
 :::: {.knowledge-object #tag-0096 tag="0096" type="definicion" title="Variación sin repetición" requiere="008U,008Y" pertenece_a="0001"}
 ::: {#def-0096 .theorem-style-definition data-environment-tag="0096"}
@@ -225,6 +287,12 @@ Asignar oro, plata y bronce entre 10 finalistas admite $V(10,3)=10\cdot9\cdot8=7
 :::
 ::::
 
+**Error posible.** Seguir multiplicando hasta llegar al valor de $r$. En $V(7,3)$ hay *tres factores*: $7\cdot6\cdot5=210$. No se baja hasta el número $3$.
+
+### Variación con repetición
+
+Si un símbolo se puede volver a usar, la cantidad de opciones no disminuye.
+
 :::: {.knowledge-object #tag-0098 tag="0098" type="definicion" title="Variación con repetición" requiere="008U" pertenece_a="0001"}
 ::: {#def-0098 .theorem-style-definition data-environment-tag="0098"}
 ## Variaciones con repetición
@@ -244,6 +312,14 @@ Por ejemplo, con 10 dígitos se forman $10^4$ claves de cuatro posiciones si se 
 (c) Una clave de dos posiciones tomadas entre cinco símbolos, con repetición, admite $5^2=25$ claves.
 :::
 ::::
+
+**Claves con alguna cifra repetida.** De las $10\,000$ claves de cuatro cifras, $10\cdot9\cdot8\cdot7=5040$ no repiten ninguna. Las demás, $10\,000-5040=4960$, repiten al menos una.
+
+**Error posible.** Intercambiar base y exponente. Tres preguntas con cuatro alternativas se responden de $4^3=64$ maneras, no de $3^4=81$: se multiplican las opciones de cada pregunta.
+
+### Combinación sin repetición
+
+Hasta aquí importaba el orden. En un grupo sin cargos, deja de importar.
 
 :::: {.knowledge-object #tag-009A tag="009A" type="definicion" title="Combinación sin repetición" requiere="008Y,0096" pertenece_a="0001"}
 ::: {#def-009A .theorem-style-definition data-environment-tag="009A"}
@@ -266,6 +342,14 @@ Elegir 3 representantes entre 10 estudiantes admite $\binom{10}{3}=120$ comités
 :::
 ::::
 
+**De ordenar a agrupar.** Con A, B, C y D hay $4\cdot3=12$ parejas ordenadas. AB y BA forman el mismo grupo, de modo que cada pareja se contó dos veces. Quedan seis: AB, AC, AD, BC, BD y CD.
+
+**Un comité con condiciones.** Se eligen dos personas entre cuatro de primero medio y una entre cinco de segundo. Son dos etapas: $\binom42\cdot5=6\cdot5=30$ comités.
+
+### Combinación con repetición
+
+También se puede elegir sin orden y, a la vez, repetir.
+
 :::: {.knowledge-object #tag-009C tag="009C" type="definicion" title="Combinación con repetición" requiere="008Y,009A" pertenece_a="0001"}
 ::: {#def-009C .theorem-style-definition data-environment-tag="009C"}
 ## Combinaciones con repetición
@@ -286,6 +370,12 @@ La fórmula supone disponibilidad ilimitada de cada tipo. Si existen cotas de di
 (c) Elegir tres caramelos entre dos tipos disponibles sin límite da $\binom43=4$ opciones: de cero a tres caramelos del primer tipo.
 :::
 ::::
+
+**Un dibujo para la fórmula.** Cuatro porciones de helado de tres sabores se representan con cuatro círculos y dos separadores. El dibujo ○○ / ○ / ○ indica dos porciones del primer sabor y una de cada uno de los otros. Hay seis lugares y basta elegir dónde van los dos separadores: $\binom62=15$.
+
+### Coeficientes binomiales y triángulo de Pascal
+
+Los números que cuentan combinaciones también se pueden construir sumando.
 
 :::: {.knowledge-object #tag-009E tag="009E" type="propiedad" title="Coeficientes binomiales y triángulo de Pascal" requiere="009A" pertenece_a="0001"}
 ::: {#prp-009E .theorem-style-plain data-environment-tag="009E"}
@@ -327,7 +417,23 @@ Forman el triángulo de Pascal y son los coeficientes de $(a+b)^n$. También cue
 :::
 ::::
 
+**Las primeras filas.**
+
+| $n$ | Coeficientes | Suma |
+|:---:|:---:|:---:|
+| $0$ | $1$ | $1$ |
+| $1$ | $1,1$ | $2$ |
+| $2$ | $1,2,1$ | $4$ |
+| $3$ | $1,3,3,1$ | $8$ |
+| $4$ | $1,4,6,4,1$ | $16$ |
+
+La fila $n$ suma $2^n$, porque al formar un grupo cada objeto puede entrar o quedar fuera.
+
+**En un desarrollo.** La fila $1,3,3,1$ permite escribir $(x+2)^3=x^3+3\cdot2x^2+3\cdot4x+8=x^3+6x^2+12x+8$.
+
 ### Cómo escoger una técnica de conteo
+
+La tabla siguiente reúne los casos anteriores.
 
 ```{r}
 #| label: tbl-decision-conteo
@@ -344,7 +450,21 @@ knitr::kable(conteo, format = "pipe",
 
 La tabla orienta, pero no reemplaza la modelación. Antes de aplicar una fórmula conviene describir qué representa un resultado, decidir cuándo dos resultados se consideran iguales y verificar las restricciones.
 
-## Experimentos, resultados y eventos
+**Las mismas seis personas, tres preguntas.**
+
+- Ordenarlas a todas en una fila: $6!=720$ maneras.
+- Elegir presidente y secretario: $6\cdot5=30$.
+- Elegir dos delegados sin cargos: $\binom62=15$.
+
+**Para cerrar.** Una buena comprobación es escribir dos resultados concretos y preguntar si son distintos. Si solo cambió el orden y siguen siendo el mismo, el orden no importa.
+
+## Experimentos, eventos y probabilidad
+
+[]{#experimentos-resultados-y-eventos}Hablar de azar requiere acordar primero qué puede ocurrir. Después se decide cómo asignar probabilidades: por simetría, a partir de repeticiones o mediante una simulación. Esta sección entrega ese lenguaje y muestra qué supuesto hay detrás de cada camino.
+
+### Experimento determinista y experimento aleatorio
+
+El punto de partida es distinguir lo que se puede anticipar de lo que no.
 
 :::: {.knowledge-object #tag-009G tag="009G" type="definicion" title="Experimento determinista y experimento aleatorio" pertenece_a="0001"}
 ::: {#def-009G .theorem-style-definition data-environment-tag="009G"}
@@ -366,6 +486,12 @@ La distinción depende del modelo y del nivel de detalle. Lanzar una moneda se m
 (c) Extraer una ficha sin verla de una bolsa con colores diferentes produce un resultado incierto, aunque se conozca la composición de la bolsa.
 :::
 ::::
+
+**Error posible.** Creer que aleatorio significa «todo tiene la misma probabilidad». Un chinche lanzado al aire puede caer de dos formas, pero nada obliga a que ambas sean igual de probables.
+
+### Resultado, espacio muestral y evento
+
+Una vez fijado el experimento, se escribe todo lo que puede ocurrir.
 
 :::: {.knowledge-object #tag-009I tag="009I" type="definicion" title="Resultado, espacio muestral y evento" requiere="009G" pertenece_a="0001"}
 ::: {#def-009I .theorem-style-definition data-environment-tag="009I"}
@@ -396,6 +522,17 @@ El evento «obtener exactamente una cara» es $A=\{CS,SC\}$. Un evento elemental
 :::
 ::::
 
+**Dos descripciones del mismo experimento.** De una bolsa con una ficha roja, una azul y una verde se sacan dos sin reponer.
+
+- Si se anota el orden, hay seis resultados: RA, RV, AR, AV, VR y VA. La roja aparece en cuatro.
+- Si solo se mira qué fichas salieron, hay tres: RA, RV y AV. La roja aparece en dos.
+
+Ambas descripciones sirven y dan la misma probabilidad: $\frac46=\frac23$. El error es mezclar los casos de una con el total de la otra.
+
+### Operaciones entre eventos
+
+Muchas preguntas combinan eventos con palabras cotidianas que conviene traducir.
+
 :::: {.knowledge-object #tag-009K tag="009K" type="definicion" title="Operaciones entre eventos" requiere="009I" pertenece_a="0001"}
 ::: {#def-009K .theorem-style-definition data-environment-tag="009K"}
 ## Operaciones entre eventos
@@ -422,7 +559,19 @@ Exclusión e independencia no son sinónimos.
 (c) El complemento de $A$ es $A^c=\{1,3,5\}$; se toma respecto del espacio muestral del dado.
 :::
 ::::
-## Asignación de probabilidades
+
+**De las palabras a los símbolos.** Con un dado, $A=\{2,4,6\}$ y $B=\{5,6\}$:
+
+| Se dice | Se escribe | Resultados |
+|:---|:---:|:---:|
+| Al menos uno de los dos | $A\cup B$ | $2,4,5,6$ |
+| Los dos | $A\cap B$ | $6$ |
+| Solo $A$ | $A\setminus B$ | $2,4$ |
+| Ninguno | $(A\cup B)^c$ | $1,3$ |
+
+### Probabilidad
+
+[]{#asignación-de-probabilidades}Con los eventos descritos, falta asignarles un número.
 
 :::: {.knowledge-object #tag-009M tag="009M" type="definicion" title="Probabilidad" requiere="009I" pertenece_a="0001"}
 ::: {#def-009M .theorem-style-definition data-environment-tag="009M"}
@@ -455,11 +604,18 @@ Una probabilidad no afirma qué ocurrirá en un ensayo aislado. Describe el mode
 :::
 ::::
 
+**¿Es un modelo posible?** Una ruleta tiene tres sectores.
+
+- Con probabilidades $0.5$, $0.4$ y $0.2$ el modelo no sirve, porque suman $1.1$.
+- Si dos sectores tienen $0.35$ y $0.25$, el tercero debe tener $1-0.6=0.4$.
+
+### Regla de Laplace
+
+[]{#probabilidad-clásica-o-regla-de-laplace}La simetría permite, en algunos casos, asignar probabilidades solo contando.
+
 :::: {.knowledge-object #tag-009O tag="009O" type="tecnica" title="Regla de Laplace" requiere="009I,009M" pertenece_a="0001"}
 ::: {#concept-009O .editorial-text}
 []{#def-009O}
-
-### Probabilidad clásica o regla de Laplace
 
 Si $\Omega$ es finito y todos sus resultados elementales son equiprobables, entonces
 
@@ -479,6 +635,18 @@ La equiprobabilidad debe justificarse y no deducirse de la fórmula. En dos dado
 (c) Al elegir uniformemente un entero del $1$ al $20$, cinco son múltiplos de cuatro; la probabilidad es $5/20=1/4$.
 :::
 ::::
+
+**Las sumas de dos dados.** De los $36$ pares, cada suma reúne una cantidad distinta:
+
+| Suma | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ | $11$ | $12$ |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Pares | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $5$ | $4$ | $3$ | $2$ | $1$ |
+
+La probabilidad de sumar al menos $10$ es $\frac{3+2+1}{36}=\frac16$. Usar $\frac{3}{11}$, porque son tres sumas entre once, es el error típico.
+
+### Probabilidad empírica y estabilización de frecuencias
+
+Cuando no hay simetría, se puede observar qué ocurre al repetir.
 
 :::: {.knowledge-object #tag-009Q tag="009Q" type="definicion" title="Probabilidad empírica y estabilización de frecuencias" requiere="009M" pertenece_a="0001"}
 ::: {#def-009Q .theorem-style-definition data-environment-tag="009Q"}
@@ -517,6 +685,52 @@ plot(seq_len(n), frecuencia, type = "l", lwd = 1.4,
 abline(h = 0.5, lty = 2, col = "firebrick")
 ```
 
+**Por qué la línea se calma.** Después de $10$ lanzamientos, uno más puede mover la frecuencia relativa hasta en $\frac1{11}$. Después de $999$, a lo más en $\frac1{1000}$. Cada resultado nuevo pesa menos.
+
+**Error posible.** Pensar que, tras cinco caras seguidas, «ahora toca sello». Si los lanzamientos son independientes y la moneda es equilibrada, la probabilidad sigue siendo $\frac12$.
+
+### Simulación de experimentos aleatorios
+
+[]{#simulación}Repetir mil veces con un dado real es lento. Un mecanismo más cómodo puede ocupar su lugar.
+
+:::: {.knowledge-object #tag-00A8 tag="00A8" type="tecnica" title="Simulación de experimentos aleatorios" requiere="009G,009Q" pertenece_a="0001"}
+::: {#concept-00A8 .editorial-text}
+[]{#def-00A8}
+
+Simular es reproducir un experimento mediante un mecanismo físico o computacional cuyo comportamiento probabilístico representa el fenómeno de interés. Un estudio de simulación debe declarar:
+
+1. los resultados y sus probabilidades;
+2. la correspondencia entre números aleatorios y resultados;
+3. el número de repeticiones;
+4. la estadística registrada;
+5. el alcance y las limitaciones de la estimación.
+
+La simulación permite estudiar situaciones difíciles de enumerar, pero no corrige un modelo mal planteado.
+:::
+
+::: {#exm-00A8 .theorem-style-remark data-environment-tag="00A9"}
+## Simulación de experimentos aleatorios
+
+(a) Para simular un dado equilibrado, se generan enteros uniformes entre $1$ y $6$ y se cuenta la proporción de seises.
+
+(b) Para simular dos caras de tres monedas, se generan tres resultados binarios independientes por repetición y se registra si la suma es dos.
+
+(c) Para una urna con tres rojas y dos azules sin reposición, se seleccionan dos posiciones distintas de una lista de cinco fichas; el modelo respeta la ausencia de reposición.
+:::
+::::
+
+**Con cifras al azar.** Se quiere imitar a una jugadora que acierta el $70\,\%$ de sus tiros. Las cifras del $0$ al $6$ representan un acierto; $7$, $8$ y $9$, una falla. Con la lista ficticia $3,8,0,9,5,5,1,7,2,8$ se obtienen seis aciertos en diez tiros. La frecuencia, $0.6$, no coincide con $0.7$, y eso es normal con tan pocas repeticiones.
+
+**Para cerrar.** Ante cualquier probabilidad conviene preguntar de dónde salió: de una simetría justificada, de datos observados o de un modelo simulado.
+
+## Reglas y probabilidad condicional
+
+Muchas probabilidades se obtienen a partir de otras más fáciles. Esta sección reúne las reglas que lo permiten y explica qué cambia al recibir información. Le sirve al profesor para trabajar urnas, encuestas y pruebas diagnósticas sin depender de fórmulas sueltas.
+
+### Regla del complemento
+
+A veces es más corto calcular lo que no se pide.
+
 :::: {.knowledge-object #tag-009S tag="009S" type="propiedad" title="Regla del complemento" requiere="009K,009M" pertenece_a="0001"}
 ::: {#prp-009S .theorem-style-plain data-environment-tag="009S"}
 ## Regla del complemento
@@ -541,6 +755,12 @@ $$1-P(\text{ninguna cara})=1-\left(\frac12\right)^4=\frac{15}{16}.$$
 :::
 ::::
 
+**Error posible.** Decir que lo contrario de «todas son caras» es «ninguna es cara». Lo contrario es «hay al menos un sello». Con tres monedas equilibradas, $P(\text{todas caras})=\frac18$ y su complemento vale $\frac78$.
+
+### Regla aditiva de la probabilidad
+
+Para calcular «uno u otro» hay que cuidar lo que ambos eventos comparten.
+
 :::: {.knowledge-object #tag-009U tag="009U" type="propiedad" title="Regla aditiva de la probabilidad" requiere="009K,009M" pertenece_a="0001"}
 ::: {#prp-009U .theorem-style-plain data-environment-tag="009U"}
 ## Regla aditiva
@@ -563,7 +783,17 @@ La intersección se resta porque fue contada dos veces. Si $A$ y $B$ son mutuame
 :::
 ::::
 
-## Dependencia y actualización de probabilidades
+**En un curso ficticio.** De $30$ estudiantes, $18$ participan en música, $12$ en deporte y $5$ en ambos. Se elige a alguien al azar:
+
+$$
+P(\text{música o deporte})=\frac{18+12-5}{30}=\frac{25}{30}=\frac56.
+$$
+
+Los otros cinco estudiantes no participan en ninguno. Sumar $18+12$ daría $30$ y haría creer que participan todos.
+
+### Probabilidad condicional
+
+[]{#dependencia-y-actualización-de-probabilidades}Saber algo más sobre el resultado puede cambiar la probabilidad.
 
 :::: {.knowledge-object #tag-009W tag="009W" type="definicion" title="Probabilidad condicional" requiere="009K,009M" pertenece_a="0001"}
 ::: {#def-009W .theorem-style-definition data-environment-tag="009W"}
@@ -585,6 +815,23 @@ Condicionar restringe el universo de referencia a $B$. En una baraja, saber que 
 (c) Si $P(A\cap B)=0.12$ y $P(B)=0.3$, entonces $P(A\mid B)=0.12/0.3=0.4$.
 :::
 ::::
+
+**El total cambia con la pregunta.** Datos ficticios de $40$ estudiantes:
+
+| | Usa lentes | No usa | Total |
+|:---|:---:|:---:|:---:|
+| Primero | $6$ | $14$ | $20$ |
+| Segundo | $9$ | $11$ | $20$ |
+| Total | $15$ | $25$ | $40$ |
+
+- Entre quienes son de primero, usa lentes $\frac{6}{20}=0.3$.
+- Entre quienes usan lentes, es de primero $\frac{6}{15}=0.4$.
+
+**Error posible.** Tratar $P(A\mid B)$ y $P(B\mid A)$ como si fueran iguales. El grupo que se mira, y por eso el denominador, es distinto.
+
+### Regla multiplicativa de la probabilidad
+
+La misma relación permite calcular la probabilidad de que ocurran dos cosas.
 
 :::: {.knowledge-object #tag-009Y tag="009Y" type="propiedad" title="Regla multiplicativa de la probabilidad" requiere="009W" pertenece_a="0001"}
 ::: {#prp-009Y .theorem-style-plain data-environment-tag="009Y"}
@@ -611,6 +858,18 @@ $$P(RR)=\frac35\cdot\frac24=\frac3{10}.$$
 :::
 ::::
 
+**Exactamente una roja.** De la urna con tres rojas y dos azules se sacan dos fichas sin reponer. La roja puede salir primero o segunda, y los dos caminos cuentan:
+
+$$
+\frac35\cdot\frac24+\frac25\cdot\frac34=\frac3{10}+\frac3{10}=\frac35.
+$$
+
+Quedarse con un solo camino daría la mitad de la respuesta.
+
+### Independencia de eventos
+
+En algunos casos, la información nueva no cambia nada.
+
 :::: {.knowledge-object #tag-00A0 tag="00A0" type="definicion" title="Independencia de eventos" requiere="009W,009Y" pertenece_a="0001"}
 ::: {#def-00A0 .theorem-style-definition data-environment-tag="00A0"}
 ## Independencia
@@ -620,7 +879,7 @@ $$P(A\cap B)=P(A)P(B).$$
 Si $P(B)>0$, esto equivale a $P(A\mid B)=P(A)$; si $P(A)>0$, equivale a $P(B\mid A)=P(B)$.
 :::
 
-Cuando las probabilidades condicionadas están definidas, también equivale a $P(A\mid B)=P(A)$. Dos eventos mutuamente excluyentes con probabilidad positiva no son independientes: la ocurrencia de uno impide el otro.
+Dos eventos mutuamente excluyentes con probabilidad positiva no son independientes: la ocurrencia de uno impide el otro.
 
 ::: {#exm-00A0 .theorem-style-remark data-environment-tag="00A1"}
 ## Independencia de eventos
@@ -632,6 +891,17 @@ Cuando las probabilidades condicionadas están definidas, también equivale a $P
 (c) Los eventos «uno» y «dos» de un mismo dado son excluyentes con probabilidades positivas; no son independientes porque su intersección tiene probabilidad cero.
 :::
 ::::
+
+**Se calcula, no se adivina.** En un dado equilibrado, sea $A$ «par», con $P(A)=\frac12$.
+
+- «Mayor que $4$» tiene probabilidad $\frac13$ y comparte con $A$ solo el $6$. Como $\frac12\cdot\frac13=\frac16$, son independientes.
+- «Mayor que $3$» tiene probabilidad $\frac12$ y comparte el $4$ y el $6$. La intersección vale $\frac13$, no $\frac14$: no son independientes.
+
+Los dos eventos se parecen mucho. Solo la cuenta permite distinguirlos.
+
+### Regla de la probabilidad total
+
+Si la población está dividida en grupos, se puede calcular por partes y luego reunir.
 
 :::: {.knowledge-object #tag-00A2 tag="00A2" type="teorema" title="Regla de la probabilidad total" requiere="009U,009Y" pertenece_a="0001"}
 ::: {#thm-00A2 .theorem-style-plain data-environment-tag="00A2"}
@@ -655,6 +925,12 @@ La regla descompone un evento según rutas o grupos que cubren toda la població
 :::
 ::::
 
+**Error posible.** Promediar las tasas sin mirar el tamaño de los grupos. Con defectos de $1\,\%$ y $3\,\%$, el promedio simple es $2\,\%$. Como el proveedor A entrega el $60\,\%$ de las piezas, la tasa total es $1.8\,\%$, más cercana a la de A.
+
+### Teorema de Bayes elemental
+
+La pregunta también se puede invertir: visto el resultado, ¿de qué grupo es más probable que venga?
+
 :::: {.knowledge-object #tag-00A4 tag="00A4" type="teorema" title="Teorema de Bayes elemental" requiere="009W,00A2" pertenece_a="0001"}
 ::: {#thm-00A4 .theorem-style-plain data-environment-tag="00A4"}
 ## Bayes elemental
@@ -677,11 +953,20 @@ Bayes invierte el condicionamiento: combina una probabilidad inicial $P(B_j)$ co
 :::
 ::::
 
+**Una prueba diagnóstica con cantidades.** En este ejemplo ficticio, $10$ de $1000$ personas tienen una condición. La prueba detecta al $90\,\%$ de ellas y da positivo por error en el $10\,\%$ de las demás.
+
+- Positivos con la condición: $9$.
+- Positivos sin la condición: $99$.
+
+De $108$ positivos, solo $9$ tienen la condición: $\frac9{108}=\frac1{12}$, cerca del $8\,\%$. El resultado sorprende porque el grupo sin la condición es mucho mayor.
+
+### Árboles de probabilidad y tablas de contingencia
+
+[]{#árboles-y-tablas-para-probabilidades-condicionadas}Un buen registro evita perder casos y deja a la vista cada denominador.
+
 :::: {.knowledge-object #tag-00A6 tag="00A6" type="representacion" title="Árboles de probabilidad y tablas de contingencia" requiere="008W,009W,009Y,00A2" pertenece_a="0001"}
 ::: {#concept-00A6 .editorial-text}
 []{#def-00A6}
-
-### Árboles y tablas para probabilidades condicionadas
 
 En un árbol, las ramas que parten de un mismo nodo deben sumar 1; se multiplican probabilidades a lo largo de una ruta y se suman rutas incompatibles que producen el evento buscado. Una tabla de contingencia organiza frecuencias conjuntas y marginales, y suele ser más segura que una fórmula cuando los datos se entregan como recuentos.
 :::
@@ -697,35 +982,25 @@ En un árbol, las ramas que parten de un mismo nodo deben sumar 1; se multiplica
 :::
 ::::
 
-## Simulación y modelos probabilísticos escolares
+**De probabilidades a cantidades.** Para el ejemplo de los proveedores, imaginar $1000$ piezas permite trabajar con números enteros:
 
-:::: {.knowledge-object #tag-00A8 tag="00A8" type="tecnica" title="Simulación de experimentos aleatorios" requiere="009G,009Q" pertenece_a="0001"}
-::: {#concept-00A8 .editorial-text}
-[]{#def-00A8}
+| | Con defecto | Sin defecto | Total |
+|:---|:---:|:---:|:---:|
+| Proveedor A | $6$ | $594$ | $600$ |
+| Proveedor B | $12$ | $388$ | $400$ |
+| Total | $18$ | $982$ | $1000$ |
 
-### Simulación
+La fila responde «¿qué parte de lo que entrega B falla?»: $\frac{12}{400}=3\,\%$. La columna responde «¿qué parte de las fallas viene de B?»: $\frac{12}{18}=\frac23$.
 
-Simular es reproducir un experimento mediante un mecanismo físico o computacional cuyo comportamiento probabilístico representa el fenómeno de interés. Un estudio de simulación debe declarar:
+**Para cerrar.** Antes de calcular se completa esta frase: «entre quienes…». Lo que sigue a esas palabras es el denominador.
 
-1. los resultados y sus probabilidades;
-2. la correspondencia entre números aleatorios y resultados;
-3. el número de repeticiones;
-4. la estadística registrada;
-5. el alcance y las limitaciones de la estimación.
+## Variables aleatorias y modelos
 
-La simulación permite estudiar situaciones difíciles de enumerar, pero no corrige un modelo mal planteado.
-:::
+[]{#simulación-y-modelos-probabilísticos-escolares}Muchas veces no interesa el resultado completo, sino un número asociado a él: cuántas caras salieron, cuánto se ganó, cuánto mide una persona. Esta sección explica cómo describir ese número y qué supuestos exige cada modelo. Ayuda a decidir si un modelo conocido corresponde a la situación.
 
-::: {#exm-00A8 .theorem-style-remark data-environment-tag="00A9"}
-## Simulación de experimentos aleatorios
+### Variable aleatoria
 
-(a) Para simular un dado equilibrado, se generan enteros uniformes entre $1$ y $6$ y se cuenta la proporción de seises.
-
-(b) Para simular dos caras de tres monedas, se generan tres resultados binarios independientes por repetición y se registra si la suma es dos.
-
-(c) Para una urna con tres rojas y dos azules sin reposición, se seleccionan dos posiciones distintas de una lista de cinco fichas; el modelo respeta la ausencia de reposición.
-:::
-::::
+El primer paso es asignar un número a cada resultado.
 
 :::: {.knowledge-object #tag-00AA tag="00AA" type="definicion" title="Variable aleatoria" requiere="009I" pertenece_a="0001"}
 ::: {#def-00AA .theorem-style-definition data-environment-tag="00AA"}
@@ -746,6 +1021,12 @@ Al lanzar tres monedas, $X=$ «número de caras» toma los valores $0,1,2,3$. La
 (c) Una ganancia de $5$ si aparece cara y de $-2$ si aparece sello define una variable aleatoria con valores $5,-2$.
 :::
 ::::
+
+**Varios resultados, un mismo valor.** Al lanzar dos dados, sea $X$ la suma. El valor $4$ reúne tres pares: $(1,3)$, $(2,2)$ y $(3,1)$. Por eso $P(X=4)=\frac3{36}=\frac1{12}$.
+
+### Distribución de una variable aleatoria discreta
+
+Después se indica cuán probable es cada valor y se resume el conjunto.
 
 :::: {.knowledge-object #tag-00AC tag="00AC" type="definicion" title="Distribución de una variable aleatoria discreta" requiere="00AA" pertenece_a="0001"}
 ::: {#def-00AC .theorem-style-definition data-environment-tag="00AC"}
@@ -772,6 +1053,18 @@ El valor esperado es un promedio de largo plazo, no necesariamente un resultado 
 :::
 ::::
 
+**¿Conviene la rifa?** En una rifa ficticia se venden $100$ números a $\$1000$ cada uno y hay un premio de $\$60\,000$. Quien compra un número gana $59\,000$ pesos con probabilidad $0.01$ o pierde $1000$ con probabilidad $0.99$:
+
+$$
+E(X)=59\,000\cdot0.01-1000\cdot0.99=590-990=-400.
+$$
+
+Nadie pierde exactamente $400$ pesos. Ese es el promedio por número comprado.
+
+### Modelo de Bernoulli y distribución binomial
+
+Cuando se repite un ensayo con dos resultados posibles y se cuentan los éxitos, aparece un modelo muy usado.
+
 :::: {.knowledge-object #tag-00AE tag="00AE" type="definicion" title="Modelo de Bernoulli y distribución binomial" requiere="009A,00A0,00AC" pertenece_a="0001"}
 ::: {#def-00AE .theorem-style-definition data-environment-tag="00AE"}
 ## Bernoulli y binomial
@@ -794,6 +1087,14 @@ Además, $E(X)=np$ y $\operatorname{Var}(X)=np(1-p)$. La fórmula no corresponde
 :::
 ::::
 
+**De dónde sale el número combinatorio.** Para obtener dos éxitos en tres ensayos con $p=0.4$ hay tres órdenes posibles: EEF, EFE y FEE. Cada uno tiene probabilidad $0.4^2\cdot0.6=0.096$. En total, $3\cdot0.096=0.288$. El factor $\binom32=3$ cuenta esos órdenes.
+
+**Error posible.** Usar la binomial al sacar fichas sin reponer de una bolsa pequeña. La probabilidad cambia en cada extracción y los ensayos no son independientes.
+
+### Variable continua y modelo normal
+
+Las mediciones no se cuentan una a una; para ellas se usan áreas.
+
 :::: {.knowledge-object #tag-00AG tag="00AG" type="definicion" title="Variable continua y modelo normal" requiere="00AA,00AC" pertenece_a="0001"}
 ::: {#def-00AG .theorem-style-definition data-environment-tag="00AG"}
 ## Variables continuas y modelo normal
@@ -815,6 +1116,12 @@ Su uso requiere justificar que el fenómeno puede modelarse razonablemente por u
 (c) En un modelo continuo, $P(X=170)=0$, mientras que un intervalo como $[169,171]$ puede tener probabilidad positiva dada por un área bajo la densidad.
 :::
 ::::
+
+**Una regla para estimar.** En una distribución normal, cerca del $68\,\%$ de la probabilidad está a menos de una desviación estándar de la media y cerca del $95\,\%$, a menos de dos. Con media $170$ y desviación $6$, esos intervalos van de $164$ a $176$ y de $158$ a $182$.
+
+**Error posible.** Leer $\operatorname{N}(170,36)$ como si la desviación estándar fuera $36$. En esta notación, el segundo número es la varianza; la desviación es $\sqrt{36}=6$.
+
+**Para cerrar.** Un modelo se justifica por sus condiciones. En el binomial: ensayos independientes, misma probabilidad y cantidad fija. En el normal: una medición cuya distribución se parezca de verdad a esa curva.
 
 ## Síntesis de decisiones
 

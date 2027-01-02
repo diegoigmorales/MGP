@@ -1,0 +1,68 @@
+---
+title: "Pregunta 11 · ECEP Matemática 2024"
+description: "Sistemas de ecuaciones · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LU tag="00LU" type="pregunta" title="Pregunta 11 · ECEP Matemática 2024"}
+## Pregunta 11
+
+¿Qué opción presenta los conocimientos previos necesarios para abordar los sistemas de ecuaciones lineales?
+
+::: {.answer-options}
+1. Plano cartesiano – Ubicar puntos en el plano – Evaluar expresiones algebraicas – Función lineal – Función afín – Ecuaciones de primer grado – Intersección de funciones – Reducción de términos semejantes.
+1. Gráfico de funciones biyectivas – Tabla de valores para graficar – Uso de expresiones algebraicas – Funciones – Conjunto solución – Suma de términos semejantes.
+1. Expresiones algebraicas – Tabla de valores para graficar – Uso de expresiones algebraicas – Funciones – Conjunto Solución – Resolución de problemas que involucran sistemas de ecuaciones.
+1. Gráfico de funciones biyectivas – Tabla de valores para graficar – Uso de expresiones algebraicas – Funciones – Conjunto solución – Suma de términos semejantes – Resolución de problemas que involucran sistemas de ecuaciones.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+Antes de resolver un sistema conviene poder evaluar expresiones, reducir términos, despejar incógnitas y representar rectas. La intersección permite interpretar un par que satisface las dos ecuaciones.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Usar $y=2x+1$ e $y=7-x$. Pedir que grafiquen, igualen y comprueben $(2,5)$. Cada paso revela un conocimiento previo específico.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Exige estudiar biyectividad, innecesaria para buscar intersecciones.
+
+- **C:** Incluye resolver problemas con sistemas, precisamente el aprendizaje que se inicia.
+
+- **D:** Acumula la biyectividad y la resolución de sistemas como requisitos previos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Sistemas de ecuaciones.
+- **Habilidad principal:** Distinguir prerrequisitos y objetivo.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** C.
+- **Lectura relacionada:** [Ecuaciones e inecuaciones](../../libro/algebra/ecuaciones-inecuaciones.qmd).
+
+C contiene varios conocimientos necesarios. El último componente introduce una exigencia circular.
+
+¿Se puede reconocer la intersección antes de conocer eliminación?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 11, p. 10 del cuadernillo. Clave de la hoja EM-M, celda B12. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 10](pregunta-10.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 12 →](pregunta-12.qmd){.question-next}
+:::

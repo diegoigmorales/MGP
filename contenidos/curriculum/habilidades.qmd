@@ -1,6 +1,6 @@
 ---
 title: Habilidades
-description: Qué debe hacer el estudiante con lo que sabe. Son las cuatro habilidades del currículo que también evalúa la PAES.
+description: Qué debe hacer el estudiante con lo que sabe. Cada habilidad del currículo con todos sus objetivos, de 1.º básico a 4.º medio.
 number-sections: false
 body-classes: mgp-curriculo
 toc: false
@@ -10,10 +10,12 @@ aliases:
 ---
 
 ::: {.mgp-ir}
-[Resolver problemas](#resolver-problemas) [Representar](#representar) [Modelar](#modelar) [Argumentar](#argumentar) [Por etapa](#por-etapa) [Por curso](#por-curso)
+[Resolver problemas](#resolver-problemas) [Representar](#representar) [Modelar](#modelar) [Argumentar](#argumentar) [Habilidades digitales](#habilidades-digitales) [Por etapa](#por-etapa) [Por curso](#por-curso)
 :::
 
-En cada habilidad, la definición y las citas son del Ministerio de Educación. Los apartados «En la PAES» y «Ejemplo» son redacción de MGP. Los ejemplos usan siempre la misma situación: **un servicio de reparto cobra $1000$ pesos por pedido más $300$ pesos por kilómetro recorrido.**
+En cada habilidad, la definición, las citas y lo que va bajo el rótulo «Texto oficial» son del Ministerio de Educación. Los apartados «En breve», «En la PAES» y «Ejemplo» son redacción de MGP. Cada fuente indica la página impresa y, entre paréntesis, la del PDF.
+
+Los objetivos llevan la letra que tienen en su curso. Cuando dos cursos seguidos comparten letra y texto, aparecen juntos. Los ejemplos usan siempre la misma situación: **un servicio de reparto cobra $1000$ pesos por pedido más $300$ pesos por kilómetro recorrido.**
 
 ::: {.knowledge-object #tag-0002 tag="0002" type="habilidad" title="Resolver problemas"}
 ## Resolver problemas {#resolver-problemas}
@@ -21,7 +23,7 @@ En cada habilidad, la definición y las citas son del Ministerio de Educación. 
 Resolver problemas es tanto un medio como un fin para lograr una buena educación matemática. Se habla de resolución de problemas, en lugar de simples ejercicios, cuando el estudiante logra solucionar una situación problemática dada, sin que se le haya indicado un procedimiento a seguir.
 :::
 
-[Programa de 1.º básico, p. 33](fuente:programa-1#page=33)
+[Programa de 1.º básico, p. 31 (PDF, p. 33)](fuente:programa-1#page=33)
 
 **En la PAES:** reconocer la información relevante, elegir una estrategia, ejecutarla y revisar si el resultado tiene sentido. También incluye problemas rutinarios, que se resuelven con un procedimiento conocido.
 
@@ -29,17 +31,127 @@ Resolver problemas es tanto un medio como un fin para lograr una buena educació
 
 **Preguntas:** [M1 Invierno](../paes/index.html?prueba=M1+Invierno&habilidad=Resolver+problemas) · [M1 Regular](../paes/index.html?prueba=M1+Regular&habilidad=Resolver+problemas) · [M2 Invierno](../paes/index.html?prueba=M2+Invierno&habilidad=Resolver+problemas) · [M2 Regular](../paes/index.html?prueba=M2+Regular&habilidad=Resolver+problemas)
 
+### Cómo avanza resolver problemas {#resolver-problemas-por-curso}
+
+**En breve (MGP).** En los primeros cursos se prueban estrategias con material concreto. Desde 5.º básico también se evalúan las estrategias de otros, y desde 7.º se comprueban procedimientos y resultados. En 3.º y 4.º medio los problemas son no rutinarios y se estudia qué pasa al variar un parámetro.
+
+#### 1.º básico {#resolver-problemas-primero-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [a]{#oah-primero-basico-a .mgp-letra} Emplear diversas estrategias para resolver problemas.
+- [b]{#oah-primero-basico-b .mgp-letra} Comprobar enunciados, usando material concreto y gráfico.
+- [c]{#oah-primero-basico-c .mgp-letra} Expresar un problema con sus propias palabras.
+
+[Bases de 1.º a 6.º básico, p. 226 (PDF, p. 228)](fuente:bases-basica#page=228)
+:::
+
+#### 2.º básico {#resolver-problemas-segundo-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [a]{#oah-segundo-basico-a .mgp-letra} Emplear diversas estrategias para resolver problemas:
+    - por medio de ensayo y error
+    - aplicando conocimientos adquiridos
+- [b]{#oah-segundo-basico-b .mgp-letra} Comprobar enunciados, usando material concreto y gráfico.
+
+[Bases de 1.º a 6.º básico, p. 230 (PDF, p. 232)](fuente:bases-basica#page=232)
+:::
+
+#### 3.º y 4.º básico {#resolver-problemas-tercero-cuarto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [a]{#oah-tercero-basico-a .mgp-letra}[]{#oah-cuarto-basico-a .mgp-oa} Resolver problemas dados o creados.
+- [b]{#oah-tercero-basico-b .mgp-letra}[]{#oah-cuarto-basico-b .mgp-oa} Emplear diversas estrategias para resolver problemas y alcanzar respuestas adecuadas, como la estrategia de los 4 pasos: entender, planificar, hacer y comprobar.
+- [c]{#oah-tercero-basico-c .mgp-letra}[]{#oah-cuarto-basico-c .mgp-oa} Transferir los procedimientos utilizados en situaciones ya resueltas a problemas similares.
+
+Bases de 1.º a 6.º básico, [p. 234 (PDF, p. 236)](fuente:bases-basica#page=236) y [p. 240 (PDF, p. 242)](fuente:bases-basica#page=242)
+:::
+
+#### 5.º básico {#resolver-problemas-quinto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [a]{#oah-quinto-basico-a .mgp-letra} Reconocer e identificar los datos esenciales de un problema matemático.
+- [b]{#oah-quinto-basico-b .mgp-letra} Resolver problemas, aplicando una variedad de estrategias, como la estrategia de los 4 pasos: entender, planificar, hacer y comprobar.
+- [c]{#oah-quinto-basico-c .mgp-letra} Comprender y evaluar estrategias de resolución de problemas de otros.
+
+[Bases de 1.º a 6.º básico, p. 246 (PDF, p. 248)](fuente:bases-basica#page=248)
+:::
+
+#### 6.º básico {#resolver-problemas-sexto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [a]{#oah-sexto-basico-a .mgp-letra} Reconocer e identificar los datos esenciales de un problema matemático.
+- [b]{#oah-sexto-basico-b .mgp-letra} Resolver problemas, aplicando una variedad de estrategias, como:
+    - la estrategia de los 4 pasos: entender, planificar, hacer y comprobar
+    - comprender y evaluar estrategias de resolución de problemas de otros
+
+[Bases de 1.º a 6.º básico, p. 252 (PDF, p. 254)](fuente:bases-basica#page=254)
+:::
+
+#### 7.º y 8.º básico {#resolver-problemas-septimo-octavo-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [a]{#oah-septimo-basico-a .mgp-letra}[]{#oah-octavo-basico-a .mgp-oa} Resolver problemas utilizando estrategias tales como:
+    - Destacar la información dada.
+    - Usar un proceso de ensayo y error sistemático.
+    - Aplicar procesos reversibles.
+    - Descartar información irrelevante.
+    - Usar problemas similares.
+- [b]{#oah-septimo-basico-b .mgp-letra}[]{#oah-octavo-basico-b .mgp-oa} Evaluar procedimientos y comprobar resultados propios y de otros de un problema matemático.
+- [c]{#oah-septimo-basico-c .mgp-letra}[]{#oah-octavo-basico-c .mgp-oa} Utilizar sus propias palabras, gráficos y símbolos matemáticos para presentar sus ideas o soluciones.
+
+Bases de 7.º básico a 2.º medio, [p. 106 (PDF, p. 108)](fuente:bases-media#page=108) y [p. 112 (PDF, p. 114)](fuente:bases-media#page=114)
+:::
+
+#### 1.º y 2.º medio {#resolver-problemas-primero-segundo-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [a]{#oah-primero-medio-a .mgp-letra}[]{#oah-segundo-medio-a .mgp-oa} Resolver problemas utilizando estrategias como las siguientes:
+    - Simplificar el problema y estimar el resultado.
+    - Descomponer el problema en subproblemas más sencillos.
+    - Buscar patrones.
+    - Usar herramientas computacionales.
+- [b]{#oah-primero-medio-b .mgp-letra}[]{#oah-segundo-medio-b .mgp-oa} Evaluar el proceso y comprobar resultados y soluciones dadas de un problema matemático.
+- [c]{#oah-primero-medio-c .mgp-letra}[]{#oah-segundo-medio-c .mgp-oa} Utilizar lenguaje matemático para identificar sus propias ideas o respuestas.
+
+Bases de 7.º básico a 2.º medio, [p. 118 (PDF, p. 120)](fuente:bases-media#page=120) y [p. 122 (PDF, p. 124)](fuente:bases-media#page=124)
+:::
+
+#### 3.º y 4.º medio {#resolver-problemas-tercero-cuarto-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [a]{#oah-tercero-medio-a .mgp-letra}[]{#oah-cuarto-medio-a .mgp-oa} Construir y evaluar estrategias de manera colaborativa al resolver problemas no rutinarios.
+- [b]{#oah-tercero-medio-b .mgp-letra}[]{#oah-cuarto-medio-b .mgp-oa} Resolver problemas que impliquen variar algunos parámetros en el modelo utilizado y observar cómo eso influye en los resultados obtenidos.
+
+Programas de [3.º medio, p. 27 (PDF, p. 29)](fuente:programa-11#page=29) y de [4.º medio, p. 27 (PDF, p. 29)](fuente:programa-12#page=29)
+:::
+
 ## Representar {#representar}
 
 Corresponde a la habilidad de traspasar la realidad desde un ámbito más concreto y familiar para el alumno hacia otro más abstracto.
 
-[Programa de 1.º básico, p. 34](fuente:programa-1#page=34)
+[Programa de 1.º básico, p. 32 (PDF, p. 34)](fuente:programa-1#page=34)
 
 De 7.º básico a 2.º medio se espera, entre otras cosas, que los estudiantes:
 
 > usen e interpreten representaciones concretas, pictóricas y/o simbólicas para resolver problemas; y que identifiquen la validez y las limitaciones de esas representaciones según el contexto.
 
-[Bases de 7.º básico a 2.º medio, pp. 99](fuente:bases-media#page=99) y [100](fuente:bases-media#page=100)
+Bases de 7.º básico a 2.º medio, [p. 97 (PDF, p. 99)](fuente:bases-media#page=99) y [p. 98 (PDF, p. 100)](fuente:bases-media#page=100)
 
 **En la PAES:** leer información en palabras, tablas, gráficos, diagramas o símbolos, y pasarla de una forma a otra.
 
@@ -47,11 +159,97 @@ De 7.º básico a 2.º medio se espera, entre otras cosas, que los estudiantes:
 
 **Preguntas:** [M1 Invierno](../paes/index.html?prueba=M1+Invierno&habilidad=Representar) · [M1 Regular](../paes/index.html?prueba=M1+Regular&habilidad=Representar) · [M2 Invierno](../paes/index.html?prueba=M2+Invierno&habilidad=Representar) · [M2 Regular](../paes/index.html?prueba=M2+Regular&habilidad=Representar)
 
+### Cómo avanza representar {#representar-por-curso}
+
+**En breve (MGP).** Se parte eligiendo dibujos, objetos y símbolos para un enunciado. Entre 3.º y 6.º básico se agregan esquemas, tablas y gráficos. En 1.º y 2.º medio se pasa de una representación de funciones a otra, y en 3.º y 4.º medio se juzga cuál conviene.
+
+#### 1.º básico {#representar-primero-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [i]{#oah-primero-basico-i .mgp-letra} Elegir y utilizar representaciones concretas, pictóricas y simbólicas para representar enunciados.
+- [j]{#oah-primero-basico-j .mgp-letra} Crear un relato basado en una expresión matemática simple.
+
+[Bases de 1.º a 6.º básico, p. 226 (PDF, p. 228)](fuente:bases-basica#page=228)
+:::
+
+#### 2.º básico {#representar-segundo-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [h]{#oah-segundo-basico-h .mgp-letra} Elegir y utilizar representaciones concretas, pictóricas y simbólicas para representar enunciados.
+- [i]{#oah-segundo-basico-i .mgp-letra} Crear un relato basado en una expresión matemática simple.
+
+[Bases de 1.º a 6.º básico, p. 230 (PDF, p. 232)](fuente:bases-basica#page=232)
+:::
+
+#### 3.º y 4.º básico {#representar-tercero-cuarto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [l]{#oah-tercero-basico-l .mgp-letra}[]{#oah-cuarto-basico-l .mgp-oa} Utilizar formas de representación adecuadas, como esquemas y tablas, con un lenguaje técnico específico y con los símbolos matemáticos correctos.
+- [m]{#oah-tercero-basico-m .mgp-letra}[]{#oah-cuarto-basico-m .mgp-oa} Crear un problema real a partir de una expresión matemática, una ecuación o una representación.
+- [n]{#oah-tercero-basico-n .mgp-letra}[]{#oah-cuarto-basico-n .mgp-oa} Transferir una situación de un nivel de representación a otro (por ejemplo: de lo concreto a lo pictórico y de lo pictórico a lo simbólico, y viceversa).
+
+Bases de 1.º a 6.º básico, [p. 234 (PDF, p. 236)](fuente:bases-basica#page=236) y [p. 240 (PDF, p. 242)](fuente:bases-basica#page=242)
+:::
+
+#### 5.º y 6.º básico {#representar-quinto-sexto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [l]{#oah-quinto-basico-l .mgp-letra}[]{#oah-sexto-basico-l .mgp-oa} Extraer información del entorno y representarla matemáticamente en diagramas, tablas y gráficos, interpretando los datos extraídos.
+- [m]{#oah-quinto-basico-m .mgp-letra}[]{#oah-sexto-basico-m .mgp-oa} Usar representaciones y estrategias para comprender mejor problemas e información matemática.
+- [n]{#oah-quinto-basico-n .mgp-letra}[]{#oah-sexto-basico-n .mgp-oa} Imaginar una situación y expresarla por medio de modelos matemáticos.
+
+Bases de 1.º a 6.º básico, [p. 246 (PDF, p. 248)](fuente:bases-basica#page=248) y [p. 252 (PDF, p. 254)](fuente:bases-basica#page=254)
+:::
+
+#### 7.º y 8.º básico {#representar-septimo-octavo-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [k]{#oah-septimo-basico-k .mgp-letra}[]{#oah-octavo-basico-k .mgp-oa} Elegir y utilizar representaciones concretas, pictóricas y simbólicas para enunciados y situaciones en contextos diversos (tablas, gráficos, recta numérica, entre otros).
+- [l]{#oah-septimo-basico-l .mgp-letra}[]{#oah-octavo-basico-l .mgp-oa} Relacionar y contrastar información entre distintos niveles de representación.
+- [m]{#oah-septimo-basico-m .mgp-letra}[]{#oah-octavo-basico-m .mgp-oa} Representar y ejemplificar utilizando analogías, metáforas y situaciones familiares para resolver problemas.
+
+Bases de 7.º básico a 2.º medio, [p. 107 (PDF, p. 109)](fuente:bases-media#page=109) y [p. 113 (PDF, p. 115)](fuente:bases-media#page=115)
+:::
+
+#### 1.º y 2.º medio {#representar-primero-segundo-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [l]{#oah-primero-medio-l .mgp-letra}[]{#oah-segundo-medio-l .mgp-oa} Elegir o elaborar representaciones de acuerdo a las necesidades de la actividad, identificando sus limitaciones y validez de estas.
+- [m]{#oah-primero-medio-m .mgp-letra}[]{#oah-segundo-medio-m .mgp-oa} Transitar entre los distintos niveles de representación de funciones.
+- [n]{#oah-primero-medio-n .mgp-letra}[]{#oah-segundo-medio-n .mgp-oa} Organizar, analizar y hacer inferencias acerca de información representada en tablas y gráficos.
+- [o]{#oah-primero-medio-o .mgp-letra}[]{#oah-segundo-medio-o .mgp-oa} Representar y ejemplificar utilizando analogías, metáforas y situaciones familiares para resolver problemas.
+
+Bases de 7.º básico a 2.º medio, [p. 119 (PDF, p. 121)](fuente:bases-media#page=121) y [p. 123 (PDF, p. 125)](fuente:bases-media#page=125)
+:::
+
+#### 3.º y 4.º medio {#representar-tercero-cuarto-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [g]{#oah-tercero-medio-g .mgp-letra}[]{#oah-cuarto-medio-g .mgp-oa} Elaborar representaciones, tanto en forma manual como digital, y justificar cómo una misma información puede ser utilizada según el tipo de representación.
+- [h]{#oah-tercero-medio-h .mgp-letra}[]{#oah-cuarto-medio-h .mgp-oa} Evaluar diferentes representaciones, de acuerdo a su pertinencia con el problema a solucionar.
+
+Programas de [3.º medio, p. 27 (PDF, p. 29)](fuente:programa-11#page=29) y de [4.º medio, p. 27 (PDF, p. 29)](fuente:programa-12#page=29)
+:::
+
 ## Modelar {#modelar}
 
 Modelar constituye el proceso de utilizar y aplicar modelos, seleccionarlos, modificarlos y construir modelos matemáticos, identificando patrones característicos de situaciones, objetos o fenómenos que se desea estudiar o resolver, para finalmente evaluarlos.
 
-[Programa de 1.º básico, p. 33](fuente:programa-1#page=33)
+[Programa de 1.º básico, p. 31 (PDF, p. 33)](fuente:programa-1#page=33)
 
 De 7.º básico a 2.º medio se espera que el o la estudiante:
 
@@ -59,7 +257,7 @@ De 7.º básico a 2.º medio se espera que el o la estudiante:
 > - Seleccione modelos, comparándolos según su capacidad de capturar fenómenos de la realidad.
 > - Ajuste modelos, cambiando sus parámetros o considerando buenos parámetros de un modelo dado.
 
-[Bases de 7.º básico a 2.º medio, p. 100](fuente:bases-media#page=100)
+[Bases de 7.º básico a 2.º medio, p. 98 (PDF, p. 100)](fuente:bases-media#page=100)
 
 **En la PAES:** usar una expresión que describe una situación, interpretar sus parámetros y supuestos, ajustarla y decidir si sirve.
 
@@ -67,17 +265,148 @@ De 7.º básico a 2.º medio se espera que el o la estudiante:
 
 **Preguntas:** [M1 Invierno](../paes/index.html?prueba=M1+Invierno&habilidad=Modelar) · [M1 Regular](../paes/index.html?prueba=M1+Regular&habilidad=Modelar) · [M2 Invierno](../paes/index.html?prueba=M2+Invierno&habilidad=Modelar) · [M2 Regular](../paes/index.html?prueba=M2+Regular&habilidad=Modelar)
 
+### Cómo avanza modelar {#modelar-por-curso}
+
+**En breve (MGP).** Los modelos crecen con los números y las operaciones de cada curso: sumas y restas, las cuatro operaciones, fracciones y decimales, ecuaciones e inecuaciones, y funciones. En paralelo se pasa de aplicar un modelo a seleccionarlo, ajustarlo y evaluar sus límites.
+
+#### 1.º básico {#modelar-primero-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [g]{#oah-primero-basico-g .mgp-letra} Aplicar modelos que involucren sumas, restas y orden de cantidades.
+- [h]{#oah-primero-basico-h .mgp-letra} Expresar, a partir de representaciones pictóricas y explicaciones dadas, acciones y situaciones cotidianas en lenguaje matemático.
+
+[Bases de 1.º a 6.º básico, p. 226 (PDF, p. 228)](fuente:bases-basica#page=228)
+:::
+
+#### 2.º básico {#modelar-segundo-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [f]{#oah-segundo-basico-f .mgp-letra} Aplicar y seleccionar modelos que involucren sumas, restas y orden de cantidades.
+- [g]{#oah-segundo-basico-g .mgp-letra} Expresar, a partir de representaciones pictóricas y explicaciones dadas, acciones y situaciones cotidianas en lenguaje matemático.
+
+[Bases de 1.º a 6.º básico, p. 230 (PDF, p. 232)](fuente:bases-basica#page=232)
+:::
+
+#### 3.º básico {#modelar-tercero-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [i]{#oah-tercero-basico-i .mgp-letra} Aplicar, seleccionar y evaluar modelos que involucren las cuatro operaciones y la ubicación en la recta numérica y en el plano.
+- [j]{#oah-tercero-basico-j .mgp-letra} Expresar, a partir de representaciones pictóricas y explicaciones dadas, acciones y situaciones cotidianas en lenguaje matemático.
+- [k]{#oah-tercero-basico-k .mgp-letra} Identificar regularidades en expresiones numéricas y geométricas.
+
+[Bases de 1.º a 6.º básico, p. 234 (PDF, p. 236)](fuente:bases-basica#page=236)
+:::
+
+#### 4.º básico {#modelar-cuarto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [i]{#oah-cuarto-basico-i .mgp-letra} Aplicar, seleccionar, modificar y evaluar modelos que involucren las cuatro operaciones con números naturales y fracciones, la ubicación en la recta numérica y en el plano, y el análisis de datos.
+- [j]{#oah-cuarto-basico-j .mgp-letra} Expresar, a partir de representaciones pictóricas y explicaciones dadas, acciones y situaciones cotidianas en lenguaje matemático.
+- [k]{#oah-cuarto-basico-k .mgp-letra} Identificar regularidades en expresiones numéricas y geométricas.
+
+[Bases de 1.º a 6.º básico, p. 240 (PDF, p. 242)](fuente:bases-basica#page=242)
+:::
+
+#### 5.º básico {#modelar-quinto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [i]{#oah-quinto-basico-i .mgp-letra} Aplicar, seleccionar, modificar y evaluar modelos que involucren las cuatro operaciones con decimales y fracciones, la ubicación en la recta numérica y en el plano, el análisis de datos y predicciones de probabilidades sobre la base de experimentos aleatorios.
+- [j]{#oah-quinto-basico-j .mgp-letra} Traducir expresiones de lenguaje cotidiano a lenguaje matemático y viceversa
+- [k]{#oah-quinto-basico-k .mgp-letra} Modelar matemáticamente situaciones cotidianas:
+    - organizando datos
+    - identificando patrones o regularidades
+    - usando simbología matemática para expresarlas
+
+[Bases de 1.º a 6.º básico, p. 246 (PDF, p. 248)](fuente:bases-basica#page=248)
+:::
+
+#### 6.º básico {#modelar-sexto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [i]{#oah-sexto-basico-i .mgp-letra} Aplicar, seleccionar, modificar y evaluar modelos que involucren las cuatro operaciones, la ubicación en la recta numérica y en el plano, el análisis de datos, predicciones acerca de la probabilidad de ocurrencia de eventos, y reglas con lenguaje algebraico.
+- [j]{#oah-sexto-basico-j .mgp-letra} Traducir expresiones de lenguaje natural a lenguaje matemático y viceversa.
+- [k]{#oah-sexto-basico-k .mgp-letra} Modelar matemáticamente situaciones cotidianas:
+    - organizando datos
+    - identificando patrones o regularidades
+    - usando simbología matemática para expresarlas
+
+[Bases de 1.º a 6.º básico, p. 252 (PDF, p. 254)](fuente:bases-basica#page=254)
+:::
+
+#### 7.º y 8.º básico {#modelar-septimo-octavo-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [h]{#oah-septimo-basico-h .mgp-letra}[]{#oah-octavo-basico-h .mgp-oa} Usar modelos, realizando cálculos, estimaciones y simulaciones, tanto manualmente como con ayuda de instrumentos para resolver problemas de otras asignaturas y de la vida diaria.
+- [i]{#oah-septimo-basico-i .mgp-letra}[]{#oah-octavo-basico-i .mgp-oa} Seleccionar y ajustar modelos, para resolver problemas asociados a ecuaciones e inecuaciones de la forma $ax+b$ $>$, $<$, $=$ $c$, con $a,b,c\in\mathbb{N}$, comparando dependencias lineales.
+- [j]{#oah-septimo-basico-j .mgp-letra}[]{#oah-octavo-basico-j .mgp-oa} Evaluar la pertinencia de modelos:
+    - En relación con el problema presentado.
+    - Considerando sus limitaciones.
+
+Bases de 7.º básico a 2.º medio, [p. 106 (PDF, p. 108)](fuente:bases-media#page=108) y [p. 112 (PDF, p. 114)](fuente:bases-media#page=114). En 8.º, la condición del objetivo i va entre paréntesis.
+:::
+
+#### 1.º medio {#modelar-primero-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [h]{#oah-primero-medio-h .mgp-letra} Usar modelos, utilizando un lenguaje funcional para resolver problemas cotidianos y para representar patrones y fenómenos de la ciencia y la realidad.
+- [i]{#oah-primero-medio-i .mgp-letra} Seleccionar modelos e identificar cuándo dos variables dependen linealmente o afínmente en un intervalo de valores.
+- [j]{#oah-primero-medio-j .mgp-letra} Ajustar modelos, eligiendo los parámetros adecuados para que se acerquen más a la realidad.
+- [k]{#oah-primero-medio-k .mgp-letra} Evaluar modelos, comparándolos entre sí y con la realidad y determinando sus limitaciones.
+
+[Bases de 7.º básico a 2.º medio, p. 118 (PDF, p. 120)](fuente:bases-media#page=120)
+:::
+
+#### 2.º medio {#modelar-segundo-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [h]{#oah-segundo-medio-h .mgp-letra} Usar modelos, utilizando un lenguaje funcional para resolver problemas cotidianos y para representar patrones y fenómenos de la ciencia y la realidad.
+- [i]{#oah-segundo-medio-i .mgp-letra} Seleccionar modelos e identificar cuándo dos variables dependen cuadráticamente o inversamente en un intervalo de valores.
+- [j]{#oah-segundo-medio-j .mgp-letra} Ajustar modelos, eligiendo los parámetros adecuados para que se acerquen más a la realidad.
+- [k]{#oah-segundo-medio-k .mgp-letra} Evaluar modelos, comparándolos entre sí y con la realidad y determinando sus limitaciones.
+
+[Bases de 7.º básico a 2.º medio, p. 122 (PDF, p. 124)](fuente:bases-media#page=124)
+:::
+
+#### 3.º y 4.º medio {#modelar-tercero-cuarto-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [e]{#oah-tercero-medio-e .mgp-letra}[]{#oah-cuarto-medio-e .mgp-oa} Construir modelos, realizando conexiones entre variables para predecir posibles escenarios de solución a un problema, y tomar decisiones fundamentadas.
+- [f]{#oah-tercero-medio-f .mgp-letra}[]{#oah-cuarto-medio-f .mgp-oa} Evaluar modelos para estudiar un fenómeno, analizando críticamente las simplificaciones requeridas y considerando las limitaciones de aquellos.
+
+Programas de [3.º medio, p. 27 (PDF, p. 29)](fuente:programa-11#page=29) y de [4.º medio, p. 27 (PDF, p. 29)](fuente:programa-12#page=29)
+:::
+
 ## Argumentar {#argumentar}
 
 La habilidad de argumentar se expresa al descubrir inductivamente regularidades y patrones en sistemas naturales y matemáticos y tratar de convencer a otros de su validez.
 
-[Programa de 1.º básico, p. 34](fuente:programa-1#page=34)
+[Programa de 1.º básico, p. 32 (PDF, p. 34)](fuente:programa-1#page=34)
 
 El currículo la llama **Argumentar y comunicar**. De 7.º básico a 2.º medio:
 
 > La habilidad de argumentar se desarrolla principalmente al tratar de convencer a otros de la validez de los resultados obtenidos.
 
-[Bases de 7.º básico a 2.º medio, p. 100](fuente:bases-media#page=100)
+[Bases de 7.º básico a 2.º medio, p. 98 (PDF, p. 100)](fuente:bases-media#page=100)
 
 **En la PAES:** evaluar si un argumento es válido, encontrar el error en un procedimiento y decidir si una afirmación se concluye de otras. Para refutar una afirmación general basta un contraejemplo.
 
@@ -85,40 +414,187 @@ El currículo la llama **Argumentar y comunicar**. De 7.º básico a 2.º medio:
 
 **Preguntas:** [M1 Invierno](../paes/index.html?prueba=M1+Invierno&habilidad=Argumentar) · [M1 Regular](../paes/index.html?prueba=M1+Regular&habilidad=Argumentar) · [M2 Invierno](../paes/index.html?prueba=M2+Invierno&habilidad=Argumentar) · [M2 Regular](../paes/index.html?prueba=M2+Regular&habilidad=Argumentar)
 
+### Cómo avanza argumentar y comunicar {#argumentar-por-curso}
+
+**En breve (MGP).** Primero se describe y se explica lo hecho. Desde 3.º básico se hacen deducciones, desde 5.º se comprueban reglas y se corrigen errores, y desde 7.º se usan ejemplos y contraejemplos. En 1.º y 2.º medio aparecen las demostraciones simples, y en 3.º y 4.º medio, las decisiones basadas en evidencia.
+
+#### 1.º básico {#argumentar-primero-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [d]{#oah-primero-basico-d .mgp-letra} Describir situaciones del entorno con lenguaje matemático.
+- [e]{#oah-primero-basico-e .mgp-letra} Comunicar el resultado de descubrimientos de relaciones, patrones y reglas, entre otros, empleando expresiones matemáticas.
+- [f]{#oah-primero-basico-f .mgp-letra} Explicar las soluciones propias y los procedimientos utilizados.
+
+[Bases de 1.º a 6.º básico, p. 226 (PDF, p. 228)](fuente:bases-basica#page=228)
+:::
+
+#### 2.º básico {#argumentar-segundo-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [c]{#oah-segundo-basico-c .mgp-letra} Describir situaciones de la realidad con lenguaje matemático.
+- [d]{#oah-segundo-basico-d .mgp-letra} Comunicar el resultado de descubrimientos de relaciones, patrones y reglas, entre otros, empleando expresiones matemáticas.
+- [e]{#oah-segundo-basico-e .mgp-letra} Explicar las soluciones propias y los procedimientos utilizados.
+
+[Bases de 1.º a 6.º básico, p. 230 (PDF, p. 232)](fuente:bases-basica#page=232)
+:::
+
+#### 3.º básico {#argumentar-tercero-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [d]{#oah-tercero-basico-d .mgp-letra} Formular preguntas para profundizar el conocimiento y la comprensión.
+- [e]{#oah-tercero-basico-e .mgp-letra} Descubrir regularidades matemáticas –la estructura de las operaciones inversas, el valor posicional en el sistema decimal, patrones como los múltiplos– y comunicarlas a otros.
+- [f]{#oah-tercero-basico-f .mgp-letra} Hacer deducciones matemáticas de manera concreta.
+- [g]{#oah-tercero-basico-g .mgp-letra} Describir una situación del entorno con una expresión matemática, con una ecuación o con una representación pictórica.
+- [h]{#oah-tercero-basico-h .mgp-letra} Escuchar el razonamiento de otros para enriquecerse y para corregir errores.
+
+[Bases de 1.º a 6.º básico, p. 234 (PDF, p. 236)](fuente:bases-basica#page=236)
+:::
+
+#### 4.º básico {#argumentar-cuarto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [d]{#oah-cuarto-basico-d .mgp-letra} Formular preguntas para profundizar el conocimiento y la comprensión.
+- [e]{#oah-cuarto-basico-e .mgp-letra} Descubrir regularidades matemáticas –la estructura de las operaciones inversas, el valor posicional en el sistema decimal, patrones como los múltiplos– y comunicarlas a otros.
+- [f]{#oah-cuarto-basico-f .mgp-letra} Hacer deducciones matemáticas.
+- [g]{#oah-cuarto-basico-g .mgp-letra} Comprobar una solución y fundamentar su razonamiento.
+- [h]{#oah-cuarto-basico-h .mgp-letra} Escuchar el razonamiento de otros para enriquecerse y para corregir errores.
+
+[Bases de 1.º a 6.º básico, p. 240 (PDF, p. 242)](fuente:bases-basica#page=242)
+:::
+
+#### 5.º básico {#argumentar-quinto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [d]{#oah-quinto-basico-d .mgp-letra} Formular preguntas y posibles respuestas frente a suposiciones y reglas matemáticas.
+- [e]{#oah-quinto-basico-e .mgp-letra} Comprobar reglas y propiedades.
+- [f]{#oah-quinto-basico-f .mgp-letra} Comunicar de manera escrita y verbal razonamientos matemáticos:
+    - describiendo los procedimientos utilizados
+    - usando los términos matemáticos pertinentes
+- [g]{#oah-quinto-basico-g .mgp-letra} Identificar un error, explicar su causa y corregirlo.
+- [h]{#oah-quinto-basico-h .mgp-letra} Documentar el procedimiento para resolver problemas, registrándolo en forma estructurada y comprensible.
+
+[Bases de 1.º a 6.º básico, p. 246 (PDF, p. 248)](fuente:bases-basica#page=248)
+:::
+
+#### 6.º básico {#argumentar-sexto-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [c]{#oah-sexto-basico-c .mgp-letra} Formular preguntas y posibles respuestas frente a suposiciones y reglas matemáticas.
+- [d]{#oah-sexto-basico-d .mgp-letra} Comprobar reglas y propiedades.
+- [e]{#oah-sexto-basico-e .mgp-letra} Comunicar de manera escrita y verbal razonamientos matemáticos:
+    - describiendo los procedimientos utilizados
+    - usando los términos matemáticos pertinentes
+- [f]{#oah-sexto-basico-f .mgp-letra} Comprender y evaluar estrategias de resolución de problemas de otros.
+- [g]{#oah-sexto-basico-g .mgp-letra} Identificar un error, explicar su causa y corregirlo.
+- [h]{#oah-sexto-basico-h .mgp-letra} Documentar el proceso de aprendizaje, registrándolo en forma estructurada y comprensible.
+
+[Bases de 1.º a 6.º básico, p. 252 (PDF, p. 254)](fuente:bases-basica#page=254)
+:::
+
+#### 7.º y 8.º básico {#argumentar-septimo-octavo-basico}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [d]{#oah-septimo-basico-d .mgp-letra}[]{#oah-octavo-basico-d .mgp-oa} Describir relaciones y situaciones matemáticas de manera verbal y usando símbolos.
+- [e]{#oah-septimo-basico-e .mgp-letra}[]{#oah-octavo-basico-e .mgp-oa} Explicar y fundamentar:
+    - Soluciones propias y los procedimientos utilizados.
+    - Resultados mediante definiciones, axiomas, propiedades y teoremas.
+- [f]{#oah-septimo-basico-f .mgp-letra}[]{#oah-octavo-basico-f .mgp-oa} Fundamentar conjeturas dando ejemplos y contraejemplos.
+- [g]{#oah-septimo-basico-g .mgp-letra}[]{#oah-octavo-basico-g .mgp-oa} Evaluar la argumentación de otros dando razones.
+
+Bases de 7.º básico a 2.º medio, [p. 106 (PDF, p. 108)](fuente:bases-media#page=108) y [p. 112 (PDF, p. 114)](fuente:bases-media#page=114)
+:::
+
+#### 1.º y 2.º medio {#argumentar-primero-segundo-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [d]{#oah-primero-medio-d .mgp-letra}[]{#oah-segundo-medio-d .mgp-oa} Describir relaciones y situaciones matemáticas usando lenguaje matemático, esquemas y gráficos.
+- [e]{#oah-primero-medio-e .mgp-letra}[]{#oah-segundo-medio-e .mgp-oa} Explicar:
+    - Soluciones propias y los procedimientos utilizados.
+    - Demostraciones de resultados mediante definiciones, axiomas, propiedades y teoremas.
+    - Generalizaciones por medio de conectores lógicos y cuantificadores utilizándolos apropiadamente.
+- [f]{#oah-primero-medio-f .mgp-letra}[]{#oah-segundo-medio-f .mgp-oa} Fundamentar conjeturas usando lenguaje algebraico para comprobar o descartar la validez de los enunciados.
+- [g]{#oah-primero-medio-g .mgp-letra}[]{#oah-segundo-medio-g .mgp-oa} Realizar demostraciones simples de resultados e identificar en una demostración si hay saltos o errores.
+
+Bases de 7.º básico a 2.º medio, [p. 118 (PDF, p. 120)](fuente:bases-media#page=120) y [p. 122 (PDF, p. 124)](fuente:bases-media#page=124)
+:::
+
+#### 3.º y 4.º medio {#argumentar-tercero-cuarto-medio}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [c]{#oah-tercero-medio-c .mgp-letra}[]{#oah-cuarto-medio-c .mgp-oa} Tomar decisiones fundamentadas en evidencia estadística y/o en la evaluación de resultados obtenidos a partir de un modelo probabilístico.
+- [d]{#oah-tercero-medio-d .mgp-letra}[]{#oah-cuarto-medio-d .mgp-oa} Argumentar, utilizando lenguaje simbólico y diferentes representaciones para justificar la veracidad o falsedad de una conjetura, y evaluar el alcance y los límites de los argumentos utilizados.
+
+Programas de [3.º medio, p. 27 (PDF, p. 29)](fuente:programa-11#page=29) y de [4.º medio, p. 27 (PDF, p. 29)](fuente:programa-12#page=29)
+:::
+
+## Habilidades digitales {#habilidades-digitales}
+
+Aparecen como grupo propio solo en 3.º y 4.º medio. La PAES no las evalúa.
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [i]{#oah-tercero-medio-i .mgp-letra}[]{#oah-cuarto-medio-i .mgp-oa} Buscar, seleccionar, manejar y producir información matemática/cuantitativa confiable a través de la web.
+- [j]{#oah-tercero-medio-j .mgp-letra}[]{#oah-cuarto-medio-j .mgp-oa} Desarrollar un trabajo colaborativo en línea para discusión y resolución de tareas matemáticas, usando herramientas electrónicas de productividad, entornos virtuales y redes sociales.
+- [k]{#oah-tercero-medio-k .mgp-letra}[]{#oah-cuarto-medio-k .mgp-oa} Analizar y evaluar el impacto de las tecnologías digitales en contextos sociales, económicos y culturales.
+- [l]{#oah-tercero-medio-l .mgp-letra}[]{#oah-cuarto-medio-l .mgp-oa} Conocer tanto los derechos propios como los de los otros, y aplicar estrategias de protección de la información en ambientes digitales.
+
+Programas de [3.º medio, p. 28 (PDF, p. 30)](fuente:programa-11#page=30) y de [4.º medio, p. 28 (PDF, p. 30)](fuente:programa-12#page=30)
+:::
+
 ## Habilidades por etapa {#por-etapa}
 
 **1.º a 6.º básico**
 
 > En la educación básica se busca desarrollar el pensamiento matemático. En este desarrollo, están involucradas cuatro habilidades interrelacionadas: resolver problemas, representar, modelar y argumentar y comunicar.
 
-[Bases de 1.º a 6.º básico, p. 219](fuente:bases-basica#page=219)
+[Bases de 1.º a 6.º básico, p. 217 (PDF, p. 219)](fuente:bases-basica#page=219)
 
 **7.º básico a 2.º medio**
 
 > En este ciclo, se desarrollan cuatro habilidades (Resolver problemas, Representar, Modelar y Argumentar y comunicar) que se interrelacionan y juegan un papel fundamental en la adquisición de nuevas destrezas y conceptos y en la aplicación de conocimientos en contextos diversos.
 
-[Bases de 7.º básico a 2.º medio, p. 99](fuente:bases-media#page=99)
+[Bases de 7.º básico a 2.º medio, p. 97 (PDF, p. 99)](fuente:bases-media#page=99)
 
 **3.º y 4.º medio**
 
-- Resolver problemas
-- Argumentar y Comunicar
-- Modelar
-- Representar
-- Habilidades digitales
-
-[Programa de 3.º medio, p. 29](fuente:programa-11#page=29) · [Programa de 4.º medio, p. 29](fuente:programa-12#page=29)
+A las cuatro habilidades se suman las [habilidades digitales](#habilidades-digitales). Los cuatro electivos tienen los mismos doce objetivos, con diferencias menores de puntuación: [Límites, Derivadas e Integrales, p. 27 (PDF, p. 29)](fuente:programa-limites#page=29) · [Probabilidades y Estadística Descriptiva e Inferencial, p. 26 (PDF, p. 28)](fuente:programa-estadistica#page=28) · [Pensamiento Computacional y Programación, p. 27 (PDF, p. 29)](fuente:programa-computacion#page=29) · [Geometría 3D, p. 27 (PDF, p. 29)](fuente:programa-geo#page=29).
 
 La PAES evalúa las cuatro primeras. Sus criterios están en el [temario vigente](../paes/temarios/vigente.qmd#habilidades-y-criterios-de-evaluación).
 
 ## Objetivos de habilidad por curso {#por-curso}
 
-Cada enlace abre la página del programa donde están los objetivos de aprendizaje de habilidades (OAH).
+Cada enlace lleva a los objetivos de ese curso en esta página. Las letras siguen el orden del documento.
 
-**Educación básica:** [1.º, p. 43](fuente:programa-1#page=43) · [2.º, p. 43](fuente:programa-2#page=43) · [3.º, p. 43](fuente:programa-3#page=43) · [4.º, p. 43](fuente:programa-4#page=43) · [5.º, p. 43](fuente:programa-5#page=43) · [6.º, p. 43](fuente:programa-6#page=43) · [7.º, p. 51](fuente:programa-7#page=51) · [8.º, p. 52](fuente:programa-8#page=52)
-
-**Educación media:** [1.º, p. 56](fuente:programa-9#page=56) · [2.º, p. 54](fuente:programa-10#page=54) · [3.º, p. 29](fuente:programa-11#page=29) · [4.º, p. 29](fuente:programa-12#page=29)
-
-**Formación diferenciada:** [Geometría 3D, p. 29](fuente:programa-geo#page=29) · [Límites, Derivadas e Integrales, p. 29](fuente:programa-limites#page=29) · [Pensamiento Computacional y Programación, p. 29](fuente:programa-computacion#page=29) · [Probabilidades y Estadística Descriptiva e Inferencial, p. 28](fuente:programa-estadistica#page=28)
+- **1.º básico (10):** [resolver problemas, a–c](#oah-primero-basico-a) · [argumentar, d–f](#oah-primero-basico-d) · [modelar, g–h](#oah-primero-basico-g) · [representar, i–j](#oah-primero-basico-i)
+- **2.º básico (9):** [resolver problemas, a–b](#oah-segundo-basico-a) · [argumentar, c–e](#oah-segundo-basico-c) · [modelar, f–g](#oah-segundo-basico-f) · [representar, h–i](#oah-segundo-basico-h)
+- **3.º básico (14):** [resolver problemas, a–c](#oah-tercero-basico-a) · [argumentar, d–h](#oah-tercero-basico-d) · [modelar, i–k](#oah-tercero-basico-i) · [representar, l–n](#oah-tercero-basico-l)
+- **4.º básico (14):** [resolver problemas, a–c](#oah-cuarto-basico-a) · [argumentar, d–h](#oah-cuarto-basico-d) · [modelar, i–k](#oah-cuarto-basico-i) · [representar, l–n](#oah-cuarto-basico-l)
+- **5.º básico (14):** [resolver problemas, a–c](#oah-quinto-basico-a) · [argumentar, d–h](#oah-quinto-basico-d) · [modelar, i–k](#oah-quinto-basico-i) · [representar, l–n](#oah-quinto-basico-l)
+- **6.º básico (14):** [resolver problemas, a–b](#oah-sexto-basico-a) · [argumentar, c–h](#oah-sexto-basico-c) · [modelar, i–k](#oah-sexto-basico-i) · [representar, l–n](#oah-sexto-basico-l)
+- **7.º básico (13):** [resolver problemas, a–c](#oah-septimo-basico-a) · [argumentar, d–g](#oah-septimo-basico-d) · [modelar, h–j](#oah-septimo-basico-h) · [representar, k–m](#oah-septimo-basico-k)
+- **8.º básico (13):** [resolver problemas, a–c](#oah-octavo-basico-a) · [argumentar, d–g](#oah-octavo-basico-d) · [modelar, h–j](#oah-octavo-basico-h) · [representar, k–m](#oah-octavo-basico-k)
+- **1.º medio (15):** [resolver problemas, a–c](#oah-primero-medio-a) · [argumentar, d–g](#oah-primero-medio-d) · [modelar, h–k](#oah-primero-medio-h) · [representar, l–o](#oah-primero-medio-l)
+- **2.º medio (15):** [resolver problemas, a–c](#oah-segundo-medio-a) · [argumentar, d–g](#oah-segundo-medio-d) · [modelar, h–k](#oah-segundo-medio-h) · [representar, l–o](#oah-segundo-medio-l)
+- **3.º medio (12):** [resolver problemas, a–b](#oah-tercero-medio-a) · [argumentar, c–d](#oah-tercero-medio-c) · [modelar, e–f](#oah-tercero-medio-e) · [representar, g–h](#oah-tercero-medio-g) · [habilidades digitales, i–l](#oah-tercero-medio-i)
+- **4.º medio (12):** [resolver problemas, a–b](#oah-cuarto-medio-a) · [argumentar, c–d](#oah-cuarto-medio-c) · [modelar, e–f](#oah-cuarto-medio-e) · [representar, g–h](#oah-cuarto-medio-g) · [habilidades digitales, i–l](#oah-cuarto-medio-i)
 
 {{< include _visor.qmd >}}

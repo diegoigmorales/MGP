@@ -70,8 +70,12 @@
 
 #### Generación de cuerpos utilizando patrones geométricos {#unidad-3-generación-de-cuerpos-utilizando-patrones-geométricos}
 
-3. Formular y verificar conjeturas acerca de la forma, área y volumen de figuras 3D generadas por rotación o traslación de figuras planas en el espacio, incluyendo el uso de herramientas tecnológicas digitales.
+4. Formular y verificar conjeturas acerca de la forma, área y volumen de figuras 3D generadas por rotación o traslación de figuras planas en el espacio, incluyendo el uso de herramientas tecnológicas digitales.
 
 #### Los objetos con sus caras y perspectivas {#unidad-4-los-objetos-con-sus-caras-y-perspectivas}
 
-4. Resolver problemas que involucren relaciones entre figuras 3D y 2D en las que intervengan vistas, cortes, proyecciones en el plano o la inscripción de figuras 3D en otras figuras tridimensionales.
+3. Resolver problemas que involucren relaciones entre figuras 3D y 2D en las que intervengan vistas, cortes, proyecciones en el plano o la inscripción de figuras 3D en otras figuras tridimensionales.
+
+<!-- Separa las listas: esta unidad tiene los objetivos 3 y 5. -->
+
+5. Diseñar propuestas y resolver problemas relacionados con perspectiva, proyección paralela y central, puntos de fuga y elevaciones, tanto en arte como en arquitectura, diseño o construcción, aplicando conceptos y procedimientos de la geometría 3D.

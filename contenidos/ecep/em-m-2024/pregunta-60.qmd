@@ -1,0 +1,73 @@
+---
+title: "Pregunta 60 · ECEP Matemática 2024"
+description: "Distribución normal · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00N7 tag="00N7" type="pregunta" title="Pregunta 60 · ECEP Matemática 2024"}
+## Pregunta 60
+
+En una universidad, donde se imparte la asignatura de Cálculo, se realiza una prueba que tiene en total 100 puntos. Luego de obtener los resultados, se aprecia que los puntajes se distribuyen de forma normal, donde la media corresponde a 80 puntos y la desviación estándar a 14 puntos. Si se escoge al azar a una persona que haya rendido la prueba, ¿cuál es la probabilidad de que dicha persona haya alcanzado un puntaje menor o igual a 75 puntos?
+
+::: {.answer-options}
+1. 36 %
+1. 64 %
+1. 90 %
+1. 96 %
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+Estandarizar el umbral da $z=(75-80)/14=-5/14\approx-0.3571$. La probabilidad acumulada normal $\Phi(-5/14)\approx0.3605$ corresponde a un 36 % redondeado.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Por simetría, $\Phi(-5/14)=1-\Phi(5/14)$. Con una tabla redondeada a $0.36$, se obtiene $1-0.6406=0.3594$, también cercano al 36 %.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Lee la cola derecha o cambia el signo de la puntuación estandarizada.
+
+- **C:** Un acumulado de 90 % requeriría un umbral superior a la media.
+
+- **D:** Confunde una cobertura central alta con el área izquierda hasta un punto inferior a la media.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Distribución normal.
+- **Habilidad principal:** Estimar antes de calcular.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Estadística escolar](../../libro/estadistica/index.qmd).
+
+B conserva la distancia estandarizada y usa la cola opuesta. Una estimación previa puede evitar el error.
+
+¿Por qué la única opción inferior al 50 % ya permite decidir?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+La probabilidad calculada con la distribución normal es aproximadamente $36.05\,\%$. La clave A está redondeada al porcentaje entero.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 60, p. 42 del cuadernillo. Clave de la hoja EM-M, celda B61. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 59](pregunta-59.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+:::

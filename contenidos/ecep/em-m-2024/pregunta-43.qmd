@@ -1,0 +1,71 @@
+---
+title: "Pregunta 43 · ECEP Matemática 2024"
+description: "Ángulos inscritos · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MQ tag="00MQ" type="pregunta" title="Pregunta 43 · ECEP Matemática 2024"}
+## Pregunta 43
+
+En la figura se encuentra una circunferencia de centro $O$ que es intersectada por dos rectas $L_1$ y $L_2$, las cuales son paralelas.
+
+Si $m(\angle FOA)=120^\circ$ y $\widehat{ED}=\widehat{DC}$, entonces, ¿cuál es el valor de $m(\angle EGD)+m(\angle EBC)$?
+
+![Secantes paralelas FE y AC con puntos G, D y B sobre la circunferencia](figuras/43.png){width=300px fig-alt="Secantes paralelas FE y AC con puntos G, D y B sobre la circunferencia" fig-align="center"}
+
+::: {.answer-options}
+1. $60^\circ$
+1. $90^\circ$
+1. $120^\circ$
+1. $180^\circ$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+Las cuerdas paralelas $FE$ y $AC$ determinan arcos iguales entre ellas. Así, el arco $EC$ mide lo mismo que $FA$, es decir $120^\circ$. D lo divide en dos arcos de $60^\circ$. Los ángulos inscritos pedidos miden $30^\circ$ y $60^\circ$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Trazar $EA$. Por alternos internos, $\angle FEA=\angle EAC$. El primero mide la mitad de $120^\circ$ y el segundo subtiende el mismo arco que $\angle EBC$. Como D biseca el arco, $\angle EGD$ mide la mitad de ese valor.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Considera solo el ángulo asociado al arco completo o suma dos mitades del arco pequeño.
+
+- **C:** Asigna a ambos ángulos el mismo arco de $120^\circ$.
+
+- **D:** Suma los arcos $60^\circ$ y $120^\circ$ sin dividir por dos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría y vectores.
+- **Contenido:** Ángulos inscritos.
+- **Habilidad principal:** Identificar arcos interceptados.
+- **Dificultad estimada por MGP:** alta.
+- **Distractor que se espera más competitivo:** A.
+
+A es un resultado parcial válido. Conviene pedir que se identifique cada ángulo por separado antes de sumarlos.
+
+¿Cuáles son los extremos de cada arco visto desde G y desde B?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 43, p. 31 del cuadernillo. Clave de la hoja EM-M, celda B44. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 42](pregunta-42.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 44 →](pregunta-44.qmd){.question-next}
+:::

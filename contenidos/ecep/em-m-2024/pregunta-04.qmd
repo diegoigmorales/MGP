@@ -1,0 +1,69 @@
+---
+title: "Pregunta 4 · ECEP Matemática 2024"
+description: "Distancia entre puntos · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LN tag="00LN" type="pregunta" title="Pregunta 4 · ECEP Matemática 2024"}
+## Pregunta 4
+
+Una docente tiene como objetivo que sus estudiantes comprendan la fórmula para determinar la distancia entre dos puntos en el plano cartesiano.
+
+¿Cuál de las siguientes actividades contribuye a este objetivo?
+
+::: {.answer-options}
+1. Ubicar dos puntos en el plano, utilizando GeoGebra® para determinar su distancia con ayuda del software.
+1. Ubicar dos puntos en una hoja cuadriculada y calcular la distancia entre ellos utilizando regla.
+1. Demostrar la fórmula de distancia entre dos puntos, utilizando el teorema de Pitágoras.
+1. Resolver problemas no rutinarios que involucren determinar la distancia entre dos puntos.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+Al unir los puntos con segmentos horizontal y vertical se forman catetos de longitudes $\lvert x_2-x_1\rvert$ y $\lvert y_2-y_1\rvert$. Pitágoras da $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Trasladar el primer punto al origen conserva la distancia. El segundo queda en $(\Delta x,\Delta y)$ y su distancia al origen es la norma de ese vector.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** La herramienta devuelve una medida aun si se desconoce la fórmula.
+
+- **B:** La regla aproxima un caso y depende de la escala del dibujo.
+
+- **D:** Se puede resolver un problema aplicando la fórmula de memoria.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Distancia entre puntos.
+- **Habilidad principal:** Justificar una expresión general.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** D.
+
+D puede atraer por la exigencia del problema. Para distinguirla de C importa qué debe justificar el alumno.
+
+¿Qué representa cada diferencia de coordenadas?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 4, p. 4 del cuadernillo. Clave de la hoja EM-M, celda B5. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 3](pregunta-03.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 5 →](pregunta-05.qmd){.question-next}
+:::

@@ -1,0 +1,96 @@
+---
+title: "Pregunta 6 · ECEP Matemática 2024"
+description: "Ecuaciones logarítmicas · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LP tag="00LP" type="pregunta" title="Pregunta 6 · ECEP Matemática 2024"}
+## Pregunta 6
+
+Una docente de Matemática de Enseñanza Media está trabajando las ecuaciones logarítmicas. En una clase, les plantea a sus estudiantes el siguiente ejercicio y lo resuelve en la pizarra, como se muestra a continuación:
+
+> Determine el conjunto solución de la siguiente ecuación logarítmica.
+>
+> $$\log_2(x+6)+\log_2(x)=3,\quad x\in\mathbb R$$
+>
+> **Solución**
+>
+> Consideremos lo siguiente:
+>
+> $$\begin{aligned}
+> \log_2(x)+\log_2(x-2)=3 &\Leftrightarrow \log_2(x(x-2))=3\\
+> &\Leftrightarrow x(x-2)=2^3\\
+> &\Leftrightarrow x^2-2x-8=0\\
+> &\Leftrightarrow (x+2)(x-4)=0\\
+> &\Leftrightarrow x=-2\lor x=4
+> \end{aligned}$$
+>
+> Así, el conjunto solución está dado por $S=\{-2,4\}$.
+
+Tras lo anterior, un estudiante del curso interrumpe la clase y le pregunta a la docente: ¿por qué el conjunto solución es ese, si cuando $x=-2$ no se cumple la igualdad?
+
+¿Qué debe hacer la docente para responder al estudiante?
+
+::: {.answer-options}
+1. Mencionar que ambos resultados son correctos y que al resolver ecuaciones sucede lo anterior. Luego, resuelve otras ecuaciones para que las y los estudiantes observen que en ocasiones los conjuntos solución no coinciden con la solución final del ejercicio.
+1. Mencionar que cada vez que se resuelve una ecuación de cualquier tipo hay que comprobar si las soluciones cumplen la igualdad planteada. Luego de lo anterior, resuelve otras ecuaciones donde ocurre lo mismo y enfatiza en la comprensión de soluciones, para evitar errores como este.
+1. Mencionar que al resolver una ecuación logarítmica hay que utilizar la definición de la función y restringir la posible solución. Luego, resuelve otras ecuaciones teniendo en consideración el caso estudiado, para evitar errores como este.
+1. Mencionar que esto ocurre por la propiedad del logaritmo, ya que al aplicarla quedarán dos factores y para que se cumpla la definición pueden ocurrir dos casos. Luego, muestra otros ejemplos en los cuales se utilizan las propiedades del logaritmo y enfatiza en las que se producen estos problemas.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C, con la salvedad de la pizarra.**
+
+Hay que fijar primero el dominio. En la ecuación inicial se exige $x>0$ y $x+6>0$. De $x(x+6)=8$ resulta $x=-3\pm\sqrt{17}$ y solo sirve $-3+\sqrt{17}$. El desarrollo cambia de ecuación a mitad de camino.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Reconstruir la pizarra por separado. Para $\log_2 x+\log_2(x-2)=3$ se necesita $x>2$. Entre $-2$ y $4$ solo sirve $4$. Volver al enunciado permite detectar el cambio de argumento.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Acepta raíces de una ecuación auxiliar sin examinar los logaritmos.
+
+- **B:** Comprobar es útil, pero no explica por qué el argumento debe ser positivo.
+
+- **D:** La propiedad del producto exige que ambos logaritmos originales existan.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Ecuaciones logarítmicas.
+- **Habilidad principal:** Diagnosticar el error de dominio.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+B ofrece una estrategia válida de revisión. La doble ecuación de la pizarra dificulta aislar qué error identificó el docente.
+
+¿Qué ecuación se está resolviendo en cada línea?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+El enunciado usa $x+6$ y la resolución de la pizarra pasa a $x-2$. Se conserva la discrepancia porque la pregunta pide analizar la intervención docente.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 6, p. 5 del cuadernillo. Clave de la hoja EM-M, celda B7. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 5](pregunta-05.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 7 →](pregunta-07.qmd){.question-next}
+:::

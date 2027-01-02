@@ -15,28 +15,27 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '6'
+body-classes: mgp-por-tema
 ---
 
-El capítulo distingue la comparación entre cantidades, las igualdades entre razones y las relaciones entre variables. Los entornos existentes se conservan; las propiedades algebraicas se presentan con sus condiciones y justificaciones.
+## Propósito y alcance
 
-La siguiente tabla describe el contenido y el tipo de entorno. Cada entorno incluye un ejemplo resuelto con tres incisos.
+El capítulo distingue la comparación entre cantidades, las igualdades entre razones y las relaciones entre variables. Las propiedades algebraicas se presentan con sus condiciones y justificaciones. Cada concepto incluye un ejemplo resuelto con tres incisos.
 
-| Sección y subsección | Contenidos y tipos de entorno |
+| Sección | Qué contiene |
 |:---|:---|
-| Razones y tasas / Razones | **Definición:** razón; **propiedad:** razones equivalentes. |
-| Razones y tasas / Tasas y valores por unidad | **Definición:** tasa y tasa unitaria. |
-| Proporciones y series de razones / Proporciones | **Definición:** proporción; **observación:** extremos, medios, proporciones continuas y discontinuas. |
-| Proporciones y series de razones / Propiedades y transformaciones | **Propiedad:** productos cruzados; **proposición:** inversión, alternación y transformación aditiva; **corolario:** suma y diferencia. |
-| Proporciones y series de razones / Series de razones iguales | **Definición:** serie y valor común; **propiedad:** cociente de las sumas y reparto. |
-| Proporcionalidad / Proporciones y proporcionalidad | Distinción conceptual introductoria. |
-| Proporcionalidad / Proporcionalidad directa | **Definición:** relación directa; **técnica:** tablas y gráficos. |
-| Proporcionalidad / Proporcionalidad inversa | **Definición:** relación inversa; **técnica:** tablas, gráficos y supuestos. |
-| Proporcionalidad / Proporcionalidad compuesta | **Definición:** modelo con varias variables. |
-| Proporcionalidad / Relaciones afines y otros contraejemplos | **Observación:** relaciones que no son proporcionales. |
+| Razones y tasas | Comparar dos cantidades, con la misma unidad o con unidades distintas. |
+| Proporciones y sus propiedades | Igualar razones, hallar un término y repartir una cantidad. |
+| Proporcionalidad directa e inversa | Reconocer los modelos, sus tablas y gráficos, y los casos que no lo son. |
+| Proporcionalidad compuesta | Trabajar con tres o más cantidades relacionadas. |
 
 ## Razones y tasas
 
-### Razones
+Decir que un curso tiene seis estudiantes más que otro no informa lo mismo que decir que lo duplica. La razón expresa la segunda comparación, la que usa la división. Esta sección cuida dos detalles que explican muchos errores posteriores: qué se compara con qué y en qué unidades.
+
+### Razón y referentes de comparación
+
+[]{#razones}Comparar con una razón obliga a nombrar los dos términos y a respetar su orden.
 
 :::: {.knowledge-object #tag-00FV tag="00FV" type="definicion" title="Razón y referentes de comparación" requiere="00EJ,00CH"}
 ::: {#def-00FV .theorem-style-definition data-environment-tag="00FV"}
@@ -62,6 +61,14 @@ Para comparar cantidades de la misma magnitud, se expresan primero en unidades c
 :::
 ::::
 
+**La escala de un mapa.** La escala $1:50\,000$ es una razón entre una longitud del mapa y la longitud real, en la misma unidad. Si dos pueblos están a $3\,\mathrm{cm}$ en el mapa, en el terreno los separan $3\cdot50\,000=150\,000\,\mathrm{cm}$, es decir, $1.5\,\mathrm{km}$.
+
+**Error posible.** Usar la misma escala para las áreas. En ese mapa, $1\,\mathrm{cm}$ representa $0.5\,\mathrm{km}$; por eso, $1\,\mathrm{cm^2}$ representa $0.5^2=0.25\,\mathrm{km^2}$.
+
+### Razones equivalentes
+
+Una misma comparación admite números grandes o pequeños. Lo que importa es el cociente.
+
 :::: {.knowledge-object #tag-00HA tag="00HA" type="propiedad" title="Razones equivalentes" requiere="00FV"}
 ::: {#prp-00HA .theorem-style-plain data-environment-tag="00HA"}
 ## Razones equivalentes
@@ -84,7 +91,13 @@ Multiplicar o dividir ambos términos por un mismo número no nulo conserva la r
 :::
 ::::
 
-### Tasas y valores por unidad
+**Dejar solo números enteros.** La razón $1.5:2$ se multiplica por $2$ y queda $3:4$. En $\frac23:\frac12$ conviene multiplicar por $6$, que es múltiplo de ambos denominadores, y queda $4:3$.
+
+**Error posible.** Duplicar una receta de razón $2:5$ y cambiar un solo ingrediente, hasta $4:5$. Si uno se duplica, el otro también: $4:10$.
+
+### Tasa y valor por unidad
+
+[]{#tasas-y-valores-por-unidad}Hasta aquí los dos términos podían llevarse a la misma unidad. Cuando eso no es posible, la razón conserva ambas.
 
 :::: {.knowledge-object #tag-00FX tag="00FX" type="definicion" title="Tasa y valor por unidad" requiere="00FV,00CT"}
 ::: {#def-00FX .theorem-style-definition data-environment-tag="00FX"}
@@ -106,9 +119,19 @@ La tasa media resume totales de un intervalo o conjunto; no afirma que la relaci
 :::
 ::::
 
-## Proporciones y series de razones
+**Ida y vuelta.** Un camino de $60\,\mathrm{km}$ se recorre de ida a $30\,\mathrm{km\,h^{-1}}$ y de vuelta a $60\,\mathrm{km\,h^{-1}}$. La ida toma $2$ horas y la vuelta, $1$. La rapidez media es $120/3=40\,\mathrm{km\,h^{-1}}$.
 
-### Proporciones
+**Error posible.** Promediar las dos rapideces y responder $45\,\mathrm{km\,h^{-1}}$. Se viajó más tiempo a la menor de ellas, y por eso la media queda más cerca de $30$.
+
+**Para cerrar.** Ante cualquier razón conviene preguntar: ¿de qué a qué?, ¿en qué unidades?, ¿en qué orden?
+
+## Proporciones y sus propiedades
+
+[]{#proporciones-y-series-de-razones}Dos mezclas saben igual cuando sus razones coinciden. Escribir esa igualdad permite encontrar un dato que falta y repartir una cantidad con justicia. Aquí se justifican los pasos que suelen enseñarse como reglas: cruzar, invertir, alternar y sumar.
+
+### Proporción e igualdad de razones
+
+[]{#proporciones}La igualdad solo tiene sentido si los términos ocupan el mismo lugar en las dos razones.
 
 :::: {.knowledge-object #tag-00FZ tag="00FZ" type="definicion" title="Proporción e igualdad de razones" requiere="00FV,00EN"}
 ::: {#def-00FZ .theorem-style-definition data-environment-tag="00FZ"}
@@ -132,6 +155,12 @@ Una proporción compara razones; no es sinónimo de cualquier relación entre ca
 :::
 ::::
 
+**Error posible.** Cruzar los datos al escribirlos. Si $3\,\mathrm{kg}$ cuestan $\$4500$ y se busca el precio $x$ de $5\,\mathrm{kg}$, al mismo valor por kilogramo, la proporción es $3/4500=5/x$, con los kilogramos arriba en ambas razones. De ella se obtiene $x=7500$. En $3/4500=x/5$ las posiciones se mezclaron y el resultado no tiene sentido.
+
+### Extremos, medios y proporciones continuas y discontinuas
+
+Algunos textos nombran los términos según su posición. Conocer esos nombres ayuda a leerlos.
+
 :::: {.knowledge-object #tag-00HC tag="00HC" type="observacion" title="Extremos, medios y proporciones continuas y discontinuas" requiere="00FZ"}
 ::: {#rem-00HC .theorem-style-remark data-environment-tag="00HC"}
 ## Extremos, medios y proporciones continuas y discontinuas
@@ -150,7 +179,11 @@ En una proporción escrita $a:b=c:d$, los términos $a,d$ se llaman **extremos**
 :::
 ::::
 
-### Propiedades y transformaciones de las proporciones
+**Buscar el medio repetido.** ¿Qué longitud $x$ cumple $4:x=x:9$? Los productos cruzados dan $x^2=36$. Como es una longitud, $x=6$. Ese valor se llama **media proporcional** entre $4$ y $9$, y reaparece en geometría.
+
+### Propiedad fundamental de las proporciones
+
+[]{#propiedades-y-transformaciones-de-las-proporciones}Comparar dos productos es más cómodo que comparar dos cocientes. Esta propiedad asegura que se puede pasar de una comparación a la otra.
 
 :::: {.knowledge-object #tag-00HE tag="00HE" type="propiedad" title="Propiedad fundamental de las proporciones" requiere="00FZ"}
 ::: {#prp-00HE .theorem-style-plain data-environment-tag="00HE"}
@@ -173,6 +206,12 @@ El producto de los extremos es igual al producto de los medios.
 (c) **Hallar un consecuente.** De $9/x=3/5$, con $x\ne0$, se obtiene $45=3x$ y $x=15$.
 :::
 ::::
+
+**Error posible.** Multiplicar en línea en vez de cruzar. De $2/3=8/x$ se obtiene $2x=3\cdot8$ y $x=12$; multiplicar los numeradores entre sí, $2\cdot8=3x$, da $x=16/3$. Al sustituir se ve cuál es correcto: $8/12=2/3$.
+
+### Transformaciones de una proporción
+
+La misma igualdad se puede reordenar para que la pregunta quede más cerca de la respuesta.
 
 :::: {.knowledge-object #tag-00HG tag="00HG" type="proposicion" title="Transformaciones de una proporción" requiere="00HE"}
 ::: {#prp-00HG .theorem-style-plain data-environment-tag="00HG"}
@@ -200,6 +239,14 @@ Si $a/b=c/d$, con $b,d\ne0$, se cumplen las siguientes identidades, siempre que 
 :::
 ::::
 
+**Para qué sirve alternar.** La igualdad $3/4500=5/7500$ compara kilogramos con pesos. Al alternar queda $3/5=4500/7500$: kilogramos con kilogramos y pesos con pesos. Las dos lecturas son válidas, y la segunda no tiene unidades.
+
+**Error posible.** Invertir una sola razón: de $3/5=6/10$ no se deduce $5/3=6/10$.
+
+### Suma y diferencia en una proporción
+
+A veces no se conocen las dos cantidades, sino su suma o su diferencia.
+
 :::: {.knowledge-object #tag-00HI tag="00HI" type="corolario" title="Suma y diferencia en una proporción" requiere="00HG"}
 ::: {#cor-00HI .theorem-style-plain data-environment-tag="00HI"}
 ## Suma y diferencia en una proporción
@@ -225,7 +272,17 @@ $$\frac{a+b}{a-b}=\frac{c+d}{c-d}.$$
 :::
 ::::
 
-### Series de razones iguales
+**Cuando se conoce la suma.** Dos números están en razón $3:5$ y suman $40$. De $a/b=3/5$ se obtiene
+
+$$
+\frac{a+b}{b}=\frac{3+5}{5},\qquad \frac{40}{b}=\frac85.
+$$
+
+Luego $b=25$ y $a=15$.
+
+### Serie de razones iguales
+
+[]{#series-de-razones-iguales}Nada impide comparar más de dos cantidades a la vez, siempre que todas compartan el mismo factor.
 
 :::: {.knowledge-object #tag-00HK tag="00HK" type="definicion" title="Serie de razones iguales" requiere="00FZ"}
 ::: {#def-00HK .theorem-style-definition data-environment-tag="00HK"}
@@ -248,6 +305,14 @@ Para cantidades positivas, decir que $u_1,\ldots,u_n$ están en razón $r_1:\cdo
 (c) **Interpretar una razón múltiple.** Cantidades en razón $2:3:5$ pueden escribirse $2t,3t,5t$; para $t=7$ se obtienen $14,21,35$.
 :::
 ::::
+
+**Encadenar dos razones.** Si $a:b=2:3$ y $b:c=4:5$, el término compartido $b$ debe valer lo mismo en ambas. Con $12$, múltiplo común de $3$ y $4$, quedan $a:b=8:12$ y $b:c=12:15$. Por tanto, $a:b:c=8:12:15$.
+
+**Error posible.** Unirlas directamente como $2:3:5$. Así se pierde que $b$ vale $3$ partes en una razón y $4$ en la otra.
+
+### Cociente de las sumas y reparto proporcional
+
+Repartir en razón $2:3$ es formar cinco partes iguales y entregar dos y tres. La propiedad siguiente explica por qué funciona.
 
 :::: {.knowledge-object #tag-00HM tag="00HM" type="propiedad" title="Cociente de las sumas y reparto proporcional" requiere="00HK"}
 ::: {#prp-00HM .theorem-style-plain data-environment-tag="00HM"}
@@ -273,7 +338,15 @@ $$u_i=\frac{Sr_i}{r_1+\cdots+r_n}.$$
 :::
 ::::
 
-## Proporcionalidad
+**Cuando se conoce la diferencia.** Dos cantidades están en razón $3:5$ y la segunda supera a la primera en $14$. La diferencia son $5-3=2$ partes, así que cada parte vale $7$. Las cantidades son $21$ y $35$.
+
+**Error posible.** Dividir el total por la cantidad de personas. Para repartir en razón $2:3:5$ no se divide por $3$, sino por $2+3+5=10$.
+
+**Para cerrar.** Toda transformación de una proporción se puede revisar con los productos cruzados: si la nueva igualdad no los conserva, hubo un paso inválido.
+
+## Proporcionalidad directa e inversa
+
+[]{#proporcionalidad}La proporción relaciona cuatro números; la proporcionalidad describe cómo cambia una cantidad cuando cambia otra. Antes de aplicar una regla de tres hay que saber cuál de los modelos corresponde, o si no corresponde ninguno. La sección entrega pruebas concretas para decidirlo en una tabla, un gráfico o un enunciado.
 
 ### Proporciones y proporcionalidad
 
@@ -281,7 +354,9 @@ Una **proporción** es una igualdad entre razones; la **proporcionalidad** es un
 $$\frac{y_1}{x_1}=\frac{y_2}{x_2}=k.$$
 Una igualdad aislada entre razones no demuestra por sí sola que exista ese modelo para otros valores.
 
-### Proporcionalidad directa
+### Relación directamente proporcional
+
+[]{#proporcionalidad-directa}El primer modelo es el de «al doble, el doble»: las dos cantidades se multiplican siempre por el mismo factor.
 
 :::: {.knowledge-object #tag-00G1 tag="00G1" type="definicion" title="Relación directamente proporcional" requiere="00FX,00FZ"}
 ::: {#def-00G1 .theorem-style-definition data-environment-tag="00G1"}
@@ -321,6 +396,17 @@ El paso por la unidad consiste en calcular primero $k$, el valor de $y$ que corr
 :::
 ::::
 
+**Dos caminos para un mismo precio.** Seis metros de tela cuestan $\$15\,000$ y el precio por metro no cambia. ¿Cuánto cuestan diez?
+
+- Por la unidad: un metro cuesta $15\,000/6=2500$ pesos, y diez cuestan $\$25\,000$.
+- Por el factor: se compran $10/6$ veces los metros, y se paga $15\,000\cdot10/6=25\,000$ pesos.
+
+**Error posible.** Razonar con sumas: «son cuatro metros más, entonces se agregan cuatro mil pesos». En este modelo lo constante es el cociente, no la diferencia.
+
+### Tablas y gráficos de proporcionalidad directa
+
+Los datos pocas veces vienen con el nombre del modelo. Hay que buscarlo en la tabla o en la forma del gráfico.
+
 :::: {.knowledge-object #tag-00G3 tag="00G3" type="tecnica" title="Tablas y gráficos de proporcionalidad directa" requiere="00G1"}
 ::: {#concept-00G3 .editorial-text}
 Para contrastar un modelo directo se comprueba que los cocientes $y/x$ sean iguales para las entradas no nulas. Su representación gráfica está contenida en una recta que pasa por el origen; si el dominio es discreto, se representan solo los puntos admisibles.
@@ -339,7 +425,11 @@ Que dos cantidades aumenten simultáneamente no basta. En una tabla finita, los 
 :::
 ::::
 
-### Proporcionalidad inversa
+**Error posible.** Confiar en que los aumentos son iguales. En los pares $(1,300)$, $(2,500)$ y $(3,700)$, la segunda cantidad sube siempre $200$, pero los dos primeros cocientes ya son distintos: $300/1=300$ y $500/2=250$. Los puntos están en una recta que no pasa por el origen.
+
+### Relación inversamente proporcional
+
+[]{#proporcionalidad-inversa}En el segundo modelo, lo que se mantiene es un total: una distancia, un trabajo o un área. Si una cantidad se duplica, la otra se reduce a la mitad.
 
 :::: {.knowledge-object #tag-00G5 tag="00G5" type="definicion" title="Relación inversamente proporcional" requiere="00FX,00FZ"}
 ::: {#def-00G5 .theorem-style-definition data-environment-tag="00G5"}
@@ -379,6 +469,12 @@ Antes de calcular se determina qué producto permanece constante y se comprueba 
 :::
 ::::
 
+**Error posible.** Aplicar la regla directa por costumbre. Si $4$ llaves iguales llenan un estanque en $6$ horas, la regla directa diría que $8$ llaves tardan $12$. Antes de calcular se pregunta si el resultado debe subir o bajar: con más llaves tarda menos, y $24/8=3$ horas.
+
+### Tablas, gráficos y supuestos de un modelo inverso
+
+Que una cantidad baje mientras la otra sube es solo una pista. La prueba está en los productos.
+
 :::: {.knowledge-object #tag-00G7 tag="00G7" type="tecnica" title="Tablas, gráficos y supuestos de un modelo inverso" requiere="00G5"}
 ::: {#concept-00G7 .editorial-text}
 Un modelo inverso se contrasta mediante productos constantes. Para variables positivas, su gráfica es una rama de hipérbola en el primer cuadrante; no corta los ejes. Al cambiar una variable por un factor $r>0$, la otra cambia por el factor $1/r$.
@@ -397,7 +493,60 @@ En tareas de trabajo y tiempo se requieren supuestos: igual productividad, traba
 :::
 ::::
 
-### Proporcionalidad compuesta
+**Dos familias de rectángulos.** Entre los rectángulos de área $24$ hay lados $2$ y $12$, $3$ y $8$, o $4$ y $6$: el producto es constante y la relación es inversa. Entre los de perímetro $24$ hay lados $2$ y $10$, $3$ y $9$, o $4$ y $8$. Un lado baja cuando el otro sube, pero los productos son $20$, $27$ y $32$. Lo constante ahí es la suma.
+
+### Relaciones afines y otros contraejemplos
+
+Quedan las relaciones que se parecen a las anteriores y no cumplen ninguna de las dos pruebas.
+
+:::: {.knowledge-object #tag-00GF tag="00GF" type="observacion" title="Relaciones afines y otros contraejemplos" requiere="00G3,00G7"}
+::: {#concept-00GF .editorial-text}
+Una relación $y=kx+b$ con $b\ne0$ no es directamente proporcional, aunque su gráfica sea una recta. Un modelo $y=kx^2$ con $k\ne0$ tampoco lo es. Una dependencia decreciente, como $y=10-x$, no es en general inversamente proporcional.
+:::
+
+El razonamiento aditivo y el multiplicativo responden a estructuras distintas. Detectar un cargo fijo, un área o una restricción permite evitar una regla de tres injustificada. Los datos deben leerse junto con el contexto y el dominio.
+
+::: {#exm-00GF .theorem-style-remark data-environment-tag="00GG"}
+## Relaciones afines y otros contraejemplos
+
+(a) **Tarifa con cargo fijo.** Con $y=1000+500x$, para $x=2$ se paga $\$2000$ y para $x=4$, $\$3000$. Duplicar $x$ no duplica el precio; además, $2000/2\ne3000/4$. La relación es afín y no directamente proporcional.
+
+(b) **Dependencia cuadrática.** En $y=x^2$, los pares $(2,4)$ y $(4,16)$ tienen cocientes $4/2=2$ y $16/4=4$. Aunque ambas variables aumentan, no hay proporcionalidad directa.
+
+(c) **Disminución sin producto constante.** En $y=10-x$, los pares $(2,8)$ y $(4,6)$ dan productos $16$ y $24$. La variable $y$ disminuye al aumentar $x$, pero la relación no es inversamente proporcional.
+:::
+::::
+
+**Qué revisar en una tabla.** Con entradas no nulas:
+
+| Qué se mantiene constante | Relación compatible |
+|:---|:---|
+| El cociente $y/x$ | Directamente proporcional |
+| El producto $xy$, no nulo | Inversamente proporcional |
+| El aumento de $y$ por cada unidad de $x$, pero no $y/x$ | Afín, no proporcional |
+| Nada de lo anterior | Otro modelo |
+
+**Para cerrar.** La tabla descarta modelos; el contexto los justifica. Un cargo fijo, un tiempo de espera o un descuento por cantidad bastan para que la proporcionalidad deje de cumplirse.
+
+## Proporcionalidad compuesta
+
+En muchos problemas cambian tres cantidades a la vez: máquinas, horas y piezas; personas, días y metros. No hace falta una regla nueva, sino aplicar con orden las dos anteriores. Esta sección muestra cómo separar los cambios, cómo escribir el modelo y cómo comprobar que la respuesta es razonable.
+
+### Cambiar una cantidad por vez
+
+Tres impresoras iguales imprimen $360$ páginas en $4$ minutos. ¿Cuántas páginas imprimen $5$ impresoras en $6$ minutos, al mismo ritmo? Se cambia primero una cantidad y se deja fija la otra:
+
+| Impresoras | Minutos | Páginas | Qué cambió |
+|:---:|:---:|:---:|:---|
+| $3$ | $4$ | $360$ | Situación inicial |
+| $5$ | $4$ | $360\cdot\frac53=600$ | Más impresoras, en el mismo tiempo |
+| $5$ | $6$ | $600\cdot\frac64=900$ | Más tiempo, con las mismas impresoras |
+
+La fila intermedia es la clave: en cada paso solo actúa una proporcionalidad simple. Si se cambia primero el tiempo, la fila del medio es distinta, pero el resultado final es el mismo.
+
+### El modelo con varias variables
+
+Al reunir los pasos en una sola expresión, cada variable queda multiplicando o dividiendo.
 
 :::: {.knowledge-object #tag-00HO tag="00HO" type="definicion" title="Proporcionalidad compuesta" requiere="00G1,00G5"}
 ::: {#def-00HO .theorem-style-definition data-environment-tag="00HO"}
@@ -420,25 +569,28 @@ Las variables que aparecen con exponente $-1$ deben ser no nulas. Manteniendo fi
 :::
 ::::
 
-### Relaciones afines y otros contraejemplos
+### Decidir el sentido de cada cambio
 
-:::: {.knowledge-object #tag-00GF tag="00GF" type="observacion" title="Relaciones afines y otros contraejemplos" requiere="00G3,00G7"}
-::: {#concept-00GF .editorial-text}
-Una relación $y=kx+b$ con $b\ne0$ no es directamente proporcional, aunque su gráfica sea una recta. Un modelo $y=kx^2$ con $k\ne0$ tampoco lo es. Una dependencia decreciente, como $y=10-x$, no es en general inversamente proporcional.
-:::
+Quince personas pavimentan $120$ metros en $8$ días. ¿Cuántos días necesitan $10$ personas para $150$ metros, con el mismo ritmo de trabajo? La pregunta por el sentido se hace dos veces:
 
-El razonamiento aditivo y el multiplicativo responden a estructuras distintas. Detectar un cargo fijo, un área o una restricción permite evitar una regla de tres injustificada. Los datos deben leerse junto con el contexto y el dominio.
+- Más metros piden más días: se multiplica por $150/120=1.25$.
+- Menos personas piden más días: se multiplica por $15/10=1.5$.
 
-::: {#exm-00GF .theorem-style-remark data-environment-tag="00GG"}
-## Relaciones afines y otros contraejemplos
+$$
+8\cdot1.25\cdot1.5=15.
+$$
 
-(a) **Tarifa con cargo fijo.** Con $y=1000+500x$, para $x=2$ se paga $\$2000$ y para $x=4$, $\$3000$. Duplicar $x$ no duplica el precio; además, $2000/2\ne3000/4$. La relación es afín y no directamente proporcional.
+Se necesitan $15$ días. También se puede calcular el trabajo de una persona en un día: $120/(15\cdot8)=1$ metro. Diez personas avanzan $10$ metros diarios, y $150/10=15$.
 
-(b) **Dependencia cuadrática.** En $y=x^2$, los pares $(2,4)$ y $(4,16)$ tienen cocientes $4/2=2$ y $16/4=4$. Aunque ambas variables aumentan, no hay proporcionalidad directa.
+**Error posible.** Poner las personas como $10/15$ porque «antes había 15 y ahora hay 10». Ese factor es menor que $1$ y diría que con menos personas se termina antes.
 
-(c) **Disminución sin producto constante.** En $y=10-x$, los pares $(2,8)$ y $(4,6)$ dan productos $16$ y $24$. La variable $y$ disminuye al aumentar $x$, pero la relación no es inversamente proporcional.
-:::
-::::
+### Comprobar los supuestos
+
+El cálculo supone que todas las personas o máquinas rinden lo mismo y que trabajar juntas no las estorba. También supone que las condiciones no cambian: el mismo terreno, la misma jornada, sin tiempos de preparación. Si el enunciado no lo dice, conviene declararlo antes de responder.
+
+Una comprobación rápida consiste en probar un caso fácil. Si se duplican las personas y también los metros, los días no deben cambiar. Un modelo que no cumple eso tiene algún factor al revés.
+
+**Para cerrar.** Se cambia una cantidad por vez y se decide si el resultado debe subir o bajar. La fórmula resume ese razonamiento, no lo reemplaza.
 
 ## Conexiones y procedencia
 

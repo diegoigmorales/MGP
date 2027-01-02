@@ -1,0 +1,78 @@
+---
+title: "Pregunta 9 · ECEP Matemática 2024"
+description: "Modelo binomial · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LS tag="00LS" type="pregunta" title="Pregunta 9 · ECEP Matemática 2024"}
+## Pregunta 9
+
+Una profesora de tercero medio está explicando a sus estudiantes el comportamiento de una variable aleatoria dicotómica y la aplicación del modelo binomial para situaciones con dos resultados posibles: éxito o fracaso.
+
+Una de sus estudiantes levanta la mano y pregunta si es posible utilizar la distribución binomial para predecir si el equipo de fútbol en el que juega ganará la liga, considerando que para esto debe ganar al menos tres partidos de cinco.
+
+¿Cuál de las siguientes explicaciones responde con rigor técnico a la pregunta planteada, permitiendo además la comprensión de los estudiantes respecto del tema abordado por la docente?
+
+::: {.answer-options}
+1. Para usar el modelo binomial hay que considerar solo dos resultados posibles y en el ejemplo planteado hay tres: ganar, empatar o perder. Dado que la variable aleatoria “cantidad de partidos ganados” no es dicotómica, no es posible modelar la probabilidad de ganar la liga con la distribución binomial.
+1. Para usar el modelo binomial hay que considerar solo dos resultados posibles: ganar o no ganar. Sin embargo, la variable “cantidad de partidos ganados” no es aleatoria, porque la probabilidad de ganar un partido varía en cada juego. Podríamos modelar las probabilidades con la distribución binomial, pero no se ajustaría a la realidad.
+1. Para usar el modelo binomial hay que comenzar con un ejemplo más familiar para que después apliquemos lo aprendido al caso que planteas. Por ejemplo, si se lanza 5 veces una moneda y se quieren obtener al menos 3 veces cara, la probabilidad de que eso se cumpla es $\displaystyle\sum_{k=3}^5\binom5k p^k\cdot(1-p)^{5-k}$, con $p$ como la probabilidad de obtener cara en cada lanzamiento.
+1. Para usar el modelo binomial hay que considerar la variable aleatoria “cantidad de partidos ganados”. La probabilidad de éxito es la probabilidad de ganar un partido y se puede estimar a partir de la frecuencia relativa de los partidos ganados anteriormente. Si se juegan 5 partidos y se deben ganar al menos 3, la probabilidad de ganar la liga es $\displaystyle\sum_{k=3}^5\binom5k p^k\cdot(1-p)^{5-k}$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D, bajo los supuestos binomiales.**
+
+Contar victorias convierte cada partido en éxito o fracaso. Si los cinco resultados son independientes y la probabilidad de victoria es constante, $X$ sigue una binomial y $P(X\ge3)=10p^3(1-p)^2+5p^4(1-p)+p^5$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Usar el complemento $1-[(1-p)^5+5p(1-p)^4+10p^2(1-p)^3]$. Con $p=0.5$ la simetría da $0.5$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Empate y derrota pueden agruparse como ausencia de victoria.
+
+- **B:** La variación de $p$ cuestiona el modelo binomial simple, pero el conteo sigue siendo aleatorio.
+
+- **C:** La analogía de la moneda omite justificar la transferencia al equipo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Modelo binomial.
+- **Habilidad principal:** Evaluar supuestos de modelación.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Combinatoria y probabilidad](../../libro/probabilidad/combinatoria-probabilidad.qmd).
+
+B identifica un supuesto discutible del modelo. Puede atraer incluso a quien conoce la distribución si pasa por alto la afirmación sobre aleatoriedad.
+
+¿Qué cambiaría si los rivales tuvieran niveles muy distintos?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+La explicación de la alternativa D presupone partidos independientes con la misma probabilidad de ganar. El enunciado no establece esos supuestos.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 9, p. 8 del cuadernillo. Clave de la hoja EM-M, celda B10. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 8](pregunta-08.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 10 →](pregunta-10.qmd){.question-next}
+:::

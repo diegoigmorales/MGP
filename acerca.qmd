@@ -38,6 +38,9 @@ Contenidos escolares
 Currículo chileno
 : Ejes, habilidades y objetivos de aprendizaje
 
+Enseñanza
+: En preparación; hay una [estructura preliminar](contenidos/ensenanza/index.qmd)
+
 SIMCE
 : Más adelante
 

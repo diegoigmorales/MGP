@@ -1,0 +1,70 @@
+---
+title: "Pregunta 44 · ECEP Matemática 2024"
+description: "Relaciones métricas · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MR tag="00MR" type="pregunta" title="Pregunta 44 · ECEP Matemática 2024"}
+## Pregunta 44
+
+Si se sabe que en el triángulo rectángulo $\triangle DAB$ se cumple que $\overline{DC}=9\,\mathrm{cm}$ y $\overline{AC}:\overline{AB}=3:5$, ¿cuál es la longitud del segmento $\overline{DB}$?
+
+![Triángulo rectángulo en A con altura AC a la hipotenusa DB](figuras/44.png){width=300px fig-alt="Triángulo rectángulo en A con altura AC a la hipotenusa DB" fig-align="center"}
+
+::: {.answer-options}
+1. $25\,\mathrm{cm}$
+1. $4\,\mathrm{cm}$
+1. $10\,\mathrm{cm}$
+1. $\frac{9+\sqrt{101}}2\,\mathrm{cm}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+Por semejanza de $ACB$ y $DAB$, $AC/AB=DA/DB=3/5$. El teorema del cateto da $DA^2=DC\cdot DB$. Al dividir por $DB^2$ queda $9/25=9/DB$, luego $DB=25$ cm.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+En $ACB$, la razón $AC:AB=3:5$ completa un triángulo $3:4:5$. Escribir $AC=3u$ y $CB=4u$. Por la altura, $9u^2=9(4u)$, así que $u=4$. Sumar $DC+CB=9+16$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Es el factor de escala del triángulo pequeño y es menor que el segmento DC.
+
+- **C:** Multiplicar 5 por 2 supone una escala que los datos no justifican.
+
+- **D:** Ese valor resuelve $DB(DB-9)=5$, como si $AB^2$ fuera 5. El 5 pertenece a una razón.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría y vectores.
+- **Contenido:** Relaciones métricas.
+- **Habilidad principal:** Distinguir razones y longitudes.
+- **Dificultad estimada por MGP:** alta.
+- **Distractor que se espera más competitivo:** C.
+- **Lectura relacionada:** [Razones y proporcionalidad](../../libro/numeros/razones-proporcionalidad.qmd).
+
+C supera la comprobación elemental de ser mayor que 9. Se necesita además contrastar la proporción geométrica.
+
+¿Por qué la razón de catetos aparece al cuadrado al calcular la proyección?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 44, p. 32 del cuadernillo. Clave de la hoja EM-M, celda B45. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 43](pregunta-43.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 45 →](pregunta-45.qmd){.question-next}
+:::

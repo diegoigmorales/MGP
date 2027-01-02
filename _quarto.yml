@@ -49,6 +49,8 @@ website:
     left:
     - text: Evaluaciones
       menu:
+      - text: Todas las evaluaciones
+        href: contenidos/evaluaciones.qmd
       - text: PAES
         href: contenidos/paes/index.qmd
       - text: SIMCE
@@ -69,7 +71,7 @@ website:
         href: "contenidos/index.qmd#probabilidad-y-estadística"
     - text: Currículo
       menu:
-      - text: Currículo chileno
+      - text: Todo el currículo
         href: contenidos/curriculum/index.qmd
       - text: Objetivos por curso
         href: contenidos/curriculum/objetivos.qmd
@@ -79,6 +81,16 @@ website:
         href: contenidos/curriculum/ejes.qmd
       - text: Actitudes y objetivos transversales
         href: contenidos/curriculum/actitudes.qmd
+    - text: Enseñanza
+      menu:
+      - text: Toda la enseñanza
+        href: contenidos/ensenanza/index.qmd
+      - text: Errores posibles
+        href: "contenidos/ensenanza/index.qmd#errores-posibles"
+      - text: Resolución de problemas
+        href: "contenidos/ensenanza/index.qmd#resolucion-de-problemas"
+      - text: Diseño y selección de tareas
+        href: "contenidos/ensenanza/index.qmd#diseno-y-seleccion-de-tareas"
     - text: Sobre MGP
       href: acerca.qmd
   page-footer:
@@ -91,6 +103,8 @@ format:
     - assets/tablero.css
     - assets/barra.css
     - assets/curriculo.css
+    - assets/portadas.css
+    - assets/inicio.css
     title-block-banner: "#14181f"
     title-block-banner-color: "#ffffff"
     toc: true

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 100" width="620" height="100" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+  <!-- El entero n está en x = 310 + 50n. -->
+  <g stroke="#14181f" stroke-width="2" fill="none">
+    <path d="M20 45H600M30 38L20 45L30 52M590 38L600 45L590 52"/>
+    <path d="M60 37V53M110 37V53M160 37V53M210 37V53M260 37V53M310 33V57M360 37V53M410 37V53M460 37V53M510 37V53M560 37V53"/>
+  </g>
+  <g fill="#1d4ed8">
+    <circle cx="110" cy="45" r="7"/>
+    <circle cx="260" cy="45" r="7"/>
+    <circle cx="310" cy="45" r="7"/>
+    <circle cx="460" cy="45" r="7"/>
+  </g>
+  <g fill="#14181f">
+    <text x="60" y="82">−5</text>
+    <text x="110" y="82" font-weight="bold">−4</text>
+    <text x="160" y="82">−3</text>
+    <text x="210" y="82">−2</text>
+    <text x="260" y="82" font-weight="bold">−1</text>
+    <text x="310" y="82" font-weight="bold">0</text>
+    <text x="360" y="82">1</text>
+    <text x="410" y="82">2</text>
+    <text x="460" y="82" font-weight="bold">3</text>
+    <text x="510" y="82">4</text>
+    <text x="560" y="82">5</text>
+  </g>
+</svg>

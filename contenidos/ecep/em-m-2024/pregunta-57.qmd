@@ -1,0 +1,76 @@
+---
+title: "Pregunta 57 · ECEP Matemática 2024"
+description: "Probabilidad condicional · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00N4 tag="00N4" type="pregunta" title="Pregunta 57 · ECEP Matemática 2024"}
+## Pregunta 57
+
+Un grupo de médicos ha aplicado un nuevo tratamiento a una serie de pacientes, en el cual obtuvieron los siguientes resultados indicados en la tabla:
+
+| | Curados | No curados | Total |
+|:---|---:|---:|---:|
+| Tratamiento nuevo | 60 | 21 | 81 |
+| Tratamiento antiguo | 43 | 36 | 79 |
+| Total | 103 | 57 | 160 |
+
+Si se aplica el nuevo tratamiento, ¿cuál es la probabilidad de que un nuevo paciente escogido al azar se haya curado?
+
+::: {.answer-options}
+1. $\frac6{16}$
+1. $\frac{20}{27}$
+1. $\frac{43}{79}$
+1. $\frac{243}{1280}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+La condición fija el tratamiento nuevo. De los 81 pacientes que lo recibieron se curaron 60. La frecuencia condicional estimada es $60/81=20/27$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Entre quienes recibieron el tratamiento nuevo, $21/81$ no se curaron. Por complemento, $1-21/81=60/81$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Usa los 160 pacientes como referencia y obtiene la frecuencia conjunta $60/160$.
+
+- **C:** Calcula la proporción correspondiente al tratamiento antiguo.
+
+- **D:** Multiplica $81/160$ por $60/160$, aplicando dos veces una ponderación sobre la muestra completa.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Probabilidad condicional.
+- **Habilidad principal:** Elegir la población de referencia.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** D.
+- **Lectura relacionada:** [Combinatoria y probabilidad](../../libro/probabilidad/combinatoria-probabilidad.qmd).
+
+D puede atraer a quien aplica una regla de multiplicación a cualquier problema que incluya dos eventos.
+
+¿Qué fila queda una vez conocida la intervención?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 57, p. 41 del cuadernillo. Clave de la hoja EM-M, celda B58. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 56](pregunta-56.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 58 →](pregunta-58.qmd){.question-next}
+:::

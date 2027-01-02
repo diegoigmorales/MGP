@@ -15,13 +15,20 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '9'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Este capítulo fundamenta el paso de calcular casos particulares a describir relaciones generales. Está dirigido al profesor que necesita recuperar significados y justificar transformaciones de expresiones, con atención a estructura, dominio y representaciones. Presenta definiciones, propiedades y ejemplos, sin demostraciones ni series de ejercicios.
 
-## Pensamiento algebraico y generalización
+## Del patrón a la expresión
+
+[]{#pensamiento-algebraico-y-generalización}El álgebra empieza antes que las letras: cuando alguien nota que algo ocurre siempre y quiere explicar por qué. Esta sección va de esa observación a la expresión escrita. Le sirve al profesor para dar sentido a cada letra antes de pedir que se opere con ella.
+
+### Pensamiento algebraico
+
+Un cálculo responde por un caso. Una relación general responde por todos a la vez.
 
 :::: {.knowledge-object #tag-0003 tag="0003" type="definicion" title="Pensamiento algebraico"}
 ::: {#def-0003 .theorem-style-definition data-environment-tag="0003"}
@@ -43,11 +50,15 @@ No se reduce a usar letras: comparar métodos aritméticos o explicar una regula
 :::
 ::::
 
+**Explicar sin letras.** La suma de tres enteros consecutivos es el triple del número central: $7+8+9=24=3\cdot8$. Basta quitar uno al mayor y dárselo al menor para tener tres números iguales. Con letras, la misma idea se escribe $(n-1)+n+(n+1)=3n$.
+
+### Generalización de patrones
+
+¿Cómo se pasa de unos pocos casos a una regla? Mirando cómo se construyen, no solo cuánto valen.
+
 :::: {.knowledge-object #tag-0005 tag="0005" type="proceso" title="Generalización de patrones" requiere="0003"}
 ::: {#concept-0005 .editorial-text}
 []{#def-0005}
-
-### Generalización de patrones
 
 Generalizar es formular una relación que abarca una familia de casos y precisar su ámbito de validez. Observar unos pocos términos permite conjeturar, pero no determina una única regla ni justifica que continúe. Una generalización estructural identifica qué permanece y qué cambia en la construcción; debe distinguirse de una extrapolación basada solo en valores.
 :::
@@ -63,7 +74,18 @@ Generalizar es formular una relación que abarca una familia de casos y precisar
 :::
 ::::
 
-## Variables, expresiones y evaluación
+**Dos maneras de contar.** Con palitos se forma una fila de cuadrados pegados.
+
+- El primer cuadrado usa cuatro palitos y cada uno de los siguientes, tres: $4+3(n-1)$.
+- También se puede poner un palito inicial y agregar tres por cuadrado: $1+3n$.
+
+Las dos expresiones son iguales, porque $4+3n-3=3n+1$. Cada una cuenta una manera distinta de mirar la figura.
+
+**Error posible.** Duplicar el resultado cuando se duplica la posición. Diez cuadrados usan $31$ palitos; veinte usan $61$, no $62$.
+
+### Variable, incógnita, parámetro e indeterminada
+
+[]{#variables-expresiones-y-evaluación}La letra de $3n+1$ recorre todas las posiciones. En otros problemas, una letra cumple un papel diferente.
 
 :::: {.knowledge-object #tag-0007 tag="0007" type="definicion" title="Variable, incógnita, parámetro e indeterminada" requiere="0003"}
 ::: {#def-0007 .theorem-style-definition data-environment-tag="0007"}
@@ -90,6 +112,12 @@ El papel depende de la situación. Dos letras diferentes no necesariamente tiene
 :::
 ::::
 
+**Error posible.** Usar la letra como abreviatura de un objeto. Si hay seis estudiantes por cada profesor, $E=6P$, donde $E$ y $P$ son *cantidades* de personas. Escribir $6E=P$ sigue el orden de la frase, pero diría que hay más profesores. Con $P=2$ se ve la diferencia: debe haber $12$ estudiantes.
+
+### Expresión algebraica y estructura
+
+Una expresión no se lee de izquierda a derecha como una frase. Se busca primero la operación que la gobierna.
+
 :::: {.knowledge-object #tag-0009 tag="0009" type="definicion" title="Expresión algebraica y estructura" requiere="0007"}
 ::: {#def-0009 .theorem-style-definition data-environment-tag="0009"}
 ## Expresión algebraica y estructura
@@ -110,11 +138,15 @@ No afirma por sí misma una igualdad. Su estructura permite reconocer términos,
 :::
 ::::
 
+**Error posible.** Pensar que $-x$ es siempre negativo. El signo indica el opuesto de $x$: si $x=-5$, entonces $-x=5$.
+
+### Traducción entre lenguaje y expresiones
+
+Reconocer la estructura ayuda a pasar de una frase a una expresión, y también a hacer el camino contrario.
+
 :::: {.knowledge-object #tag-000B tag="000B" type="tecnica" title="Traducción entre lenguaje y expresiones" requiere="0009"}
 ::: {#concept-000B .editorial-text}
 []{#def-000B}
-
-### Traducción entre lenguaje y expresiones
 
 Traducir exige precisar referentes, orden y agrupación. «El doble de la suma» y «la suma del doble» pueden describir operaciones diferentes. Si se modelan cantidades, las unidades ayudan a decidir si una suma o un producto tiene sentido. Una expresión no se elige por palabras clave aisladas, sino por las relaciones del contexto.
 :::
@@ -130,11 +162,20 @@ Traducir exige precisar referentes, orden y agrupación. «El doble de la suma»
 :::
 ::::
 
+**De la expresión a la frase.** Conviene pedir también la traducción inversa:
+
+- $3(x-2)$: el triple de la diferencia entre un número y dos;
+- $3x-2$: el triple de un número, disminuido en dos.
+
+**Error posible.** Copiar el orden de las palabras. «Cinco menos que un número» es $x-5$, no $5-x$.
+
+### Evaluación y dominio de una expresión
+
+Al reemplazar la letra por un número, la expresión toma un valor, siempre que la operación se pueda hacer.
+
 :::: {.knowledge-object #tag-000D tag="000D" type="tecnica" title="Evaluación y dominio de una expresión" requiere="0009,004N,0051"}
 ::: {#concept-000D .editorial-text}
 []{#def-000D}
-
-### Evaluación y dominio de una expresión
 
 Evaluar consiste en sustituir valores admisibles y ejecutar las operaciones. El **dominio de evaluación** reúne las asignaciones para las que todas las operaciones están definidas. Los denominadores no pueden ser cero; los radicales pares requieren radicando no negativo; los logaritmos exigen argumento positivo. Sustituir un negativo requiere conservar paréntesis.
 :::
@@ -150,7 +191,17 @@ Evaluar consiste en sustituir valores admisibles y ejecutar las operaciones. El 
 :::
 ::::
 
-## Términos semejantes y operaciones
+**Error posible.** Perder el paréntesis al sustituir. Para $x=-3$, el valor de $x^2$ es $(-3)^2=9$. Si se escribe $-3^2$, se obtiene $-9$, que es el valor de $-x^2$.
+
+**Para cerrar.** Antes de operar con una expresión conviene poder decir qué representa cada letra, cuál es la operación principal y qué valores se admiten.
+
+## Operaciones con polinomios
+
+[]{#términos-semejantes-y-operaciones}Sumar, restar y multiplicar polinomios se apoya en una sola propiedad: la distributividad. La sección muestra cómo de ella salen la reducción de términos, el cambio de signos y el producto. Así el profesor puede volver a una razón común cuando una regla se olvida.
+
+### Monomios, coeficientes y grado
+
+Primero se ponen nombres a las piezas.
 
 :::: {.knowledge-object #tag-000F tag="000F" type="definicion" title="Monomios, coeficientes y grado" requiere="0009"}
 ::: {#def-000F .theorem-style-definition data-environment-tag="000F"}
@@ -177,11 +228,22 @@ Aquí no se asigna grado al polinomio cero.
 :::
 ::::
 
+**¿Es un polinomio?** Se miran los exponentes de la variable, no los coeficientes:
+
+| Expresión | ¿Polinomio en $x$? | Razón |
+|:---:|:---:|:---|
+| $3x^2-\sqrt2\,x$ | Sí | La raíz afecta al coeficiente, no a la variable |
+| $2/x+1$ | No | La variable tiene exponente $-1$ |
+| $\sqrt x+4$ | No | La variable tiene exponente $1/2$ |
+| $5$ | Sí | Es un polinomio constante, de grado $0$ |
+
+### Reducción de términos semejantes
+
+Solo se pueden juntar las piezas de la misma clase.
+
 :::: {.knowledge-object #tag-000H tag="000H" type="tecnica" title="Reducción de términos semejantes" requiere="000F"}
 ::: {#concept-000H .editorial-text}
 []{#def-000H}
-
-### Reducción de términos semejantes
 
 Dos términos son semejantes cuando tienen la misma parte literal, incluidos los exponentes de cada variable. Se suman sus coeficientes por distributividad:
 $$au+bu=(a+b)u.$$
@@ -198,6 +260,14 @@ No se combinan como un único monomio términos con partes literales diferentes.
 (c) $2x+3x^2-x=x+3x^2$; los términos de grados diferentes permanecen separados.
 :::
 ::::
+
+**Un dibujo con áreas.** Para $x>0$, $x^2$ se representa con un cuadrado de lado $x$; $x$, con una barra de $x$ por $1$; y $1$, con un cuadrado pequeño. En $2x^2+3x+1$ hay seis piezas de tres tamaños. Ninguna puede reemplazar a otra.
+
+**Error posible.** Escribir $3x+2=5x$. La igualdad se cumple si $x=1$, y por eso una sola prueba puede engañar. Con $x=2$, los valores son $8$ y $10$.
+
+### Distributividad y eliminación de paréntesis
+
+La misma propiedad que juntó términos permite quitar paréntesis.
 
 :::: {.knowledge-object #tag-000J tag="000J" type="propiedad" title="Distributividad y eliminación de paréntesis" requiere="0009,000H"}
 ::: {#prp-000J .theorem-style-plain data-environment-tag="000J"}
@@ -231,11 +301,15 @@ El factor debe multiplicar cada término. Un signo menos delante de un paréntes
 :::
 ::::
 
+**Error posible.** Cambiar solo el primer signo: $-(x-4)=-x-4$. Con $x=1$, el lado izquierdo vale $3$ y el derecho, $-5$. Lo correcto es $-x+4$.
+
+### Suma y producto de polinomios
+
+Cuando los dos factores tienen varios términos, la distributividad se aplica más de una vez.
+
 :::: {.knowledge-object #tag-000L tag="000L" type="tecnica" title="Suma y producto de polinomios" requiere="000F,000J"}
 ::: {#concept-000L .editorial-text}
 []{#def-000L}
-
-### Suma y producto de polinomios
 
 Para sumar se agrupan términos semejantes; para multiplicar se distribuye cada término de un factor por cada término del otro y se reduce. Si los polinomios reales $P,Q$ son no nulos, el grado del producto es la suma de sus grados. En una suma puede bajar el grado por cancelación de coeficientes principales.
 :::
@@ -251,7 +325,24 @@ Para sumar se agrupan términos semejantes; para multiplicar se distribuye cada 
 :::
 ::::
 
-## Igualdad, equivalencia e identidades
+**Un producto ordenado en una tabla.** Para $(x+2)(x^2-3x+1)$ se multiplica cada fila por cada columna:
+
+|  | $x^2$ | $-3x$ | $1$ |
+|:---:|:---:|:---:|:---:|
+| $x$ | $x^3$ | $-3x^2$ | $x$ |
+| $2$ | $2x^2$ | $-6x$ | $2$ |
+
+Al reducir queda $x^3-x^2-5x+2$. Con $x=1$ se controla el resultado: $3\cdot(-1)=-3$ y $1-1-5+2=-3$.
+
+**Para cerrar.** Probar con un número no demuestra que el desarrollo sea correcto, pero detecta muchos errores. Es mejor no usar $0$ ni $1$ como única prueba.
+
+## Igualdad, equivalencia e identidad
+
+[]{#igualdad-equivalencia-e-identidades}El signo igual aparece en cálculos, en identidades y en ecuaciones, y no siempre se lee de la misma manera. Distinguir esos usos evita errores que después parecen de procedimiento. Esta sección prepara el paso a las ecuaciones.
+
+### Igualdad como relación
+
+Conviene leer el signo como «vale lo mismo que» y no como «da».
 
 :::: {.knowledge-object #tag-000N tag="000N" type="definicion" title="Igualdad como relación" requiere="0009"}
 ::: {#def-000N .theorem-style-definition data-environment-tag="000N"}
@@ -272,6 +363,12 @@ La igualdad real es reflexiva, simétrica y transitiva. No es una instrucción q
 (c) La cadena $(2+3)\cdot2=5\cdot2=10$ es válida porque cada expresión tiene el mismo valor.
 :::
 ::::
+
+**Error posible.** Encadenar operaciones a medida que se hacen: $3\cdot4=12+5=17$. Leída completa, la línea afirma que $12$ es igual a $17$. Se corrige escribiendo toda la expresión desde el principio: $3\cdot4+5=12+5=17$.
+
+### Expresiones equivalentes y dominio
+
+Dos expresiones pueden verse distintas y valer lo mismo para cada número admitido.
 
 :::: {.knowledge-object #tag-000P tag="000P" type="definicion" title="Expresiones equivalentes y dominio" requiere="000D,000N"}
 ::: {#def-000P .theorem-style-definition data-environment-tag="000P"}
@@ -294,6 +391,12 @@ La transformación debe conservar o registrar las restricciones originales. Coin
 :::
 ::::
 
+**Probar y justificar.** Las expresiones $x^2$ y $2x$ coinciden para $x=0$ y para $x=2$. Con $x=3$ valen $9$ y $6$. Un solo caso distinto basta para descartar la equivalencia; para asegurarla hace falta una propiedad general.
+
+### Identidad y ecuación
+
+Queda por decidir qué se hace con una igualdad: justificar que siempre se cumple o buscar cuándo se cumple.
+
 :::: {.knowledge-object #tag-000R tag="000R" type="definicion" title="Identidad y ecuación" requiere="000N,000P"}
 ::: {#def-000R .theorem-style-definition data-environment-tag="000R"}
 ## Identidad y ecuación
@@ -315,7 +418,17 @@ La misma escritura puede interpretarse según el propósito y el dominio. Una id
 :::
 ::::
 
-## Productos notables
+**El dominio cambia la respuesta.** Si solo se admiten números no negativos, $|x|=x$ es una identidad. Si se admiten todos los reales, es una ecuación cuyas soluciones son los $x\ge0$.
+
+**Para cerrar.** Frente a una igualdad se puede preguntar: ¿se cumple siempre, a veces o nunca? La respuesta necesita un dominio.
+
+## Productos notables y factorización
+
+[]{#productos-notables}Multiplicar y factorizar son el mismo camino recorrido en sentidos opuestos. Por eso van juntos: la identidad que ahorra un desarrollo es la que después permite reconocer los factores. El objetivo no es sumar fórmulas, sino ver la estructura que las produce.
+
+### Cuadrado de un binomio
+
+De las identidades, esta es la que más se usa y también la que más se escribe incompleta.
 
 :::: {.knowledge-object #tag-000T tag="000T" type="propiedad" title="Cuadrado de un binomio" requiere="000L,000R"}
 ::: {#prp-000T .theorem-style-plain data-environment-tag="000T"}
@@ -349,6 +462,14 @@ El término mixto surge de dos productos iguales y su signo depende del binomio.
 :::
 ::::
 
+**Verlo en un cuadrado.** Un cuadrado de lado $12=10+2$ se corta en cuatro partes: una de $10\cdot10$, dos de $10\cdot2$ y una de $2\cdot2$. Sus áreas suman $100+20+20+4=144$.
+
+**Error posible.** Olvidar los dos rectángulos y escribir $(a+b)^2=a^2+b^2$. Con $a=3$ y $b=4$ resulta $49$ a un lado y $25$ al otro.
+
+### Suma por diferencia y binomios con término común
+
+Si los binomios no son iguales, los términos mixtos pueden cancelarse o juntarse.
+
 :::: {.knowledge-object #tag-000V tag="000V" type="propiedad" title="Suma por diferencia y binomios con término común" requiere="000L,000R"}
 ::: {#prp-000V .theorem-style-plain data-environment-tag="000V"}
 ## Suma por diferencia y binomios con término común
@@ -380,6 +501,18 @@ La primera cancela los términos mixtos y la segunda los agrupa. Reconocer la es
 (c) $48\cdot52=(50-2)(50+2)=2500-4=2496$.
 :::
 ::::
+
+**¿Qué rectángulo es más grande?** Con un perímetro de $40\,\mathrm{cm}$, los lados pueden escribirse $10+d$ y $10-d$, con $0\le d<10$. El área es
+
+$$
+(10+d)(10-d)=100-d^2.
+$$
+
+Mientras mayor es $d$, menor es el área. El cuadrado, con $d=0$, tiene la mayor. Un rectángulo de $13$ por $7$ alcanza solo $91\,\mathrm{cm^2}$.
+
+### Cubo de binomios y suma o diferencia de cubos
+
+Al multiplicar una vez más aparecen cuatro términos y un nuevo patrón de signos.
 
 :::: {.knowledge-object #tag-000X tag="000X" type="propiedad" title="Cubo de binomios y suma o diferencia de cubos" requiere="000L,000R"}
 ::: {#prp-000X .theorem-style-plain data-environment-tag="000X"}
@@ -425,13 +558,15 @@ Los signos de los factores no se obtienen trasladando sin más la regla de cuadr
 :::
 ::::
 
-## Factorización y transformaciones
+**Error posible.** Confundir el cubo de una suma con la suma de dos cubos. Con $x=1$, $(x+2)^3=27$ y $x^3+8=9$. El desarrollo completo es $x^3+6x^2+12x+8$.
+
+### Factor común y agrupación
+
+[]{#factorización-y-transformaciones}Ahora se recorre el camino inverso: se parte de una suma y se busca el producto.
 
 :::: {.knowledge-object #tag-000Z tag="000Z" type="tecnica" title="Factor común y agrupación" requiere="000J"}
 ::: {#concept-000Z .editorial-text}
 []{#def-000Z}
-
-### Factor común y agrupación
 
 Factorizar es expresar una suma o diferencia como producto. El factor común puede ser numérico, monomial o una expresión. La agrupación reorganiza términos para hacer aparecer un factor común compartido. El control consiste en volver a expandir; si no se obtiene la expresión inicial, la factorización es incorrecta.
 :::
@@ -447,11 +582,15 @@ Factorizar es expresar una suma o diferencia como producto. El factor común pue
 :::
 ::::
 
+**Error posible.** Hacer desaparecer un término completo: $6x^2+3x=3x(2x)$. Al sacar $3x$ del segundo término queda un $1$, no un espacio vacío: $3x(2x+1)$.
+
+### Factorización mediante identidades
+
+Cuando no hay un factor común a la vista, se buscan las identidades anteriores leídas de derecha a izquierda.
+
 :::: {.knowledge-object #tag-0011 tag="0011" type="tecnica" title="Factorización mediante identidades" requiere="000T,000V,000X,000Z"}
 ::: {#concept-0011 .editorial-text}
 []{#def-0011}
-
-### Factorización mediante identidades
 
 Se reconocen diferencias de cuadrados, trinomios cuadrados perfectos y sumas o diferencias de cubos. Para un trinomio $x^2+sx+p$, buscar $u,v$ tales que $u+v=s$ y $uv=p$ produce $(x+u)(x+v)$. Que no se encuentren factores enteros no significa que no existan factores reales. La respuesta depende del conjunto de coeficientes permitido.
 :::
@@ -467,11 +606,23 @@ Se reconocen diferencias de cuadrados, trinomios cuadrados perfectos y sumas o d
 :::
 ::::
 
+**Un orden para buscar.**
+
+1. Sacar el factor común.
+2. Mirar si lo que queda coincide con una identidad.
+3. Revisar si algún factor todavía se puede descomponer.
+
+En $2x^3-18x$ se usan los tres pasos: $2x(x^2-9)=2x(x-3)(x+3)$.
+
+**Error posible.** Escribir $x^2+9=(x+3)^2$. Falta el término $6x$. Además, $x^2+9$ no tiene factores lineales reales, porque nunca vale cero.
+
+### Completar el cuadrado
+
+Si el trinomio no es un cuadrado perfecto, se puede averiguar cuánto le falta.
+
 :::: {.knowledge-object #tag-0013 tag="0013" type="tecnica" title="Completar el cuadrado" requiere="000T"}
 ::: {#concept-0013 .editorial-text}
 []{#def-0013}
-
-### Completar el cuadrado
 
 Completar el cuadrado expresa una cuadrática como un cuadrado más una constante. Para $a\ne0$:
 $$ax^2+bx+c=a\left(x+\frac{b}{2a}\right)^2+c-\frac{b^2}{4a}.$$
@@ -488,6 +639,24 @@ La identidad conecta expansión, ecuaciones cuadráticas y forma de vértice. No
 (c) $2x^2-8x+1=2(x-2)^2-7$, extrayendo primero el coeficiente $2$.
 :::
 ::::
+
+**Paso a paso.** En $x^2+10x+7$, la mitad de $10$ es $5$ y su cuadrado, $25$. Se suma y se resta ese número para no cambiar el valor:
+
+$$
+x^2+10x+25-25+7=(x+5)^2-18.
+$$
+
+**Error posible.** Sumar $25$ y olvidar restarlo. La nueva expresión sería un cuadrado perfecto, pero ya no equivaldría a la inicial.
+
+**Para cerrar.** Toda factorización se comprueba multiplicando. Ese control no depende de haber elegido la misma técnica que otra persona.
+
+## Fracciones algebraicas
+
+Las fracciones con letras siguen las reglas de las fracciones numéricas, con una exigencia adicional: el denominador puede anularse para algunos valores. La sección muestra cómo registrar esos valores y conservarlos mientras se simplifica. Es la base para resolver ecuaciones racionales sin aceptar respuestas imposibles.
+
+### Definición y valores excluidos
+
+Lo primero es preguntar cuándo el denominador vale cero.
 
 :::: {.knowledge-object #tag-0015 tag="0015" type="definicion" title="Fracciones algebraicas" requiere="000D,000Z"}
 ::: {#def-0015 .theorem-style-definition data-environment-tag="0015"}
@@ -509,11 +678,17 @@ Numerador y denominador son expresiones completas: un término de una suma no es
 :::
 ::::
 
+**No siempre hay exclusiones.** La fracción $1/(x^2+1)$ está definida para todo real, porque $x^2+1\ge1$.
+
+**Error posible.** Excluir también los ceros del numerador. En $(x-3)/(x+1)$, el valor $x=3$ se admite y da $0/4=0$. Solo se excluye $x=-1$.
+
+### Simplificación y operaciones con fracciones algebraicas
+
+Con las restricciones anotadas ya se puede factorizar, simplificar y operar.
+
 :::: {.knowledge-object #tag-0017 tag="0017" type="tecnica" title="Simplificación y operaciones con fracciones algebraicas" requiere="000P,0015"}
 ::: {#concept-0017 .editorial-text}
 []{#def-0017}
-
-### Simplificación y operaciones con fracciones algebraicas
 
 Solo se cancelan factores comunes no nulos. La suma requiere denominador común:
 $$\frac AB+\frac CD=\frac{AD+BC}{BD},\qquad B,D\ne0.$$
@@ -530,6 +705,18 @@ Multiplicar combina factores; dividir por $C/D$ requiere además $C\ne0$. Toda e
 (c) $((x^2-1)/x)\div((x+1)/2)=2(x-1)/x$, con $x\ne0,-1$; se exige que el divisor sea no nulo.
 :::
 ::::
+
+**El denominador más pequeño.** Para sumar $\frac1{2x}+\frac1{3x}$, con $x\ne0$, basta el denominador $6x$:
+
+$$
+\frac{3}{6x}+\frac{2}{6x}=\frac{5}{6x}.
+$$
+
+Multiplicar los denominadores también sirve, pero deja $\frac{5x}{6x^2}$, que todavía hay que simplificar.
+
+**Error posible.** Cancelar un término: $\frac{x+6}{6}=x$. Con $x=6$, la fracción vale $2$. El $6$ no es factor de todo el numerador; la escritura correcta es $\frac x6+1$.
+
+**Para cerrar.** Se factoriza, se anotan los valores excluidos y solo entonces se cancela. En ese orden, las restricciones no se pierden.
 
 ## Conexiones y procedencia
 

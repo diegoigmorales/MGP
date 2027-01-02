@@ -1,0 +1,70 @@
+---
+title: "Pregunta 16 · ECEP Matemática 2024"
+description: "Números reales · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LZ tag="00LZ" type="pregunta" title="Pregunta 16 · ECEP Matemática 2024"}
+## Pregunta 16
+
+En segundo medio, una docente trabajará el siguiente Objetivo de Aprendizaje: “Realizar cálculos y estimaciones que involucren operaciones con números reales”.
+
+¿Cuáles son los indicadores de evaluación adecuados para considerar en la planificación?
+
+::: {.answer-options}
+1. Estiman y aproximan números irracionales, reconocen que los números irracionales no pueden escribirse como un cociente entre números enteros, operan con números racionales e irracionales, utilizan la descomposición de raíces y propiedades de las raíces.
+1. Resuelven problemas que involucren raíces en diferentes contextos, determinan la existencia de las raíces de manera concreta, pictórica y simbólica, representan números irracionales como puntos sobre la recta real, operan números racionales.
+1. Relacionan y caracterizan las raíces por medio de potencias de exponente racional, derivan y determinan propiedades relativas a multiplicaciones y divisiones con raíces, resuelven problemas que involucran raíces y números racionales.
+1. Establecen relaciones entre potencias, raíces y logaritmos, comparan representaciones de potencias con exponente racional, con raíces enésimas, y las representan en la recta numérica, resuelven problemas rutinarios y no rutinarios que involucran logaritmos.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+El objetivo exige estimar y operar con reales. A incluye aproximación de irracionales, cálculo con racionales e irracionales y propiedades para simplificar raíces.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Comparar $\sqrt8+\sqrt2=3\sqrt2$ con la estimación entre $4.2$ y $4.5$ obtenida de $1.4<\sqrt2<1.5$. Así se evalúan ambos verbos.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Representa irracionales pero explicita operaciones solo con racionales.
+
+- **C:** Trabaja propiedades de radicales sin evaluar directamente estimaciones.
+
+- **D:** Traslada el foco hacia problemas de logaritmos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Números reales.
+- **Habilidad principal:** Vincular cada indicador con el objetivo.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** C.
+- **Lectura relacionada:** [Números reales](../../libro/numeros/numeros-reales.qmd).
+
+C describe trabajo algebraico pertinente. La ausencia de estimación se detecta al revisar los dos verbos del objetivo.
+
+¿Qué tarea exige estimar además de simplificar?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 16, p. 15 del cuadernillo. Clave de la hoja EM-M, celda B17. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 15](pregunta-15.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 17 →](pregunta-17.qmd){.question-next}
+:::

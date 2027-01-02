@@ -1,0 +1,71 @@
+---
+title: "Pregunta 46 · ECEP Matemática 2024"
+description: "Volúmenes de revolución · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MT tag="00MT" type="pregunta" title="Pregunta 46 · ECEP Matemática 2024"}
+## Pregunta 46
+
+En la figura se observa un triángulo rectángulo en el plano cartesiano, cuyos vértices son los puntos $A(0,0)$, $B(-3,0)$ y $C(0,-4)$, y la región $R$ triangular achurada. Si el volumen del sólido generado al hacer rotar la región $R$ en torno al eje $X$ se denota por $V_x(S)$ y al hacerlo rotar en torno al eje $Y$ por $V_y(S)$.
+
+![Triángulo ABC sombreado entre los semiejes negativos](figuras/46.png){width=300px fig-alt="Triángulo ABC sombreado entre los semiejes negativos" fig-align="center"}
+
+¿Cuál de las siguientes opciones corresponde a la razón $V_x(S):V_y(S)$?
+
+::: {.answer-options}
+1. $1:1$
+1. $4:3$
+1. $3:4$
+1. $9:16$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+Al girar alrededor de X, el radio es 4 y la altura 3. Así $V_x=\pi 4^2\cdot3/3=16\pi$. Al girar alrededor de Y, el radio es 3 y la altura 4. Así $V_y=12\pi$. El cociente es $4/3$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Cancelar los factores comunes en $\frac{4^2\cdot3}{3^2\cdot4}$. Como radio y altura intercambian papeles, queda la razón de los radios.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Supone que la misma región plana siempre barre el mismo volumen.
+
+- **C:** Invierte los sólidos en la comparación.
+
+- **D:** Compara solo los cuadrados de los catetos en orden inverso e ignora las alturas.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría y vectores.
+- **Contenido:** Volúmenes de revolución.
+- **Habilidad principal:** Visualizar la rotación.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** C.
+
+C muestra que se reconocen los dos tamaños relevantes, pero quizá se invierte el papel del radio y la altura.
+
+¿Qué cateto queda inmóvil en cada giro?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 46, p. 33 del cuadernillo. Clave de la hoja EM-M, celda B47. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 45](pregunta-45.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 47 →](pregunta-47.qmd){.question-next}
+:::

@@ -1,0 +1,78 @@
+---
+title: "Pregunta 7 · ECEP Matemática 2024"
+description: "Planificación de una clase de función cuadrática · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LQ tag="00LQ" type="pregunta" title="Pregunta 7 · ECEP Matemática 2024"}
+## Pregunta 7
+
+Un docente está planificando una clase para segundo medio, la cual tiene por Objetivo de Aprendizaje: “Reconocer la función cuadrática $f(x)=ax^2+bx+c$ ($a\ne 0$) en situaciones de la vida diaria y otras asignaturas”.
+
+¿Qué conceptos previos, actividades y habilidades matemáticas debe considerar el docente al momento de preparar las clases para el objetivo mencionado?
+
+::: {.answer-options}
+1. Conceptos previos: ecuación de segundo grado, plano cartesiano y gráfica de la función cuadrática.   
+   Actividades: completar tablas, respectiva gráfica (manual y/o software matemático).   
+   Habilidad matemática: usar modelos, utilizando un lenguaje funcional para resolver problemas cotidianos y para representar patrones y fenómenos de la ciencia y la realidad.
+1. Conceptos previos: ecuación de segundo grado, plano cartesiano y gráfica de la función cuadrática.   
+   Actividades: resolución de problemas que involucran ecuaciones, su posterior gráfica (manual y/o software matemático).   
+   Habilidad matemática: seleccionar modelos e identificar cuándo dos variables dependen cuadrática o inversamente en un intervalo de valores.
+1. Conceptos previos: representación gráfica de una función, ecuación de primer grado y segundo grado.   
+   Actividades: resolución de problemas algebraicamente, su posterior gráfica (manual y/o software matemático).   
+   Habilidad matemática: modelar situaciones de cambio cuadrático contextualizadas y de las ciencias por medio de la función cuadrática.
+1. Conceptos previos: función lineal y afín, representación gráfica de cónicas, ecuación de primer grado.   
+   Actividades: resolución de problemas mediante ecuaciones cuadráticas, su posterior gráfica (manual y/o software matemático).   
+   Habilidad matemática: representar en tablas y gráficos de manera manual y/o con software educativo.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+La meta es reconocer cambios cuadráticos en contextos. C enlaza representaciones previas con resolución algebraica, gráfica y modelación de un fenómeno contextualizado.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Proponer un rectángulo de perímetro 20. Su área $A(x)=x(10-x)$ permite enlazar el contexto, la expresión y la parábola y discutir qué valores de $x$ tienen sentido.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Incluye la propia gráfica cuadrática como requisito y se centra en completar tablas.
+
+- **B:** Distinguir dependencia inversa excede el foco y presupone conocer la gráfica buscada.
+
+- **D:** Exige cónicas y privilegia la representación sobre la interpretación contextual.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Planificación de una clase de función cuadrática.
+- **Habilidad principal:** Alinear la actividad con la habilidad.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Funciones](../../libro/algebra/funciones.qmd).
+
+B y C proponen resolver y graficar. El criterio que las separa es la modelación del contexto.
+
+¿Cómo reconocerían una dependencia cuadrática fuera de una tabla?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 7, p. 6 del cuadernillo. Clave de la hoja EM-M, celda B8. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 6](pregunta-06.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 8 →](pregunta-08.qmd){.question-next}
+:::

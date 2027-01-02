@@ -2,7 +2,8 @@
 
    - PAES: números de las preguntas por eje, con la habilidad destacada.
    - Capítulos: un concepto a la vez, con resumen si está en conceptos.js,
-     y las preguntas que usan el capítulo.
+     y las preguntas que usan el capítulo. Los que llevan
+     "body-classes: mgp-por-tema" muestran una sección completa a la vez.
    - Preguntas: franja del color del eje y "¿Necesitas recordar algo?". */
 (() => {
   "use strict";
@@ -130,8 +131,9 @@
 
   // --- Capítulos -----------------------------------------------------------
 
-  /** Resumen de un concepto: idea, fórmula, ejemplo con barras y cuidado. */
-  function summaryCard(data) {
+  /** Resumen de un concepto: idea, fórmula, ejemplo con barras y cuidado.
+      "level" es el encabezado que corresponde al lugar donde se muestra. */
+  function summaryCard(data, level = "h3") {
     const bars = data.b.map(([text, value, width]) => {
       const fill = el("span");
       fill.style.width = width + "%";
@@ -142,9 +144,9 @@
     return el("div", { class: "mgp-resumen" },
       el("p", {}, data.d),
       el("p", { class: "mgp-formula" }, data.f),
-      el("h3", {}, "Ejemplo"), ...bars,
-      el("h3", {}, "Cuidado"), el("p", {}, data.c),
-      el("h3", { class: "mgp-detalle" }, "En detalle"));
+      el(level, {}, "Ejemplo"), ...bars,
+      el(level, {}, "Cuidado"), el("p", {}, data.c),
+      el(level, { class: "mgp-detalle" }, "En detalle"));
   }
 
   /** Muestra un concepto a la vez, con el índice a la izquierda.
@@ -218,6 +220,126 @@
     window.addEventListener("hashchange", () => openHash(false));
   }
 
+  /** Muestra una sección a la vez, con todas sus subsecciones, en los capítulos
+      con la clase mgp-por-tema. Son secciones los h2 que contienen conceptos, y
+      subsecciones, sus h3 directos. El resto se lee en el capítulo completo.
+      La lista usa enlaces: el historial del navegador funciona sin ayuda. */
+  function startSections(onSelect) {
+    const summaries = window.MGP_CONCEPTOS || {};
+
+    /** Numera el encabezado dentro del capítulo y devuelve su rótulo para la lista. */
+    const label = (node, number) => {
+      const heading = node.querySelector(":scope > h2, :scope > h3");
+      const text = heading.cloneNode(true);
+      text.querySelectorAll(".header-section-number, .anchorjs-link").forEach((extra) => extra.remove());
+      let mark = heading.querySelector(".header-section-number");
+      if (!mark) {
+        mark = el("span", { class: "header-section-number" });
+        heading.prepend(mark, " ");
+      }
+      mark.textContent = number;
+      mark.classList.add("mgp-numero-seccion");
+      return `${number} ${text.textContent.trim()}`;
+    };
+    const anchor = (node, text) => el("a", { href: "#" + encodeURIComponent(node.id) }, text);
+
+    const sections = [...main.querySelectorAll(":scope > section.level2")]
+      .filter((node) => node.querySelector(".knowledge-object"))
+      .map((node, i) => {
+        const item = anchor(node, label(node, `${i + 1}.`));
+        // Plegable: en el celular la lista va antes del texto y no debe taparlo.
+        const parts = el("details", {}, el("summary", {}, "Subsecciones"),
+          el("ol", {}, ...[...node.querySelectorAll(":scope > section.level3")]
+            .map((part, j) => el("li", {}, anchor(part, label(part, `${i + 1}.${j + 1}`))))));
+        const questions = [];
+        node.querySelectorAll('.knowledge-object[id^="tag-"]').forEach((object) => {
+          const summary = summaries[object.id.slice(4)];
+          if (!summary) return;
+          questions.push(...summary.q);
+          object.before(summaryCard(summary, "h4"));
+          object.parentElement.classList.add("mgp-con-resumen");
+        });
+        return { node, item, parts, questions };
+      });
+    if (!sections.length) return;
+
+    document.body.classList.add("mgp-capitulo");
+    const outside = (node) => node.nodeType === 1
+      && node.matches("#title-block-header, .mgp-relacionadas, .page-feedback, .mobile-page-toc, .identifier-control");
+    const column = el("article", { class: "mgp-columna" });
+    column.append(...[...main.childNodes].filter((node) => !outside(node)));
+
+    const complete = el("a", { class: "mgp-completo", href: "#capitulo" }, "Leer el capítulo completo");
+    const panel = el("nav", { class: "mgp-conceptos mgp-secciones", "aria-label": "Secciones del capítulo" },
+      el("ol", {}, ...sections.map(({ item, parts }) => el("li", {}, item, parts))), complete);
+
+    const mark = (node, current) => {
+      if (current) node.setAttribute("aria-current", "true");
+      else node.removeAttribute("aria-current");
+    };
+
+    /** Abre una sección; sin sección, el capítulo completo. */
+    function show(section) {
+      column.classList.toggle("mgp-una-seccion", Boolean(section));
+      sections.forEach((other) => {
+        const open = other === section;
+        other.node.classList.toggle("mgp-abierta", open);
+        other.parts.hidden = !open;
+        mark(other.item, open);
+      });
+      mark(complete, !section);
+      onSelect(section ? section.questions : []);
+    }
+
+    const hashTarget = () => window.location.hash
+      && document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+
+    function scrollToTarget() {
+      const target = hashTarget();
+      if (!target || !column.contains(target)) return;
+      // Un enlace al primer concepto de una subsección parte desde su título.
+      const part = target.closest("section.level3");
+      const first = part && part.querySelector(".knowledge-object") === target;
+      (first ? part : target).scrollIntoView();
+    }
+
+    /** Abre la sección que contiene el destino de la dirección. */
+    function openHash(first) {
+      const target = hashTarget();
+      const inside = Boolean(target) && column.contains(target);
+      const section = inside && sections.find(({ node }) => node.contains(target));
+      if (section) show(section);
+      else if (inside || window.location.hash === "#capitulo") show(null);
+      else if (first || !window.location.hash) show(sections[0]);
+      else return;
+      if (inside) scrollToTarget();
+      else if (!first && column.getBoundingClientRect().top < 0) column.scrollIntoView();
+    }
+
+    const layout = el("div", { class: "mgp-dos-columnas" }, panel, column);
+    const next = [...main.children].find((node) => node.matches(".mgp-relacionadas, .page-feedback"));
+    if (next) next.before(layout);
+    else main.append(layout);
+    // Las subsecciones parten abiertas solo si la lista cabe al lado del texto.
+    const beside = column.offsetLeft > panel.offsetLeft;
+    sections.forEach(({ parts }) => { parts.open = beside; });
+    openHash(true);
+    window.addEventListener("hashchange", () => openHash(false));
+
+    // Las fórmulas cambian de alto al dibujarse: se vuelve al destino, salvo que
+    // la persona ya se haya movido.
+    let moved = false;
+    ["wheel", "touchstart", "pointerdown", "keydown"].forEach((name) => {
+      window.addEventListener(name, () => { moved = true; }, { once: true, passive: true });
+    });
+    const settle = () => {
+      const startup = window.MathJax && window.MathJax.startup;
+      Promise.resolve(startup && startup.promise).then(() => { if (!moved) scrollToTarget(); });
+    };
+    if (document.readyState === "complete") settle();
+    else window.addEventListener("load", settle, { once: true });
+  }
+
   function startChapter(chapter) {
     const title = paintBanner(chapter.e);
     if (title) {
@@ -231,7 +353,8 @@
     }
 
     const tiles = relatedQuestions(chapter);
-    startConcepts((numbers) => {
+    const start = document.body.classList.contains("mgp-por-tema") ? startSections : startConcepts;
+    start((numbers) => {
       tiles.forEach(([q, node]) => {
         node.classList.toggle("mgp-lleno", q.p === "M1 Invierno" && numbers.includes(q.n));
       });

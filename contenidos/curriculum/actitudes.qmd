@@ -1,6 +1,6 @@
 ---
 title: "Actitudes y objetivos transversales"
-description: "Las actitudes que se trabajan en la asignatura y los objetivos comunes a toda la escuela."
+description: "El texto de cada actitud de Matemática y de cada objetivo transversal, de 1.º básico a 4.º medio."
 body-classes: mgp-curriculo
 toc: false
 number-sections: false
@@ -10,64 +10,396 @@ aliases:
 ---
 
 ::: {.mgp-ir}
-[1.º a 6.º básico](#actitudes-basica) [7.º básico a 2.º medio](#actitudes-media) [Por curso](#por-curso) [Objetivos transversales](#transversales)
+**Actitudes:** [1.º a 6.º básico](#actitudes-basica) [7.º básico a 2.º medio](#actitudes-media) [3.º y 4.º medio](#actitudes-siglo-xxi) [Por curso](#por-curso)
+
+**Objetivos transversales:** [1.º a 6.º básico](#transversales) [7.º básico a 2.º medio](#transversales-media)
 :::
+
+**En breve (MGP).** Los objetivos transversales son metas de toda la escuela: se trabajan en todas las asignaturas. Las actitudes de Matemática derivan de ellos y se trabajan junto con los contenidos y las habilidades de la asignatura. En 3.º y 4.º medio les dan continuidad las actitudes para el siglo XXI, que también son comunes a todas las asignaturas.
+
+Lo que va con una línea al costado, bajo el rótulo «Texto oficial», está copiado del documento del Ministerio de Educación. Lo demás es redacción de MGP. Cada fuente indica la página impresa y, entre paréntesis, la del PDF.
 
 ## Actitudes de 1.º a 6.º básico {#actitudes-basica}
 
-> Los Objetivos de Aprendizaje de Matemática promueven un conjunto de actitudes para todo el ciclo básico, que derivan de los Objetivos de Aprendizaje Transversales (OAT). Dada su relevancia para el aprendizaje en el contexto de cada disciplina, estas se deben desarrollar de manera integrada con los conocimientos y las habilidades propios de la asignatura. Las actitudes aquí definidas son Objetivos de Aprendizaje que deben ser promovidos para la formación integral de los estudiantes en la asignatura.
+Son seis y se repiten en los seis cursos.
 
-Son seis:
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
 
-- Manifestar un estilo de trabajo ordenado y metódico.
-- Abordar de manera flexible y creativa la búsqueda de soluciones a problemas.
-- Manifestar curiosidad e interés por el aprendizaje de las matemáticas.
-- Manifestar una actitud positiva frente a sí mismo y sus capacidades.
-- Demostrar una actitud de esfuerzo y perseverancia.
-- Expresar y escuchar ideas de forma respetuosa.
+- [a]{#actitud-basica-a .mgp-letra} Manifestar un estilo de trabajo ordenado y metódico.
+- [b]{#actitud-basica-b .mgp-letra} Abordar de manera flexible y creativa la búsqueda de soluciones a problemas.
+- [c]{#actitud-basica-c .mgp-letra} Manifestar curiosidad e interés por el aprendizaje de las matemáticas.
+- [d]{#actitud-basica-d .mgp-letra} Manifestar una actitud positiva frente a sí mismo y sus capacidades.
+- [e]{#actitud-basica-e .mgp-letra} Demostrar una actitud de esfuerzo y perseverancia.
+- [f]{#actitud-basica-f .mgp-letra} Expresar y escuchar ideas de forma respetuosa.
 
-[Bases de 1.º a 6.º básico, p. 222](fuente:bases-basica#page=222)
+[Bases de 1.º a 6.º básico, p. 220 (PDF, p. 222)](fuente:bases-basica#page=222). Las letras son las de los programas de estudio, por ejemplo el de [1.º básico, p. 43 (PDF, p. 45)](fuente:programa-1#page=45).
+:::
+
+**En breve (MGP).** Las Bases explican que el orden no se opone a la creatividad, que los errores sirven para aprender y que la confianza en las propias capacidades ayuda a preguntar y a participar.
 
 ## Actitudes de 7.º básico a 2.º medio {#actitudes-media}
 
-> Las actitudes a desarrollar en la asignatura de Matemática son las siguientes:
->
-> A. Abordar de manera flexible y creativa la búsqueda de soluciones a problemas de la vida diaria, de la sociedad en general, o propios de otras asignaturas.
->
-> B. Demostrar curiosidad e interés por resolver desafíos matemáticos, con confianza en las propias capacidades, incluso cuando no se consigue un resultado inmediato.
->
-> C. Demostrar interés, esfuerzo, perseverancia y rigor en la resolución de problemas y la búsqueda de nuevas soluciones para problemas reales.
->
-> D. Trabajar en equipo en forma responsable y proactiva, ayudando a los otros, considerando y respetando los aportes de todos, y manifestando disposición a entender sus argumentos en las soluciones de los problemas.
->
-> E. Mostrar una actitud crítica al evaluar las evidencias e informaciones matemáticas y valorar el aporte de los datos cuantitativos en la comprensión de la realidad social.
->
-> F. Usar de manera responsable y efectiva las tecnologías de la comunicación en la obtención de información, dando crédito al trabajo de otros y respetando la propiedad y la privacidad de las personas.
+También son seis, con otra redacción y otro orden. Se suman el trabajo en equipo, la mirada crítica frente a los datos y el uso responsable de la tecnología.
 
-[Bases de 7.º básico a 2.º medio, p. 103](fuente:bases-media#page=103)
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
 
-## Objetivos de actitud por curso {#por-curso}
+- [A]{#actitud-media-a .mgp-letra} Abordar de manera flexible y creativa la búsqueda de soluciones a problemas de la vida diaria, de la sociedad en general, o propios de otras asignaturas.
+- [B]{#actitud-media-b .mgp-letra} Demostrar curiosidad e interés por resolver desafíos matemáticos, con confianza en las propias capacidades, incluso cuando no se consigue un resultado inmediato.
+- [C]{#actitud-media-c .mgp-letra} Demostrar interés, esfuerzo, perseverancia y rigor en la resolución de problemas y la búsqueda de nuevas soluciones para problemas reales.
+- [D]{#actitud-media-d .mgp-letra} Trabajar en equipo en forma responsable y proactiva, ayudando a los otros, considerando y respetando los aportes de todos, y manifestando disposición a entender sus argumentos en las soluciones de los problemas.
+- [E]{#actitud-media-e .mgp-letra} Mostrar una actitud crítica al evaluar las evidencias e informaciones matemáticas y valorar el aporte de los datos cuantitativos en la comprensión de la realidad social.
+- [F]{#actitud-media-f .mgp-letra} Usar de manera responsable y efectiva las tecnologías de la comunicación en la obtención de información, dando crédito al trabajo de otros y respetando la propiedad y la privacidad de las personas.
 
-Cada enlace abre la página del programa donde están los objetivos de aprendizaje de actitudes (OAA). En 3.º medio, 4.º medio y los electivos aparecen en la visión global del año.
+[Bases de 7.º básico a 2.º medio, p. 101 (PDF, p. 103)](fuente:bases-media#page=103)
+:::
 
-**Educación básica:** [1.º, p. 45](fuente:programa-1#page=45) · [2.º, p. 45](fuente:programa-2#page=45) · [3.º, p. 46](fuente:programa-3#page=46) · [4.º, p. 46](fuente:programa-4#page=46) · [5.º, p. 46](fuente:programa-5#page=46) · [6.º, p. 45](fuente:programa-6#page=45) · [7.º, p. 55](fuente:programa-7#page=55) · [8.º, p. 56](fuente:programa-8#page=56)
+## Actitudes de 3.º y 4.º medio {#actitudes-siglo-xxi}
 
-**Educación media:** [1.º, p. 60](fuente:programa-9#page=60) · [2.º, p. 58](fuente:programa-10#page=58) · [3.º, p. 32](fuente:programa-11#page=32) · [4.º, p. 32](fuente:programa-12#page=32)
+No son propias de Matemática. El programa las presenta junto con las habilidades para el siglo XXI, en cuatro ámbitos. Son veinte y el documento no las numera. El texto es el mismo en los programas de 3.º y de [4.º medio, pp. 7 a 10 (PDF, pp. 9 a 12)](fuente:programa-12#page=9).
 
-**Formación diferenciada:** [Geometría 3D, p. 32](fuente:programa-geo#page=32) · [Límites, Derivadas e Integrales, p. 32](fuente:programa-limites#page=32) · [Pensamiento Computacional y Programación, p. 32](fuente:programa-computacion#page=32) · [Probabilidades y Estadística Descriptiva e Inferencial, p. 31](fuente:programa-estadistica#page=31)
+### Maneras de pensar {#siglo-xxi-pensar}
 
-## Objetivos de Aprendizaje Transversales {#transversales}
+Habilidades del ámbito: creatividad e innovación, pensamiento crítico y metacognición.
 
-**1.º a 6.º básico**
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
 
-> Los Objetivos de Aprendizaje Transversales establecen metas de carácter comprensivo y general para la educación escolar, referidas al desarrollo personal, intelectual, moral y social de los estudiantes.
+- []{#siglo-xxi-pensar-1 .mgp-oa}Pensar con perseverancia y proactividad para encontrar soluciones innovadoras a los problemas.
+- []{#siglo-xxi-pensar-2 .mgp-oa}Pensar con apertura a distintas perspectivas y contextos, asumiendo riesgos y responsabilidades.
+- []{#siglo-xxi-pensar-3 .mgp-oa}Pensar con conciencia, reconociendo que los errores ofrecen oportunidades para el aprendizaje.
+- []{#siglo-xxi-pensar-4 .mgp-oa}Pensar con flexibilidad para reelaborar las propias ideas, puntos de vista y creencias.
+- []{#siglo-xxi-pensar-5 .mgp-oa}Pensar con reflexión propia y autonomía para gestionar el propio aprendizaje, identificando capacidades, fortalezas y aspectos por mejorar.
+- []{#siglo-xxi-pensar-6 .mgp-oa}Pensar con conciencia de que los aprendizajes se desarrollan a lo largo de la vida y enriquecen la experiencia.
+- []{#siglo-xxi-pensar-7 .mgp-oa}Pensar con apertura hacia otros para valorar la comunicación como una forma de relacionarse con diversas personas y culturas, compartiendo ideas que favorezcan el desarrollo de la vida en sociedad.
 
-Bases de 1.º a 6.º básico, [p. 30](fuente:bases-basica#page=30) · [p. 31](fuente:bases-basica#page=31) · [p. 32](fuente:bases-basica#page=32) · [p. 33](fuente:bases-basica#page=33)
+[Programa de 3.º medio, p. 7 (PDF, p. 9)](fuente:programa-11#page=9)
+:::
 
-**7.º básico a 2.º medio**
+### Maneras de trabajar {#siglo-xxi-trabajar}
 
-La definición es la misma, referida a «las y los estudiantes».
+Habilidades del ámbito: comunicación y colaboración.
 
-Bases de 7.º básico a 2.º medio, [p. 27](fuente:bases-media#page=27) · [p. 28](fuente:bases-media#page=28) · [p. 29](fuente:bases-media#page=29) · [p. 30](fuente:bases-media#page=30)
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#siglo-xxi-trabajar-1 .mgp-oa}Trabajar colaborativamente en la generación, desarrollo y gestión de proyectos y la resolución de problemas, integrando las diferentes ideas y puntos de vista.
+- []{#siglo-xxi-trabajar-2 .mgp-oa}Trabajar con responsabilidad y liderazgo en la realización de las tareas colaborativas y en función del logro de metas comunes.
+- []{#siglo-xxi-trabajar-3 .mgp-oa}Trabajar con empatía y respeto en el contexto de la diversidad, eliminando toda expresión de prejuicio y discriminación.
+- []{#siglo-xxi-trabajar-4 .mgp-oa}Trabajar con autonomía y proactividad en trabajos colaborativos e individuales para llevar a cabo eficazmente proyectos de diversa índole.
+
+[Programa de 3.º medio, p. 8 (PDF, p. 10)](fuente:programa-11#page=10)
+:::
+
+### Herramientas para trabajar {#siglo-xxi-herramientas}
+
+Habilidades del ámbito: alfabetización digital y uso de la información.
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#siglo-xxi-herramientas-1 .mgp-oa}Aprovechar las herramientas disponibles para aprender y resolver problemas.
+- []{#siglo-xxi-herramientas-2 .mgp-oa}Interesarse por las posibilidades que ofrece la tecnología para el desarrollo intelectual, personal y social del individuo.
+- []{#siglo-xxi-herramientas-3 .mgp-oa}Valorar las TIC como una oportunidad para informarse, investigar, socializar, comunicarse y participar como ciudadano.
+- []{#siglo-xxi-herramientas-4 .mgp-oa}Actuar responsablemente al gestionar el tiempo para llevar a cabo eficazmente los proyectos personales, académicos y laborales.
+- []{#siglo-xxi-herramientas-5 .mgp-oa}Actuar de acuerdo con los principios de la ética en el uso de la información y de la tecnología, respetando la propiedad intelectual y la privacidad de las personas.
+
+[Programa de 3.º medio, p. 9 (PDF, p. 11)](fuente:programa-11#page=11)
+:::
+
+### Maneras de vivir en el mundo {#siglo-xxi-vivir}
+
+Habilidades del ámbito: ciudadanía local y global, proyecto de vida y carrera, y responsabilidad personal y social. Al enumerar los ámbitos, el programa llama a este «herramientas para vivir en el mundo»; aquí se usa su título.
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#siglo-xxi-vivir-1 .mgp-oa}Perseverar en torno a metas con miras a la construcción de proyectos de vida y al aporte a la sociedad y al país con autodeterminación, autoconfianza y respeto por sí mismo y por los demás.
+- []{#siglo-xxi-vivir-2 .mgp-oa}Participar asumiendo posturas razonadas en distintos ámbitos: cultural, social, político y medioambiental, entre otros.
+- []{#siglo-xxi-vivir-3 .mgp-oa}Tomar decisiones democráticas, respetando los derechos humanos, la diversidad y la multiculturalidad.
+- []{#siglo-xxi-vivir-4 .mgp-oa}Asumir responsabilidad por las propias acciones y decisiones con conciencia de las implicancias que ellas tienen sobre sí mismo y los otros.
+
+[Programa de 3.º medio, p. 10 (PDF, p. 12)](fuente:programa-11#page=12)
+:::
+
+## Qué actitudes se trabajan en cada curso {#por-curso}
+
+De 1.º básico a 2.º medio, cada curso trabaja las seis actitudes de su tramo. Desde 3.º medio, el programa asigna algunas a cada unidad. Aquí aparecen abreviadas: cada enlace lleva a su texto completo en esta página. Al repetirlas por unidad, los programas cambian a veces alguna palabra, como «autorreflexión» por «reflexión propia».
+
+### 3.º medio {#por-curso-tercero-medio}
+
+- **Unidad 1. El uso de datos estadísticos y de modelos probabilísticos para tomar decisiones:** [asumir responsabilidad por las propias acciones](#siglo-xxi-vivir-4) · [participar con posturas razonadas](#siglo-xxi-vivir-2)
+- **Unidad 2. Predecir acerca de situaciones, utilizando modelos matemáticos:** [pensar con perseverancia](#siglo-xxi-pensar-1) · [valorar las TIC](#siglo-xxi-herramientas-3)
+- **Unidad 3. Relaciones métricas en geometría:** [aprovechar las herramientas](#siglo-xxi-herramientas-1) · [pensar con flexibilidad](#siglo-xxi-pensar-4)
+- **Unidad 4. Necesidad y aplicación de los números complejos:** [trabajar colaborativamente](#siglo-xxi-trabajar-1) · [aprender de los errores](#siglo-xxi-pensar-3)
+
+[Programa de 3.º medio, p. 30 (PDF, p. 32)](fuente:programa-11#page=32)
+
+### 4.º medio {#por-curso-cuarto-medio}
+
+- **Unidad 1. La toma de decisiones en situaciones de incerteza:** [pensar con perseverancia](#siglo-xxi-pensar-1) · [actuar con ética en el uso de la información](#siglo-xxi-herramientas-5)
+- **Unidad 2. La toma de decisiones en situaciones financieras y económicas:** [pensar con flexibilidad](#siglo-xxi-pensar-4) · [asumir responsabilidad por las propias acciones](#siglo-xxi-vivir-4)
+- **Unidad 3. Modelamiento matemático para describir y predecir:** [aprender de los errores](#siglo-xxi-pensar-3) · [gestionar el tiempo](#siglo-xxi-herramientas-4)
+- **Unidad 4. Geometría con coordenadas:** [aprovechar las herramientas](#siglo-xxi-herramientas-1) · [interesarse por la tecnología](#siglo-xxi-herramientas-2)
+
+[Programa de 4.º medio, p. 30 (PDF, p. 32)](fuente:programa-12#page=32)
+
+### Electivos {#por-curso-electivos}
+
+**Límites, Derivadas e Integrales** · [p. 30 (PDF, p. 32)](fuente:programa-limites#page=32)
+
+- **Unidad 1. Funciones:** [pensar con flexibilidad](#siglo-xxi-pensar-4) · [aprender de los errores](#siglo-xxi-pensar-3)
+- **Unidad 2. Límites:** [gestionar el propio aprendizaje](#siglo-xxi-pensar-5) · [pensar con perseverancia](#siglo-xxi-pensar-1)
+- **Unidad 3. Derivadas:** [aprovechar las herramientas](#siglo-xxi-herramientas-1) · [pensar con flexibilidad](#siglo-xxi-pensar-4)
+- **Unidad 4. Integrales:** [trabajar colaborativamente](#siglo-xxi-trabajar-1) · [interesarse por la tecnología](#siglo-xxi-herramientas-2)
+
+**Probabilidades y Estadística Descriptiva e Inferencial** · [p. 29 (PDF, p. 31)](fuente:programa-estadistica#page=31)
+
+- **Unidad 1. ¿Qué dicen los gráficos? Análisis crítico de la información:** [interesarse por la tecnología](#siglo-xxi-herramientas-2)
+- **Unidad 2. Media muestral, dispersión y correlación:** [trabajar colaborativamente](#siglo-xxi-trabajar-1) · [interesarse por la tecnología](#siglo-xxi-herramientas-2)
+- **Unidad 3. Situaciones o fenómenos que se modelan por medio de las distribuciones binomial y normal:** [trabajar con responsabilidad y liderazgo](#siglo-xxi-trabajar-2) · [aprovechar las herramientas](#siglo-xxi-herramientas-1)
+- **Unidad 4. Inferencia estadística:** [trabajar con responsabilidad y liderazgo](#siglo-xxi-trabajar-2) · [aprovechar las herramientas](#siglo-xxi-herramientas-1)
+
+**Pensamiento Computacional y Programación** · [p. 30 (PDF, p. 32)](fuente:programa-computacion#page=32)
+
+- **Unidad 1. La escritura como medio para comunicar y almacenar la información:** [pensar con perseverancia](#siglo-xxi-pensar-1) · [interesarse por la tecnología](#siglo-xxi-herramientas-2) · [aprovechar las herramientas](#siglo-xxi-herramientas-1)
+- **Unidad 2. La resolución de problemas y las máquinas:** [valorar las TIC](#siglo-xxi-herramientas-3) · [pensar con perseverancia](#siglo-xxi-pensar-1) · [aprovechar las herramientas](#siglo-xxi-herramientas-1)
+- **Unidad 3. Ayuda de la computadora en problemas geométricos y estadísticos:** [aprender de los errores](#siglo-xxi-pensar-3) · [interesarse por la tecnología](#siglo-xxi-herramientas-2) · [valorar las TIC](#siglo-xxi-herramientas-3)
+- **Unidad 4. Elaboración de apps para dispositivos electrónicos móviles:** [trabajar colaborativamente](#siglo-xxi-trabajar-1) · [aprender de los errores](#siglo-xxi-pensar-3) · [interesarse por la tecnología](#siglo-xxi-herramientas-2)
+
+**Geometría 3D** · [p. 30 (PDF, p. 32)](fuente:programa-geo#page=32)
+
+- **Unidad 1. Representación vectorial de situaciones y fenómenos:** [aprovechar las herramientas](#siglo-xxi-herramientas-1) · [trabajar colaborativamente](#siglo-xxi-trabajar-1)
+- **Unidad 2. Rectas y planos en el espacio:** [aprovechar las herramientas](#siglo-xxi-herramientas-1) · [trabajar colaborativamente](#siglo-xxi-trabajar-1)
+- **Unidad 3. Generación de cuerpos utilizando patrones geométricos:** [pensar con perseverancia](#siglo-xxi-pensar-1) · [aprovechar las herramientas](#siglo-xxi-herramientas-1)
+- **Unidad 4. Los objetos con sus caras y perspectivas:** [aprender de los errores](#siglo-xxi-pensar-3) · [trabajar con responsabilidad y liderazgo](#siglo-xxi-trabajar-2)
+
+## Objetivos transversales de 1.º a 6.º básico {#transversales}
+
+Son treinta y dos, numerados de corrido en ocho grupos. El documento los escribe con minúscula inicial.
+
+### Dimensión física {#oat-basica-fisica}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [1]{#oat-basica-1 .mgp-letra} favorecer el desarrollo físico personal y el autocuidado, en el contexto de la valoración de la vida y el propio cuerpo, mediante hábitos de higiene, prevención de riesgos y hábitos de vida saludable.
+- [2]{#oat-basica-2 .mgp-letra} practicar actividad física adecuada a sus intereses y aptitudes.
+
+[Bases de 1.º a 6.º básico, p. 29 (PDF, p. 31)](fuente:bases-basica#page=31)
+:::
+
+### Dimensión afectiva {#oat-basica-afectiva}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [3]{#oat-basica-3 .mgp-letra} adquirir un sentido positivo ante la vida, una sana autoestima y confianza en sí mismo, basada en el conocimiento personal, tanto de sus potencialidades como de sus limitaciones.
+- [4]{#oat-basica-4 .mgp-letra} comprender y apreciar la importancia que tienen las dimensiones afectiva, espiritual, ética y social para un sano desarrollo sexual.
+- [5]{#oat-basica-5 .mgp-letra} apreciar la importancia social, afectiva y espiritual de la familia para el desarrollo integral de cada uno de sus miembros y de toda la sociedad.
+
+[Bases de 1.º a 6.º básico, p. 29 (PDF, p. 31)](fuente:bases-basica#page=31)
+:::
+
+### Dimensión cognitiva {#oat-basica-cognitiva}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [6]{#oat-basica-6 .mgp-letra} identificar, procesar y sintetizar información de diversas fuentes y organizar la información relevante acerca de un tópico o problema.
+- [7]{#oat-basica-7 .mgp-letra} organizar, clasificar, analizar, interpretar y sintetizar la información y establecer relaciones entre las distintas asignaturas del aprendizaje.
+- [8]{#oat-basica-8 .mgp-letra} exponer ideas, opiniones, convicciones, sentimientos y experiencias de manera coherente y fundamentada, haciendo uso de diversas y variadas formas de expresión.
+- [9]{#oat-basica-9 .mgp-letra} resolver problemas de manera reflexiva en el ámbito escolar, familiar y social, tanto utilizando modelos y rutinas como aplicando de manera creativa conceptos y criterios.
+- [10]{#oat-basica-10 .mgp-letra} diseñar, planificar y realizar proyectos.
+
+[Bases de 1.º a 6.º básico, p. 29 (PDF, p. 31)](fuente:bases-basica#page=31)
+:::
+
+### Dimensión socio-cultural {#oat-basica-socio-cultural}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [11]{#oat-basica-11 .mgp-letra} valorar la vida en sociedad como una dimensión esencial del crecimiento de la persona, y actuar de acuerdo con valores y normas de convivencia cívica, pacífica y democrática, conociendo sus derechos y responsabilidades, y asumiendo compromisos consigo mismo y con los otros.
+- [12]{#oat-basica-12 .mgp-letra} valorar el compromiso en las relaciones entre las personas y al acordar contratos: en la amistad, en el amor, en el matrimonio, en el trabajo y al emprender proyectos.
+- [13]{#oat-basica-13 .mgp-letra} participar solidaria y responsablemente en las actividades y proyectos de la familia, del establecimiento y de la comunidad.
+- [14]{#oat-basica-14 .mgp-letra} conocer y valorar la historia y sus actores, las tradiciones, los símbolos, el patrimonio territorial y cultural de la nación, en el contexto de un mundo crecientemente globalizado e interdependiente.
+- [15]{#oat-basica-15 .mgp-letra} reconocer y respetar la igualdad de derechos entre hombres y mujeres y apreciar la importancia de desarrollar relaciones que potencien su participación equitativa en la vida económica familiar, social y cultural.
+- [16]{#oat-basica-16 .mgp-letra} proteger el entorno natural y sus recursos como contexto de desarrollo humano.
+
+[Bases de 1.º a 6.º básico, p. 30 (PDF, p. 32)](fuente:bases-basica#page=32)
+:::
+
+### Dimensión moral {#oat-basica-moral}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [17]{#oat-basica-17 .mgp-letra} ejercer de modo responsable grados crecientes de libertad y autonomía personal, de acuerdo a valores como la justicia, la verdad, la solidaridad y la honestidad, el respeto, el bien común y la generosidad.
+- [18]{#oat-basica-18 .mgp-letra} conocer, respetar y defender la igualdad de derechos esenciales de todas las personas, sin distinción de sexo, edad, condición física, etnia, religión o situación económica, y actuar en concordancia con el principio ético que reconoce que todos los “seres humanos nacen libres e iguales en dignidad y derechos y, dotados de razón y conciencia, deben comportarse fraternalmente los unos con los otros” (Declaración Universal de Derechos Humanos, Artículo 1º).
+- [19]{#oat-basica-19 .mgp-letra} valorar el carácter único de cada ser humano y, por lo tanto, la diversidad que se manifiesta entre las personas, y desarrollar la capacidad de empatía con los otros.
+- [20]{#oat-basica-20 .mgp-letra} reconocer y respetar la diversidad cultural, religiosa y étnica y las ideas y creencias distintas de las propias en los espacios escolares, familiares y comunitarios, reconociendo el diálogo como fuente de crecimiento, superación de diferencias y acercamiento a la verdad.
+
+[Bases de 1.º a 6.º básico, p. 30 (PDF, p. 32)](fuente:bases-basica#page=32)
+:::
+
+### Dimensión espiritual {#oat-basica-espiritual}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [21]{#oat-basica-21 .mgp-letra} reconocer la finitud humana.
+- [22]{#oat-basica-22 .mgp-letra} reconocer y reflexionar sobre la dimensión trascendente y/o religiosa de la vida humana.
+
+[Bases de 1.º a 6.º básico, p. 30 (PDF, p. 32)](fuente:bases-basica#page=32)
+:::
+
+### Proactividad y trabajo {#oat-basica-trabajo}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [23]{#oat-basica-23 .mgp-letra} demostrar interés por conocer la realidad y utilizar el conocimiento.
+- [24]{#oat-basica-24 .mgp-letra} practicar la iniciativa personal, la creatividad y el espíritu emprendedor en los ámbitos personal, escolar y comunitario.
+- [25]{#oat-basica-25 .mgp-letra} trabajar en equipo de manera responsable, construyendo relaciones basadas en la confianza mutua.
+- [26]{#oat-basica-26 .mgp-letra} comprender y valorar la perseverancia, el rigor y el cumplimiento, por un lado, y la flexibilidad, la originalidad, la aceptación de consejos y críticas y el asumir riesgos, por el otro, como aspectos fundamentales en el desarrollo y la consumación exitosa de tareas y trabajos.
+- [27]{#oat-basica-27 .mgp-letra} reconocer la importancia del trabajo –manual e intelectual– como forma de desarrollo personal, familiar, social y de contribución al bien común, valorando la dignidad esencial de todo trabajo y el valor eminente de la persona que lo realiza.
+
+[Bases de 1.º a 6.º básico, p. 31 (PDF, p. 33)](fuente:bases-basica#page=33)
+:::
+
+### Tecnologías de información y comunicación (TIC) {#oat-basica-tic}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- [28]{#oat-basica-28 .mgp-letra} buscar, acceder y evaluar la calidad y la pertinencia de la información de diversas fuentes virtuales.
+- [29]{#oat-basica-29 .mgp-letra} utilizar TIC que resuelvan las necesidades de información, comunicación, expresión y creación dentro del entorno educativo y social inmediato.
+- [30]{#oat-basica-30 .mgp-letra} utilizar aplicaciones para presentar, representar, analizar y modelar información y situaciones, comunicar ideas y argumentos, comprender y resolver problemas de manera eficiente y efectiva, aprovechando múltiples medios (texto, imagen, audio y video).
+- [31]{#oat-basica-31 .mgp-letra} participar en redes virtuales de comunicación y en redes ciudadanas de participación e información, con aportes creativos y pertinentes.
+- [32]{#oat-basica-32 .mgp-letra} hacer un uso consciente y responsable de las tecnologías de la información y la comunicación, aplicando criterios de autocuidado y cuidado de los otros en la comunicación virtual, y respetando el derecho a la privacidad y la propiedad intelectual.
+
+[Bases de 1.º a 6.º básico, p. 31 (PDF, p. 33)](fuente:bases-basica#page=33)
+:::
+
+## Objetivos transversales de 7.º básico a 2.º medio {#transversales-media}
+
+Son treinta y cuatro, en nueve grupos. El documento no los numera. Dan continuidad a los de 1.º a 6.º básico, con varios textos ampliados y un grupo nuevo: planes y proyectos personales.
+
+### Dimensión física {#oat-media-fisica}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-fisica-1 .mgp-oa}Favorecer el desarrollo físico personal y el autocuidado, en el contexto de la valoración de la vida y el propio cuerpo, mediante hábitos de higiene, prevención de riesgos y hábitos de vida saludable.
+- []{#oat-media-fisica-2 .mgp-oa}Desarrollar hábitos de vida activa llevando a cabo actividad física adecuada a sus intereses y aptitudes.
+
+[Bases de 7.º básico a 2.º medio, p. 26 (PDF, p. 28)](fuente:bases-media#page=28)
+:::
+
+### Dimensión afectiva {#oat-media-afectiva}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-afectiva-1 .mgp-oa}Construir un sentido positivo ante la vida, así como una autoestima y confianza en sí mismo(a) que favorezcan la autoafirmación personal, basándose en el conocimiento de sí y reconociendo tanto potencialidades como ámbitos de superación.
+- []{#oat-media-afectiva-2 .mgp-oa}Comprender y apreciar la importancia que tienen las dimensiones afectiva, espiritual, ética y social para un sano desarrollo sexual.
+- []{#oat-media-afectiva-3 .mgp-oa}Apreciar la importancia social, afectiva y espiritual de la familia para el desarrollo integral de cada uno(a) de sus miembros y de toda la sociedad.
+
+[Bases de 7.º básico a 2.º medio, p. 26 (PDF, p. 28)](fuente:bases-media#page=28)
+:::
+
+### Dimensión cognitiva-intelectual {#oat-media-cognitiva}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-cognitiva-1 .mgp-oa}Desplegar las habilidades de investigación que involucran identificar, procesar y sintetizar información de diversas fuentes; organizar información relevante acerca de un tópico o problema; revisar planteamientos a la luz de nuevas evidencias y perspectivas; y suspender los juicios en ausencia de información suficiente.
+- []{#oat-media-cognitiva-2 .mgp-oa}Analizar, interpretar y organizar información con la finalidad de establecer relaciones y comprender procesos y fenómenos complejos, reconociendo su multidimensionalidad, multicausalidad y carácter sistémico.
+- []{#oat-media-cognitiva-3 .mgp-oa}Adaptarse a los cambios en el conocimiento y manejar la incertidumbre.
+- []{#oat-media-cognitiva-4 .mgp-oa}Exponer ideas, opiniones, convicciones, sentimientos y experiencias de manera coherente y fundamentada, haciendo uso de diversas y variadas formas de expresión.
+- []{#oat-media-cognitiva-5 .mgp-oa}Resolver problemas de manera reflexiva en el ámbito escolar, familiar y social, tanto utilizando modelos y rutinas como aplicando de manera creativa conceptos, criterios, principios y leyes generales.
+- []{#oat-media-cognitiva-6 .mgp-oa}Diseñar, planificar y realizar proyectos.
+- []{#oat-media-cognitiva-7 .mgp-oa}Pensar en forma libre, reflexiva y metódica para evaluar críticamente situaciones en los ámbitos escolar, familiar, social, laboral y en su vida cotidiana, así como para evaluar su propia actividad, favoreciendo el conocimiento, comprensión y organización de la propia experiencia.
+
+[Bases de 7.º básico a 2.º medio, p. 26 (PDF, p. 28)](fuente:bases-media#page=28)
+:::
+
+### Dimensión sociocultural y ciudadana {#oat-media-sociocultural}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-sociocultural-1 .mgp-oa}Valorar la vida en sociedad como una dimensión esencial del crecimiento de la persona, así como la participación ciudadana democrática, activa, solidaria, responsable, con conciencia de los respectivos deberes y derechos; desenvolverse en su entorno de acuerdo a estos principios y proyectar su participación plena en la sociedad de carácter democrático.
+- []{#oat-media-sociocultural-2 .mgp-oa}Valorar el compromiso en las relaciones entre las personas y al acordar contratos: en la amistad, en el amor, en el matrimonio, en el trabajo y al emprender proyectos.
+- []{#oat-media-sociocultural-3 .mgp-oa}Participar solidaria y responsablemente en las actividades y proyectos de la familia, del establecimiento y de la comunidad.
+- []{#oat-media-sociocultural-4 .mgp-oa}Conocer y valorar la historia y sus actores, las tradiciones, los símbolos y el patrimonio territorial y cultural de la nación, en el contexto de un mundo crecientemente globalizado e interdependiente, comprendiendo la tensión y la complementariedad que existe entre ambos planos.
+- []{#oat-media-sociocultural-5 .mgp-oa}Reconocer y respetar la igualdad de derechos entre hombres y mujeres y apreciar la importancia de desarrollar relaciones que potencien su participación equitativa en la vida económica familiar, social y cultural.
+- []{#oat-media-sociocultural-6 .mgp-oa}Conocer el problema ambiental global, y proteger y conservar el entorno natural y sus recursos como contexto de desarrollo humano.
+
+Bases de 7.º básico a 2.º medio, [p. 26 (PDF, p. 28)](fuente:bases-media#page=28) y [p. 27 (PDF, p. 29)](fuente:bases-media#page=29)
+:::
+
+### Dimensión moral {#oat-media-moral}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-moral-1 .mgp-oa}Ejercer de modo responsable grados crecientes de libertad y autonomía personal, de acuerdo a los valores de justicia, solidaridad, honestidad, respeto, bien común y generosidad.
+- []{#oat-media-moral-2 .mgp-oa}Conocer, respetar y defender la igualdad de derechos esenciales de todas las personas, sin distinción de sexo, edad, condición física, etnia, religión o situación económica, y actuar en concordancia con el principio ético que reconoce que todos los “seres humanos nacen libres e iguales en dignidad y derechos y, dotados de razón y conciencia, deben comportarse fraternalmente los unos con los otros” (Declaración Universal de Derechos Humanos, Artículo 1º).
+- []{#oat-media-moral-3 .mgp-oa}Valorar el carácter único de cada ser humano y, por lo tanto, la diversidad que se manifiesta entre las personas, y desarrollar la capacidad de empatía con los otros.
+- []{#oat-media-moral-4 .mgp-oa}Reconocer y respetar la diversidad cultural, religiosa y étnica y las ideas y creencias distintas de las propias en los espacios escolares, familiares y comunitarios, interactuando de manera constructiva mediante la cooperación y reconociendo el diálogo como fuente de crecimiento y de superación de las diferencias.
+
+[Bases de 7.º básico a 2.º medio, p. 27 (PDF, p. 29)](fuente:bases-media#page=29)
+:::
+
+### Dimensión espiritual {#oat-media-espiritual}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-espiritual-1 .mgp-oa}Reconocer la finitud humana.
+- []{#oat-media-espiritual-2 .mgp-oa}Reconocer y reflexionar sobre diversas formas de responder las preguntas acerca de la dimensión trascendente y/o religiosa de la vida humana y del sentido de la existencia.
+
+[Bases de 7.º básico a 2.º medio, p. 27 (PDF, p. 29)](fuente:bases-media#page=29)
+:::
+
+### Proactividad y trabajo {#oat-media-trabajo}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-trabajo-1 .mgp-oa}Demostrar interés por conocer la realidad y utilizar el conocimiento.
+- []{#oat-media-trabajo-2 .mgp-oa}Practicar la iniciativa personal, la creatividad y el espíritu emprendedor en los ámbitos personal, escolar y comunitario, aportando con esto al desarrollo de la sociedad.
+- []{#oat-media-trabajo-3 .mgp-oa}Trabajar en equipo de manera responsable, construyendo relaciones de cooperación basadas en la confianza mutua, y resolviendo adecuadamente los conflictos.
+- []{#oat-media-trabajo-4 .mgp-oa}Comprender y valorar la perseverancia, el rigor y el cumplimiento, por un lado, y la flexibilidad, la originalidad, la aceptación de consejos y críticas y el asumir riesgos, por el otro, como aspectos fundamentales en el desarrollo y la consumación exitosa de tareas y trabajos.
+- []{#oat-media-trabajo-5 .mgp-oa}Reconocer la importancia del trabajo —manual e intelectual— como forma de desarrollo personal, familiar, social y de contribución al bien común, valorando sus procesos y resultados según criterios de satisfacción personal, sentido de vida, calidad, productividad, innovación, responsabilidad social e impacto sobre el medioambiente, y apreciando la dignidad esencial de todo trabajo y el valor eminente de la persona que lo realiza.
+- []{#oat-media-trabajo-6 .mgp-oa}Gestionar de manera activa el propio aprendizaje, utilizando sus capacidades de análisis, interpretación y síntesis para monitorear y evaluar su logro.
+
+[Bases de 7.º básico a 2.º medio, p. 27 (PDF, p. 29)](fuente:bases-media#page=29)
+:::
+
+### Planes y proyectos personales {#oat-media-proyectos}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-proyectos-1 .mgp-oa}Desarrollar planes de vida y proyectos personales, con discernimiento sobre los propios derechos, necesidades e intereses, así como sobre las responsabilidades con los demás, en especial, en el ámbito de la familia.
+
+[Bases de 7.º básico a 2.º medio, p. 28 (PDF, p. 30)](fuente:bases-media#page=30)
+:::
+
+### Tecnologías de la información y la comunicación (TIC) {#oat-media-tic}
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+- []{#oat-media-tic-1 .mgp-oa}Buscar, acceder y procesar información de diversas fuentes virtuales y evaluar su calidad y pertinencia.
+- []{#oat-media-tic-2 .mgp-oa}Utilizar TIC que resuelvan las necesidades de información, comunicación, expresión y creación dentro del entorno educativo y social inmediato.
+- []{#oat-media-tic-3 .mgp-oa}Utilizar aplicaciones para presentar, representar, analizar y modelar información y situaciones, comunicar ideas y argumentos, comprender y resolver problemas de manera eficiente y efectiva, aprovechando múltiples medios (texto, imagen, audio y video).
+
+[Bases de 7.º básico a 2.º medio, p. 28 (PDF, p. 30)](fuente:bases-media#page=30)
+:::
 
 {{< include _visor.qmd >}}

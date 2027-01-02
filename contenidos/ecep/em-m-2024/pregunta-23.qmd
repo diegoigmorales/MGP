@@ -1,0 +1,71 @@
+---
+title: "Pregunta 23 · ECEP Matemática 2024"
+description: "Potencias de la unidad imaginaria · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M6 tag="00M6" type="pregunta" title="Pregunta 23 · ECEP Matemática 2024"}
+## Pregunta 23
+
+Observe el siguiente ejercicio:
+
+$$\frac{1+i+i^2+i^3+\cdots+i^{99}+i^{100}+i^{101}}{|1+i+i^2+i^3+\cdots+i^{99}+i^{100}+i^{101}|}$$
+
+¿Cuál es el valor del ejercicio anterior?
+
+::: {.answer-options}
+1. $1$
+1. $\frac1{\sqrt2}+i$
+1. $i$
+1. $\frac1{\sqrt2}+\frac i{\sqrt2}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+Cada bloque $1+i+i^2+i^3$ suma cero. Los exponentes 0 a 99 forman 25 bloques. Queda $i^{100}+i^{101}=1+i$, de módulo $\sqrt2$. Dividir ambas componentes por ese módulo da D.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El vector $(1,1)$ apunta a $45^\circ$. Al normalizarlo se obtiene $(\cos45^\circ,\sin45^\circ)$, con ambas coordenadas iguales a $1/\sqrt2$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Confunde que el cociente tenga módulo 1 con que sea el real 1.
+
+- **B:** Divide solo la componente real por el módulo.
+
+- **C:** Conserva únicamente la última potencia y omite $i^{100}=1$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números y operaciones.
+- **Contenido:** Potencias de la unidad imaginaria.
+- **Habilidad principal:** Combinar periodicidad y normalización.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** C.
+
+C puede atraer a quien conoce el ciclo de cuatro y cuenta términos por el exponente final.
+
+¿Qué dirección conserva la división por el módulo?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 23, p. 19 del cuadernillo. Clave de la hoja EM-M, celda B24. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 22](pregunta-22.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 24 →](pregunta-24.qmd){.question-next}
+:::

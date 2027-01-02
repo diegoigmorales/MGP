@@ -1,0 +1,70 @@
+---
+title: "Pregunta 12 · ECEP Matemática 2024"
+description: "Funciones exponencial y logarítmica · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LV tag="00LV" type="pregunta" title="Pregunta 12 · ECEP Matemática 2024"}
+## Pregunta 12
+
+Una docente de tercero medio abordará el siguiente Objetivo de Aprendizaje: “Aplicar modelos matemáticos que describen fenómenos o situaciones de crecimiento y decrecimiento que involucran las funciones exponencial y logarítmica…”.
+
+¿Qué opción muestra los conocimientos previos de las y los estudiantes que la docente debe considerar en su proceso de planificación?
+
+::: {.answer-options}
+1. Modelo logístico, propiedades de las potencias, propiedades de los logaritmos, gráficos de funciones reales y resolución de ecuaciones e inecuaciones exponenciales y/o logarítmicas.
+1. Concepto de función, variables dependientes e independiente, propiedades de las potencias, propiedades de los logaritmos y gráficos en el plano cartesiano.
+1. Función exponencial y logaritmo, inyectividad de la función logaritmo, aplicaciones de la función logaritmo natural, crecimiento exponencial, propiedades de las potencias, propiedades de los logaritmos y gráficos de funciones exponenciales y logaritmos.
+1. Función exponencial y logaritmo, variables dependientes e independientes, propiedades de las potencias y de los logaritmos, concepto de crecimiento y decrecimiento y resolución de ecuaciones e inecuaciones exponenciales y/o logarítmicas.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+Para aplicar un modelo hay que identificar las variables, interpretar crecimiento o decrecimiento y resolver condiciones sobre ellas. D incluye las funciones específicas y herramientas para hallar tiempos y umbrales.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+En $N(t)=100(0.8)^t$, preguntar cuándo $N(t)<50$. Hay que reconocer el decrecimiento y considerar el signo de $\log(0.8)$ al despejar.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** El modelo logístico introduce una estructura adicional innecesaria.
+
+- **B:** Los fundamentos generales son útiles, pero faltan el comportamiento y las condiciones sobre el modelo.
+
+- **C:** Añade aplicaciones particulares del logaritmo natural y deja implícito el decrecimiento.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Funciones exponencial y logarítmica.
+- **Habilidad principal:** Anticipar conocimientos necesarios.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+B reúne buenos fundamentos generales y puede resultar convincente si se piensa solo en la primera clase.
+
+¿Qué diferencia implica una base menor que uno al resolver una desigualdad?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 12, p. 11 del cuadernillo. Clave de la hoja EM-M, celda B13. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 11](pregunta-11.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 13 →](pregunta-13.qmd){.question-next}
+:::

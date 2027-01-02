@@ -151,151 +151,11 @@ body.mgp-ancha main {
   padding-top: 2rem;
 }
 
-.mgp-nombre {
-  font-size: clamp(2.6rem, 7.2vw, 5.75rem);
-  letter-spacing: -.035em;
-  line-height: .98;
-  margin: 1.25rem 0 0;
-}
-
 .mgp-titulo {
   font-size: 2.75rem;
   letter-spacing: -.02em;
   line-height: 1.05;
   margin: 0;
-}
-
-.mgp-bajada {
-  font-size: 1.375rem;
-  line-height: 1.4;
-  margin: 1.6rem 0 0;
-  max-width: 46rem;
-}
-
-.mgp-bloque {
-  margin-top: 3.25rem;
-}
-
-.mgp-bloque h2 {
-  font-size: 1.875rem;
-  line-height: 1.15;
-  margin: 0;
-  padding: 0;
-}
-
-.mgp-encabezado {
-  align-items: baseline;
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 2rem;
-  justify-content: space-between;
-  margin-bottom: .9rem;
-}
-
-.mgp-leyenda {
-  display: flex;
-  flex-wrap: wrap;
-  font-size: .95rem;
-  gap: .25rem 1.25rem;
-}
-
-.mgp-leyenda span {
-  align-items: center;
-  display: inline-flex;
-  gap: .5rem;
-}
-
-.mgp-leyenda span::before {
-  background: var(--mgp-eje);
-  border-radius: 2px;
-  content: "";
-  height: 14px;
-  width: 14px;
-}
-
-.mgp-prueba {
-  align-items: center;
-  border-top: 1px solid var(--mgp-linea);
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1.5rem;
-  padding: .75rem 0;
-  text-decoration: none;
-}
-
-.mgp-prueba-nombre {
-  color: var(--mgp-gris);
-  flex: 0 0 210px;
-}
-
-.mgp-prueba-nombre strong {
-  color: var(--mgp-tinta);
-  display: block;
-  font-size: 1.5rem;
-  font-weight: 800;
-  line-height: 1.2;
-}
-
-.mgp-prueba:hover strong {
-  text-decoration: underline;
-}
-
-.mgp-prueba-barra {
-  flex: 999 1 260px;
-  min-width: 0;
-}
-
-.mgp-prueba-barra > span {
-  display: flex;
-  gap: 3px;
-}
-
-.mgp-prueba-barra > span > span {
-  align-items: center;
-  background: var(--mgp-eje);
-  border-radius: 4px;
-  color: #fff;
-  display: flex;
-  flex-basis: 0;
-  font-size: 1.2rem;
-  font-weight: 700;
-  height: 52px;
-  justify-content: center;
-  min-width: 0;
-}
-
-.mgp-columnas {
-  display: grid;
-  gap: 1.75rem 2rem;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  margin-top: 1.1rem;
-}
-
-.mgp-columnas > div {
-  border-top: 4px solid var(--mgp-eje);
-  padding-top: .75rem;
-}
-
-.mgp-columnas h3 {
-  color: var(--mgp-eje);
-  font-size: 1.2rem;
-  margin: 0 0 .25rem;
-}
-
-.mgp-columnas ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.mgp-columnas a {
-  display: block;
-  padding: .3rem 0;
-  text-decoration: none;
-}
-
-.mgp-columnas a:hover {
-  text-decoration: underline;
 }
 
 .mgp-cierre {
@@ -536,7 +396,7 @@ main a.mgp-borde {
   white-space: pre-wrap;
 }
 
-.mgp-resumen h3 {
+.mgp-resumen :is(h3, h4) {
   font-size: 1.25rem;
   margin: 1.5rem 0 .4rem;
 }
@@ -574,6 +434,108 @@ main a.mgp-borde {
 main a.mgp-borde.mgp-lleno {
   background: var(--mgp-eje);
   color: #fff;
+}
+
+/* Capítulos por tema (mgp-por-tema): una sección a la vez, con sus subsecciones. */
+.mgp-una-seccion > :not(.mgp-abierta) {
+  display: none;
+}
+
+.mgp-secciones ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-secciones li + li {
+  margin-top: 4px;
+}
+
+.mgp-secciones a {
+  display: block;
+  line-height: 1.3;
+  padding: .7rem .9rem;
+  text-decoration: none;
+}
+
+.mgp-secciones a:hover {
+  text-decoration: underline;
+}
+
+.mgp-secciones > ol > li > a {
+  background: var(--mgp-eje-claro);
+  border-radius: 4px;
+  color: var(--mgp-tinta);
+  font-weight: 500;
+}
+
+.mgp-secciones > ol > li > a[aria-current] {
+  background: var(--mgp-eje);
+  color: #fff;
+  font-weight: 700;
+}
+
+.mgp-secciones details {
+  border-left: 3px solid var(--mgp-eje);
+  margin: 4px 0 .75rem .9rem;
+}
+
+.mgp-secciones summary,
+.mgp-secciones ol ol a {
+  font-size: 1rem;
+  padding: .5rem .9rem;
+}
+
+.mgp-secciones summary {
+  color: var(--mgp-gris);
+  cursor: pointer;
+}
+
+/* Las barras del resumen muestran lo mismo que la figura de esa subsección. */
+.mgp-por-tema .mgp-con-resumen > :is(figure, .quarto-figure) {
+  display: none;
+}
+
+.mgp-secciones ol ol li + li {
+  margin-top: 0;
+}
+
+.mgp-secciones > .mgp-completo {
+  border-top: 1px solid var(--mgp-linea);
+  margin-top: .75rem;
+  text-decoration: underline;
+}
+
+.mgp-completo[aria-current] {
+  font-weight: 700;
+}
+
+.mgp-capitulo .mgp-numero-seccion {
+  display: inline;
+}
+
+.mgp-por-tema .mgp-columna [id] {
+  scroll-margin-top: 5rem;
+}
+
+.mgp-por-tema .mgp-columna section > h2 {
+  font-size: 2.125rem;
+  line-height: 1.1;
+}
+
+.mgp-por-tema .mgp-una-seccion > section > h2 {
+  margin-top: 0;
+}
+
+.mgp-por-tema .mgp-columna section > h2 + p {
+  font-size: 1.19rem;
+  max-width: 42.5rem;
+}
+
+.mgp-por-tema .mgp-columna section > h3 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin: 2.5rem 0 .7rem;
 }
 
 /* Índice lateral del resto de las páginas */

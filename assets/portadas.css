@@ -1,0 +1,149 @@
+/* Portadas de las partes: Evaluaciones, Contenidos, Currículo y Enseñanza.
+
+   Cada ## es un grupo y cada elemento de su lista, una fila:
+     - [Nombre](pagina.qmd) [Cantidad]{.mgp-cantidad}
+
+       Una frase.
+   Los colores vienen de tablero.css: el del eje, si el grupo lo tiene. */
+
+/* Las barras laterales van vacías y taparían el texto. */
+.mgp-portada :is(.sidebar, .mobile-page-toc, .identifier-control) {
+  display: none !important;
+}
+
+body.mgp-portada main {
+  box-sizing: border-box;
+  display: block !important;
+  grid-column: screen-start / screen-end !important;
+  margin: 0 auto;
+  max-width: 1280px;
+  overflow-wrap: break-word;
+  padding: 0 2.5rem 2.5rem;
+  width: 100%;
+}
+
+/* --- Grupos: título a la izquierda y lista a la derecha --- */
+
+.mgp-portada main section.level2 {
+  border-top: 4px solid var(--mgp-eje, var(--mgp-tinta));
+  column-gap: 3rem;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  margin: 0 0 2.5rem;
+  scroll-margin-top: 5rem;
+}
+
+.mgp-portada main section.level2 > h2 {
+  color: var(--mgp-eje, var(--mgp-tinta));
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0;
+  padding: 7px 0 0;
+}
+
+.mgp-portada main section.level2 > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* En Enseñanza cada grupo es un capítulo: su frase va sobre la lista de secciones. */
+.mgp-portada main section.level2:has(> p) > h2 {
+  grid-row: 1 / span 2;
+}
+
+.mgp-portada main section.level2 > p {
+  grid-column: 2;
+  margin: 0;
+  padding: 10px 0;
+}
+
+.mgp-portada main section.level2 > p + ul {
+  border-top: 1px solid var(--mgp-linea);
+  grid-column: 2;
+}
+
+/* --- Filas: nombre, frase y cantidad --- */
+
+/* El gris queda en los nombres sin enlace, que son los que están en preparación. */
+.mgp-portada main section.level2 > ul > li {
+  align-items: center;
+  color: var(--mgp-gris);
+  column-gap: 1.5rem;
+  display: grid;
+  font-size: 19px;
+  font-weight: 700;
+  grid-template-columns: minmax(0, 1fr) auto;
+  line-height: 24px;
+  margin: 0;
+  padding: 10px 0;
+}
+
+.mgp-portada main section.level2 > ul > li + li {
+  border-top: 1px solid var(--mgp-linea);
+}
+
+/* El nombre y la cantidad comparten párrafo: así cada uno ocupa su lugar en la fila. */
+.mgp-portada main li > p:first-child {
+  display: contents;
+}
+
+/* El enlace se puede tocar en 44 px de alto sin separar más las filas. */
+.mgp-portada main li > a,
+.mgp-portada main li > p:first-child > a {
+  justify-self: start;
+  margin: -10px 0;
+  padding: 10px 0;
+  position: relative;
+  text-decoration: none;
+}
+
+.mgp-portada main li > a:hover,
+.mgp-portada main li > p:first-child > a:hover {
+  text-decoration: underline;
+}
+
+.mgp-portada main li > p:not(:first-child),
+.mgp-portada main .mgp-cantidad {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.mgp-portada main li > p:not(:first-child) {
+  grid-column: 1;
+  grid-row: 2;
+  margin: 0;
+}
+
+/* Los enlaces de la frase quedan por encima de la zona de toque del nombre. */
+.mgp-portada main li > p:not(:first-child) a {
+  position: relative;
+}
+
+.mgp-portada main .mgp-cantidad {
+  grid-column: 2;
+  grid-row: 1;
+  text-align: right;
+}
+
+@media (max-width: 767.98px) {
+  body.mgp-portada main {
+    padding-left: 1.1rem;
+    padding-right: 1.1rem;
+  }
+
+  .mgp-portada main section.level2 {
+    display: block;
+  }
+
+  .mgp-portada main section.level2 > ul > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mgp-portada main .mgp-cantidad {
+    grid-column: 1;
+    grid-row: 3;
+    text-align: left;
+  }
+}

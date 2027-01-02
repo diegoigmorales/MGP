@@ -1,0 +1,76 @@
+---
+title: "Pregunta 54 · ECEP Matemática 2024"
+description: "Probabilidad del complemento · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00N1 tag="00N1" type="pregunta" title="Pregunta 54 · ECEP Matemática 2024"}
+## Pregunta 54
+
+A partir de un estudio realizado por una cadena de zapaterías, se analizó la probabilidad de realizar una venta en una de sus tiendas.
+
+Si al definir la variable aleatoria $X$ como cantidad de personas que realizan una compra, se obtiene que $P(X<2)=0.9676$, ¿cuál de las siguientes afirmaciones es posible inferir a partir de esta información?
+
+::: {.answer-options}
+1. Hay un 96.76 % de probabilidad de que una persona realice una compra.
+1. Hay un 3.24 % de probabilidad de que dos personas realicen una compra.
+1. Hay un 96.76 % de probabilidad de que al menos una persona realice una compra.
+1. Hay un 3.24 % de probabilidad de que al menos dos personas realicen una compra.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+El complemento de $X<2$ es $X\ge2$. Su probabilidad es $1-0.9676=0.0324$, equivalente a $3.24\,\%$. Esto incluye dos compradores o más.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Separar las posibilidades en cero, uno y al menos dos. Los dos primeros grupos reúnen el $96.76\,\%$. El grupo restante reúne el $3.24\,\%$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** El dato suma los casos cero y uno, sin aislar exactamente uno.
+
+- **B:** Reduce el complemento a dos y excluye tres o más.
+
+- **C:** «Al menos una» excluye cero e incluye dos o más, al contrario del evento informado.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Probabilidad del complemento.
+- **Habilidad principal:** Traducir complementos.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Combinatoria y probabilidad](../../libro/probabilidad/combinatoria-probabilidad.qmd).
+
+B obtiene el porcentaje complementario correcto. La expresión «al menos» decide qué conjunto se está midiendo.
+
+¿En cuál de los dos eventos entra el valor 2?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+Se unificó la variable aleatoria como $X$ en $P(X<2)$. En el original aparece en minúscula dentro del paréntesis.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 54, p. 39 del cuadernillo. Clave de la hoja EM-M, celda B55. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 53](pregunta-53.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 55 →](pregunta-55.qmd){.question-next}
+:::

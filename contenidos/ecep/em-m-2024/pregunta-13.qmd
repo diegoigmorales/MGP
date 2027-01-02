@@ -1,0 +1,96 @@
+---
+title: "Pregunta 13 · ECEP Matemática 2024"
+description: "Dominio del logaritmo · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LW tag="00LW" type="pregunta" title="Pregunta 13 · ECEP Matemática 2024"}
+## Pregunta 13
+
+Un docente de Matemática de Enseñanza Media, está trabajando con el contenido: Ecuaciones Logarítmicas. En una clase, plantea a sus estudiantes el siguiente ejercicio, el cual resuelve en la pizarra, como se muestra a continuación:
+
+> Determine el conjunto solución de la siguiente ecuación logarítmica.
+>
+> $$\log_3(x+6)+\log_3(x)=3,\quad x\in\mathbb R$$
+>
+> **Solución**
+>
+> Consideremos lo siguiente:
+>
+> $$\begin{aligned}
+> \log_3(x+6)+\log_3(x)=3 &\Leftrightarrow\log_3((x+6)x)=3\\
+> &\Leftrightarrow (x+6)x=3^3\\
+> &\Leftrightarrow x^2+6x-27=0\\
+> &\Leftrightarrow (x+9)(x-3)=0\\
+> &\Leftrightarrow x=-9\lor x=3
+> \end{aligned}$$
+>
+> Así, el conjunto solución está dado por $S=\{-9,4\}$.
+
+¿Cuál es el error principal que se infiere de este desarrollo?
+
+::: {.answer-options}
+1. No comprobar la solución.
+1. La restricción que define a la función logarítmica.
+1. No considerar el dominio de la ecuación logarítmica.
+1. El uso de la propiedad de logaritmo.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: C, con solapamiento con B.**
+
+Los argumentos deben cumplir $x+6>0$ y $x>0$. El dominio común es $x>0$. La ecuación auxiliar da $-9$ y $3$. Al restringir queda $S=\{3\}$. C describe explícitamente la omisión. B alude a la misma restricción.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Sustituir $3$ da $\log_3 9+\log_3 3=3$. Para $-9$ ambos argumentos son negativos. Para $4$ el producto es 40 y se necesitaría 27.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** La comprobación detecta el fallo, aunque no explica la pérdida de dominio.
+
+- **B:** Es la clave del archivo y admite una lectura equivalente a C. La redacción no indica qué se hizo mal con la restricción.
+
+- **D:** La identidad del producto es válida dentro del dominio común.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Dominio del logaritmo.
+- **Habilidad principal:** Analizar la validez de una transformación.
+- **Dificultad estimada por MGP:** media.
+- **Distractor más competitivo:** sin predicción por la ambigüedad de las alternativas.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+Una prueba oral que pida explicar por qué se excluye una raíz aportaría más información que la letra marcada.
+
+¿Qué desigualdad excluye una de las raíces?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+La clave B nombra la restricción. MGP prefiere C porque identifica la omisión del dominio. Ambas lecturas se solapan.
+
+El desarrollo obtiene $-9$ y $3$, pero la conclusión impresa incluye $4$ en lugar de $3$. Se conserva el trabajo que se pide analizar. Además, $-9$ queda fuera del dominio de los logaritmos.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 13, p. 12 del cuadernillo. Clave de la hoja EM-M, celda B14. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 12](pregunta-12.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 14 →](pregunta-14.qmd){.question-next}
+:::

@@ -1,0 +1,73 @@
+---
+title: "Pregunta 51 · ECEP Matemática 2024"
+description: "Producto escalar · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MY tag="00MY" type="pregunta" title="Pregunta 51 · ECEP Matemática 2024"}
+## Pregunta 51
+
+Sean $\vec v$ y $\vec w$ vectores. ¿Cuál de estas operaciones tiene como resultado una magnitud escalar?
+
+::: {.answer-options}
+1. $\vec v+\vec w$
+1. $\vec v\cdot\vec w$
+1. $\vec v\times\vec w$
+1. $\frac{\vec v\times\vec w}{\vec v\cdot\vec w}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: B.**
+
+El producto escalar de dos vectores reales es $\vec v\cdot\vec w=\sum_j v_jw_j$. Cada sumando es real y la suma también. La operación de B entrega un número.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Con $\vec v=(1,0,0)$ y $\vec w=(1,1,0)$, la suma es $(2,1,0)$, el producto escalar es 1 y el vectorial es $(0,0,1)$. Observar el tipo del resultado distingue las opciones.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Es la clave entregada, pero sumar vectores da otro vector, incluso cuando es el vector nulo.
+
+- **C:** El producto vectorial usual en tres dimensiones entrega un vector perpendicular.
+
+- **D:** Dividir un vector por un escalar distinto de cero sigue dando un vector. Si el denominador es cero, la expresión no está definida.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría y vectores.
+- **Contenido:** Producto escalar.
+- **Habilidad principal:** Reconocer el tipo de resultado.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** A.
+
+A puede revelar confusión entre sumar componentes y sumar los productos de componentes.
+
+Corregir con A penalizaría a quien distingue suma vectorial y producto escalar.
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+El archivo marca A. Para vectores reales con las operaciones usuales, la suma es vectorial y el producto escalar de B es real.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 51, p. 37 del cuadernillo. Clave de la hoja EM-M, celda B52. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 50](pregunta-50.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 52 →](pregunta-52.qmd){.question-next}
+:::

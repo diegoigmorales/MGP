@@ -43,6 +43,42 @@
   margin-top: 0;
 }
 
+/* Texto copiado de un documento del Ministerio: línea al costado y rótulo. */
+.mgp-oficial {
+  border-left: 3px solid var(--mgp-gris);
+  margin: 0 0 1.5rem;
+  padding-left: 1rem;
+}
+
+.mgp-oficial-rotulo {
+  color: var(--mgp-gris);
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.mgp-oficial > p {
+  margin-bottom: .5rem;
+}
+
+.mgp-oficial li {
+  margin-bottom: .5rem;
+}
+
+/* La letra o el número oficial reemplaza a la viñeta. */
+.mgp-oficial li:has(> .mgp-letra:first-child, > p:first-child > .mgp-letra:first-child) {
+  list-style: none;
+}
+
+.mgp-letra {
+  font-weight: 700;
+  margin-right: .35rem;
+  scroll-margin-top: 6rem;
+}
+
+.mgp-oficial li:has(> .mgp-letra:target, > .mgp-oa:target, > p > .mgp-letra:target) {
+  background: #f1f2f5;
+}
+
 /* Al llegar desde una pregunta, el menú superior no tapa el objetivo. */
 .mgp-curso-caja,
 .mgp-oa,

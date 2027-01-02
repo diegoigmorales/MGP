@@ -1,0 +1,112 @@
+/* Inicio del sitio: cartel negro, lema y novedades. Solo se aplica a index.qmd.
+
+   Los colores y la tipografía vienen de tablero.css. */
+
+/* El cartel ocupa todo el ancho y toca la barra: Quarto deja un espacio arriba. */
+body.mgp-inicio main {
+  /* Alinea el texto con las demás páginas, que miden hasta 1280 px. */
+  --mgp-lado: max(2.5rem, calc((100% - 1280px) / 2 + 2.5rem));
+  max-width: none;
+  padding: 0 0 2.5rem !important;
+}
+
+.mgp-inicio #title-block-header {
+  display: none;
+}
+
+.mgp-cartel {
+  background: var(--mgp-tinta);
+  color: #fff;
+  /* En pantallas angostas manda 12.5vw, para que «para Gañanes» quepa en una línea. */
+  font-size: min(12.5vw, clamp(2.875rem, 9vw, 7.375rem));
+  letter-spacing: -.04em;
+  line-height: 1.16;
+  margin: 0;
+  padding: .2em var(--mgp-lado) .28em;
+}
+
+.mgp-cartel span {
+  display: block;
+}
+
+.mgp-inicio-cuerpo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem 3.5rem;
+  padding: 2rem var(--mgp-lado) 0;
+}
+
+.mgp-lema {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+.mgp-lema p {
+  font-size: 1.25rem;
+  line-height: 1.42;
+  margin: 0;
+}
+
+.mgp-lema p:first-child {
+  font-size: 1.875rem;
+  font-weight: 800;
+  letter-spacing: -.015em;
+  line-height: 1.16;
+  margin-bottom: .65rem;
+}
+
+/* --- Novedades --- */
+
+.mgp-novedades {
+  flex: 2 1 300px;
+  min-width: 0;
+}
+
+.mgp-novedades h2 {
+  font-size: 1.56rem;
+  line-height: 1.2;
+  margin: 0 0 .5rem !important;
+  padding: 0;
+}
+
+.mgp-novedades ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mgp-novedades li {
+  border-top: 1px solid var(--mgp-tinta);
+  margin: 0;
+  padding: .75rem 0;
+}
+
+.mgp-novedades li p {
+  color: var(--mgp-gris);
+  margin: 0;
+}
+
+.mgp-novedades li a {
+  color: var(--mgp-tinta);
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.28;
+  text-decoration: none;
+}
+
+.mgp-novedades li a:hover {
+  text-decoration: underline;
+}
+
+/* El aviso y el enlace para informar errores, que se agrega al final de main. */
+.mgp-inicio main > :is(.mgp-cierre, .page-feedback) {
+  margin-left: var(--mgp-lado);
+  margin-right: var(--mgp-lado);
+}
+
+@media (max-width: 767.98px) {
+  body.mgp-inicio main {
+    --mgp-lado: 1.1rem;
+  }
+}

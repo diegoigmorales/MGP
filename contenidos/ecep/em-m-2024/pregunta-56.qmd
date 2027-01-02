@@ -1,0 +1,78 @@
+---
+title: "Pregunta 56 · ECEP Matemática 2024"
+description: "Distribución acumulada · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00N3 tag="00N3" type="pregunta" title="Pregunta 56 · ECEP Matemática 2024"}
+## Pregunta 56
+
+En la figura adjunta, se representa la función de distribución acumulada de una variable aleatoria discreta $X$. Sabiendo que el recorrido de $X$ es $\{y,z,t\}$ y $P(X=z)=0.4$.
+
+¿Cuál es el valor de $P(X=t)$?
+
+![Distribución acumulada con niveles a en y, 2a + b en z y 3a + b en t](figuras/56.png){width=390px fig-alt="Distribución acumulada con niveles a en y, 2a + b en z y 3a + b en t" fig-align="center"}
+
+::: {.answer-options}
+1. $0.1$
+1. $1$
+1. $0.3$
+1. $0.7$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+El salto en $z$ es $(2a+b)-a=a+b=0.4$. El último nivel vale $3a+b=1$. Restar ambas ecuaciones da $2a=0.6$. El salto en $t$ vale $(3a+b)-(2a+b)=a=0.3$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Los saltos primero y último tienen tamaño $a$. Entre ambos suman $1-0.4=0.6$, así que cada uno aporta 0.3.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Es el valor del parámetro $b=0.4-0.3$.
+
+- **B:** Confunde la acumulada final con la probabilidad puntual.
+
+- **D:** Lee el nivel acumulado en $z$, justo antes del salto solicitado.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Distribución acumulada.
+- **Habilidad principal:** Leer una función escalonada.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** D.
+- **Lectura relacionada:** [Estadística escolar](../../libro/estadistica/index.qmd).
+
+D es un dato intermedio legible como altura. La tarea exige comparar dos alturas.
+
+¿Qué diferencia de alturas representa una masa puntual?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+En la ordenada de la gráfica se lee $P(x\le x)$. La función de distribución acumulada se interpreta como $P(X\le x)$. Se conserva la figura del cuadernillo.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 56, p. 40 del cuadernillo. Clave de la hoja EM-M, celda B57. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 55](pregunta-55.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 57 →](pregunta-57.qmd){.question-next}
+:::

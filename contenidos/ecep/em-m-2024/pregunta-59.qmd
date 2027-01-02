@@ -1,0 +1,74 @@
+---
+title: "Pregunta 59 · ECEP Matemática 2024"
+description: "Ensayos binomiales · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00N6 tag="00N6" type="pregunta" title="Pregunta 59 · ECEP Matemática 2024"}
+## Pregunta 59
+
+¿Cuál de los siguientes sucesos puede ser representado por un modelo binomial de probabilidades?
+
+::: {.answer-options}
+1. De una baraja de naipes, extraer reiteradamente una carta sin reposición y que esta sea corazón.
+1. Elegir un número par o el número 6, entre los seis primeros números naturales.
+1. Al responder al azar una prueba de selección múltiple de 60 preguntas, acertar a 40 de ellas.
+1. Elegir dos fichas rojas de una caja que contiene dos fichas rojas y dos fichas negras.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C para ensayos repetidos. B es posible con un ensayo.**
+
+Si se responde de forma independiente y cada pregunta tiene la misma probabilidad $p$ de acierto, el número de aciertos en 60 preguntas es binomial. La probabilidad de 40 aciertos es $\binom{60}{40}p^{40}(1-p)^{20}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Definir un indicador que vale 1 por acierto y 0 por error. La suma de 60 indicadores independientes con igual probabilidad de éxito tiene la distribución buscada.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Sin reposición cambia la composición de la baraja y las extracciones son dependientes.
+
+- **B:** Describe un solo ensayo. Formalmente su indicador también es binomial con $n=1$, de modo que la redacción admite esta lectura.
+
+- **D:** Al sacar dos fichas distintas sin reposición, la segunda probabilidad depende del primer color. Con reposición habría que especificarlo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Ensayos binomiales.
+- **Habilidad principal:** Reconocer supuestos del modelo.
+- **Dificultad estimada por MGP:** media.
+- **Distractor más competitivo:** sin predicción por la ambigüedad de las alternativas.
+- **Lectura relacionada:** [Combinatoria y probabilidad](../../libro/probabilidad/combinatoria-probabilidad.qmd).
+
+Una justificación que explicite el número de ensayos distingue dos lecturas defendibles.
+
+¿Cuántos ensayos se realizan en cada interpretación?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+Se conserva C bajo el supuesto de respuestas independientes con igual probabilidad de acierto. Si se admite una binomial de un solo ensayo, B también puede representarse así.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 59, p. 42 del cuadernillo. Clave de la hoja EM-M, celda B60. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 58](pregunta-58.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 60 →](pregunta-60.qmd){.question-next}
+:::

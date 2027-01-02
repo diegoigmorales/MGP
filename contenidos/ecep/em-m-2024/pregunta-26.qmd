@@ -1,0 +1,68 @@
+---
+title: "Pregunta 26 · ECEP Matemática 2024"
+description: "Propiedades de los logaritmos · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M9 tag="00M9" type="pregunta" title="Pregunta 26 · ECEP Matemática 2024"}
+## Pregunta 26
+
+La expresión $(\log_2 8)^2+\log_4 32+\log_2(2+4)$ es igual a:
+
+::: {.answer-options}
+1. $9+\frac52+2$
+1. $9+3+1+\log_2(3)$
+1. $9+\frac52+1+\log_2(3)$
+1. $6+\frac52+1+\log_2(3)$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+Se tiene $(\log_2 8)^2=9$. Como $4=2^2$ y $32=2^5$, $\log_4 32=5/2$. Finalmente $\log_2(2+4)=\log_2(2\cdot3)=1+\log_2 3$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Acotar el resultado. El último término está entre 2 y 3, por lo que la suma está entre 13.5 y 14.5. Además $\log_2 3>1.5$ porque $3>\sqrt8$, lo que descarta B.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Sustituye $\log_2 6$ por 2, aunque $2^2=4$.
+
+- **B:** Redondea el exponente de 4 a 3, que produciría 64.
+
+- **D:** Duplica el logaritmo de 8 en vez de elevar su valor al cuadrado.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Propiedades de los logaritmos.
+- **Habilidad principal:** Diferenciar potencia de un logaritmo y logaritmo de una potencia.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+B puede surgir de estimar el exponente en vez de comprobar la potencia exacta.
+
+¿Qué operación afecta al primer paréntesis?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 26, p. 20 del cuadernillo. Clave de la hoja EM-M, celda B27. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 25](pregunta-25.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 27 →](pregunta-27.qmd){.question-next}
+:::

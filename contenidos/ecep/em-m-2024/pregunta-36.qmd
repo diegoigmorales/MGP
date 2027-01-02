@@ -1,0 +1,80 @@
+---
+title: "Pregunta 36 · ECEP Matemática 2024"
+description: "Crecimiento exponencial · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MJ tag="00MJ" type="pregunta" title="Pregunta 36 · ECEP Matemática 2024"}
+## Pregunta 36
+
+El crecimiento exponencial de una variable $B$ en un determinado tiempo se puede modelar mediante la siguiente función:
+
+$$B(t)=B_0\cdot 2^{\lambda t}$$
+
+Donde $B_0$ es el valor inicial, $\lambda$ una constante positiva y $t$ el tiempo. Si se sabe que el número de células de un embrión, mientras se desarrolla en el útero materno de una especie, tiene un crecimiento exponencial, como el descrito anteriormente.
+
+Si al inicio hay 32 células y 4 horas después hay un total de 512 células, ¿cuántas células habrá luego de 8 horas después del inicio?
+
+::: {.answer-options}
+1. $8192$
+1. $1024$
+1. $32\cdot2^{8\lambda}$
+1. $512\cdot2^8$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A y C son equivalentes.**
+
+La razón de crecimiento en cuatro horas es $512/32=16$. El intervalo siguiente tiene la misma duración y el mismo factor. Por tanto $B(8)=512\cdot16=8192$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Resolver $2^{4\lambda}=16$ da $\lambda=1$. Entonces $32\cdot2^{8\lambda}=32\cdot256=8192$. C también expresa el resultado, aunque deja el parámetro sin evaluar.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Duplica el último conteo una sola vez al duplicar el tiempo total.
+
+- **C:** Es una expresión equivalente al sustituir el parámetro. No permite inferir un error matemático.
+
+- **D:** Aplica ocho horas de crecimiento a la cantidad que ya corresponde a la cuarta hora.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Crecimiento exponencial.
+- **Habilidad principal:** Controlar el tiempo de referencia.
+- **Dificultad estimada por MGP:** media.
+- **Distractor más competitivo:** sin predicción por la ambigüedad de las alternativas.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+Comparar una forma numérica con otra simbólica puede introducir diferencias de elección ajenas al manejo del crecimiento.
+
+¿Qué valor toma la expresión C con la tasa calculada?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+Se escribe $B_0$ para el valor inicial que aparece como «B0». Los datos dan $\lambda=1$, de modo que C también evalúa a $8192$. Se conserva A, la clave del solucionario.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 36, p. 26 del cuadernillo. Clave de la hoja EM-M, celda B37. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 35](pregunta-35.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 37 →](pregunta-37.qmd){.question-next}
+:::

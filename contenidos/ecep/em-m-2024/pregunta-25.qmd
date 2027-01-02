@@ -1,0 +1,78 @@
+---
+title: "Pregunta 25 · ECEP Matemática 2024"
+description: "Radicales y potencias · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M8 tag="00M8" type="pregunta" title="Pregunta 25 · ECEP Matemática 2024"}
+## Pregunta 25
+
+Observe la siguiente expresión:
+
+$$\sqrt{2^{2n}-2^{n+1}+1}$$
+
+Si $n\in\mathbb Z^+$, ¿a cuál de las siguientes alternativas es equivalente la expresión anterior?
+
+::: {.answer-options}
+1. $2^{2n}-1$
+1. $2^n-2$
+1. $2^n+1$
+1. $2^n-1$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+Con el radical corregido, $2^{2n}-2^{n+1}+1=(2^n)^2-2\cdot2^n+1=(2^n-1)^2$. La raíz da $\lvert2^n-1\rvert=2^n-1$ para $n$ positivo.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Sea $u=2^n$. Comparar los cuadrados de las opciones con $u^2-2u+1$. Solo $(u-1)^2$ reproduce los tres términos para todo $u$ admisible.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Mantiene el exponente doble del primer término después de extraer la raíz.
+
+- **B:** Toma el coeficiente del término central como segundo término del binomio.
+
+- **C:** Al cuadrar aparece $+2^{n+1}$, con el signo opuesto.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números y operaciones.
+- **Contenido:** Radicales y potencias.
+- **Habilidad principal:** Reconocer un cuadrado perfecto.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** A.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+A conserva la estructura de una diferencia. Probar con un exponente pequeño ayuda a detectar que falta extraer una raíz.
+
+¿Por qué se puede retirar el valor absoluto?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+La barra del radical impreso termina antes de $+1$. Se extendió para incluirlo, ya que el radicando completo es $(2^n-1)^2$. Esta lectura concuerda con la clave D.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 25, p. 19 del cuadernillo. Clave de la hoja EM-M, celda B26. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 24](pregunta-24.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 26 →](pregunta-26.qmd){.question-next}
+:::

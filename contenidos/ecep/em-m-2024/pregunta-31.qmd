@@ -1,0 +1,78 @@
+---
+title: "Pregunta 31 · ECEP Matemática 2024"
+description: "Gráfica de la inversa · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00ME tag="00ME" type="pregunta" title="Pregunta 31 · ECEP Matemática 2024"}
+## Pregunta 31
+
+El siguiente gráfico corresponde a la función lineal $f(x)$:
+
+![Recta creciente que corta el eje vertical en 4](figuras/31.png){width=300px fig-alt="Recta creciente que corta el eje vertical en 4" fig-align="center"}
+
+¿Qué opción representa el gráfico de la función inversa de $f(x)$?
+
+::: {.answer-options}
+1. ![Recta creciente con corte horizontal en 4](figuras/31a.png){width=260px fig-alt="Recta creciente con corte horizontal en 4" fig-align="center"}
+1. ![Recta decreciente con corte vertical en 4](figuras/31b.png){width=260px fig-alt="Recta decreciente con corte vertical en 4" fig-align="center"}
+1. ![Recta decreciente con corte vertical en 2](figuras/31c.png){width=260px fig-alt="Recta decreciente con corte vertical en 2" fig-align="center"}
+1. ![Recta decreciente con corte vertical en −4](figuras/31d.png){width=260px fig-alt="Recta decreciente con corte vertical en −4" fig-align="center"}
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+La recta original crece y pasa por $(0,4)$. La inversa también crece y debe pasar por $(4,0)$. A cumple ambos requisitos.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+La pendiente original es positiva y mayor que 1. La pendiente recíproca debe ser positiva y menor que 1. Solo A asciende suavemente.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Mantiene la ordenada 4 y cambia el sentido de crecimiento.
+
+- **C:** Tiene el corte horizontal adecuado, pero decrece.
+
+- **D:** Refleja la recta respecto del eje horizontal y obtiene una pendiente negativa.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Gráfica de la inversa.
+- **Habilidad principal:** Leer puntos correspondientes.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Funciones](../../libro/algebra/funciones.qmd).
+
+B puede revelar que se interpreta invertir como cambiar el signo de la pendiente.
+
+¿Qué punto de la inversa aporta el corte con el eje vertical?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+La gráfica corta el eje vertical en 4. En la terminología que reserva «lineal» para las funciones que pasan por el origen, corresponde a una función afín. Se conserva el término original.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 31, p. 22 del cuadernillo. Clave de la hoja EM-M, celda B32. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 30](pregunta-30.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 32 →](pregunta-32.qmd){.question-next}
+:::

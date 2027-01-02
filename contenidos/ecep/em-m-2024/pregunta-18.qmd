@@ -1,0 +1,70 @@
+---
+title: "Pregunta 18 · ECEP Matemática 2024"
+description: "Concavidad de una parábola · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M1 tag="00M1" type="pregunta" title="Pregunta 18 · ECEP Matemática 2024"}
+## Pregunta 18
+
+Un docente planifica 12 clases para abordar el objetivo asociado a la comprensión de la función cuadrática. Al finalizar la tercera clase, solicita a las y los estudiantes que le entreguen su cuaderno. En la siguiente clase, el docente devuelve a cada estudiante el cuaderno con un mensaje de retroalimentación formativa.
+
+¿Cuál de las siguientes opciones corresponde a un ejemplo de retroalimentación efectiva?
+
+::: {.answer-options}
+1. Las gráficas de las funciones cuadráticas no están de forma correcta; recuerda que si el valor del coeficiente de $x^2$ es positivo la gráfica se abre hacia arriba, y si es negativo se abre hacia abajo.
+1. Las gráficas de las funciones cuadráticas no están de forma correcta; debes ir a tu cuaderno y revisar los ejercicios que hicimos en clases, así como volver a hacer los que marqué incorrectos, para reforzar los contenidos.
+1. Las gráficas de las funciones cuadráticas no están de forma correcta; cambia en cada caso la concavidad en el sentido contrario y así estará correcto para que lo puedas replicar en ejercicios similares.
+1. Las gráficas de las funciones cuadráticas no están de forma correcta; evalúa algunos valores para $x$ y verifica que el valor de $y$ encontrado no corresponde con el de tu gráfica, luego estudia la concavidad de la gráfica según los valores del coeficiente de $x^2$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+D propone comprobar pares ordenados y luego relacionar la concavidad con el coeficiente cuadrático. El estudiante obtiene evidencia para modificar su dibujo y verificar la revisión.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Tomar el vértice y dos abscisas equidistantes. Si $f(x)=a(x-h)^2+k$, entonces $f(h\pm1)=k+a$. Comparar esas alturas con el vértice revela la orientación.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Recuerda una regla útil sin pedir contrastarla con los puntos dibujados.
+
+- **B:** Encarga repetir ejercicios sin localizar la discrepancia.
+
+- **C:** Invierte todas las concavidades sin comprobar qué falla en cada gráfica.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Concavidad de una parábola.
+- **Habilidad principal:** Promover autorregulación.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** A.
+- **Lectura relacionada:** [Funciones](../../libro/algebra/funciones.qmd).
+
+A aporta información precisa. D añade un procedimiento para que cada estudiante contraste su propio gráfico.
+
+¿Qué punto de la parábola usarías para justificar tu corrección?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 18, p. 17 del cuadernillo. Clave de la hoja EM-M, celda B19. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 17](pregunta-17.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 19 →](pregunta-19.qmd){.question-next}
+:::

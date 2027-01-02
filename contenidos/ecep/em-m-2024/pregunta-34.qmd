@@ -1,0 +1,70 @@
+---
+title: "Pregunta 34 · ECEP Matemática 2024"
+description: "Modelación cuadrática · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MH tag="00MH" type="pregunta" title="Pregunta 34 · ECEP Matemática 2024"}
+## Pregunta 34
+
+En un jardín hay varios maceteros cilíndricos de distintos tamaños.
+
+Si cada uno de estos maceteros tiene una altura igual al doble de su radio, ¿en cuál de las siguientes opciones la relación descrita se modela con una función $f$ de segundo grado?
+
+::: {.answer-options}
+1. La relación entre el volumen del macetero $x$ y la superficie de la base $f(x)$.
+1. La relación entre la superficie lateral $x$ y el volumen de cada macetero $f(x)$.
+1. La relación entre la medida del contorno de la base $x$ y la superficie lateral de cada macetero $f(x)$.
+1. La relación entre la superficie de la base $x$ y la medida del contorno de la base de cada macetero $f(x)$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+Si el radio es $r$, la altura es $2r$, el contorno $x=2\pi r$ y el área lateral $2\pi r(2r)=4\pi r^2$. Sustituir $r=x/(2\pi)$ da $f(x)=x^2/\pi$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Duplicar el radio duplica el contorno, cuadruplica ambas áreas y multiplica por ocho el volumen. Solo C relaciona una entrada lineal con una salida cuadrática en el radio.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** El área de la base varía como el volumen elevado a $2/3$.
+
+- **B:** El volumen varía como el área lateral elevada a $3/2$.
+
+- **D:** Invierte la dependencia y obtiene un contorno proporcional a la raíz del área.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Modelación cuadrática.
+- **Habilidad principal:** Identificar la variable independiente.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** D.
+- **Lectura relacionada:** [Funciones](../../libro/algebra/funciones.qmd).
+
+D también relaciona contorno y área. Tomar el área como entrada cambia el tipo de función.
+
+¿Qué magnitud se eleva al cuadrado para obtener la otra?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 34, p. 24 del cuadernillo. Clave de la hoja EM-M, celda B35. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 33](pregunta-33.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 35 →](pregunta-35.qmd){.question-next}
+:::

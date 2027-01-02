@@ -1,0 +1,68 @@
+---
+title: "Pregunta 35 · ECEP Matemática 2024"
+description: "Gráfica de una raíz · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MI tag="00MI" type="pregunta" title="Pregunta 35 · ECEP Matemática 2024"}
+## Pregunta 35
+
+¿Qué opción representa la gráfica de la función real $f(x)=2-\sqrt{-x}$?
+
+::: {.answer-options}
+1. ![Rama decreciente hacia la derecha desde un valor positivo](figuras/35a.png){width=235px fig-alt="Rama decreciente hacia la derecha desde un valor positivo" fig-align="center"}
+1. ![Rama creciente hacia la derecha desde un valor positivo](figuras/35b.png){width=235px fig-alt="Rama creciente hacia la derecha desde un valor positivo" fig-align="center"}
+1. ![Rama creciente a la izquierda del eje vertical con extremo positivo](figuras/35c.png){width=235px fig-alt="Rama creciente a la izquierda del eje vertical con extremo positivo" fig-align="center"}
+1. ![Rama decreciente a la izquierda del eje vertical con extremo negativo](figuras/35d.png){width=235px fig-alt="Rama decreciente a la izquierda del eje vertical con extremo negativo" fig-align="center"}
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+Para $\sqrt{-x}$ se requiere $x\le0$. En $x=0$ la altura es 2. Hacia la izquierda se resta una raíz cada vez mayor. La gráfica termina en $(0,2)$ y pasa por $(-4,0)$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Partir de $y=\sqrt x$, reflejar respecto del eje vertical, luego del horizontal y trasladar dos unidades hacia arriba. El resultado es C.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Representa la rama hacia valores positivos de $x$.
+
+- **B:** Admite entradas positivas y aumenta hacia la derecha.
+
+- **D:** Respeta el dominio, pero coloca el extremo debajo del origen y cambia la orientación.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Gráfica de una raíz.
+- **Habilidad principal:** Separar las dos reflexiones de la traslación.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** D.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+D permite reconocer el dominio correcto aun cuando se confundan las transformaciones verticales.
+
+¿Qué signo decide el dominio?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 35, p. 25 del cuadernillo. Clave de la hoja EM-M, celda B36. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 34](pregunta-34.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 36 →](pregunta-36.qmd){.question-next}
+:::

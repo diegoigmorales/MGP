@@ -1,0 +1,112 @@
+---
+title: "ECEP 2024 · Matemática"
+description: "Educación Media Científico Humanista · EM-M(24)"
+toc: true
+---
+
+La prueba consta de **60 preguntas de selección múltiple** con cuatro alternativas. El cuadernillo asigna 2 horas y 30 minutos para responderlas.
+
+[Comenzar por la pregunta 1](pregunta-01.qmd){.btn .btn-primary}
+
+Cada ficha contiene una resolución principal, un método alternativo, el análisis de las opciones y una lectura pedagógica. Puedes desplegar cada apartado después de intentar la pregunta. Las notas editoriales de MGP explican correcciones de transcripción y ambigüedades del original. Se conservan todas las claves del solucionario.
+
+## Cómo leer las diferencias
+
+- En las preguntas [14](pregunta-14.qmd), [51](pregunta-51.qmd) y [52](pregunta-52.qmd), la respuesta fundamentada difiere de la clave.
+- En la [13](pregunta-13.qmd), B y C se solapan. En la [36](pregunta-36.qmd) dos alternativas son equivalentes. En la [59](pregunta-59.qmd) importa si se admite un único ensayo.
+- En la [33](pregunta-33.qmd) y la [53](pregunta-53.qmd), ninguna alternativa se deduce en todos los casos. La [6](pregunta-06.qmd) cambia de ecuación en la pizarra y la [9](pregunta-09.qmd) requiere explicitar los supuestos del modelo.
+
+## Enseñanza y evaluación
+
+| Pregunta | Tema | Clave del Excel | Respuesta de MGP | Nota editorial |
+|---:|:---|:---:|:---|:---:|
+| [1](pregunta-01.qmd) | Ángulos y arcos | B | B | — |
+| [2](pregunta-02.qmd) | Superficie del cono | B | B | — |
+| [3](pregunta-03.qmd) | Raíces cuadradas | D | D | — |
+| [4](pregunta-04.qmd) | Distancia entre puntos | C | C | — |
+| [5](pregunta-05.qmd) | Decimales periódicos | C | C | — |
+| [6](pregunta-06.qmd) | Ecuaciones logarítmicas | C | C con salvedad | Sí |
+| [7](pregunta-07.qmd) | Planificación de una clase de función cuadrática | C | C | — |
+| [8](pregunta-08.qmd) | Homotecia | A | A | — |
+| [9](pregunta-09.qmd) | Modelo binomial | D | D condicional | Sí |
+| [10](pregunta-10.qmd) | Crecimiento logarítmico y exponencial | D | D | — |
+| [11](pregunta-11.qmd) | Sistemas de ecuaciones | A | A | — |
+| [12](pregunta-12.qmd) | Funciones exponencial y logarítmica | D | D | — |
+| [13](pregunta-13.qmd) | Dominio del logaritmo | B | C (B también es defendible) | Sí |
+| [14](pregunta-14.qmd) | Módulo de un complejo | C | A | Sí |
+| [15](pregunta-15.qmd) | Operaciones con racionales | A | A | — |
+| [16](pregunta-16.qmd) | Números reales | A | A | — |
+| [17](pregunta-17.qmd) | Retroalimentación sobre áreas | C | C | — |
+| [18](pregunta-18.qmd) | Concavidad de una parábola | D | D | — |
+
+## Números, álgebra y funciones
+
+| Pregunta | Tema | Clave del Excel | Respuesta de MGP | Nota editorial |
+|---:|:---|:---:|:---|:---:|
+| [19](pregunta-19.qmd) | Fracción generatriz | D | D | Sí |
+| [20](pregunta-20.qmd) | Aproximaciones a la milésima | D | D | Sí |
+| [21](pregunta-21.qmd) | Conjugado de un complejo | C | C | — |
+| [22](pregunta-22.qmd) | Razones y cuadrados | A | A | Sí |
+| [23](pregunta-23.qmd) | Potencias de la unidad imaginaria | D | D | — |
+| [24](pregunta-24.qmd) | Base de un logaritmo | D | D | — |
+| [25](pregunta-25.qmd) | Radicales y potencias | D | D | Sí |
+| [26](pregunta-26.qmd) | Propiedades de los logaritmos | C | C | — |
+| [27](pregunta-27.qmd) | Notación científica | A | A | — |
+| [28](pregunta-28.qmd) | Vaciado de un estanque | A | A | — |
+| [29](pregunta-29.qmd) | Asíntotas de la inversa | B | B | — |
+| [30](pregunta-30.qmd) | Evaluación de la inversa | B | B | — |
+| [31](pregunta-31.qmd) | Gráfica de la inversa | A | A | Sí |
+| [32](pregunta-32.qmd) | Simetrías | B | B | — |
+| [33](pregunta-33.qmd) | Intersecciones con el eje horizontal | D | Ninguna | Sí |
+| [34](pregunta-34.qmd) | Modelación cuadrática | C | C | — |
+| [35](pregunta-35.qmd) | Gráfica de una raíz | C | C | — |
+| [36](pregunta-36.qmd) | Crecimiento exponencial | A | A y C | Sí |
+| [37](pregunta-37.qmd) | Costo fijo y variable | B | B | Sí |
+| [38](pregunta-38.qmd) | Equilibrio de mercado | D | D | — |
+| [39](pregunta-39.qmd) | Restricciones de producción | D | D | — |
+| [40](pregunta-40.qmd) | Región factible | A | A | Sí |
+
+## Inecuaciones, geometría y vectores
+
+| Pregunta | Tema | Clave del Excel | Respuesta de MGP | Nota editorial |
+|---:|:---|:---:|:---|:---:|
+| [41](pregunta-41.qmd) | Valor absoluto | C | C | Sí |
+| [42](pregunta-42.qmd) | Tangente y cuerda | B | B | — |
+| [43](pregunta-43.qmd) | Ángulos inscritos | B | B | — |
+| [44](pregunta-44.qmd) | Relaciones métricas | A | A | — |
+| [45](pregunta-45.qmd) | Altura a la hipotenusa | D | D | — |
+| [46](pregunta-46.qmd) | Volúmenes de revolución | B | B | — |
+| [47](pregunta-47.qmd) | Rotación de un trapecio | D | D | — |
+| [48](pregunta-48.qmd) | Perímetros de semicírculos | D | D | — |
+| [49](pregunta-49.qmd) | Volumen de un cono | D | D | — |
+| [50](pregunta-50.qmd) | Vector posición | A | A | — |
+| [51](pregunta-51.qmd) | Producto escalar | A | B | Sí |
+
+## Probabilidad y estadística
+
+| Pregunta | Tema | Clave del Excel | Respuesta de MGP | Nota editorial |
+|---:|:---|:---:|:---|:---:|
+| [52](pregunta-52.qmd) | Esperanza matemática | C | D | Sí |
+| [53](pregunta-53.qmd) | Cuartiles | B | Sin garantía | Sí |
+| [54](pregunta-54.qmd) | Probabilidad del complemento | D | D | Sí |
+| [55](pregunta-55.qmd) | Ley de los grandes números | A | A | — |
+| [56](pregunta-56.qmd) | Distribución acumulada | C | C | Sí |
+| [57](pregunta-57.qmd) | Probabilidad condicional | B | B | — |
+| [58](pregunta-58.qmd) | Probabilidad condicional en una encuesta | B | B | — |
+| [59](pregunta-59.qmd) | Ensayos binomiales | C | C (también B si n = 1) | Sí |
+| [60](pregunta-60.qmd) | Distribución normal | A | A | Sí |
+
+## Lectura profesional e IRT {#lectura-irt}
+
+La dificultad y el distractor más competitivo son estimaciones cualitativas de MGP. La dificultad considera los pasos necesarios, las representaciones que se deben conectar y las condiciones que se pueden pasar por alto. Un distractor competitivo recoge un razonamiento parcial plausible. Una elección aislada no permite saber cómo razonó una persona.
+
+El solucionario aporta las claves, sin respuestas individuales ni frecuencias de elección. Por ello no se estiman parámetros de dificultad, discriminación o azar de la teoría de respuesta al ítem (IRT). Cuando hay opciones equivalentes o una clave cuestionable, conviene revisar la justificación antes de interpretar un desacierto.
+
+## Fuentes y criterios de transcripción {#fuentes}
+
+- **Cuadernillo.** Ministerio de Educación de Chile, *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024. Archivo aportado para esta transcripción, `EM-M(24).pdf`, páginas 4 a 44 del PDF.
+- **Claves.** `EM-M(24).xlsx`, hoja EM-M, filas 2 a 61. El archivo contiene la letra de cada respuesta sin desarrollos.
+
+MGP transcribió las 60 preguntas y sus alternativas para consulta docente. Las figuras proceden del cuadernillo. Se adaptó la notación al formato del sitio. Las resoluciones, los análisis, la agrupación temática y las notas editoriales son de MGP. El material de terceros conserva los derechos de sus titulares y queda fuera de la licencia del proyecto.
+
+[Volver a Evaluaciones](../../evaluaciones.qmd)

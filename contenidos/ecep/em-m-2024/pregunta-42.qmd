@@ -1,0 +1,71 @@
+---
+title: "Pregunta 42 · ECEP Matemática 2024"
+description: "Tangente y cuerda · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MP tag="00MP" type="pregunta" title="Pregunta 42 · ECEP Matemática 2024"}
+## Pregunta 42
+
+A continuación se muestra la circunferencia de centro $O$ en donde se han dibujado sus radios $\overline{OA}$ y $\overline{OB}$ y un segmento tangente $\overline{DB}$: 
+
+![Tangente en B y cuerda AB con radios OA y OB](figuras/42.png){width=300px fig-alt="Tangente en B y cuerda AB con radios OA y OB" fig-align="center"}
+
+ Si $\alpha=m(\angle ABD)$ y $\beta=m(\angle AOB)$, ¿cuál de las siguientes relaciones es **necesariamente** verdadera?
+
+::: {.answer-options}
+1. $\alpha=\beta$
+1. $2\alpha=\beta$
+1. $\alpha+\beta=90^\circ$
+1. $2\alpha+\beta=180^\circ$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+El ángulo entre la tangente y la cuerda mide la mitad del arco menor $AB$. El ángulo central $\beta$ mide ese mismo arco. Resulta $\alpha=\beta/2$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Los radios forman un triángulo isósceles con ángulos basales $(180^\circ-\beta)/2$. La tangente es perpendicular al radio en B. Restar el ángulo basal de $90^\circ$ da $\beta/2$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Atribuye a la tangente el mismo ángulo que al centro.
+
+- **C:** El complemento de $\alpha$ es el ángulo basal en B, no el central.
+
+- **D:** Usa la relación correspondiente al ángulo suplementario del central.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría y vectores.
+- **Contenido:** Tangente y cuerda.
+- **Habilidad principal:** Relacionar radio, cuerda y tangente.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** A.
+
+A puede aparecer al confundir igualdad de arcos interceptados con igualdad de ángulos de distinto tipo.
+
+¿Qué dos ángulos completan el ángulo recto en B?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 42, p. 30 del cuadernillo. Clave de la hoja EM-M, celda B43. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 41](pregunta-41.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 43 →](pregunta-43.qmd){.question-next}
+:::

@@ -15,13 +15,20 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '5'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Los reales amplían los racionales para representar longitudes y límites que no admiten escritura fraccionaria. El capítulo trabaja con propiedades y representaciones necesarias para enseñar, distinguiendo valor exacto de aproximación. La completitud se explica intuitivamente; su formalización se desarrolla en Sistemas numéricos y Análisis real, en la parte universitaria.
 
-## Irracionales y números reales
+## Irracionales y conjunto de los reales
+
+[]{#irracionales-y-números-reales}La diagonal de un cuadrado se puede dibujar, pero no siempre se puede medir con una fracción del lado. Esta sección parte de esa limitación de los racionales, presenta los números que faltaban y los reúne en un solo conjunto. Sirve para decidir si un número es irracional con argumentos y no por el aspecto de sus decimales.
+
+### Números irracionales
+
+Hay decimales infinitos que nunca entran en un período.
 
 :::: {.knowledge-object #tag-00F9 tag="00F9" type="definicion" title="Números irracionales" requiere="00F1"}
 ::: {#def-00F9 .theorem-style-definition data-environment-tag="00F9"}
@@ -42,6 +49,18 @@ Una expansión infinita no basta para identificar un irracional: los decimales p
 (c) $0.101001000100001\ldots$, con bloques crecientes de ceros entre unos, no es eventualmente periódico y representa un irracional.
 :::
 ::::
+
+**Clasificar sin calculadora.**
+
+- $\sqrt{49}=7$ es racional.
+- $\sqrt{4/9}=2/3$ es racional, aunque $4/9$ no sea entero.
+- $\sqrt{0.5}=\sqrt{1/2}=\sqrt2/2$ es irracional: si fuera racional, también lo sería su doble, $\sqrt2$.
+
+**Error posible.** Escribir $\pi=22/7$. La fracción es racional y su decimal es periódico: $22/7=3.142857142857\ldots$ Solo es una aproximación de $\pi$.
+
+### El conjunto de los números reales
+
+Racionales e irracionales no comparten ningún número y juntos completan la recta.
 
 :::: {.knowledge-object #tag-00FB tag="00FB" type="definicion" title="El conjunto de los números reales" requiere="00F9,00EH"}
 ::: {#def-00FB .theorem-style-definition data-environment-tag="00FB"}
@@ -65,10 +84,16 @@ En la enseñanza escolar, esta correspondencia conecta número y medida orientad
 :::
 ::::
 
-:::: {.knowledge-object #tag-00FD tag="00FD" type="observacion" title="Inconmensurabilidad y raíz de dos" requiere="00DT,00FB"}
-::: {#concept-00FD .editorial-text}
+**Operar puede sacar del conjunto.** La suma de un racional y un irracional es siempre irracional: si $r+i$ fuera racional, también lo sería $i=(r+i)-r$. En cambio, dos irracionales pueden dar un racional: $\sqrt2\cdot\sqrt2=2$ y $(1+\sqrt3)+(1-\sqrt3)=2$.
+
+**Error posible.** Suponer que el producto de dos irracionales siempre es irracional. Un solo contraejemplo, como $\sqrt2\cdot\sqrt8=4$, basta para descartarlo.
+
 ### Inconmensurabilidad y raíz de dos
 
+El ejemplo más conocido de irracional nace de una figura sencilla: un cuadrado y su diagonal.
+
+:::: {.knowledge-object #tag-00FD tag="00FD" type="observacion" title="Inconmensurabilidad y raíz de dos" requiere="00DT,00FB"}
+::: {#concept-00FD .editorial-text}
 Dos longitudes positivas $\ell_1,\ell_2$ son **conmensurables** si existen una longitud $u>0$ y naturales $m,n$ tales que $\ell_1=mu$ y $\ell_2=nu$. Son **inconmensurables** si no existe esa unidad común. Son conmensurables si y solo si $\ell_1/\ell_2$ es racional.
 :::
 
@@ -85,7 +110,19 @@ La observación histórica muestra una necesidad geométrica de ampliar los raci
 :::
 ::::
 
-## Orden, recta y valor absoluto
+**Ubicar $\sqrt5$ con regla y compás.** Desde el $0$ se avanza hasta el $2$ y allí se levanta un segmento perpendicular de longitud $1$. La hipotenusa mide $\sqrt{2^2+1^2}=\sqrt5$. Con centro en $0$ y esa abertura, el compás marca $\sqrt5$ sobre la recta.
+
+**Error posible.** Medir la diagonal con una regla, leer $1.4$ y concluir que es racional. Una medición entrega un valor aproximado; que la razón sea irracional se demuestra, no se mide.
+
+**Para cerrar.** Infinitas cifras no significan irracional, y una raíz tampoco. Lo que decide es si el número se puede escribir como cociente de enteros.
+
+## Orden, distancia e intervalos
+
+[]{#orden-recta-y-valor-absoluto}Comparar, medir una separación y describir un tramo de la recta son tres maneras de usar el orden de los reales. Juntas permiten leer una condición como $|x-25|\le0.2$ y dibujarla. Esta sección prepara las inecuaciones y el trabajo con dominios de funciones.
+
+### Orden y operaciones en los reales
+
+Lo primero es saber qué operaciones conservan una desigualdad y cuáles la invierten.
 
 :::: {.knowledge-object #tag-00FF tag="00FF" type="propiedad" title="Orden y operaciones en los reales" requiere="00FB,00ED"}
 ::: {#prp-00FF .theorem-style-plain data-environment-tag="00FF"}
@@ -139,6 +176,14 @@ Las propiedades de adición, multiplicación y distributividad se conservan; la 
 :::
 ::::
 
+**Ordenar números de distinta escritura.** Para ordenar $1.4$, $\sqrt2$ y $3/2$, que son positivos, se comparan sus cuadrados: $1.96<2<2.25$. Por tanto, $1.4<\sqrt2<3/2$.
+
+**Error posible.** Elevar al cuadrado una desigualdad con negativos: de $-3<2$ no se deduce $9<4$. La propiedad exige que ambos números sean no negativos.
+
+### Valor absoluto y distancia real
+
+El orden dice quién es mayor. La distancia dice cuánto se separan, sin importar quién va primero.
+
 :::: {.knowledge-object #tag-00FH tag="00FH" type="definicion" title="Valor absoluto y distancia real" requiere="00E3,00FB"}
 ::: {#def-00FH .theorem-style-definition data-environment-tag="00FH"}
 ## Valor absoluto y distancia real
@@ -160,6 +205,14 @@ El valor absoluto extiende la idea trabajada con enteros. Expresar una toleranci
 (c) $|x-2|<0.1$ equivale a $1.9<x<2.1$, los puntos situados a menos de $0.1$ de $2$.
 :::
 ::::
+
+**Una tolerancia.** Una pieza debe medir $25\,\mathrm{mm}$, con una diferencia de hasta $0.2\,\mathrm{mm}$. Si su medida es $x$ milímetros, la condición es $|x-25|\le0.2$, es decir, $24.8\le x\le25.2$.
+
+**Error posible.** Tratar $|x-2|>3$ como si fuera un solo tramo. Los puntos que están a más de $3$ unidades de $2$ quedan a ambos lados: $x<-1$ o $x>5$.
+
+### Intervalos y extremos
+
+Las soluciones anteriores son tramos de la recta. Un intervalo los nombra con sus dos extremos y aclara si pertenecen.
 
 :::: {.knowledge-object #tag-00FJ tag="00FJ" type="definicion" title="Intervalos y extremos" requiere="00FF"}
 ::: {#def-00FJ .theorem-style-definition data-environment-tag="00FJ"}
@@ -186,7 +239,19 @@ Se acepta también la notación escolar $]a,b[$ para un intervalo abierto si se 
 :::
 ::::
 
-## Densidad y continuidad intuitiva
+**Tres formas de decir lo mismo.** La desigualdad $-2\le x<5$, el intervalo $[-2,5)$ y un segmento con punto lleno en $-2$ y punto vacío en $5$ describen el mismo conjunto. Pasar de una forma a otra muestra enseguida si se entendió qué extremo se incluye.
+
+**Error posible.** Leer $[1,4]$ como el conjunto $\{1,2,3,4\}$. El intervalo también contiene $1.5$, $\sqrt2$ y $\pi$.
+
+**Para cerrar.** Desigualdad, distancia e intervalo son traducciones de una misma condición. Si un estudiante se pierde en una, conviene volver a la recta.
+
+## Densidad y completitud
+
+[]{#densidad-y-continuidad-intuitiva}Los racionales ya están por todas partes en la recta, y aun así dejan puntos sin nombre. Esta sección separa dos ideas que suelen confundirse: que siempre haya números entre dos dados y que no falte ninguno. La segunda va más allá de lo que se enseña en la escuela; sirve al profesor para explicar por qué hacen falta los reales.
+
+### Densidad de racionales e irracionales
+
+Entre dos puntos distintos, por cerca que estén, hay números de las dos clases.
 
 :::: {.knowledge-object #tag-00FL tag="00FL" type="propiedad" title="Densidad de racionales e irracionales" requiere="00F7,00FB"}
 ::: {#prp-00FL .theorem-style-plain data-environment-tag="00FL"}
@@ -208,10 +273,16 @@ La densidad no distingue por sí sola a los reales de los racionales: ambos son 
 :::
 ::::
 
-:::: {.knowledge-object #tag-00FN tag="00FN" type="observacion" title="Completitud y ausencia de huecos" requiere="00FL,00FJ"}
-::: {#concept-00FN .editorial-text}
+**Entre dos raíces.** Para hallar un racional entre $\sqrt2$ y $\sqrt3$ se busca un número positivo cuyo cuadrado esté entre $2$ y $3$. Sirve $1.5$, porque $1.5^2=2.25$. Para un irracional sirve $\sqrt{2.5}$.
+
+**Error posible.** Imaginar que racionales e irracionales se alternan, uno y uno. Entre dos racionales distintos hay infinitos de ambas clases, y ninguno tiene un vecino inmediato.
+
 ### Completitud y ausencia de huecos
 
+Si los racionales ya son densos, ¿qué agregan los reales? Agregan los puntos a los que los racionales se acercan sin llegar.
+
+:::: {.knowledge-object #tag-00FN tag="00FN" type="observacion" title="Completitud y ausencia de huecos" requiere="00FL,00FJ"}
+::: {#concept-00FN .editorial-text}
 La **completitud de $\mathbb R$** es la propiedad de que todo subconjunto no vacío de $\mathbb R$ acotado superiormente tiene **supremo** en $\mathbb R$. El supremo es la menor de sus cotas superiores.
 :::
 
@@ -228,12 +299,20 @@ Esta propiedad se formaliza en Análisis real mediante resultados equivalentes y
 :::
 ::::
 
-## Aproximación, error y notación científica
+**Un hueco visto desde los racionales.** Los números $1$, $1.4$, $1.41$ y $1.414$ tienen cuadrado menor que $2$ y se acercan cada vez más a $\sqrt2$. Por arriba pasa lo mismo con $1.5$, $1.42$ y $1.415$. Entre ambas listas no queda ningún racional que sirva de frontera; en los reales, la frontera es $\sqrt2$.
+
+**Para cerrar.** La densidad se puede trabajar en clase con fracciones y decimales. Para la completitud basta la idea de la frontera que falta; su formulación con supremos pertenece a cursos posteriores.
+
+## Aproximación y notación científica
+
+[]{#aproximación-error-y-notación-científica}Un irracional no se puede escribir completo en decimales, y una medida tampoco es exacta. Esta sección enseña a acortar un número, a decir cuánto se pierde y a escribirlo de modo que su tamaño se vea de inmediato. Al profesor le sirve para fijar en una tarea cuántas cifras pedir y por qué.
+
+### Truncamiento, redondeo y cotas
+
+Hay dos formas de acortar un decimal, y no siempre dan el mismo resultado.
 
 :::: {.knowledge-object #tag-00FP tag="00FP" type="tecnica" title="Truncamiento, redondeo y cotas" requiere="00FF"}
 ::: {#concept-00FP .editorial-text}
-### Truncamiento, redondeo y cotas
-
 **Truncar** una expansión decimal conserva las primeras posiciones y descarta las restantes. **Redondear** a una posición consiste en elegir el múltiplo de esa unidad decimal más cercano; los empates requieren una convención. Al redondear a $k$ decimales, el error absoluto no supera $\tfrac12 10^{-k}$.
 :::
 
@@ -249,6 +328,12 @@ Para negativos, truncar la expansión hacia cero no es tomar la parte entera inf
 (c) Al redondear $7.846$ a centésimas se obtiene $7.85$, con error absoluto no mayor que $0.005$.
 :::
 ::::
+
+**Error posible.** Redondear por etapas. El número $2.447$ redondeado a décimas es $2.4$. Si primero se redondea a $2.45$ y después a décimas, se obtiene $2.5$, que está más lejos. Conviene guardar todas las cifras y redondear una sola vez, al final.
+
+### Error absoluto y relativo de una aproximación
+
+Toda aproximación se aleja un poco del valor de referencia. Falta medir cuánto y decidir si importa.
 
 :::: {.knowledge-object #tag-00FR tag="00FR" type="definicion" title="Error absoluto y relativo de una aproximación" requiere="00FP,00D1"}
 ::: {#def-00FR .theorem-style-definition data-environment-tag="00FR"}
@@ -270,10 +355,16 @@ Un mismo error absoluto puede ser pequeño en una escala y grande en otra. Si la
 :::
 ::::
 
-:::: {.knowledge-object #tag-00FT tag="00FT" type="tecnica" title="Notación científica y escala de un real" requiere="00FB,00D3,0059"}
-::: {#concept-00FT .editorial-text}
+**El mismo centímetro.** Equivocarse en $1\,\mathrm{cm}$ al medir un lápiz de $10\,\mathrm{cm}$ es un error relativo de $10\,\%$. El mismo centímetro en una sala de $10\,\mathrm{m}$ es $1/1000$, es decir, $0.1\,\%$.
+
+**Error posible.** Dividir por la aproximación en lugar de la referencia. Si el valor de referencia es $50$ y se estimó $40$, el error relativo es $10/50=20\,\%$, no $10/40=25\,\%$.
+
 ### Notación científica y escala de un real
 
+Cuando un número es muy grande o muy pequeño, contar ceros distrae y produce errores. Esta escritura separa las cifras del tamaño.
+
+:::: {.knowledge-object #tag-00FT tag="00FT" type="tecnica" title="Notación científica y escala de un real" requiere="00FB,00D3,0059"}
+::: {#concept-00FT .editorial-text}
 La **notación científica** de un real $x\ne0$ es
 $$x=c\cdot10^k,\qquad k\in\mathbb Z,\quad1\le|c|<10.$$
 El coeficiente $c$ conserva el signo de $x$.
@@ -291,6 +382,16 @@ La definición y las leyes de exponentes se desarrollan en [Potencias, raíces y
 (c) Comparar $8.2\cdot10^4$ con $1.3\cdot10^5$ equivale a comparar $0.82\cdot10^5$ con $1.3\cdot10^5$; el segundo es mayor.
 :::
 ::::
+
+**Volver a la forma pedida.** Al multiplicar, el coeficiente puede salirse del rango:
+
+$$
+(6\cdot10^4)(5\cdot10^3)=30\cdot10^7=3\cdot10^8.
+$$
+
+**Error posible.** Dejar $30\cdot10^7$ como respuesta en notación científica. El valor es correcto, pero el coeficiente debe ser menor que $10$.
+
+**Para cerrar.** Una buena respuesta aproximada dice tres cosas: el valor, a qué posición se redondeó y qué error puede tener.
 
 ## Conexiones y procedencia
 

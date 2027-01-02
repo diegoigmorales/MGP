@@ -1,23 +1,61 @@
 ---
-title: "Currículo chileno"
+title: "Currículo"
 description: "Qué se enseña en cada curso, con qué habilidades y actitudes, según los documentos del Ministerio de Educación."
-body-classes: mgp-curriculo
+page-layout: full
+body-classes: mgp-portada
 toc: false
 number-sections: false
 ---
 
-- [Objetivos por curso](objetivos.qmd): los objetivos de aprendizaje de 1.º básico a 4.º medio y de los electivos. Cada curso incluye sus unidades, palabras clave, conocimientos previos, indicadores de evaluación y orientaciones didácticas.
-- [Habilidades](habilidades.qmd): resolver problemas, representar, modelar y argumentar, con un ejemplo y preguntas de la PAES.
-- [Ejes y progresión](ejes.qmd): cómo se organizan los conocimientos y cómo avanzan entre cursos.
-- [Actitudes y objetivos transversales](actitudes.qmd): las actitudes de la asignatura y los objetivos comunes a toda la escuela.
+## Para todos los cursos
 
-## Ir a un curso
+- [Objetivos por curso](objetivos.qmd) [237 objetivos]{.mgp-cantidad}
 
-::: {.mgp-ir}
-[1.º básico](objetivos.qmd#oa-primero-basico) [2.º básico](objetivos.qmd#oa-segundo-basico) [3.º básico](objetivos.qmd#oa-tercero-basico) [4.º básico](objetivos.qmd#oa-cuarto-basico) [5.º básico](objetivos.qmd#oa-quinto-basico) [6.º básico](objetivos.qmd#oa-sexto-basico) [7.º básico](objetivos.qmd#oa-septimo-basico) [8.º básico](objetivos.qmd#oa-octavo-basico)
+  Con unidades, palabras clave, conocimientos previos, indicadores de evaluación y orientaciones didácticas.
 
-[1.º medio](objetivos.qmd#oa-primero-medio) [2.º medio](objetivos.qmd#oa-segundo-medio) [3.º medio](objetivos.qmd#oa-tercero-medio) [4.º medio](objetivos.qmd#oa-cuarto-medio) [Electivos](objetivos.qmd#diferenciada)
-:::
+- [Habilidades](habilidades.qmd) [155 objetivos]{.mgp-cantidad}
+
+  Resolver problemas, representar, modelar y argumentar: el texto de sus objetivos curso por curso, un ejemplo y preguntas de la PAES.
+
+- [Ejes y progresión](ejes.qmd) [5 ejes en básica, 4 en media]{.mgp-cantidad}
+
+  Qué se estudia en cada eje y en cada curso, y cómo cambian los nombres.
+
+- [Actitudes y objetivos transversales](actitudes.qmd) [66 transversales]{.mgp-cantidad}
+
+  El texto de las actitudes de Matemática y de los objetivos comunes a toda la escuela.
+
+## Educación básica
+
+- [1.º básico](objetivos.qmd#oa-primero-basico) [20 objetivos]{.mgp-cantidad}
+
+- [2.º básico](objetivos.qmd#oa-segundo-basico) [22 objetivos]{.mgp-cantidad}
+
+- [3.º básico](objetivos.qmd#oa-tercero-basico) [26 objetivos]{.mgp-cantidad}
+
+- [4.º básico](objetivos.qmd#oa-cuarto-basico) [27 objetivos]{.mgp-cantidad}
+
+- [5.º básico](objetivos.qmd#oa-quinto-basico) [27 objetivos]{.mgp-cantidad}
+
+- [6.º básico](objetivos.qmd#oa-sexto-basico) [24 objetivos]{.mgp-cantidad}
+
+- [7.º básico](objetivos.qmd#oa-septimo-basico) [19 objetivos]{.mgp-cantidad}
+
+- [8.º básico](objetivos.qmd#oa-octavo-basico) [17 objetivos]{.mgp-cantidad}
+
+## Educación media
+
+- [1.º medio](objetivos.qmd#oa-primero-medio) [15 objetivos]{.mgp-cantidad}
+
+- [2.º medio](objetivos.qmd#oa-segundo-medio) [12 objetivos]{.mgp-cantidad}
+
+- [3.º medio](objetivos.qmd#oa-tercero-medio) [4 objetivos]{.mgp-cantidad}
+
+- [4.º medio](objetivos.qmd#oa-cuarto-medio) [4 objetivos]{.mgp-cantidad}
+
+- [Electivos](objetivos.qmd#diferenciada) [20 objetivos]{.mgp-cantidad}
+
+  Límites, derivadas e integrales; probabilidades y estadística; pensamiento computacional, y geometría 3D.
 
 ```{=html}
 <script>

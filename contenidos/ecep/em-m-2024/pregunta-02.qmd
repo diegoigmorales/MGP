@@ -1,0 +1,69 @@
+---
+title: "Pregunta 2 · ECEP Matemática 2024"
+description: "Superficie del cono · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LL tag="00LL" type="pregunta" title="Pregunta 2 · ECEP Matemática 2024"}
+## Pregunta 2
+
+Una docente de primero medio necesita plantear una actividad para el desarrollo de una clase, cuyo Objetivo de Aprendizaje es: “Desarrollar fórmulas para encontrar el área de superficie del cono”.
+
+¿Qué actividad es pertinente que la docente implemente para lograr el objetivo de la clase?
+
+::: {.answer-options}
+1. Utilizar un cilindro y un embudo cónico de misma base y altura, y estimar la proporción de espacio que utiliza el contenido del cono en el cilindro.
+1. Descomponer, con una tijera, modelos de un cono hecho en papel y desenrollar la red en el plano.
+1. Calcular el área de una superficie de un cono cuyo manto tiene un ángulo central y radio conocidos.
+1. Resolver problemas de la vida cotidiana que involucren el cálculo de superficies de manto de un cono como, por ejemplo, el techo de una torre que tiene forma cónica.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+Desplegar el manto produce un sector circular de radio igual a la generatriz $g$ y arco de longitud $2\pi r$. Su área es $\pi rg$. Al sumar el disco se obtiene $\pi r(g+r)$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El sector ocupa la fracción $r/g$ del círculo de radio $g$. Multiplicar esa fracción por $\pi g^2$ recupera el área lateral.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Comparar capacidades conduce al volumen del cono.
+
+- **C:** Pide aplicar una fórmula para un sector ya determinado.
+
+- **D:** El techo contextualiza el cálculo, pero la tarea no exige construir la fórmula.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Superficie del cono.
+- **Habilidad principal:** Relacionar la red con la superficie.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** A.
+
+El embudo de A sirve para una demostración conocida. Identificar la magnitud que mide permite descartarlo.
+
+¿Qué longitud del sector coincide con la circunferencia de la base?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 2, p. 2 del cuadernillo. Clave de la hoja EM-M, celda B3. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 1](pregunta-01.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 3 →](pregunta-03.qmd){.question-next}
+:::

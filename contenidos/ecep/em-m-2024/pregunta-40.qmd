@@ -1,0 +1,76 @@
+---
+title: "Pregunta 40 · ECEP Matemática 2024"
+description: "Región factible · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MN tag="00MN" type="pregunta" title="Pregunta 40 · ECEP Matemática 2024"}
+## Pregunta 40
+
+La capacidad máxima de un camión son 27 cajas de frutas. Debe transportar hacia una frutería arándanos y duraznos. Para transportar los arándanos, debe utilizar un mínimo de 12 cajas y, para los duraznos, al menos la mitad de cajas que utiliza para transportar arándanos. Se desea optimizar la cantidad de cajas que utiliza para transportar ambas frutas.
+
+¿Cuál de las siguientes gráficas representa la región factible que satisface las restricciones sobre la cantidad de cajas a utilizar para el transporte de las frutas?
+
+::: {.answer-options}
+1. ![Triángulo a la derecha de la vertical y entre ambas diagonales](figuras/40a.png){width=330px fig-alt="Triángulo a la derecha de la vertical y entre ambas diagonales" fig-align="center"}
+1. ![Región bajo las dos diagonales y a la derecha de la vertical](figuras/40b.png){width=330px fig-alt="Región bajo las dos diagonales y a la derecha de la vertical" fig-align="center"}
+1. ![Región entre diagonales a la derecha de su intersección](figuras/40c.png){width=330px fig-alt="Región entre diagonales a la derecha de su intersección" fig-align="center"}
+1. ![Región superior a ambas diagonales y a la derecha de la vertical](figuras/40d.png){width=330px fig-alt="Región superior a ambas diagonales y a la derecha de la vertical" fig-align="center"}
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+Con $x$ cajas de arándanos e $y$ de duraznos, se exige $x+y\le27$, $x\ge12$ e $y\ge x/2$. La región queda a la derecha de la vertical, sobre la recta creciente y bajo la decreciente.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Intersectar las fronteras da $(12,6)$, $(12,15)$ y $(18,9)$. El triángulo A contiene esos tres vértices. Las combinaciones realizables son sus puntos enteros, incluido el borde.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Sombrea por debajo de $y=x/2$ aunque se pide un mínimo.
+
+- **C:** Incluye puntos con más de 27 cajas y por debajo de la cuota de duraznos.
+
+- **D:** Toma el semiplano superior de la restricción de capacidad.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Región factible.
+- **Habilidad principal:** Interpretar semiplanos.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Ecuaciones e inecuaciones](../../libro/algebra/ecuaciones-inecuaciones.qmd).
+
+B satisface el mínimo de arándanos y la capacidad total. La interpretación de la cuota restante decide entre las regiones.
+
+¿En qué región queda el envío factible $(14,8)$?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+Las gráficas no nombran las variables. La clave A corresponde a ubicar las cajas de arándanos en el eje horizontal y las de duraznos en el vertical.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 40, p. 29 del cuadernillo. Clave de la hoja EM-M, celda B41. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 39](pregunta-39.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 41 →](pregunta-41.qmd){.question-next}
+:::

@@ -1,0 +1,70 @@
+---
+title: "Pregunta 8 · ECEP Matemática 2024"
+description: "Homotecia · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LR tag="00LR" type="pregunta" title="Pregunta 8 · ECEP Matemática 2024"}
+## Pregunta 8
+
+Una docente de segundo medio está planificando una clase del eje temático de Geometría, en la que trabajará con sus estudiantes el siguiente objetivo de aprendizaje: Analizar la variación que se produce en el área y el perímetro de una figura al aplicarle una homotecia de factor k.
+
+¿Cuál de los siguientes recursos didácticos aborda más directamente dicho objetivo?
+
+::: {.answer-options}
+1. Un software geométrico, para que las y los estudiantes dibujen homotecias y extraigan conclusiones.
+1. Una guía de trabajo, para que las y los estudiantes dibujen manualmente las homotecias y extraigan conclusiones.
+1. Una guía de trabajo con las homotecias ya dibujadas, para que posteriormente las y los estudiantes extraigan conclusiones.
+1. Un pantógrafo que permita dibujar las figuras homotéticas, para que posteriormente las y los estudiantes extraigan conclusiones.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+El software permite variar $k$ manteniendo la figura original. Comparar $P'/P=\lvert k\rvert$ y $A'/A=k^2$ para varios valores permite formular y contrastar conjeturas para $k\ne0$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Duplicar y luego triplicar el lado de un cuadrado. Los perímetros cambian por factores 2 y 3, y las áreas por 4 y 9. Repetir con una reducción.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** La construcción manual es viable, aunque requiere redibujar cada caso.
+
+- **C:** Las figuras prefijadas limitan las razones que se pueden ensayar.
+
+- **D:** El pantógrafo reproduce figuras, pero medir y comparar requiere pasos adicionales.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Homotecia.
+- **Habilidad principal:** Elegir recursos según la variación que permiten estudiar.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Razones y proporcionalidad](../../libro/numeros/razones-proporcionalidad.qmd).
+
+B también permite obtener conjeturas. La elección depende de valorar la rapidez para comparar muchos casos.
+
+¿Qué ocurre con ambas magnitudes al reducir a la mitad?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 8, p. 7 del cuadernillo. Clave de la hoja EM-M, celda B9. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 7](pregunta-07.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 9 →](pregunta-09.qmd){.question-next}
+:::

@@ -1,0 +1,76 @@
+---
+title: "Pregunta 38 · ECEP Matemática 2024"
+description: "Equilibrio de mercado · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00ML tag="00ML" type="pregunta" title="Pregunta 38 · ECEP Matemática 2024"}
+## Pregunta 38
+
+En una farmacia se venden test rápidos de COVID-19. Se sabe que la cantidad $x$ de test que se venden al mes depende del precio de venta $y$. Esto viene dado por la ecuación de oferta:
+
+$$O:10x-y=150\,000$$
+
+Por otro lado, se sabe que las personas que compran estos test rápidos de COVID-19 demandan $x$ cantidad a un precio $y$, según la ecuación de demanda:
+
+$$D:10x+4y=200\,000$$
+
+¿Cuál de las siguientes alternativas es verdadera con respecto al punto de equilibrio del mercado?
+
+::: {.answer-options}
+1. La cantidad de test que se demanda es 10 000.
+1. La cantidad de test que se demanda es 100 000.
+1. El precio de venta de los test corresponde a $\$16\,000$.
+1. El precio de venta de los test corresponde a $\$10\,000$.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+De la oferta se obtiene $10x=150\,000+y$. Sustituir en la demanda da $150\,000+5y=200\,000$. Por tanto $y=10\,000$ y $x=16\,000$. La pregunta distingue precio y cantidad.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Restar la ecuación de oferta a la de demanda elimina $10x$ y deja $5y=50\,000$. Las dos ecuaciones verifican el mismo precio.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Identifica el valor del precio como cantidad.
+
+- **B:** Esa cantidad daría $10x=1\,000\,000$, incompatible con la oferta al precio de equilibrio.
+
+- **C:** Asigna al precio el valor de la cantidad de equilibrio.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Equilibrio de mercado.
+- **Habilidad principal:** Interpretar coordenadas de intersección.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** C.
+- **Lectura relacionada:** [Ecuaciones e inecuaciones](../../libro/algebra/ecuaciones-inecuaciones.qmd).
+
+C corresponde a una coordenada correcta de la solución. El último paso consiste en nombrarla.
+
+¿En qué unidades se expresa cada incógnita?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 38, p. 27 del cuadernillo. Clave de la hoja EM-M, celda B39. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 37](pregunta-37.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 39 →](pregunta-39.qmd){.question-next}
+:::

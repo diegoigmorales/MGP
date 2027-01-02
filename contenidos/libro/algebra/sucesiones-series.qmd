@@ -15,6 +15,7 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '11'
+body-classes: mgp-por-tema
 ---
 
 ```{r}
@@ -27,7 +28,15 @@ if (.Platform[["OS.type"]] == "windows") invisible(Sys.setlocale("LC_CTYPE", ".U
 
 Este capítulo organiza el conocimiento sobre regularidades discretas y acumulaciones. Para el profesor, interesa distinguir una regla observada de una regla justificada, un término de una suma y un proceso finito de uno infinito. Se presentan definiciones, propiedades y ejemplos, con convergencia intuitiva y sin demostraciones ni series de ejercicios.
 
-## Patrones y sucesiones
+## Sucesiones y reglas
+
+[]{#patrones-y-sucesiones}Una lista de números invita a preguntar qué viene después. La matemática agrega otra pregunta: ¿qué nos permite asegurarlo? Esta sección da al profesor palabras precisas para hablar de posiciones, valores y reglas.
+
+**Relación con la PAES.** El temario no nombra las sucesiones. Esta sección sirve como apoyo para trabajar patrones, expresiones y funciones.
+
+### Sucesión e índice
+
+Lo primero es separar dos números que se confunden con facilidad: el lugar y el valor.
 
 :::: {.knowledge-object #tag-005H tag="005H" type="definicion" title="Sucesión e índice" requiere="0005,0007"}
 ::: {#def-005H .theorem-style-definition data-environment-tag="005H"}
@@ -49,6 +58,12 @@ Una sucesión tiene orden y admite valores repetidos; no es lo mismo que el conj
 :::
 ::::
 
+**Error posible.** Confundir «el término de posición $5$» con «el término que vale $5$». En $b_n=2n$, el primero es $10$; el segundo no existe, porque todos los términos son pares.
+
+### Fórmula explícita
+
+Una fórmula permite ir directamente a una posición lejana.
+
 :::: {.knowledge-object #tag-005J tag="005J" type="definicion" title="Fórmula explícita" requiere="005H"}
 ::: {#def-005J .theorem-style-definition data-environment-tag="005J"}
 ## Fórmula explícita
@@ -68,6 +83,12 @@ Debe acompañarse de la convención de inicio y el dominio de índices. Una expr
 (c) Si $c_n=n^2$ se indexa desde $0$, sus primeros términos son $0,1,4,9$; la posición inicial debe declararse.
 :::
 ::::
+
+**¿Aparece este número?** Para saber si $100$ está en $4,7,10,\ldots$ se resuelve $3n+1=100$. Da $n=33$: es el término $33$. Para $50$ se obtiene $n=\frac{49}{3}$, que no es una posición. Por eso $50$ no aparece.
+
+### Recurrencia y condiciones iniciales
+
+Otra manera de describir la misma lista es decir cómo se avanza de un término al siguiente.
 
 :::: {.knowledge-object #tag-005L tag="005L" type="definicion" title="Recurrencia y condiciones iniciales" requiere="005H,005J"}
 ::: {#def-005L .theorem-style-definition data-environment-tag="005L"}
@@ -89,11 +110,15 @@ Una recurrencia de segundo orden normalmente necesita dos valores iniciales. Fó
 :::
 ::::
 
+**Error posible.** Dar solo la instrucción «sumar $3$». Si se parte de $4$ se obtiene $4,7,10$; si se parte de $5$, $5,8,11$. El punto de partida también forma parte de la regla.
+
+### Patrón observado y regla determinada
+
+Queda una duda importante: ¿bastan los primeros términos para conocer la regla?
+
 :::: {.knowledge-object #tag-005N tag="005N" type="criterio" title="Patrón observado y regla determinada" requiere="0005,005H"}
 ::: {#concept-005N .editorial-text}
 []{#def-005N}
-
-### Patrón observado y regla determinada
 
 Una lista finita admite infinitas continuaciones. Para decidir una regla se requieren condiciones adicionales: una construcción, una recurrencia, pertenencia a una familia o un supuesto del modelo. Pedir «el siguiente término» sin más condiciones evalúa una conjetura plausible, no necesariamente una conclusión única.
 :::
@@ -109,7 +134,19 @@ Una lista finita admite infinitas continuaciones. Para decidir una regla se requ
 :::
 ::::
 
-## Progresiones aritméticas
+**Una pregunta mejor.** En vez de «¿qué número sigue en $2,4,8$?», se puede pedir: «Propón una regla que produzca $2,4,8$ y explica qué número seguiría con ella». Así se evalúa la justificación y se aceptan respuestas distintas.
+
+**Para cerrar.** Una regla completa dice dónde empieza la lista, cómo se obtiene cada término y por qué representa la situación.
+
+## Progresiones aritméticas y geométricas
+
+[]{#progresiones-aritméticas}Hay dos maneras simples de avanzar: sumar siempre lo mismo o multiplicar siempre por lo mismo. Con ellas se describen ahorros, deudas, rebotes y crecimientos. La sección pone ambas lado a lado para que se pueda justificar cuál corresponde.
+
+**Relación con la PAES.** El temario no pide estas fórmulas por su nombre. Conviene usarlas como ampliación del cambio constante y del crecimiento porcentual.
+
+### Progresión aritmética
+
+Se comienza con el caso de las sumas iguales.
 
 :::: {.knowledge-object #tag-005P tag="005P" type="definicion" title="Progresión aritmética" requiere="005L"}
 ::: {#def-005P .theorem-style-definition data-environment-tag="005P"}
@@ -132,11 +169,17 @@ El factor $n-1$ cuenta cuántos incrementos separan el primer término del térm
 :::
 ::::
 
+**Filas de asientos.** La primera fila de una sala tiene $12$ asientos y cada una de las siguientes, dos más. La décima tiene $12+9\cdot2=30$.
+
+**Error posible.** Sumar diez veces la diferencia. Para llegar de la fila $1$ a la $10$ se avanza nueve veces.
+
+### Determinación de una progresión aritmética
+
+Dos términos conocidos bastan para reconstruir toda la progresión, si se cuentan bien los pasos.
+
 :::: {.knowledge-object #tag-005R tag="005R" type="tecnica" title="Determinación de una progresión aritmética" requiere="005P"}
 ::: {#concept-005R .editorial-text}
 []{#def-005R}
-
-### Determinación de una progresión aritmética
 
 Con dos términos $a_i,a_j$ de índices distintos se obtiene
 $$d=\frac{a_j-a_i}{j-i},\qquad a_1=a_i-(i-1)d.$$
@@ -153,6 +196,12 @@ La diferencia entre valores se divide por el número de pasos, no por el número
 (c) En $a_n=5+3(n-1)$, resolver $a_n=35$ da $n=11$, la posición del término buscado.
 :::
 ::::
+
+**Completar los números del medio.** Para poner tres números entre $6$ y $18$ de manera que formen una progresión aritmética hay que dar cuatro pasos. Cada uno mide $(18-6)/4=3$, y se obtiene $6,9,12,15,18$. Dividir por tres sería contar los números agregados, no los pasos.
+
+### Suma de una progresión aritmética
+
+Para sumar todos los términos no hace falta ir uno por uno.
 
 :::: {.knowledge-object #tag-005T tag="005T" type="propiedad" title="Suma de una progresión aritmética" requiere="005P"}
 ::: {#prp-005T .theorem-style-plain data-environment-tag="005T"}
@@ -175,7 +224,11 @@ Es $n$ veces el promedio de los extremos y vale para diferencias positivas, nega
 :::
 ::::
 
-## Progresiones geométricas
+**Sumar en parejas.** ¿Cuántos asientos hay en las diez filas de la sala? La primera y la última suman $12+30=42$; la segunda y la novena, $14+28=42$. Se forman cinco parejas: $5\cdot42=210$ asientos.
+
+### Progresión geométrica
+
+[]{#progresiones-geométricas}Ahora el cambio se hace multiplicando.
 
 :::: {.knowledge-object #tag-005V tag="005V" type="definicion" title="Progresión geométrica" requiere="004J,005L"}
 ::: {#def-005V .theorem-style-definition data-environment-tag="005V"}
@@ -199,11 +252,17 @@ El cociente $a_{n+1}/a_n$ solo permite identificar $r$ cuando $a_n\ne0$. Una raz
 :::
 ::::
 
+**Una pelota que rebota.** Se suelta desde $200\,\mathrm{cm}$ y en cada rebote alcanza el $60\,\%$ de la altura anterior. Después del tercer rebote llega a $200\cdot0.6^3=43.2\,\mathrm{cm}$.
+
+**Error posible.** Creer que toda lista que crece cada vez más rápido es geométrica. En $2,6,12,20$, los dos primeros cocientes son $3$ y $2$. No hay una razón fija.
+
+### Comportamiento de una progresión geométrica
+
+La razón decide si los términos se alejan, se acercan a cero o cambian de signo.
+
 :::: {.knowledge-object #tag-005X tag="005X" type="criterio" title="Comportamiento de una progresión geométrica" requiere="005V"}
 ::: {#concept-005X .editorial-text}
 []{#def-005X}
-
-### Comportamiento de una progresión geométrica
 
 Con $a_1>0$, si $r>1$ hay crecimiento; si $0<r<1$ hay decrecimiento hacia cero; si $r=1$ hay constancia. Para $r<0$ los signos alternan y el tamaño absoluto depende de $|r|$. Si $a_1<0$, las afirmaciones de crecimiento para razón positiva cambian de sentido. Es necesario diferenciar valor, signo y magnitud.
 :::
@@ -218,6 +277,19 @@ Con $a_1>0$, si $r>1$ hay crecimiento; si $0<r<1$ hay decrecimiento hacia cero; 
 (c) $c_n=(-1/2)^{n-1}$ alterna signos y su magnitud tiende a cero, por lo que converge a cero.
 :::
 ::::
+
+**Cuatro razones, un mismo comienzo.** Con $a_1=8$:
+
+| Razón | Primeros términos | Qué se observa |
+|:---:|:---:|:---|
+| $2$ | $8,16,32,64$ | Crece |
+| $1/2$ | $8,4,2,1$ | Se acerca a cero |
+| $-1/2$ | $8,-4,2,-1$ | Alterna el signo y se acerca a cero |
+| $-2$ | $8,-16,32,-64$ | Alterna el signo y aumenta en tamaño |
+
+### Suma geométrica finita
+
+Las parejas ya no suman lo mismo, así que se necesita otra idea.
 
 :::: {.knowledge-object #tag-005Z tag="005Z" type="propiedad" title="Suma geométrica finita" requiere="005V"}
 ::: {#prp-005Z .theorem-style-plain data-environment-tag="005Z"}
@@ -251,7 +323,98 @@ La suma finita vale aunque $|r|\ge1$ y no debe confundirse con una suma infinita
 :::
 ::::
 
-## Sumas y series elementales
+**De dónde sale la fórmula.** Sea $S=3+6+12+24$. Al multiplicar por la razón, $2S=6+12+24+48$. Las dos sumas comparten casi todo. Al restarlas queda
+
+$$
+2S-S=48-3=45.
+$$
+
+**Error posible.** Contar mal los términos. En $1+2+4+\cdots+64$, el último es $2^6$, pero hay siete sumandos, porque se empieza en $2^0$. La suma es $2^7-1=127$.
+
+### Crecimiento aditivo y multiplicativo
+
+[]{#modelación-y-consulta-profesional}Con las dos progresiones a la vista se puede comparar qué situación describe cada una.
+
+:::: {.knowledge-object #tag-006F tag="006F" type="aplicacion" title="Crecimiento aditivo y multiplicativo" requiere="005P,005V,0055"}
+::: {#concept-006F .editorial-text}
+[]{#def-006F}
+
+Un incremento constante conduce a una progresión aritmética; un porcentaje constante conduce a una geométrica. El modelo se decide por las condiciones del proceso y no solo por la forma de los primeros datos. Las unidades y el periodo deben explicitarse. Un porcentaje constante no produce diferencias absolutas constantes.
+:::
+
+::: {#exm-006F .theorem-style-remark data-environment-tag="006G"}
+## Crecimiento aditivo y multiplicativo
+
+(a) Ahorrar $20\,000$ pesos adicionales por mes desde cero da $Q_n=20\,000n$, un crecimiento aditivo.
+
+(b) Un saldo inicial de $1000$ que aumenta un $2\,\%$ por mes da $Q_n=1000(1.02)^n$, con $Q_2=1040.4$.
+
+(c) Una sustancia que conserva el $80\,\%$ de su masa por período sigue $M_n=M_0(0.8)^n$; su cambio es multiplicativo decreciente.
+:::
+::::
+
+Los puntos representan posiciones enteras, no todos los valores de una variable continua. La comparación separa incrementos constantes de factores constantes.
+
+```{r}
+#| label: fig-progresiones-algebra
+#| fig-cap: "Dos sucesiones con primer término 2: una aritmética de diferencia 2 y otra geométrica de razón 2."
+#| fig-width: 7
+#| fig-height: 4
+#| echo: false
+#| warning: false
+n <- 1:6
+plot(n, 2 + (n-1)*2, pch = 16, col = "steelblue", ylim = c(0, 65),
+     xlab = "Índice n", ylab = "Término a(n)", xaxt = "n")
+axis(1, at = n)
+points(n, 2*2^(n-1), pch = 17, col = "darkorange3")
+legend("topleft", c("Diferencia 2", "Razón 2"), pch = c(16, 17),
+       col = c("steelblue", "darkorange3"), bty = "n")
+```
+
+**Leer la figura.** Las dos sucesiones coinciden en los dos primeros términos: $2$ y $4$. En el sexto valen $12$ y $64$. Mirar solo el comienzo no permite saber cuál de los dos modelos corresponde.
+
+### Recurrencia afín con aporte periódico
+
+Muchas situaciones combinan ambos cambios: la cantidad se multiplica y, además, se agrega o se retira algo fijo.
+
+:::: {.knowledge-object #tag-006H tag="006H" type="aplicacion" title="Recurrencia afín con aporte periódico" requiere="005L,005Z"}
+::: {#concept-006H .editorial-text}
+[]{#def-006H}
+
+Para una cantidad inicial $B_0$, factor por periodo $r$ y aporte fijo $c$ al final de cada periodo,
+$$B_{n+1}=rB_n+c.$$
+Si $r\ne1$, $B_n=r^nB_0+c(r^n-1)/(r-1)$; si $r=1$, $B_n=B_0+nc$. El momento del aporte importa: aportarlo antes de aplicar el factor produce otra recurrencia.
+:::
+
+::: {#exm-006H .theorem-style-remark data-environment-tag="006I"}
+## Recurrencia afín con aporte periódico
+
+(a) Con $B_0=100,r=2,c=10$ al final del período, $B_1=210$ y $B_2=430$.
+
+(b) Si $r=1$ y $c=15$, la recurrencia $B_{n+1}=B_n+15$ da $B_n=B_0+15n$.
+
+(c) Si se aportan $10$ antes de duplicar, la regla es $B_{n+1}=2(B_n+10)$ y desde $B_0=100$ se obtiene $B_1=220$.
+:::
+::::
+
+**Una deuda con pagos fijos.** Con datos ficticios, se deben $\$100\,000$, la deuda sube un $2\,\%$ al mes y luego se pagan $\$10\,000$. Aquí $c=-10\,000$:
+
+- después de un mes quedan $102\,000-10\,000=92\,000$ pesos;
+- después de dos, $93\,840-10\,000=83\,840$ pesos.
+
+Si el pago fuera de $\$2000$, apenas cubriría el aumento y la deuda no bajaría.
+
+**Para cerrar.** La pregunta que separa los modelos es breve: en cada paso, ¿se agrega la misma cantidad o se conserva el mismo factor?
+
+## Sumatorias
+
+[]{#sumas-y-series-elementales}La letra sigma ahorra escritura, pero puede esconder algo sencillo: una suma de varios términos. Esta sección enseña a desplegarla, a contar sus sumandos y a encontrar atajos que se puedan explicar.
+
+**Relación con la PAES.** La notación de sumatoria y las sumas telescópicas van más allá de lo que nombra el temario.
+
+### Notación de sumatoria
+
+Para leerla se responden tres preguntas: dónde empieza, dónde termina y qué se suma.
 
 :::: {.knowledge-object #tag-0061 tag="0061" type="definicion" title="Notación de sumatoria" requiere="005H,000J"}
 ::: {#def-0061 .theorem-style-definition data-environment-tag="0061"}
@@ -274,6 +437,12 @@ El índice es auxiliar y puede cambiar de nombre si se conservan límites y tér
 (c) Por linealidad, $\sum_{k=1}^5(3k-2)=3\sum_{k=1}^5k-2\cdot5=45-10=35$.
 :::
 ::::
+
+**Error posible.** Separar un producto como si fuera una suma. Para $k$ de $1$ a $3$, la suma de $k\cdot k$ es $1+4+9=14$. El producto de las sumas es $6\cdot6=36$.
+
+### Sumas de naturales, cuadrados y cubos
+
+Algunas sumas aparecen tanto que conviene conocer su resultado y saber de dónde viene.
 
 :::: {.knowledge-object #tag-0063 tag="0063" type="propiedad" title="Sumas de naturales, cuadrados y cubos" requiere="005T,0061"}
 ::: {#prp-0063 .theorem-style-plain data-environment-tag="0063"}
@@ -313,11 +482,17 @@ Estas fórmulas permiten resumir patrones acumulativos y muestran que un términ
 :::
 ::::
 
+**Dos escaleras.** Una escalera de puntos con filas de $1,2,3,4$ se junta con otra igual, dada vuelta. Forman un rectángulo de $4$ por $5$. Cada escalera tiene la mitad: $20/2=10$ puntos. El mismo dibujo con $n$ filas explica $n(n+1)/2$.
+
+**Sumar impares.** Al rodear un cuadrado de puntos con una nueva fila y una nueva columna se agregan $3$, luego $5$, luego $7$ puntos. Por eso $1+3+5+7=4^2$ y, en general, los primeros $n$ impares suman $n^2$.
+
+### Sumas telescópicas
+
+Otras sumas se acortan porque casi todo se cancela.
+
 :::: {.knowledge-object #tag-0065 tag="0065" type="tecnica" title="Sumas telescópicas" requiere="0017,0061"}
 ::: {#concept-0065 .editorial-text}
 []{#def-0065}
-
-### Sumas telescópicas
 
 Una suma telescópica contiene cancelaciones entre términos consecutivos:
 $$\sum_{k=1}^n(b_k-b_{k+1})=b_1-b_{n+1}.$$
@@ -334,6 +509,26 @@ La cancelación se produce al sumar expresiones completas, no al cancelar sumand
 (c) $\sum_{k=1}^n(\sqrt{k+1}-\sqrt k)=\sqrt{n+1}-1$, porque se cancelan todos los términos interiores.
 :::
 ::::
+
+**Ver la cancelación.** Con cuatro sumandos conviene escribirlos todos:
+
+$$
+\left(1-\frac12\right)+\left(\frac12-\frac13\right)+\left(\frac13-\frac14\right)+\left(\frac14-\frac15\right)=1-\frac15=\frac45.
+$$
+
+**Error posible.** Cancelar también el último término y responder $1$. Ese $\frac15$ no tiene con quién cancelarse.
+
+**Para cerrar.** Si una sumatoria resulta confusa, se escriben los tres primeros sumandos y el último. Muchas veces el atajo aparece ahí.
+
+## Series infinitas
+
+Sumar sin terminar parece imposible. La salida es observar qué ocurre con las sumas parciales a medida que se agregan términos. Esta sección da al profesor una manera cuidadosa de explicar decimales periódicos y totales finitos con infinitos sumandos.
+
+**Relación con la PAES.** Toda la sección es una ampliación: el temario no nombra las series infinitas ni su convergencia.
+
+### Serie y sucesión de sumas parciales
+
+Se suman dos términos, tres, cuatro, y se mira hacia dónde van los resultados.
 
 :::: {.knowledge-object #tag-0067 tag="0067" type="definicion" title="Serie y sucesión de sumas parciales" requiere="005Z,0061"}
 ::: {#def-0067 .theorem-style-definition data-environment-tag="0067"}
@@ -355,7 +550,11 @@ No se trata de ejecutar de una vez una adición con infinitos operandos. Una suc
 :::
 ::::
 
-## Series geométricas y convergencia intuitiva
+**Pintar un cuadrado.** Se pinta la mitad de un cuadrado de área $1$; después, la mitad de lo que queda, y así cada vez. Las partes pintadas son $\frac12,\frac14,\frac18,\ldots$ En cada paso falta por pintar una parte igual a la última pintada. Esa parte se hace tan pequeña como se quiera, y por eso las sumas se acercan a $1$.
+
+### Suma geométrica infinita
+
+[]{#series-geométricas-y-convergencia-intuitiva}El cuadrado es un caso de una regla más amplia.
 
 :::: {.knowledge-object #tag-0069 tag="0069" type="propiedad" title="Suma geométrica infinita" requiere="005Z,0067"}
 ::: {#prp-0069 .theorem-style-plain data-environment-tag="0069"}
@@ -393,11 +592,21 @@ La condición corresponde a la serie infinita, no a la fórmula de suma finita.
 :::
 ::::
 
+**Un decimal periódico es una serie.** El número $0.777\ldots$ se escribe $0.7+0.07+0.007+\cdots$. Su primer término es $0.7$ y su razón, $0.1$:
+
+$$
+\frac{0.7}{1-0.1}=\frac79.
+$$
+
+**Error posible.** Usar la fórmula sin mirar la razón. En $1+2+4+\cdots$ daría $\frac{1}{1-2}=-1$, imposible para una suma de números positivos que crece sin límite.
+
+### Términos que tienden a cero y convergencia
+
+Parece natural pensar que, si los términos se hacen pequeños, la suma debe estabilizarse. No siempre ocurre.
+
 :::: {.knowledge-object #tag-006B tag="006B" type="criterio" title="Términos que tienden a cero y convergencia" requiere="005H,0067,0069"}
 ::: {#concept-006B .editorial-text}
 []{#def-006B}
-
-### Términos que tienden a cero y convergencia
 
 Que los términos $a_n$ se aproximen a cero es una condición necesaria para que una serie converja, pero no suficiente. La convergencia de una sucesión tampoco es lo mismo que la convergencia de la serie que la utiliza. Para una sucesión, converger a $L$ significa que todos los términos suficientemente avanzados quedan tan cerca de $L$ como se desee; no solo algunos.
 :::
@@ -413,11 +622,20 @@ Que los términos $a_n$ se aproximen a cero es una condición necesaria para que
 :::
 ::::
 
+**Por qué crece la serie armónica.** Se agrupan sus términos:
+
+- $\frac13+\frac14$ es mayor que $\frac14+\frac14=\frac12$;
+- $\frac15+\frac16+\frac17+\frac18$ es mayor que $4\cdot\frac18=\frac12$.
+
+Con grupos cada vez más largos siempre se puede agregar más de $\frac12$. La suma supera cualquier número, aunque lo haga muy despacio.
+
+### Error al truncar una serie geométrica
+
+En la práctica se suma una cantidad finita de términos. Entonces interesa saber cuánto falta.
+
 :::: {.knowledge-object #tag-006D tag="006D" type="tecnica" title="Error al truncar una serie geométrica" requiere="0069"}
 ::: {#concept-006D .editorial-text}
 []{#def-006D}
-
-### Error al truncar una serie geométrica
 
 Con $|r|<1$, la diferencia entre la suma infinita y la suma de los primeros $N$ términos es
 $$S-S_N=\frac{a_1r^N}{1-r}.$$
@@ -435,68 +653,15 @@ Por tanto, su valor absoluto controla el error de truncamiento. Para una razón 
 :::
 ::::
 
-## Modelación y consulta profesional
+**Cortar un decimal.** Si se reemplaza $0.777\ldots$ por $0.777$, se usan tres términos. La diferencia es
 
-:::: {.knowledge-object #tag-006F tag="006F" type="aplicacion" title="Crecimiento aditivo y multiplicativo" requiere="005P,005V,0055"}
-::: {#concept-006F .editorial-text}
-[]{#def-006F}
+$$
+\frac79-0.777=\frac{7}{9000},
+$$
 
-### Crecimiento aditivo y multiplicativo
+menos de una milésima. Cada cifra adicional divide ese error por diez.
 
-Un incremento constante conduce a una progresión aritmética; un porcentaje constante conduce a una geométrica. El modelo se decide por las condiciones del proceso y no solo por la forma de los primeros datos. Las unidades y el periodo deben explicitarse. Un porcentaje constante no produce diferencias absolutas constantes.
-:::
-
-::: {#exm-006F .theorem-style-remark data-environment-tag="006G"}
-## Crecimiento aditivo y multiplicativo
-
-(a) Ahorrar $20\,000$ pesos adicionales por mes desde cero da $Q_n=20\,000n$, un crecimiento aditivo.
-
-(b) Un saldo inicial de $1000$ que aumenta un $2\,\%$ por mes da $Q_n=1000(1.02)^n$, con $Q_2=1040.4$.
-
-(c) Una sustancia que conserva el $80\,\%$ de su masa por período sigue $M_n=M_0(0.8)^n$; su cambio es multiplicativo decreciente.
-:::
-::::
-
-:::: {.knowledge-object #tag-006H tag="006H" type="aplicacion" title="Recurrencia afín con aporte periódico" requiere="005L,005Z"}
-::: {#concept-006H .editorial-text}
-[]{#def-006H}
-
-### Recurrencia afín con aporte periódico
-
-Para una cantidad inicial $B_0$, factor por periodo $r$ y aporte fijo $c$ al final de cada periodo,
-$$B_{n+1}=rB_n+c.$$
-Si $r\ne1$, $B_n=r^nB_0+c(r^n-1)/(r-1)$; si $r=1$, $B_n=B_0+nc$. El momento del aporte importa: aportarlo antes de aplicar el factor produce otra recurrencia.
-:::
-
-::: {#exm-006H .theorem-style-remark data-environment-tag="006I"}
-## Recurrencia afín con aporte periódico
-
-(a) Con $B_0=100,r=2,c=10$ al final del período, $B_1=210$ y $B_2=430$.
-
-(b) Si $r=1$ y $c=15$, la recurrencia $B_{n+1}=B_n+15$ da $B_n=B_0+15n$.
-
-(c) Si se aportan $10$ antes de duplicar, la regla es $B_{n+1}=2(B_n+10)$ y desde $B_0=100$ se obtiene $B_1=220$.
-:::
-::::
-
-
-Los puntos representan posiciones enteras, no todos los valores de una variable continua. La comparación separa incrementos constantes de factores constantes.
-
-```{r}
-#| label: fig-progresiones-algebra
-#| fig-cap: "Dos sucesiones con primer término 2: una aritmética de diferencia 2 y otra geométrica de razón 2."
-#| fig-width: 7
-#| fig-height: 4
-#| echo: false
-#| warning: false
-n <- 1:6
-plot(n, 2 + (n-1)*2, pch = 16, col = "steelblue", ylim = c(0, 65),
-     xlab = "Índice n", ylab = "Término a(n)", xaxt = "n")
-axis(1, at = n)
-points(n, 2*2^(n-1), pch = 17, col = "darkorange3")
-legend("topleft", c("Diferencia 2", "Razón 2"), pch = c(16, 17),
-       col = c("steelblue", "darkorange3"), bty = "n")
-```
+**Para cerrar.** Tres preguntas ordenan el trabajo con una serie: cuáles son sus sumas parciales, si se acercan a un número y qué error queda al detenerse.
 
 ## Conexiones y procedencia
 

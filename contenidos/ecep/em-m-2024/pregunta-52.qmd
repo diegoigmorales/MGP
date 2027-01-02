@@ -1,0 +1,82 @@
+---
+title: "Pregunta 52 · ECEP Matemática 2024"
+description: "Esperanza matemática · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MZ tag="00MZ" type="pregunta" title="Pregunta 52 · ECEP Matemática 2024"}
+## Pregunta 52
+
+Sea $X$ una variable aleatoria discreta cuya función de probabilidad es:
+
+| $x_i$ | 0 | 1 | 2 | 3 | 4 | 5 |
+|:---|---:|---:|---:|---:|---:|---:|
+| $P(x_i)$ | 0.1 | 0.1 | 0.2 | 0.3 | 0.2 | 0.1 |
+
+¿Cuál es el valor esperado de la variable aleatoria?
+
+::: {.answer-options}
+1. $0.17$
+1. $0.45$
+1. $1.00$
+1. $2.70$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: D.**
+
+La esperanza pondera cada valor por su probabilidad. Así $E(X)=0(0.1)+1(0.1)+2(0.2)+3(0.3)+4(0.2)+5(0.1)=2.7$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Representar diez observaciones con las frecuencias dadas. La lista $0,1,2,2,3,3,3,4,4,5$ suma 27. Dividir por 10 da 2.7.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Promedia las seis probabilidades y obtiene aproximadamente $1/6$.
+
+- **B:** Divide 2.7 entre seis aunque los pesos ya suman uno.
+
+- **C:** Es la clave entregada. Sumar las probabilidades verifica la normalización, no calcula la media de los valores.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Esperanza matemática.
+- **Habilidad principal:** Distinguir distribución y esperanza.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** C.
+- **Lectura relacionada:** [Estadística escolar](../../libro/estadistica/index.qmd).
+
+C es un control válido de la tabla. Conviene pedir qué magnitud representa el valor uno.
+
+Con la clave C se premiaría una suma distinta de la solicitada.
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+La clave C coincide con la suma de las probabilidades. La esperanza pedida corresponde a D.
+
+Se restituyeron los subíndices de la tabla. La segunda fila da las probabilidades $P(X=x_i)$.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 52, p. 38 del cuadernillo. Clave de la hoja EM-M, celda B53. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 51](pregunta-51.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 53 →](pregunta-53.qmd){.question-next}
+:::

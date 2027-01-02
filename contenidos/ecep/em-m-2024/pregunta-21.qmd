@@ -1,0 +1,67 @@
+---
+title: "Pregunta 21 · ECEP Matemática 2024"
+description: "Conjugado de un complejo · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M4 tag="00M4" type="pregunta" title="Pregunta 21 · ECEP Matemática 2024"}
+## Pregunta 21
+
+Dados los números complejos $z_1=-2+3i$ y $z_2=4-6i$, ¿cuál es el resultado de $z_1-\overline{z_2}$?
+
+::: {.answer-options}
+1. $2-3i$
+1. $2+9i$
+1. $-6-3i$
+1. $-6+9i$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+El conjugado de $4-6i$ es $4+6i$. Al restar se obtiene $(-2-4)+(3-6)i=-6-3i$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+En el plano complejo se refleja $(4,-6)$ en el eje real y se calcula el desplazamiento desde $(4,6)$ hasta $(-2,3)$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Suma los dos complejos originales.
+
+- **B:** Suma el conjugado en lugar de restarlo.
+
+- **D:** Resta $z_2$ sin conjugarlo, de modo que aparece $3+6$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números y operaciones.
+- **Contenido:** Conjugado de un complejo.
+- **Habilidad principal:** Componer conjugación y resta.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** D.
+
+D puede provenir de un cálculo impecable con el segundo número sin conjugar.
+
+¿Qué signo cambia en cada paso?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 21, p. 18 del cuadernillo. Clave de la hoja EM-M, celda B22. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 20](pregunta-20.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 22 →](pregunta-22.qmd){.question-next}
+:::

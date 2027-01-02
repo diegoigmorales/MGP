@@ -1,0 +1,34 @@
+---
+title: "Temarios ECEP 2026"
+description: "Matemática en Educación Básica y Educación Media"
+toc: false
+number-sections: false
+---
+
+[Educación Básica](basica.qmd){.btn .btn-primary} [Educación Media](media.qmd){.btn .btn-outline-primary}
+
+Los dos temarios del CPEIP organizan los conocimientos específicos y pedagógicos en cinco dominios. Selecciona una cifra para abrir los indicadores de ese dominio y nivel.
+
+## Indicadores por dominio
+
+| Dominio | Educación Básica | Educación Media |
+|:---|---:|---:|
+| 1. Números | [9](basica.qmd#dominio-1) | [7](media.qmd#dominio-1) |
+| 2. Álgebra | [10](basica.qmd#dominio-2) | [12](media.qmd#dominio-2) |
+| 3. Geometría | [12](basica.qmd#dominio-3) | [9](media.qmd#dominio-3) |
+| 4. Datos y azar | [8](basica.qmd#dominio-4) | [9](media.qmd#dominio-4) |
+| 5. Enseñanza-aprendizaje en la asignatura de Matemática | [10](basica.qmd#dominio-5) | [10](media.qmd#dominio-5) |
+| **Total** | **49** | **47** |
+
+MGP contó cada viñeta del documento como un indicador. Estas cantidades no expresan la ponderación de los dominios ni el número de preguntas de la prueba.
+
+## Documentos originales
+
+- [Educación Básica Matemática · PDF, 4 páginas](educacion_basica_matematica.pdf)
+- [Educación Media Matemática · PDF, 5 páginas](educacion_media_matematica.pdf)
+
+## Alcance de la edición
+
+MGP dispone de los temarios de 2026. La [prueba de Educación Media de 2024](../../em-m-2024/index.qmd) se conserva como una colección independiente. Sin el temario de ese año, no se puede confirmar qué indicadores regían en 2024 ni qué cambió entre ambas ediciones.
+
+[Volver a Evaluaciones](../../../evaluaciones.qmd)

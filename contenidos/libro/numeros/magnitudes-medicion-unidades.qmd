@@ -15,13 +15,20 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '1'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Medir requiere identificar un atributo, elegir una unidad y establecer cómo compararlo. Se distinguen objetos físicos, cantidades y valores numéricos, y se conectan medición, estimación, conversiones y análisis dimensional. Las definiciones operativas sirven para la enseñanza; no sustituyen una teoría metrológica de la incertidumbre.
 
-## Magnitudes, cantidades y medida
+## Medir una cantidad
+
+[]{#magnitudes-cantidades-y-medida}Antes de tomar una regla hay que decidir qué se quiere medir. Esta sección recorre ese camino: elegir el atributo, compararlo con una unidad y leer el resultado. Le sirve al profesor para reconocer si un error viene de la idea de medida o del uso del instrumento.
+
+### Magnitud y cantidad
+
+La pregunta «¿cuál es más grande?» no tiene respuesta hasta nombrar el atributo.
 
 :::: {.knowledge-object #tag-00CF tag="00CF" type="definicion" title="Magnitud y cantidad"}
 ::: {#def-00CF .theorem-style-definition data-environment-tag="00CF"}
@@ -42,6 +49,12 @@ El objeto no es la magnitud: una mesa tiene longitud, área y masa. Elegir qué 
 (c) Una sala tiene superficie de $24\,\mathrm{m^2}$ y altura de $3\,\mathrm{m}$. El área mide su extensión superficial y la altura, una longitud.
 :::
 ::::
+
+**Error posible.** Suponer que lo más grande pesa más. Una caja de plumas puede ser más alta que una de clavos y tener menos masa. Cada atributo ordena los objetos a su manera.
+
+### Valor de una cantidad y medida numérica
+
+Elegida la magnitud, medir es contar cuántas unidades caben. El resultado siempre tiene dos partes: un número y una unidad.
 
 :::: {.knowledge-object #tag-00CH tag="00CH" type="definicion" title="Valor de una cantidad y medida numérica" requiere="00CF"}
 ::: {#def-00CH .theorem-style-definition data-environment-tag="00CH"}
@@ -65,10 +78,14 @@ Cambiar la unidad cambia la medida numérica, pero conserva la cantidad. La ecua
 :::
 ::::
 
-:::: {.knowledge-object #tag-00CJ tag="00CJ" type="tecnica" title="Comparación, iteración y medición" requiere="00CH"}
-::: {#concept-00CJ .editorial-text}
+**Error posible.** Creer que $3\,\mathrm{m}$ es menos que $250\,\mathrm{cm}$ porque $3<250$. Con la misma unidad se comparan $300\,\mathrm{cm}$ y $250\,\mathrm{cm}$. Mientras más grande es la unidad, menos veces cabe.
+
 ### Comparación, iteración y medición
 
+Falta ver cómo se obtiene ese número al poner la unidad sobre el objeto.
+
+:::: {.knowledge-object #tag-00CJ tag="00CJ" type="tecnica" title="Comparación, iteración y medición" requiere="00CH"}
+::: {#concept-00CJ .editorial-text}
 Una medición directa escolar exige elegir una unidad y aplicarla al atributo sin dejar huecos ni producir superposiciones. Para longitudes se alinea un origen y se cuentan unidades y fracciones de unidad; para áreas se cubre la región con unidades de superficie.
 :::
 
@@ -85,12 +102,20 @@ Comparar directamente, comparar mediante un intermediario y medir son procesos r
 :::
 ::::
 
-## Sistemas de unidades e instrumentos
+**Error posible.** Contar marcas en vez de espacios. Entre las marcas $3$ y $8$ de una regla hay seis marcas, si se cuentan las dos de los extremos, pero solo cinco centímetros.
+
+**Para cerrar.** Una medida bien comunicada permite responder qué se midió, con qué unidad y desde dónde se empezó.
+
+## Unidades y conversiones
+
+[]{#sistemas-de-unidades-e-instrumentos}Convertir no cambia la cantidad, solo la forma de expresarla. El factor, sin embargo, depende de lo que se mide: no es igual para longitudes, áreas o temperaturas. Esta sección ordena esos casos y explica cada factor, para no depender de mover el punto decimal de memoria.
+
+### Unidades del Sistema Internacional
+
+Para que dos personas entiendan la misma medida necesitan unidades acordadas.
 
 :::: {.knowledge-object #tag-00CL tag="00CL" type="observacion" title="Unidades del Sistema Internacional" requiere="00CF"}
 ::: {#concept-00CL .editorial-text}
-### Unidades del Sistema Internacional
-
 Las **unidades básicas del Sistema Internacional (SI)** son metro ($\mathrm{m}$), kilogramo ($\mathrm{kg}$), segundo ($\mathrm{s}$), amperio ($\mathrm{A}$), kelvin ($\mathrm{K}$), mol ($\mathrm{mol}$) y candela ($\mathrm{cd}$).
 :::
 
@@ -107,10 +132,14 @@ En la enseñanza escolar son especialmente frecuentes longitud, masa, tiempo y t
 :::
 ::::
 
-:::: {.knowledge-object #tag-00CN tag="00CN" type="tecnica" title="Prefijos y factores de conversión" requiere="00CH,00CL"}
-::: {#concept-00CN .editorial-text}
+**Cómo se escriben.** Los símbolos no llevan plural ni punto, y la mayúscula importa: se escribe $3\,\mathrm{kg}$, no «3 kgs» ni «3 Kg.».
+
 ### Prefijos y factores de conversión
 
+Dentro del sistema decimal, los prefijos crean unidades más grandes o más pequeñas a partir de la misma.
+
+:::: {.knowledge-object #tag-00CN tag="00CN" type="tecnica" title="Prefijos y factores de conversión" requiere="00CH,00CL"}
+::: {#concept-00CN .editorial-text}
 Los prefijos modifican la unidad mediante potencias de diez. Entre los más usados están kilo ($10^3$), centi ($10^{-2}$) y mili ($10^{-3}$). Una conversión entre unidades multiplicativamente relacionadas puede efectuarse multiplicando por una razón de cantidades iguales, cuyo valor es 1.
 :::
 
@@ -127,31 +156,11 @@ La cancelación de unidades explica el cálculo y permite comprobar su orientaci
 :::
 ::::
 
-:::: {.knowledge-object #tag-00CP tag="00CP" type="definicion" title="Resolución, precisión y exactitud" requiere="00CJ"}
-::: {#def-00CP .theorem-style-definition data-environment-tag="00CP"}
-## Resolución, precisión y exactitud
+**Error posible.** Tratar las horas como si fueran decimales. En $2.5\,\mathrm{h}$ hay dos horas y media, es decir, $2\,\mathrm{h}$ y $30\,\mathrm{min}$, no $50\,\mathrm{min}$.
 
-En una lectura instrumental:
+### Conversión de área y volumen
 
-(a) La **resolución** es el menor cambio que permite distinguir la indicación del instrumento.
-(b) La **precisión de medición** se refiere a la concordancia entre resultados repetidos bajo condiciones especificadas.
-(c) La **exactitud de medición** se refiere a la cercanía al valor verdadero de la cantidad; se utiliza un valor de referencia cuando ese valor no se conoce.
-:::
-
-La terminología distingue [exactitud](https://jcgm.bipm.org/vim/en/2.13.html), [precisión](https://jcgm.bipm.org/vim/en/2.15.html) y [resolución](https://jcgm.bipm.org/vim/en/4.14.html), conforme al VIM. Una escala fina no garantiza exactitud. Un instrumento desajustado puede producir mediciones muy concordantes pero sesgadas. La incertidumbre caracteriza la dispersión de valores atribuibles a la cantidad medida; no equivale a conocer el error verdadero de cada medición.
-
-::: {#exm-00CP .theorem-style-remark data-environment-tag="00CQ"}
-## Resolución, precisión y exactitud
-
-(a) Una regla con marcas cada $1\,\mathrm{mm}$ tiene resolución de $1\,\mathrm{mm}$; una con marcas cada $5\,\mathrm{mm}$ distingue cambios mayores.
-
-(b) Para una referencia de $100.0\,\mathrm{g}$ se leen $102.0$, $102.1$ y $102.0\,\mathrm{g}$. Las lecturas concuerdan entre sí, aunque están alejadas de la referencia.
-
-(c) Para la misma referencia, las lecturas $99.9$, $100.0$ y $100.1\,\mathrm{g}$ presentan buena concordancia y están próximas al valor de referencia.
-:::
-::::
-
-## Unidades derivadas y análisis dimensional
+Un metro cuadrado es un cuadrado de un metro por lado. Si cada lado se divide en cien partes, el cuadrado se divide en muchas más.
 
 :::: {.knowledge-object #tag-00CR tag="00CR" type="propiedad" title="Conversión de área y volumen" requiere="00CN"}
 ::: {#prp-00CR .theorem-style-plain data-environment-tag="00CR"}
@@ -191,6 +200,44 @@ El área y el volumen cuentan cuadrados y cubos de unidad. No se utiliza el fact
 :::
 ::::
 
+**¿Cuántos litros caben?** Una pecera mide por dentro $50\,\mathrm{cm}$ de largo, $40\,\mathrm{cm}$ de ancho y $30\,\mathrm{cm}$ de alto. Su volumen es $50\cdot40\cdot30=60\,000\,\mathrm{cm^3}$. Como un litro son $1000\,\mathrm{cm^3}$, caben $60\,\mathrm{L}$.
+
+**Error posible.** Escribir $1\,\mathrm{m^2}=100\,\mathrm{cm^2}$. Un cuadrado de $100\,\mathrm{cm^2}$ tiene $10\,\mathrm{cm}$ por lado: cabe en una mano.
+
+### Conversiones con cambio de origen
+
+Hasta aquí, cero en una unidad era cero en la otra. Con la temperatura no siempre ocurre.
+
+:::: {.knowledge-object #tag-00CX tag="00CX" type="tecnica" title="Conversiones con cambio de origen" requiere="00CH"}
+::: {#concept-00CX .editorial-text}
+La conversión de una temperatura Celsius $t_C$, expresada como valor numérico en grados Celsius, a su valor numérico kelvin $T_K$ es $T_K=t_C+273.15$. Para diferencias de temperatura, $\Delta T_K=\Delta t_C$.
+:::
+
+La relación con el kelvin se documenta en la [Brochure del SI](https://www.bipm.org/en/publications/si-brochure). El desplazamiento del origen impide tratar esta conversión como una simple regla de tres. Duplicar un valor numérico Celsius no duplica la temperatura termodinámica. Se escribe kelvin sin el símbolo de grado.
+
+::: {#exm-00CX .theorem-style-remark data-environment-tag="00CY"}
+## Conversiones con cambio de origen
+
+(a) $20\,{}^\circ\mathrm{C}$ corresponden a $20+273.15=293.15\,\mathrm{K}$.
+
+(b) Una temperatura de $300\,\mathrm{K}$ equivale a $300-273.15=26.85\,{}^\circ\mathrm{C}$.
+
+(c) Pasar de $15$ a $20\,{}^\circ\mathrm{C}$ supone un aumento de $5\,\mathrm{K}$, pues el desplazamiento del origen se cancela al restar.
+:::
+::::
+
+**Error posible.** Decir que a $20\,{}^\circ\mathrm{C}$ hace el doble de calor que a $10\,{}^\circ\mathrm{C}$. En kelvin son $293.15$ y $283.15$: la razón entre ambas es cercana a $1.04$.
+
+**Para cerrar.** Antes de convertir conviene preguntar si se trata de una longitud, un área, un volumen o una temperatura. La respuesta dice si el factor se usa una vez, se eleva o va acompañado de una suma.
+
+## Unidades derivadas y análisis dimensional
+
+Kilómetros por hora, gramos por centímetro cúbico, personas por kilómetro cuadrado: muchas unidades se construyen dividiendo o multiplicando otras. Esa construcción sirve para dos cosas: interpretar el resultado de un cálculo y detectar fórmulas que no pueden ser correctas.
+
+### Magnitudes y unidades derivadas
+
+La unidad del resultado cuenta qué operación se hizo.
+
 :::: {.knowledge-object #tag-00CT tag="00CT" type="definicion" title="Magnitudes y unidades derivadas" requiere="00CN"}
 ::: {#def-00CT .theorem-style-definition data-environment-tag="00CT"}
 ## Magnitudes y unidades derivadas
@@ -210,6 +257,12 @@ El cociente de unidades conserva significado. La rapidez media usa distancia tot
 (c) Recorrer $150\,\mathrm{m}$ en $30\,\mathrm{s}$ da una rapidez media de $150/30=5\,\mathrm{m\,s^{-1}}$.
 :::
 ::::
+
+**Error posible.** Dividir y poner la unidad de costumbre. Quien recorre $3\,\mathrm{km}$ en $20\,\mathrm{min}$ avanza $3/20=0.15$ kilómetros *por minuto*, no por hora. En una hora son $0.15\cdot60=9\,\mathrm{km}$.
+
+### Homogeneidad dimensional
+
+Si las unidades se operan junto con los números, también permiten revisar una fórmula.
 
 :::: {.knowledge-object #tag-00CV tag="00CV" type="principio" title="Homogeneidad dimensional" requiere="00CT"}
 ::: {#prp-00CV .theorem-style-plain data-environment-tag="00CV"}
@@ -231,32 +284,52 @@ La homogeneidad es una condición necesaria, no una prueba de que el modelo sea 
 :::
 ::::
 
-:::: {.knowledge-object #tag-00CX tag="00CX" type="tecnica" title="Conversiones con cambio de origen" requiere="00CH"}
-::: {#concept-00CX .editorial-text}
-### Conversiones con cambio de origen
+**Una duda que se resuelve con unidades.** ¿El área de un círculo es $2\pi r$ o $\pi r^2$? Si $r$ está en centímetros, $2\pi r$ también queda en centímetros y no puede ser un área. La otra fórmula queda en centímetros cuadrados.
 
-La conversión de una temperatura Celsius $t_C$, expresada como valor numérico en grados Celsius, a su valor numérico kelvin $T_K$ es $T_K=t_C+273.15$. Para diferencias de temperatura, $\Delta T_K=\Delta t_C$.
+**Error posible.** Sumar $3\,\mathrm{m}+50\,\mathrm{cm}$ y escribir $53$. Primero se usa una unidad común: $3\,\mathrm{m}+0.5\,\mathrm{m}=3.5\,\mathrm{m}$.
+
+**Para cerrar.** Las unidades no demuestran que una fórmula sea correcta, pero descartan muchas equivocadas en pocos segundos.
+
+## Estimación, precisión y error
+
+[]{#estimación-errores-y-cifras-significativas}Ninguna medida es perfecta, y eso no impide trabajar bien con ella. Esta sección ayuda a distinguir un instrumento desajustado de una lectura poco fina, a anticipar resultados y a decidir cuántas cifras tiene sentido escribir.
+
+### Resolución, precisión y exactitud
+
+En el lenguaje diario, estas tres palabras se usan como si fueran iguales. Al medir describen problemas distintos.
+
+:::: {.knowledge-object #tag-00CP tag="00CP" type="definicion" title="Resolución, precisión y exactitud" requiere="00CJ"}
+::: {#def-00CP .theorem-style-definition data-environment-tag="00CP"}
+## Resolución, precisión y exactitud
+
+En una lectura instrumental:
+
+(a) La **resolución** es el menor cambio que permite distinguir la indicación del instrumento.
+(b) La **precisión de medición** se refiere a la concordancia entre resultados repetidos bajo condiciones especificadas.
+(c) La **exactitud de medición** se refiere a la cercanía al valor verdadero de la cantidad; se utiliza un valor de referencia cuando ese valor no se conoce.
 :::
 
-La relación con el kelvin se documenta en la [Brochure del SI](https://www.bipm.org/en/publications/si-brochure). El desplazamiento del origen impide tratar esta conversión como una simple regla de tres. Duplicar un valor numérico Celsius no duplica la temperatura termodinámica. Se escribe kelvin sin el símbolo de grado.
+La terminología distingue [exactitud](https://jcgm.bipm.org/vim/en/2.13.html), [precisión](https://jcgm.bipm.org/vim/en/2.15.html) y [resolución](https://jcgm.bipm.org/vim/en/4.14.html), conforme al VIM. Una escala fina no garantiza exactitud. Un instrumento desajustado puede producir mediciones muy concordantes pero sesgadas. La incertidumbre caracteriza la dispersión de valores atribuibles a la cantidad medida; no equivale a conocer el error verdadero de cada medición.
 
-::: {#exm-00CX .theorem-style-remark data-environment-tag="00CY"}
-## Conversiones con cambio de origen
+::: {#exm-00CP .theorem-style-remark data-environment-tag="00CQ"}
+## Resolución, precisión y exactitud
 
-(a) $20\,{}^\circ\mathrm{C}$ corresponden a $20+273.15=293.15\,\mathrm{K}$.
+(a) Una regla con marcas cada $1\,\mathrm{mm}$ tiene resolución de $1\,\mathrm{mm}$; una con marcas cada $5\,\mathrm{mm}$ distingue cambios mayores.
 
-(b) Una temperatura de $300\,\mathrm{K}$ equivale a $300-273.15=26.85\,{}^\circ\mathrm{C}$.
+(b) Para una referencia de $100.0\,\mathrm{g}$ se leen $102.0$, $102.1$ y $102.0\,\mathrm{g}$. Las lecturas concuerdan entre sí, aunque están alejadas de la referencia.
 
-(c) Pasar de $15$ a $20\,{}^\circ\mathrm{C}$ supone un aumento de $5\,\mathrm{K}$, pues el desplazamiento del origen se cancela al restar.
+(c) Para la misma referencia, las lecturas $99.9$, $100.0$ y $100.1\,\mathrm{g}$ presentan buena concordancia y están próximas al valor de referencia.
 :::
 ::::
 
-## Estimación, errores y cifras significativas
+**Error posible.** Confiar en una balanza porque muestra más decimales. Si marca $102.03\,\mathrm{g}$ para una pesa de $100\,\mathrm{g}$, distingue centésimas de gramo y aun así se equivoca en más de dos gramos.
+
+### Estimación de una medida
+
+No siempre hay un instrumento a mano. Un referente conocido permite anticipar el resultado y, después, controlarlo.
 
 :::: {.knowledge-object #tag-00CZ tag="00CZ" type="tecnica" title="Estimación de una medida" requiere="00CJ"}
 ::: {#concept-00CZ .editorial-text}
-### Estimación de una medida
-
 Estimar una medida consiste en proponer un valor o un intervalo plausible usando referentes, descomposición o comparación, antes o sin efectuar una medición detallada. Debe indicarse la unidad y la precisión que tiene sentido para la situación.
 :::
 
@@ -272,6 +345,12 @@ Una estimación permite anticipar escala y detectar conversiones equivocadas. No
 (c) Un piso contiene unas $8$ por $10$ baldosas de lado $0.3\,\mathrm{m}$. Su área se estima en $80\cdot0.09=7.2\,\mathrm{m^2}$.
 :::
 ::::
+
+**Contar sin contar.** Para estimar cuántas personas hay en un patio de $200\,\mathrm{m^2}$ se cuenta una zona pequeña. Si en varios metros cuadrados hay alrededor de tres personas, en total habrá cerca de $3\cdot200=600$. La estimación depende de que la gente esté repartida de manera pareja, y eso debe decirse.
+
+### Error respecto de una referencia
+
+Cuando existe un valor de referencia, la diferencia se puede medir.
 
 :::: {.knowledge-object #tag-00D1 tag="00D1" type="definicion" title="Error respecto de una referencia" requiere="00CP"}
 ::: {#def-00D1 .theorem-style-definition data-environment-tag="00D1"}
@@ -297,10 +376,14 @@ El error absoluto conserva la unidad; el relativo no tiene dimensión y permite 
 :::
 ::::
 
-:::: {.knowledge-object #tag-00D3 tag="00D3" type="tecnica" title="Redondeo y cifras significativas" requiere="00D1"}
-::: {#concept-00D3 .editorial-text}
+**Para qué sirve el signo.** Una balanza marca siempre $2\,\mathrm{g}$ de más. El error absoluto dice cuánto falla; el error con signo, $+2\,\mathrm{g}$, dice además cómo corregirla: a cada lectura se le restan dos gramos.
+
 ### Redondeo y cifras significativas
 
+Conocido el tamaño del error, queda decidir cuántas cifras merece el resultado.
+
+:::: {.knowledge-object #tag-00D3 tag="00D3" type="tecnica" title="Redondeo y cifras significativas" requiere="00D1"}
+::: {#concept-00D3 .editorial-text}
 Las **cifras significativas** son los dígitos conservados al comunicar un valor aproximado. Se cuentan desde el primer dígito no nulo, incluidos los ceros intermedios y los ceros finales declarados como significativos.
 :::
 
@@ -316,6 +399,12 @@ Las reglas escolares de cifras significativas son convenciones de comunicación,
 (c) Para medidas de dos y tres cifras significativas, $2.4\cdot3.15=7.56$ se comunica como $7.6$ al adoptar dos cifras significativas para el producto.
 :::
 ::::
+
+**Ceros que no se explican solos.** En $1200\,\mathrm{m}$ no se sabe si los ceros se midieron o solo indican el tamaño. La notación científica lo aclara: $1.2\cdot10^3\,\mathrm{m}$ tiene dos cifras significativas y $1.20\cdot10^3\,\mathrm{m}$, tres.
+
+**Error posible.** Copiar todas las cifras de la calculadora. Si los lados de un terreno se midieron con dos cifras, un área con ocho promete una precisión que nadie obtuvo.
+
+**Para cerrar.** Estimar antes, medir con cuidado y redondear al final: ese orden evita la mayoría de los resultados absurdos.
 
 ## Conexiones y procedencia
 

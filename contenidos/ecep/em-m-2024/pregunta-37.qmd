@@ -1,0 +1,76 @@
+---
+title: "Pregunta 37 · ECEP Matemática 2024"
+description: "Costo fijo y variable · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MK tag="00MK" type="pregunta" title="Pregunta 37 · ECEP Matemática 2024"}
+## Pregunta 37
+
+En una vivienda particular, durante el mes de enero, se cobró $\$38\,600$ por el consumo de $12\,\mathrm{m}^3$ de gas; y en febrero, $\$23\,600$ por el consumo de $10\,\mathrm{m}^3$.
+
+Si este cobro considera un costo variable $\$p$ por cada metro cúbico de gas consumido, más un costo fijo mensual $\$q$, ¿cuál de los siguientes sistemas de ecuaciones permite determinar el valor de $p$ y $q$?
+
+::: {.answer-options}
+1. $\begin{cases}12=38\,600p+q\\10=23\,600p+q\end{cases}$
+1. $\begin{cases}38\,600=12p+q\\23\,600=10p+q\end{cases}$
+1. $\begin{cases}q=12p+38\,600\\q=10p+23\,600\end{cases}$
+1. $\begin{cases}38\,600=p(12+q)\\23\,600=p(10+q)\end{cases}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+El cobro total es consumo por precio unitario más cargo fijo. En enero $38\,600=12p+q$ y en febrero $23\,600=10p+q$. Ambas ecuaciones coinciden con B.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Restar los meses elimina el cargo fijo. Los dos metros cúbicos adicionales cuestan $15\,000$, por lo que $p=7500$. Sustituir da $q=-51\,400$, anomalía de los datos que no cambia el planteamiento.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Intercambia consumo y cobro total.
+
+- **C:** Despeja el cargo fijo sumando el consumo valorizado en vez de restarlo.
+
+- **D:** Multiplica también el cargo fijo por el precio unitario.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Costo fijo y variable.
+- **Habilidad principal:** Modelar unidades.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** A.
+- **Lectura relacionada:** [Ecuaciones e inecuaciones](../../libro/algebra/ecuaciones-inecuaciones.qmd).
+
+A contiene los mismos datos y operaciones. Revisar las dimensiones separa una inversión de variables de un error aritmético.
+
+¿Qué término permanece igual aunque cambie el consumo?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+El sistema B reproduce los cobros indicados, pero da $p=7500$ y $q=-51\,400$. El costo fijo resultante es negativo. Se mantienen los datos originales.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 37, p. 26 del cuadernillo. Clave de la hoja EM-M, celda B38. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 36](pregunta-36.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 38 →](pregunta-38.qmd){.question-next}
+:::

@@ -1,0 +1,74 @@
+---
+title: "Pregunta 19 · ECEP Matemática 2024"
+description: "Fracción generatriz · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M2 tag="00M2" type="pregunta" title="Pregunta 19 · ECEP Matemática 2024"}
+## Pregunta 19
+
+¿Cuál de las siguientes fracciones es equivalente al número decimal $0.\overline{375}$?
+
+::: {.answer-options}
+1. $\frac{372}{990}$
+1. $\frac{375}{900}$
+1. $\frac{372}{900}$
+1. $\frac{375}{999}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+Sea $x=0.\overline{375}$. Al multiplicar por 1000 queda $1000x=375+x$. Restar $x$ da $999x=375$, de donde $x=\frac{375}{999}$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Simplificar a $125/333$. La división genera los restos 251, 179 y 125 al obtener las cifras 3, 7 y 5. El retorno al resto inicial reinicia el período.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Resta 3 y usa 990 como si el 3 inicial no se repitiera.
+
+- **B:** Combina el numerador de un periódico puro con un denominador de período mixto.
+
+- **C:** Resta una cifra pero deja dos ceros en el denominador, como si hubiera dos cifras previas.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números y operaciones.
+- **Contenido:** Fracción generatriz.
+- **Habilidad principal:** Interpretar la barra periódica.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** A.
+- **Lectura relacionada:** [Números racionales](../../libro/numeros/numeros-racionales.qmd).
+
+A aplica correctamente una regla a un período distinto. Conviene revisar primero la lectura de la barra.
+
+¿Qué potencia de diez vuelve a alinear toda la cola decimal?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+El cuadernillo imprime $\frac{372}{999}$ en D. Se corrigió a $\frac{375}{999}$ porque el período completo es $375$. Se mantiene la clave D del solucionario.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 19, p. 17 del cuadernillo. Clave de la hoja EM-M, celda B20. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 18](pregunta-18.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 20 →](pregunta-20.qmd){.question-next}
+:::

@@ -15,15 +15,20 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '7'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Los porcentajes expresan comparaciones con una referencia de cien unidades. Permiten interpretar participaciones, descuentos y variaciones, pero su significado depende del total o base de comparación. El capítulo conecta interpretaciones, cálculos y lectura crítica de porcentajes, manteniendo explícitas las condiciones de cada operación.
 
-## Motivación y definición
+## Significado y cálculo
 
-Comparar 18 respuestas correctas de 20 con 21 de 30 exige tener en cuenta ambos totales. Expresar las razones respecto de cien facilita la comparación. En precios, encuestas y resultados educativos, la pregunta inicial es siempre: ¿porcentaje de qué cantidad?
+[]{#motivación-y-definición}Comparar 18 respuestas correctas de 20 con 21 de 30 exige tener en cuenta ambos totales. Expresar las razones respecto de cien facilita la comparación. En precios, encuestas y resultados educativos, la pregunta inicial es siempre: ¿porcentaje de qué cantidad? Esta sección la responde con las tres tareas básicas: calcular la parte, el total o el porcentaje.
+
+### Porcentaje
+
+Un porcentaje es una razón cuyo segundo término se fijó de antemano.
 
 :::: {.knowledge-object #tag-008P tag="008P" type="definicion" title="Porcentaje" pertenece_a="0000" requiere="00FV"}
 ::: {#def-008P .theorem-style-definition data-environment-tag="008P"}
@@ -46,10 +51,16 @@ Como participación de una parte en un total positivo suele tomar valores entre 
 :::
 ::::
 
-:::: {.knowledge-object #tag-00GI tag="00GI" type="tecnica" title="Porcentaje como fracción y decimal" requiere="008P,00F1"}
-::: {#concept-00GI .editorial-text}
+**La comparación del comienzo.** De $20$ respuestas, $18$ correctas son $18/20=90/100=90\,\%$. De $30$, $21$ correctas son $21/30=70/100=70\,\%$. El segundo resultado tiene más aciertos, pero un rendimiento menor.
+
+**Error posible.** Confundir «el $200\,\%$ de» con «un $200\,\%$ más que». El $200\,\%$ de $50$ es $100$; un $200\,\%$ más que $50$ es $50+100=150$.
+
 ### Porcentaje como fracción y decimal
 
+Para operar con un porcentaje conviene escribirlo como el número que es.
+
+:::: {.knowledge-object #tag-00GI tag="00GI" type="tecnica" title="Porcentaje como fracción y decimal" requiere="008P,00F1"}
+::: {#concept-00GI .editorial-text}
 Para pasar de un porcentaje a una fracción o decimal se divide el número porcentual por 100. Para expresar un número $r$ como porcentaje se escribe $(100r)\,\%$.
 :::
 
@@ -66,10 +77,14 @@ La conversión modifica la escritura, no el número. Una cuadrícula de cien cel
 :::
 ::::
 
-:::: {.knowledge-object #tag-008Q tag="008Q" type="tecnica" title="Calcular un porcentaje de una cantidad" pertenece_a="0000" requiere="008P"}
-::: {#concept-008Q .editorial-text}
+**Error posible.** Escribir el $7\,\%$ como $0.7$. Siete de cada cien son siete centésimos: $0.07$. Una referencia conocida lo aclara, porque $0.7$ supera la mitad.
+
 ### Calcular un porcentaje de una cantidad
 
+Con el porcentaje escrito como número, «el tanto por ciento de» se convierte en una multiplicación.
+
+:::: {.knowledge-object #tag-008Q tag="008Q" type="tecnica" title="Calcular un porcentaje de una cantidad" pertenece_a="0000" requiere="008P"}
+::: {#concept-008Q .editorial-text}
 Para calcular el $p\,\%$ de una cantidad $x$, se aplica el operador multiplicativo
 $$y=x\cdot\frac{p}{100}.$$
 La cantidad $y$ conserva la unidad de $x$.
@@ -88,7 +103,13 @@ También puede calcularse el 1 % dividiendo por 100, y multiplicar después por 
 :::
 ::::
 
-## Determinación de la parte, el total y el porcentaje
+**Intercambiar los números.** El $16\,\%$ de $25$ es igual al $25\,\%$ de $16$, porque ambos valen $16\cdot25/100$. El segundo se calcula de memoria: la cuarta parte de $16$ es $4$.
+
+**Error posible.** Extender el atajo del $10\,\%$. Para el $10\,\%$ se divide por $10$, pero para el $20\,\%$ no se divide por $20$: se divide por $5$, porque $20/100=1/5$.
+
+### Recuperar el total y calcular una participación
+
+[]{#determinación-de-la-parte-el-total-y-el-porcentaje}La misma relación sirve cuando la incógnita es el total o el porcentaje.
 
 :::: {.knowledge-object #tag-00GK tag="00GK" type="propiedad" title="Recuperar el total y calcular una participación" requiere="008Q,00EZ"}
 ::: {#prp-00GK .theorem-style-plain data-environment-tag="00GK"}
@@ -124,7 +145,23 @@ Las fórmulas provienen de una misma relación. No se divide por el porcentaje e
 :::
 ::::
 
-## Aumentos, descuentos y recuperación del valor inicial
+**Tres preguntas con los mismos datos.** En una biblioteca hay $180$ libros y $45$ son de poesía.
+
+- ¿Cuántos son el $25\,\%$ de $180$? $0.25\cdot180=45$.
+- ¿Qué porcentaje de $180$ son $45$? $45/180=25\,\%$.
+- ¿De qué total son $45$ el $25\,\%$? $45/0.25=180$.
+
+**Error posible.** Calcular el $25\,\%$ de $45$ en la última pregunta. Daría $11.25$, menos que la parte conocida, cuando el total debe ser mayor que ella.
+
+**Para cerrar.** Antes de calcular se escribe una frase con los tres datos: «*esta parte* es *tanto por ciento* de *este total*». La incógnita queda a la vista.
+
+## Aumentos, descuentos y porcentajes sucesivos
+
+[]{#aumentos-descuentos-y-recuperación-del-valor-inicial}Un precio que sube un $20\,\%$ y luego baja un $20\,\%$ no vuelve al comienzo. Para explicarlo, aquí cada cambio se escribe como un factor que multiplica. Con esa idea se calculan precios finales, se recuperan precios iniciales y se encadenan varios cambios.
+
+### Factores de aumento y descuento
+
+Calcular el cambio y luego sumarlo o restarlo toma dos pasos. El factor los reúne.
 
 :::: {.knowledge-object #tag-00GM tag="00GM" type="propiedad" title="Factores de aumento y descuento" requiere="008Q"}
 ::: {#prp-00GM .theorem-style-plain data-environment-tag="00GM"}
@@ -160,10 +197,16 @@ El 100 % representa la cantidad inicial. El factor reúne en una operación la b
 :::
 ::::
 
-:::: {.knowledge-object #tag-00GO tag="00GO" type="tecnica" title="Valor inicial a partir del valor final" requiere="00GM"}
-::: {#concept-00GO .editorial-text}
+**Leer un factor.** Multiplicar por $1.08$ es aumentar un $8\,\%$; por $0.93$, disminuir un $7\,\%$; por $2.5$, aumentar un $150\,\%$. Se compara siempre con $1$, que representa no cambiar.
+
+**Error posible.** Usar $1.5$ para un aumento del $5\,\%$. Ese factor aumenta un $50\,\%$; el correcto es $1+5/100=1.05$.
+
 ### Valor inicial a partir del valor final
 
+Si el precio final se obtuvo multiplicando, el inicial se recupera dividiendo por el mismo factor.
+
+:::: {.knowledge-object #tag-00GO tag="00GO" type="tecnica" title="Valor inicial a partir del valor final" requiere="00GM"}
+::: {#concept-00GO .editorial-text}
 Si $y=xF$ y $F\ne0$, se recupera $x=y/F$. Para aumentos se usa $F=1+p/100$; para descuentos menores que 100 % se usa $F=1-d/100$.
 :::
 
@@ -180,53 +223,11 @@ El porcentaje inverso se calcula sobre una base diferente. Para deshacer un aume
 :::
 ::::
 
-## Variación absoluta, relativa y puntos porcentuales
+**Error posible.** Sumar el $20\,\%$ al precio rebajado para volver atrás. Con $\$36\,000$ se obtiene $36\,000\cdot1.2=43\,200$ pesos, no los $45\,000$ iniciales. El descuento se calculó sobre el precio mayor; el aumento, sobre el menor.
 
-:::: {.knowledge-object #tag-00GQ tag="00GQ" type="definicion" title="Variación absoluta y relativa" requiere="00GM"}
-::: {#def-00GQ .theorem-style-definition data-environment-tag="00GQ"}
-## Variación absoluta y relativa
+### Composición de porcentajes sucesivos
 
-Para valores inicial y final $x_0,x_1$:
-
-(a) La **variación absoluta** es $\Delta x=x_1-x_0$.
-(b) Si $x_0\ne0$, la **variación relativa respecto del valor inicial** es $r=(x_1-x_0)/x_0$.
-(c) El cambio porcentual es $(100r)\,\%$.
-:::
-
-Para magnitudes usuales se interpreta con una base inicial positiva. Cuando la base es negativa, la fórmula puede producir un signo que no coincide con el lenguaje cotidiano de crecimiento y exige interpretación adicional. Si la base es cero, el cambio porcentual no está definido.
-
-::: {#exm-00GQ .theorem-style-remark data-environment-tag="00GR"}
-## Variación absoluta y relativa
-
-(a) Pasar de $80$ a $100$ supone variación absoluta $20$ y relativa $20/80=25\,\%$.
-
-(b) Volver de $100$ a $80$ supone variación absoluta $-20$ y relativa $-20/100=-20\,\%$.
-
-(c) Pasar de $250$ a $275$ aumenta $25$ unidades, equivalentes al $10\,\%$ del valor inicial.
-:::
-::::
-
-:::: {.knowledge-object #tag-00GS tag="00GS" type="definicion" title="Puntos porcentuales" requiere="00GQ"}
-::: {#def-00GS .theorem-style-definition data-environment-tag="00GS"}
-## Puntos porcentuales
-
-Si una proporción pasa de $p\,\%$ a $q\,\%$, su cambio es de $q-p$ **puntos porcentuales**. Si $p\ne0$, su cambio porcentual relativo respecto de la proporción inicial es $100(q-p)/p\,\%$.
-:::
-
-Puntos porcentuales expresan una diferencia entre números porcentuales; cambio relativo expresa una razón respecto del inicial. Se requieren poblaciones y criterios comparables para interpretar el cambio de una tasa o proporción.
-
-::: {#exm-00GS .theorem-style-remark data-environment-tag="00GT"}
-## Puntos porcentuales
-
-(a) Pasar del $40\,\%$ al $50\,\%$ añade $10$ puntos porcentuales y aumenta relativamente un $10/40=25\,\%$.
-
-(b) Bajar del $12\,\%$ al $9\,\%$ reduce $3$ puntos porcentuales y un $3/12=25\,\%$ respecto del porcentaje inicial.
-
-(c) Subir del $2\,\%$ al $4\,\%$ añade $2$ puntos porcentuales, pero duplica el porcentaje: el aumento relativo es $100\,\%$.
-:::
-::::
-
-## Porcentajes sucesivos y referencias distintas
+[]{#porcentajes-sucesivos-y-referencias-distintas}Cuando hay varios cambios seguidos, cada uno encuentra una base nueva.
 
 ![Dos descuentos sucesivos: el segundo se aplica sobre 80, y el resultado es 72 de cada 100 iniciales.](figuras/porcentajes-sucesivos.svg){fig-alt="Tres barras representan 100 inicial, 80 después de un descuento de veinte por ciento, y 72 después de otro descuento de diez por ciento sobre 80."}
 
@@ -252,10 +253,14 @@ No se suman los porcentajes sucesivos como si todos tuvieran la misma base. En u
 :::
 ::::
 
-:::: {.knowledge-object #tag-00GW tag="00GW" type="observacion" title="Suma de porcentajes y base común" requiere="00GK"}
-::: {#concept-00GW .editorial-text}
+**Qué descuento deshace un aumento.** Después de subir un $25\,\%$, el factor que devuelve el valor inicial es $1/1.25=0.8$. Hay que bajar un $20\,\%$, no un $25\,\%$.
+
 ### Suma de porcentajes y base común
 
+Hay una situación en que los porcentajes sí se suman: cuando todos describen partes separadas de un mismo total.
+
+:::: {.knowledge-object #tag-00GW tag="00GW" type="observacion" title="Suma de porcentajes y base común" requiere="00GK"}
+::: {#concept-00GW .editorial-text}
 Sumar porcentajes describe una suma de partes solo cuando sus referentes son comunes y las partes pueden sumarse sin doble conteo. Si los totales son distintos, la participación conjunta se calcula sumando cantidades y luego dividiendo por el total conjunto.
 :::
 
@@ -272,12 +277,84 @@ El promedio simple de porcentajes de grupos distintos solo coincide con la propo
 :::
 ::::
 
-## Aplicaciones y lectura crítica
+**El tamaño de cada grupo pesa.** En el inciso (b) aprueban el $80\,\%$ del grupo pequeño y el $50\,\%$ del grande. El pequeño es un cuarto del total y el grande, tres cuartos:
+
+$$
+\frac14\cdot80+\frac34\cdot50=20+37.5=57.5.
+$$
+
+El resultado queda más cerca del $50\,\%$ porque ese grupo tiene más personas.
+
+**Para cerrar.** La palabra «luego» suele anunciar factores que se multiplican; la expresión «del total», partes que se suman. En ambos casos manda la base de cada porcentaje.
+
+## Comparar con porcentajes
+
+[]{#variación-absoluta-relativa-y-puntos-porcentuales}Un mismo cambio puede parecer grande o pequeño según cómo se informe. Esta sección distingue la diferencia, el cambio relativo y los puntos porcentuales, y los aplica a índices y ofertas. Es un buen lugar para leer titulares y publicidad con preguntas concretas.
+
+### Variación absoluta y relativa
+
+El primer cuidado es decir si se informa cuánto cambió una cantidad o cuánto cambió en comparación con la inicial.
+
+:::: {.knowledge-object #tag-00GQ tag="00GQ" type="definicion" title="Variación absoluta y relativa" requiere="00GM"}
+::: {#def-00GQ .theorem-style-definition data-environment-tag="00GQ"}
+## Variación absoluta y relativa
+
+Para valores inicial y final $x_0,x_1$:
+
+(a) La **variación absoluta** es $\Delta x=x_1-x_0$.
+(b) Si $x_0\ne0$, la **variación relativa respecto del valor inicial** es $r=(x_1-x_0)/x_0$.
+(c) El cambio porcentual es $(100r)\,\%$.
+:::
+
+Para magnitudes usuales se interpreta con una base inicial positiva. Cuando la base es negativa, la fórmula puede producir un signo que no coincide con el lenguaje cotidiano de crecimiento y exige interpretación adicional. Si la base es cero, el cambio porcentual no está definido.
+
+::: {#exm-00GQ .theorem-style-remark data-environment-tag="00GR"}
+## Variación absoluta y relativa
+
+(a) Pasar de $80$ a $100$ supone variación absoluta $20$ y relativa $20/80=25\,\%$.
+
+(b) Volver de $100$ a $80$ supone variación absoluta $-20$ y relativa $-20/100=-20\,\%$.
+
+(c) Pasar de $250$ a $275$ aumenta $25$ unidades, equivalentes al $10\,\%$ del valor inicial.
+:::
+::::
+
+**Dos tiendas ficticias.** La tienda A pasa de vender $20$ bicicletas a vender $30$; la B, de $200$ a $220$. La B sumó más bicicletas, $20$ contra $10$. La A creció más en términos relativos: $10/20=50\,\%$ contra $20/200=10\,\%$. Ninguna de las dos frases basta por sí sola.
+
+**Error posible.** Dividir por el valor final. En la tienda A daría $10/30$, cerca del $33\,\%$, que no es el crecimiento respecto del comienzo.
+
+### Puntos porcentuales
+
+La distinción se vuelve más delicada cuando lo que cambia ya es un porcentaje.
+
+:::: {.knowledge-object #tag-00GS tag="00GS" type="definicion" title="Puntos porcentuales" requiere="00GQ"}
+::: {#def-00GS .theorem-style-definition data-environment-tag="00GS"}
+## Puntos porcentuales
+
+Si una proporción pasa de $p\,\%$ a $q\,\%$, su cambio es de $q-p$ **puntos porcentuales**. Si $p\ne0$, su cambio porcentual relativo respecto de la proporción inicial es $100(q-p)/p\,\%$.
+:::
+
+Puntos porcentuales expresan una diferencia entre números porcentuales; cambio relativo expresa una razón respecto del inicial. Se requieren poblaciones y criterios comparables para interpretar el cambio de una tasa o proporción.
+
+::: {#exm-00GS .theorem-style-remark data-environment-tag="00GT"}
+## Puntos porcentuales
+
+(a) Pasar del $40\,\%$ al $50\,\%$ añade $10$ puntos porcentuales y aumenta relativamente un $10/40=25\,\%$.
+
+(b) Bajar del $12\,\%$ al $9\,\%$ reduce $3$ puntos porcentuales y un $3/12=25\,\%$ respecto del porcentaje inicial.
+
+(c) Subir del $2\,\%$ al $4\,\%$ añade $2$ puntos porcentuales, pero duplica el porcentaje: el aumento relativo es $100\,\%$.
+:::
+::::
+
+**Error posible.** Informar que una participación «subió un $5\,\%$» cuando pasó del $20\,\%$ al $25\,\%$. Subió $5$ puntos porcentuales; en términos relativos aumentó $5/20=25\,\%$. Un aumento relativo del $5\,\%$ la habría dejado en $21\,\%$.
+
+### Índices, composición y comparación de ofertas
+
+[]{#aplicaciones-y-lectura-crítica}Los índices y las ofertas usan todo lo anterior, pero no siempre declaran la base.
 
 :::: {.knowledge-object #tag-00GY tag="00GY" type="aplicacion" title="Índices, composición y comparación de ofertas" requiere="00GQ,00FX"}
 ::: {#concept-00GY .editorial-text}
-### Índices, composición y comparación de ofertas
-
 En un índice de base 100, un nivel $I$ expresa $I/100$ veces la referencia. Los porcentajes de componentes describen una distribución si todos utilizan el mismo total y se controlan solapamientos. Las ofertas deben compararse mediante precio final por cantidad equivalente.
 :::
 
@@ -293,6 +370,12 @@ Los ejemplos económicos son hipotéticos: una tasa elegida para ilustrar un cá
 (c) Una oferta reduce un precio de $\$8000$ a $\$6000$; otra descuenta el $20\,\%$ del mismo precio y cobra $\$6400$. La primera tiene menor precio final.
 :::
 ::::
+
+**La segunda unidad a mitad de precio.** Por dos unidades se paga $1+0.5=1.5$ veces el precio de una. Cada una sale a $0.75$ del precio normal: el descuento real es del $25\,\%$, y solo si se compran dos.
+
+**Error posible.** Leer un índice de $120$ como un precio. Indica un nivel un $20\,\%$ superior al de la referencia, sin decir cuánto cuesta nada.
+
+**Para cerrar.** Ante un porcentaje publicado conviene hacer tres preguntas: ¿de qué total?, ¿comparado con cuándo?, ¿es una diferencia en puntos o un cambio relativo?
 
 ## Preguntas relacionadas
 

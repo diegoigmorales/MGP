@@ -1,0 +1,79 @@
+---
+title: "Pregunta 17 · ECEP Matemática 2024"
+description: "Retroalimentación sobre áreas · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M0 tag="00M0" type="pregunta" title="Pregunta 17 · ECEP Matemática 2024"}
+## Pregunta 17
+
+En primero medio, una docente realizó una evaluación a sus estudiantes, en la cual la mayor cantidad de errores se dio en la siguiente pregunta:
+
+Un terreno cuadrado fue aumentado en dos metros por lado:
+
+![Terreno de lado a con dos franjas de ampliación de 2 m](figuras/17.png){width=245px fig-alt="Terreno de lado a con dos franjas de ampliación de 2 m" fig-align="center"}
+
+a) Exprese algebraicamente el área que se agrega al terreno cuadrado del lado de longitud “$a$” metros.
+b) Evalúe con $a=4$ la expresión obtenida.
+c) Elabore una tabla para diferentes valores de la longitud “$a$”.
+d) Explique cómo varía el área del terreno agregado.
+
+¿Cuál de las siguientes prácticas pedagógicas corresponde a una retroalimentación formativa a las y los estudiantes de acuerdo con su desempeño?
+
+::: {.answer-options}
+1. Desarrollar la pauta del ejercicio en la pizarra, mencionando los errores cometidos, y decirles a las y los estudiantes que la copien en su cuaderno de manera clara y ordenada, ya que les asignará décimas al final de la clase. Además, propone un ejercicio adicional como tarea, para que puedan reforzar los componentes que tienen débiles.
+1. Entregar el ejercicio impreso a cada estudiante y mencionar que tienen 45 minutos para resolverlo, ya que luego se resolverá en la pizarra. Lo anterior, para que puedan identificar sus errores y modificar sus soluciones si es que son incorrectas.
+1. Proponer una serie de ejercicios similares para que trabajen las y los estudiantes durante todo el bloque de clases, para poder pasar por todos los puestos y conversar con cada estudiante sobre la forma en que resolvieron el ejercicio de la prueba y los propuestos, y si tienen dudas ayudarlos a avanzar entregando indicaciones y sugerencias.
+1. Trabajar con todas y todos los estudiantes desde la pizarra, haciendo hincapié en los errores que cometieron, con el objetivo de repararlos. Luego de esto, entregar una guía de ejercicios como tarea para la próxima clase y así promediar ambas notas.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+C permite observar el procedimiento, preguntar dónde se produjo el error y ajustar la ayuda mientras aún se puede revisar el trabajo. El estudiante aplica la indicación en un problema similar.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Si alguien escribe $4a$, pedir que señale las dos franjas y la esquina. Así puede reconstruir $(a+2)^2-a^2=4a+4$ y comprobarlo con $a=4$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Copiar una pauta con incentivo no revela cómo se razonó.
+
+- **B:** Comparar después con una solución común ayuda, pero ofrece menos orientación individual.
+
+- **D:** Corregir en grupo y promediar notas no garantiza que cada estudiante revise su estrategia.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Retroalimentación sobre áreas.
+- **Habilidad principal:** Identificar retroalimentación accionable.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Álgebra elemental](../../libro/algebra/algebra-elemental.qmd).
+
+B incorpora autocorrección, pero el plazo de trabajo retrasa la posibilidad de orientar el procedimiento.
+
+¿Qué pregunta permitiría localizar un área omitida?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 17, p. 16 del cuadernillo. Clave de la hoja EM-M, celda B18. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 16](pregunta-16.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 18 →](pregunta-18.qmd){.question-next}
+:::

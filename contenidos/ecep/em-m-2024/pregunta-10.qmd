@@ -1,0 +1,74 @@
+---
+title: "Pregunta 10 · ECEP Matemática 2024"
+description: "Crecimiento logarítmico y exponencial · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LT tag="00LT" type="pregunta" title="Pregunta 10 · ECEP Matemática 2024"}
+## Pregunta 10
+
+Una docente de tercero medio está planificando una clase cuyo objetivo de aprendizaje es: Aplicar modelos matemáticos de una función logarítmica en la resolución de problemas con situaciones de crecimiento o decrecimiento, para lo cual planteará la siguiente situación:
+
+Según un estudio, la población de cierto tipo de hongo se duplicará cada 3 meses. Considerando que la población inicial es de 1000 hongos, la siguiente expresión determina el tiempo T, en meses, necesario para que la población crezca a H hongos:
+
+$$T(H)=3\cdot\frac{\log\left(\frac{H}{1000}\right)}{\log(2)}$$
+
+Con respecto a la situación anterior, ¿cuál de las siguientes tareas es apropiada para abordar el objetivo de la clase y, a su vez, promover en las y los estudiantes el desarrollo de la habilidad de resolver problemas, acorde a los énfasis curriculares vigentes?
+
+::: {.answer-options}
+1. Construyen el gráfico asociado al modelo de crecimiento poblacional de los hongos.
+1. Formulan la expresión que permite determinar la cantidad de hongos que habrá luego de T meses.
+1. Señalan si el crecimiento de los hongos ocurre de manera constante cada 3 meses y fundamentan su respuesta matemáticamente.
+1. Determinan los meses que deben transcurrir para que la cantidad de hongos aumente de 10 000 a 100 000 hongos, explicitando sus cálculos.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+Se pide resolver una situación de crecimiento. Restar los tiempos da $T(100\,000)-T(10\,000)=3\log(10)/\log(2)\approx9.97$ meses. La tarea exige interpretar un intervalo y explicar el cálculo.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El factor buscado es 10. Tres duplicaciones dan 8 y cuatro dan 16, de modo que el tiempo está entre 9 y 12 meses. Resolver $2^{t/3}=10$ precisa el resultado.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Prioriza construir una representación gráfica.
+
+- **B:** Invierte el modelo para formular una expresión sin resolver la pregunta temporal.
+
+- **C:** Pide argumentar sobre la regularidad del crecimiento en vez de calcular el intervalo.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Crecimiento logarítmico y exponencial.
+- **Habilidad principal:** Seleccionar una tarea de resolución.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Potencias, raíces y logaritmos](../../libro/algebra/potencias-raices-logaritmos.qmd).
+
+B exige un despeje pertinente. La distinción está en si la tarea culmina en interpretar un intervalo de tiempo.
+
+¿Por qué importa la razón entre las poblaciones y no solo la población final?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 10, p. 9 del cuadernillo. Clave de la hoja EM-M, celda B11. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 9](pregunta-09.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 11 →](pregunta-11.qmd){.question-next}
+:::

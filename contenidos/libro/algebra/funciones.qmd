@@ -15,6 +15,7 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '12'
+body-classes: mgp-por-tema
 ---
 
 ```{r}
@@ -27,7 +28,13 @@ if (.Platform[["OS.type"]] == "windows") invisible(Sys.setlocale("LC_CTYPE", ".U
 
 Este capítulo integra la función como correspondencia entre conjuntos y como relación de cambio entre cantidades. Está dirigido al profesor que necesita recuperar definiciones, comparar representaciones y controlar dominios, parámetros y condiciones de los modelos. Reúne conceptos, propiedades y ejemplos breves, sin demostraciones ni series de ejercicios.
 
-## Concepto de función, correspondencia y covariación
+## Qué es una función
+
+[]{#concepto-de-función-correspondencia-y-covariación}Una función puede verse como una asignación o como dos cantidades que cambian juntas. Las dos miradas se necesitan: la primera permite decidir si hay función; la segunda, entender qué cuenta. La sección reúne además el lenguaje de entradas y salidas, que después se usa en todas las familias.
+
+### Función como correspondencia unívoca
+
+La condición es una sola: cada entrada recibe exactamente una salida.
 
 :::: {.knowledge-object #tag-002V tag="002V" type="definicion" title="Función como correspondencia unívoca" requiere="0007"}
 ::: {#def-002V .theorem-style-definition data-environment-tag="002V"}
@@ -49,6 +56,12 @@ Puede haber elementos de $B$ que no reciban ninguna imagen y distintos elementos
 :::
 ::::
 
+**La dirección importa.** Asignar a cada estudiante su fecha de nacimiento es una función. Al revés, una fecha puede corresponder a varios estudiantes o a ninguno, así que esa relación no siempre es función.
+
+### Covariación entre cantidades
+
+Además de saber qué salida corresponde a cada entrada, interesa cómo cambia una cuando cambia la otra.
+
 :::: {.knowledge-object #tag-002X tag="002X" type="definicion" title="Covariación entre cantidades" requiere="002V"}
 ::: {#def-002X .theorem-style-definition data-environment-tag="002X"}
 ## Covariación entre cantidades
@@ -69,7 +82,11 @@ Puede describirse con diferencias, razones, incrementos o comportamiento cualita
 :::
 ::::
 
-## Dominio, codominio y recorrido
+**Llenar un florero.** El agua cae siempre al mismo ritmo en un florero ancho abajo y angosto arriba. La altura aumenta todo el tiempo, pero no de manera pareja: sube más rápido al llegar a la parte angosta. Describir esto no necesita una fórmula.
+
+### Dominio y restricciones contextuales
+
+[]{#dominio-codominio-y-recorrido}No toda entrada tiene sentido. A veces lo impide la operación y otras veces, la situación.
 
 :::: {.knowledge-object #tag-002Z tag="002Z" type="definicion" title="Dominio y restricciones contextuales" requiere="000D,002V"}
 ::: {#def-002Z .theorem-style-definition data-environment-tag="002Z"}
@@ -90,6 +107,12 @@ El dominio contextual puede ser menor por unidades, positividad, integridad o l�
 (c) Si $C(n)=800n$ cuenta cuadernos comprados, su dominio contextual es $\mathbb N_0$, aunque la fórmula admita entradas reales.
 :::
 ::::
+
+**Error posible.** Buscar el dominio después de simplificar. La fórmula $\frac{x^2-4}{x-2}$ no está definida en $x=2$, aunque al simplificar quede $x+2$. Las dos expresiones coinciden solo cuando $x\ne2$.
+
+### Codominio, imagen y recorrido
+
+Del lado de las salidas también hay que distinguir lo que se permite de lo que realmente se alcanza.
 
 :::: {.knowledge-object #tag-0031 tag="0031" type="definicion" title="Codominio, imagen y recorrido" requiere="002V,002Z"}
 ::: {#def-0031 .theorem-style-definition data-environment-tag="0031"}
@@ -115,6 +138,12 @@ Cambiar el codominio puede modificar si la función es sobreyectiva, aunque no c
 :::
 ::::
 
+**Error posible.** Calcular solo en los extremos del dominio. Para $f(x)=x^2$ en $[-1,3]$, los extremos dan $1$ y $9$, pero el recorrido es $[0,9]$: el valor $0$ se alcanza en medio.
+
+### Preimagen de un valor o conjunto
+
+La pregunta también se puede hacer al revés: conocida la salida, ¿qué entradas la producen?
+
 :::: {.knowledge-object #tag-0033 tag="0033" type="definicion" title="Preimagen de un valor o conjunto" requiere="001D,0031"}
 ::: {#def-0033 .theorem-style-definition data-environment-tag="0033"}
 ## Preimagen de un valor o conjunto
@@ -137,13 +166,15 @@ Buscar preimágenes conecta funciones y ecuaciones. La notación de preimagen no
 :::
 ::::
 
-## Representaciones y lectura de gráficos
+**En una gráfica.** Para buscar las preimágenes de $4$ se traza la recta horizontal $y=4$ y se leen las abscisas de los puntos donde corta. Si no corta, la preimagen es vacía.
+
+### Regla verbal, tabla, fórmula y gráfica
+
+[]{#representaciones-y-lectura-de-gráficos}La misma función admite varias representaciones, y ninguna muestra todo por sí sola.
 
 :::: {.knowledge-object #tag-0035 tag="0035" type="criterio" title="Regla verbal, tabla, fórmula y gráfica" requiere="005H,002V,002X"}
 ::: {#concept-0035 .editorial-text}
 []{#def-0035}
-
-### Regla verbal, tabla, fórmula y gráfica
 
 Una función puede representarse verbalmente, en tabla, mediante expresión o por su gráfica $\{(x,f(x)):x\in A\}$. Cada registro destaca información distinta. Una tabla finita no suele determinar la función completa; conectar puntos introduce un supuesto sobre valores intermedios. Para dominios discretos, un trazo continuo puede atribuir entradas inexistentes.
 :::
@@ -159,11 +190,22 @@ Una función puede representarse verbalmente, en tabla, mediante expresión o po
 :::
 ::::
 
+**Qué se ve mejor en cada una.**
+
+| Representación | Ayuda a ver | Puede ocultar |
+|:---|:---|:---|
+| Palabras | Qué significan las cantidades | Un cálculo exacto |
+| Tabla | Valores concretos | Lo que ocurre entre ellos |
+| Fórmula | Cómo calcular cualquier salida | La situación de origen |
+| Gráfica | Subidas, bajadas y cortes | Valores exactos |
+
+### Prueba de la recta vertical
+
+Con la gráfica a la vista, la condición de tener una sola salida se puede revisar de un modo muy simple.
+
 :::: {.knowledge-object #tag-0037 tag="0037" type="criterio" title="Prueba de la recta vertical" requiere="002V,0035"}
 ::: {#concept-0037 .editorial-text}
 []{#def-0037}
-
-### Prueba de la recta vertical
 
 Una gráfica en el plano representa a lo sumo una salida por entrada si toda recta vertical la corta en como máximo un punto. Para describir una función en el dominio declarado, además debe haber un punto para cada entrada de ese dominio. La prueba horizontal se vincula con inyectividad, no con la condición básica de ser función.
 :::
@@ -178,6 +220,18 @@ Una gráfica en el plano representa a lo sumo una salida por entrada si toda rec
 (c) Su semicircunferencia superior es $y=\sqrt{1-x^2}$ en $[-1,1]$ y sí pasa la prueba vertical.
 :::
 ::::
+
+**Dos rectas que se confunden.** La recta horizontal $y=3$ es la gráfica de una función constante. La vertical $x=3$ no lo es: a la entrada $3$ le corresponderían infinitas salidas.
+
+**Para cerrar.** Para presentar una función hacen falta tres datos: qué entradas se admiten, qué tipo de salidas se consideran y cómo se asignan.
+
+## Lectura y transformación de gráficas
+
+Leer una gráfica es contar lo que pasa: dónde vale cero, cuándo sube, qué tan rápido cambia. Transformarla es anticipar cómo se mueve ese dibujo al modificar la fórmula. La sección ofrece un vocabulario común para todas las funciones que vienen después.
+
+### Ceros, signo e intersecciones
+
+Los ejes sirven de referencia para empezar la lectura.
 
 :::: {.knowledge-object #tag-0039 tag="0039" type="definicion" title="Ceros, signo e intersecciones" requiere="001N,002B,0035"}
 ::: {#def-0039 .theorem-style-definition data-environment-tag="0039"}
@@ -198,6 +252,12 @@ Un valor excluido del dominio no es cero aunque anule un factor cancelado.
 (c) Sus factores muestran $f(x)>0$ para $x<-2$ o $x>1$, y $f(x)<0$ para $-2<x<1$.
 :::
 ::::
+
+**Error posible.** Intercambiar los dos cortes. En $f(x)=2x-6$, el cero es $x=3$ y se obtiene de $2x-6=0$. El número $-6$ es $f(0)$ y da el corte con el eje vertical, $(0,-6)$.
+
+### Monotonía y extremos
+
+Después se recorre la gráfica de izquierda a derecha y se mira si sube o baja.
 
 :::: {.knowledge-object #tag-003B tag="003B" type="definicion" title="Monotonía y extremos" requiere="002V"}
 ::: {#def-003B .theorem-style-definition data-environment-tag="003B"}
@@ -224,6 +284,12 @@ El intervalo estudiado debe explicitarse y los valores límite no siempre se alc
 :::
 ::::
 
+**Error posible.** Responder con alturas cuando se pide un intervalo de crecimiento. La función $x^2-4$ con dominio $[0,3]$ crece en todo ese dominio. Los números $-4$ y $5$ son sus salidas menor y mayor, no el intervalo donde crece.
+
+### Tasa de cambio media
+
+Saber que sube no basta: también interesa cuánto sube por cada unidad.
+
 :::: {.knowledge-object #tag-003D tag="003D" type="definicion" title="Tasa de cambio media" requiere="002X,0035"}
 ::: {#def-003D .theorem-style-definition data-environment-tag="003D"}
 ## Tasa de cambio media
@@ -246,7 +312,43 @@ Sus unidades son unidades de salida por unidad de entrada. Una tasa media consta
 :::
 ::::
 
+**Error posible.** Promediar las velocidades de dos tramos. Un viaje recorre $60\,\mathrm{km}$ en una hora y otros $60\,\mathrm{km}$ en dos. La velocidad media es $120/3=40$ kilómetros por hora. El promedio de $60$ y $30$ daría $45$, porque ignora que el segundo tramo duró más.
+
+### Traslaciones, reflexiones y escalas
+
+[]{#transformaciones-y-otras-representaciones-escolares}Una gráfica conocida permite dibujar muchas otras sin calcular una tabla nueva.
+
+:::: {.knowledge-object #tag-0045 tag="0045" type="tecnica" title="Traslaciones, reflexiones y escalas" requiere="002Z,0031,0035"}
+::: {#concept-0045 .editorial-text}
+[]{#def-0045}
+
+Para $g(x)=a\,f(b(x-h))+k$ con $a,b\ne0$, un punto $(u,v)$ de la gráfica de $f$ corresponde a $(h+u/b,k+av)$ en la de $g$. Así se describen traslaciones, reflexiones y escalas sin depender de reglas verbales ambiguas. El dominio de $g$ exige $b(x-h)\in\operatorname{Dom}(f)$ y su recorrido transforma el de $f$ mediante $v\mapsto k+av$.
+:::
+
+::: {#exm-0045 .theorem-style-remark data-environment-tag="0046"}
+## Traslaciones, reflexiones y escalas
+
+(a) $g(x)=(x-3)^2+1$ traslada el vértice de $x^2$ a $(3,1)$.
+
+(b) $h(x)=-x^2$ refleja $x^2$ respecto del eje horizontal y tiene recorrido $(-\infty,0]$.
+
+(c) $p(x)=2x^2$ duplica las ordenadas de $x^2$; por ejemplo, transforma $(2,4)$ en $(2,8)$.
+:::
+::::
+
+**Seguir un punto.** El punto $(2,4)$ pertenece a $y=x^2$. En $y=(x-3)^2+1$ pasa a $(5,5)$: tres unidades a la derecha y una hacia arriba. Se comprueba con $(5-3)^2+1=5$.
+
+**Error posible.** Mover $f(x-3)$ hacia la izquierda por el signo menos. Para obtener la salida que antes daba la entrada $0$, ahora hace falta $x=3$. Por eso la gráfica se desplaza a la derecha.
+
+**Para cerrar.** Toda lectura de una gráfica empieza por los ejes: qué representan, en qué unidades están y con qué escala se dibujaron.
+
 ## Composición e inversa
+
+Las funciones se pueden encadenar y, a veces, deshacer. Esta sección explica cuándo es posible cada cosa. También prepara las raíces y los logaritmos, que nacen como inversas de funciones conocidas.
+
+### Composición de funciones
+
+La salida de la primera función pasa a ser la entrada de la segunda.
 
 :::: {.knowledge-object #tag-003F tag="003F" type="definicion" title="Composición de funciones" requiere="002Z,0031"}
 ::: {#def-003F .theorem-style-definition data-environment-tag="003F"}
@@ -267,6 +369,17 @@ El orden importa y la composición no suele ser conmutativa. Debe usarse tambié
 (c) Si $f(x)=\sqrt{x}$ y $g(x)=x-3$, $(f\circ g)(x)=\sqrt{x-3}$ tiene dominio $[3,\infty)$.
 :::
 ::::
+
+**Descuento y cupón.** Una tienda descuenta un $20\,\%$ y además acepta un cupón de $\$1000$. Para un precio de $\$10\,000$:
+
+- primero el descuento y luego el cupón: $8000-1000=7000$ pesos;
+- primero el cupón y luego el descuento: $0.8\cdot9000=7200$ pesos.
+
+El orden de la composición cambia lo que se paga.
+
+### Inyectividad, sobreyectividad y biyectividad
+
+Para deshacer una función hay que saber si cada salida viene de una sola entrada.
 
 :::: {.knowledge-object #tag-003H tag="003H" type="definicion" title="Inyectividad, sobreyectividad y biyectividad" requiere="002V,0031"}
 ::: {#def-003H .theorem-style-definition data-environment-tag="003H"}
@@ -292,6 +405,16 @@ La inyectividad depende del dominio y la sobreyectividad del codominio declarado
 :::
 ::::
 
+**Estudiantes y asientos.** A cada estudiante se le asigna un asiento.
+
+- Si nadie comparte, la asignación es inyectiva.
+- Si no queda ningún asiento vacío, es sobreyectiva.
+- Si ocurren ambas cosas, es biyectiva: al señalar un asiento se sabe exactamente quién lo ocupa.
+
+### Función inversa y restricción de dominio
+
+Cuando la correspondencia es perfecta en los dos sentidos, se puede recorrer al revés.
+
 :::: {.knowledge-object #tag-003J tag="003J" type="definicion" title="Función inversa y restricción de dominio" requiere="003F,003H,004N"}
 ::: {#def-003J .theorem-style-definition data-environment-tag="003J"}
 ## Función inversa y restricción de dominio
@@ -313,7 +436,19 @@ Una inyección tiene inversa definida sobre su recorrido. Si hay varias preimág
 :::
 ::::
 
-## Función lineal y función afín
+**En la gráfica.** Como $f(x)=2x+3$ lleva $1$ a $5$, su inversa lleva $5$ a $1$. Cada punto $(a,b)$ se transforma en $(b,a)$. Con la misma escala en ambos ejes, las dos gráficas son simétricas respecto de la recta $y=x$.
+
+**Error posible.** Leer $f^{-1}(x)$ como $\frac{1}{f(x)}$. Si $f(x)=2x$, entonces $f^{-1}(4)=2$, mientras que $\frac{1}{f(4)}=\frac18$.
+
+**Para cerrar.** Una inversa se comprueba componiendo: al aplicar una función y luego la otra se debe volver al número inicial.
+
+## Funciones lineal, afín y cuadrática
+
+[]{#función-lineal-y-función-afín}Estas funciones aparecen en tarifas, conversiones, trayectorias y áreas. En la lineal y la afín, el cambio es parejo; en la cuadrática, no. La sección conecta cada parámetro con algo visible en la gráfica, para que la fórmula no sea solo una lista de letras.
+
+### Función lineal y proporcionalidad directa
+
+El caso más simple comienza en el origen.
 
 :::: {.knowledge-object #tag-003L tag="003L" type="definicion" title="Función lineal y proporcionalidad directa" requiere="002X,003D"}
 ::: {#def-003L .theorem-style-definition data-environment-tag="003L"}
@@ -337,6 +472,12 @@ Pasa por el origen y, si $x\ne0$, el cociente $f(x)/x=m$ es constante. Satisface
 :::
 ::::
 
+**Error posible.** Creer que toda recta representa una proporcionalidad directa. Si una tarifa es $1000+500x$, dos unidades cuestan $2000$ y cuatro, $3000$. Se duplicó la cantidad, pero no el precio.
+
+### Función afín y pendiente
+
+Ese cargo fijo es, precisamente, lo que agrega la función afín.
+
 :::: {.knowledge-object #tag-003N tag="003N" type="definicion" title="Función afín y pendiente" requiere="003D,003L"}
 ::: {#def-003N .theorem-style-definition data-environment-tag="003N"}
 ## Función afín y pendiente
@@ -359,7 +500,19 @@ Su tasa de cambio es $m$ y $b=f(0)$ si el dominio contiene cero. Para dos puntos
 :::
 ::::
 
-## Función cuadrática
+**Desde una tabla.** Los valores de $x$ no avanzan de uno en uno, así que se comparan los cambios:
+
+| $x$ | $2$ | $5$ | $9$ |
+|:---:|:---:|:---:|:---:|
+| $y$ | $11$ | $20$ | $32$ |
+
+Entre los dos primeros puntos, $9/3=3$; entre los dos últimos, $12/4=3$. Los datos son compatibles con $y=3x+5$.
+
+**Error posible.** Dividir al revés, el cambio de $x$ por el de $y$. La pendiente indica cuánto cambia la *salida* por cada unidad de la entrada.
+
+### Función cuadrática y formas equivalentes
+
+[]{#función-cuadrática}Al agregar un término con $x^2$, el cambio deja de ser parejo y aparece un punto de retorno.
 
 :::: {.knowledge-object #tag-003P tag="003P" type="definicion" title="Función cuadrática y formas equivalentes" requiere="0013,001N"}
 ::: {#def-003P .theorem-style-definition data-environment-tag="003P"}
@@ -381,6 +534,29 @@ La forma general muestra coeficientes; la forma de vértice $a(x-h)^2+k$ muestra
 (c) La forma $(x-1)(x-5)$ muestra las raíces $1,5$ de la misma función.
 :::
 ::::
+
+La figura permite comparar las tres formas equivalentes de una misma cuadrática: sus ceros, su vértice y el eje de simetría.
+
+```{r}
+#| label: fig-cuadratica-algebra
+#| fig-cap: "La función x² − 6x + 5: ceros en 1 y 5, vértice en (3, −4) y eje de simetría x = 3."
+#| fig-width: 7
+#| fig-height: 4
+#| echo: false
+#| warning: false
+x <- seq(0, 6, length.out = 301)
+plot(x, x^2 - 6*x + 5, type = "l", lwd = 2, col = "steelblue",
+     xlab = "Entrada x", ylab = "Salida f(x)", ylim = c(-5, 6))
+abline(h = 0, col = "gray50")
+abline(v = 3, lty = 2, col = "gray50")
+points(c(1, 3, 5), c(0, -4, 0), pch = c(16, 17, 16), cex = 1.2)
+text(c(1, 3, 5), c(0, -4, 0), labels = c("(1, 0)", "(3, -4)", "(5, 0)"),
+     pos = c(2, 1, 4))
+```
+
+### Vértice, eje de simetría y recorrido
+
+El vértice responde las preguntas de máximo o mínimo.
 
 :::: {.knowledge-object #tag-003R tag="003R" type="propiedad" title="Vértice, eje de simetría y recorrido" requiere="003B,003P"}
 ::: {#prp-003R .theorem-style-plain data-environment-tag="003R"}
@@ -430,11 +606,15 @@ Al restringir el dominio debe recalcularse si el vértice está incluido y qué 
 :::
 ::::
 
+**La altura máxima.** Un modelo simplificado da la altura de una pelota, en metros, como $h(t)=20t-5t^2$, con $t$ en segundos y $0\le t\le4$. El vértice está en $t=-\frac{20}{2(-5)}=2$ y $h(2)=40-20=20$. La pelota alcanza $20\,\mathrm{m}$ a los dos segundos.
+
+### Raíces y variación de una cuadrática
+
+Los cortes con el eje y el signo de $a$ completan el dibujo.
+
 :::: {.knowledge-object #tag-003T tag="003T" type="criterio" title="Raíces y variación de una cuadrática" requiere="001P,003R"}
 ::: {#concept-003T .editorial-text}
 []{#def-003T}
-
-### Raíces y variación de una cuadrática
 
 El discriminante determina los cortes reales con el eje horizontal. La cuadrática tiene simetría respecto de su vértice y es monótona a cada lado. Su coeficiente $a$ determina orientación y escala vertical, pero la aparente apertura depende también de las escalas de los ejes. Leer un dibujo sin escalas no permite comparar parámetros de forma fiable.
 :::
@@ -450,27 +630,19 @@ El discriminante determina los cortes reales con el eje horizontal. La cuadráti
 :::
 ::::
 
+**Un bosquejo rápido.** Desde el vértice, al avanzar una unidad la altura cambia en $a$; al avanzar dos, en $4a$. Si $a=3$, se sube $3$ y luego $12$ respecto del vértice. Con el vértice y esos puntos, más sus simétricos, ya se puede dibujar la parábola.
 
-La figura permite comparar las tres formas equivalentes de una misma cuadrática: sus ceros, su vértice y el eje de simetría.
+**Error posible.** Creer que una cuadrática con discriminante negativo no tiene gráfica. Sí la tiene; lo que no tiene son cortes con el eje horizontal.
 
-```{r}
-#| label: fig-cuadratica-algebra
-#| fig-cap: "La función x² − 6x + 5: ceros en 1 y 5, vértice en (3, −4) y eje de simetría x = 3."
-#| fig-width: 7
-#| fig-height: 4
-#| echo: false
-#| warning: false
-x <- seq(0, 6, length.out = 301)
-plot(x, x^2 - 6*x + 5, type = "l", lwd = 2, col = "steelblue",
-     xlab = "Entrada x", ylab = "Salida f(x)", ylim = c(-5, 6))
-abline(h = 0, col = "gray50")
-abline(v = 3, lty = 2, col = "gray50")
-points(c(1, 3, 5), c(0, -4, 0), pch = c(16, 17, 16), cex = 1.2)
-text(c(1, 3, 5), c(0, -4, 0), labels = c("(1, 0)", "(3, -4)", "(5, 0)"),
-     pos = c(2, 1, 4))
-```
+**Para cerrar.** Antes de elegir una fórmula conviene mirar el cambio. Si a pasos iguales corresponden aumentos iguales, el modelo es afín; si hay un punto donde la cantidad deja de subir y empieza a bajar, puede servir uno cuadrático.
 
-## Funciones potencia y racionales elementales
+## Otras familias de funciones
+
+[]{#funciones-potencia-y-racionales-elementales}Cada familia cuenta un tipo de cambio: proporcional inverso, multiplicativo, por tramos, periódico. Más que dibujarlas todas, interesa reconocer qué situación puede describir cada una y qué valores admite. La sección sirve como un catálogo breve para comparar.
+
+### Funciones potencia de exponente entero
+
+La paridad del exponente decide la forma general de la gráfica.
 
 :::: {.knowledge-object #tag-003V tag="003V" type="definicion" title="Funciones potencia de exponente entero" requiere="004J,004L,0031"}
 ::: {#def-003V .theorem-style-definition data-environment-tag="003V"}
@@ -489,6 +661,12 @@ Para $f(x)=x^n$ con entero positivo $n$, el dominio es $\mathbb R$. Si $n$ es pa
 (c) $h(x)=x^{-1}=1/x$ exige $x\ne0$ y satisface $h(2)=1/2$.
 :::
 ::::
+
+**¿Cuál es mayor, $x^2$ o $x^3$?** Depende de $x$. Para $x=2$ valen $4$ y $8$; para $x=0.5$, $0.25$ y $0.125$. Entre $0$ y $1$, multiplicar otra vez por $x$ reduce el resultado.
+
+### Funciones raíz y potencia racional
+
+Las raíces recorren las potencias en sentido contrario, con las restricciones que eso exige.
 
 :::: {.knowledge-object #tag-003X tag="003X" type="definicion" title="Funciones raíz y potencia racional" requiere="004N,004X,003J"}
 ::: {#def-003X .theorem-style-definition data-environment-tag="003X"}
@@ -509,6 +687,14 @@ Las potencias racionales se interpretan con las condiciones del exponente y de l
 (c) $h(x)=x^{2/3}=(\sqrt[3]{x})^2$ está definida para todo real y $h(-8)=4$.
 :::
 ::::
+
+**Crecer cada vez más despacio.** Para duplicar la salida de $\sqrt x$ hay que cuadruplicar la entrada: $\sqrt9=3$ y $\sqrt{36}=6$.
+
+**Error posible.** Repartir la raíz en una suma. Con $x=16$, $\sqrt{x+9}=5$, pero $\sqrt x+3=7$.
+
+### Función recíproca y asíntotas
+
+Si el producto de dos cantidades se mantiene fijo, una aumenta mientras la otra disminuye.
 
 :::: {.knowledge-object #tag-003Z tag="003Z" type="definicion" title="Función recíproca y asíntotas" requiere="002Z,003V"}
 ::: {#def-003Z .theorem-style-definition data-environment-tag="003Z"}
@@ -532,7 +718,11 @@ El producto $xf(x)=k$ es constante y expresa proporcionalidad inversa. La recta 
 :::
 ::::
 
-## Funciones exponencial y logarítmica
+**Error posible.** Decir que $\frac1x$ decrece en todo su dominio. Decrece en los negativos y decrece en los positivos, pero al pasar de $-1$ a $1$ la salida sube de $-1$ a $1$. Por eso se nombran los dos intervalos por separado.
+
+### Función exponencial
+
+[]{#funciones-exponencial-y-logarítmica}En esta familia, a pasos iguales corresponden factores iguales.
 
 :::: {.knowledge-object #tag-0041 tag="0041" type="definicion" title="Función exponencial" requiere="004Z,002X"}
 ::: {#def-0041 .theorem-style-definition data-environment-tag="0041"}
@@ -556,6 +746,19 @@ Es creciente si $b>1$ y decreciente si $0<b<1$. No tiene ceros y $y=0$ es asínt
 :::
 ::::
 
+**No es lo mismo que una potencia.**
+
+| $x$ | $2$ | $3$ | $4$ | $10$ |
+|:---:|:---:|:---:|:---:|:---:|
+| $x^2$ | $4$ | $9$ | $16$ | $100$ |
+| $2^x$ | $4$ | $8$ | $16$ | $1024$ |
+
+Al comienzo los valores son parecidos. Después, la exponencial crece mucho más rápido.
+
+### Función logarítmica
+
+El logaritmo deshace la exponencial: convierte factores en sumas.
+
 :::: {.knowledge-object #tag-0043 tag="0043" type="definicion" title="Función logarítmica" requiere="0051,0053,003J,0041"}
 ::: {#def-0043 .theorem-style-definition data-environment-tag="0043"}
 ## Función logarítmica
@@ -578,27 +781,13 @@ Es creciente si $b>1$ y decreciente si $0<b<1$. Tiene asíntota vertical $x=0$. 
 :::
 ::::
 
-## Transformaciones y otras representaciones escolares
+**Ordenar cantidades muy distintas.** Con logaritmo de base $10$, los números $10$, $1000$ y $100\,000$ pasan a ser $1$, $3$ y $5$. Cada factor de diez suma una unidad.
 
-:::: {.knowledge-object #tag-0045 tag="0045" type="tecnica" title="Traslaciones, reflexiones y escalas" requiere="002Z,0031,0035"}
-::: {#concept-0045 .editorial-text}
-[]{#def-0045}
+**Error posible.** Escribir $\log_{10}0=0$. Ninguna potencia de $10$ vale cero, así que ese logaritmo no existe. El que vale cero es $\log_{10}1$.
 
-### Traslaciones, reflexiones y escalas
+### Funciones definidas por tramos
 
-Para $g(x)=a\,f(b(x-h))+k$ con $a,b\ne0$, un punto $(u,v)$ de la gráfica de $f$ corresponde a $(h+u/b,k+av)$ en la de $g$. Así se describen traslaciones, reflexiones y escalas sin depender de reglas verbales ambiguas. El dominio de $g$ exige $b(x-h)\in\operatorname{Dom}(f)$ y su recorrido transforma el de $f$ mediante $v\mapsto k+av$.
-:::
-
-::: {#exm-0045 .theorem-style-remark data-environment-tag="0046"}
-## Traslaciones, reflexiones y escalas
-
-(a) $g(x)=(x-3)^2+1$ traslada el vértice de $x^2$ a $(3,1)$.
-
-(b) $h(x)=-x^2$ refleja $x^2$ respecto del eje horizontal y tiene recorrido $(-\infty,0]$.
-
-(c) $p(x)=2x^2$ duplica las ordenadas de $x^2$; por ejemplo, transforma $(2,4)$ en $(2,8)$.
-:::
-::::
+Una sola fórmula no siempre alcanza. Las tarifas suelen cambiar de regla según la cantidad.
 
 :::: {.knowledge-object #tag-0047 tag="0047" type="definicion" title="Funciones definidas por tramos" requiere="002V,002Z"}
 ::: {#def-0047 .theorem-style-definition data-environment-tag="0047"}
@@ -620,6 +809,12 @@ Puede haber saltos y aun así existir una función. La continuidad exige una con
 :::
 ::::
 
+**Una tarifa con saltos.** Un estacionamiento cobra $\$800$ por la primera hora y $\$600$ por cada hora o fracción adicional. Por $2$ horas y $10$ minutos se pagan la primera hora y dos tramos más: $800+600+600=2000$ pesos. La gráfica avanza en escalones, y aun así cada tiempo tiene un solo precio.
+
+### Valor absoluto, simetría y periodicidad
+
+Por último, hay propiedades que ahorran trabajo: conociendo una parte de la función, se deduce otra.
+
 :::: {.knowledge-object #tag-0049 tag="0049" type="definicion" title="Valor absoluto, simetría y periodicidad" requiere="0035,003V,0047"}
 ::: {#def-0049 .theorem-style-definition data-environment-tag="0049"}
 ## Valor absoluto, simetría y periodicidad
@@ -639,6 +834,16 @@ Estas propiedades permiten leer estructura más allá de una fórmula.
 (c) $h(x)=\sin x$ tiene período $2\pi$: $h(x+2\pi)=h(x)$ para toda entrada real.
 :::
 ::::
+
+**Lo que se puede deducir.**
+
+- Si $f$ es par y $f(3)=7$, entonces $f(-3)=7$.
+- Si $f$ es impar y $f(3)=7$, entonces $f(-3)=-7$.
+- Si $f$ tiene período $5$ y $f(2)=1$, entonces $f(12)=1$.
+
+**Error posible.** Creer que toda función es par o impar. Para $f(x)=x+1$, $f(1)=2$ y $f(-1)=0$: no cumple ninguna de las dos condiciones.
+
+**Para cerrar.** Para elegir una familia se puede preguntar qué se mantiene fijo: una diferencia, un factor, un producto o un intervalo que se repite.
 
 ## Conexiones y procedencia
 

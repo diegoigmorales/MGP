@@ -1,0 +1,70 @@
+---
+title: "Pregunta 55 · ECEP Matemática 2024"
+description: "Ley de los grandes números · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00N2 tag="00N2" type="pregunta" title="Pregunta 55 · ECEP Matemática 2024"}
+## Pregunta 55
+
+Si se lanzan 2000 veces tres monedas no cargadas.
+
+¿Qué se puede afirmar de acuerdo con la Ley de los Grandes Números?
+
+::: {.answer-options}
+1. Aproximadamente, 750 veces saldrán dos sellos y una cara.
+1. Se puede asegurar que 250 veces saldrán tres sellos.
+1. Aproximadamente, 250 veces saldrán dos caras y un sello.
+1. Se puede asegurar que 500 veces saldrán tres caras o tres sellos.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+En lanzamientos independientes de tres monedas justas hay ocho resultados equiprobables. Una cara puede aparecer en tres posiciones. La frecuencia relativa de dos sellos y una cara se aproxima a $3/8$, que en 2000 ensayos corresponde a unos 750 casos.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Usar el modelo binomial con tres ensayos y probabilidad $1/2$. La probabilidad de exactamente una cara es $\binom31(1/2)^3=3/8$. El conteo observado fluctúa.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** 250 es la frecuencia esperada de tres sellos, no una garantía.
+
+- **C:** Dos caras y un sello admiten tres órdenes, por lo que se esperan unos 750 casos.
+
+- **D:** 500 es la esperanza de obtener tres caras o tres sellos. La ley no asegura ese total exacto.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Ley de los grandes números.
+- **Habilidad principal:** Distinguir expectativa de certeza.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** D.
+- **Lectura relacionada:** [Combinatoria y probabilidad](../../libro/probabilidad/combinatoria-probabilidad.qmd).
+
+D combina un cálculo esperado correcto con una afirmación de certeza. Puede atraer a quien domina el conteo.
+
+¿Qué cambiaría si se sustituyera «se puede asegurar» por «se espera»?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 55, p. 40 del cuadernillo. Clave de la hoja EM-M, celda B56. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 54](pregunta-54.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 56 →](pregunta-56.qmd){.question-next}
+:::

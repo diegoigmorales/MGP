@@ -1,0 +1,69 @@
+---
+title: "Pregunta 47 · ECEP Matemática 2024"
+description: "Rotación de un trapecio · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MU tag="00MU" type="pregunta" title="Pregunta 47 · ECEP Matemática 2024"}
+## Pregunta 47
+
+¿Cuál es el volumen del cuerpo que se genera al rotar el trapecio rectangular $ABCD$ respecto de su lado $\overline{AB}$?
+
+![Trapecio con AB de 4 cm, AD de 3 cm y BC de 5 cm](figuras/47.png){width=380px fig-alt="Trapecio con AB de 4 cm, AD de 3 cm y BC de 5 cm" fig-align="center"}
+
+::: {.answer-options}
+1. $36\pi\,\mathrm{cm}^3$
+1. $\frac{118}3\pi\,\mathrm{cm}^3$
+1. $56\pi\,\mathrm{cm}^3$
+1. $\frac{196}3\pi\,\mathrm{cm}^3$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: D.**
+
+El giro produce un tronco de cono de altura 4 y radios 3 y 5. Su volumen es $\frac{4\pi}{3}(3^2+3\cdot5+5^2)=\frac{196\pi}{3}$ centímetros cúbicos.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Prolongar los lados hasta completar el cono. El radio crece 2 por cada 4 de altura. Los conos grande y pequeño tienen alturas 10 y 6. Restar $\frac{\pi}{3}(25\cdot10-9\cdot6)$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Calcula únicamente el cilindro de radio 3 y deja fuera el ensanchamiento.
+
+- **B:** Incluso el cilindro interior más un cono de radio 2 y altura 4 supera este valor. Falta parte de la corona exterior.
+
+- **C:** Subestima el aporte lateral. El radio medio es 4 y el promedio de sus cuadrados supera $4^2$, luego el volumen supera $64\pi$.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Geometría y vectores.
+- **Contenido:** Rotación de un trapecio.
+- **Habilidad principal:** Descomponer sólidos.
+- **Dificultad estimada por MGP:** alta.
+- **Distractor que se espera más competitivo:** A.
+
+A corresponde a una parte reconocible del sólido. Detectar qué región falta exige imaginar el giro del lado oblicuo.
+
+¿Por qué la franja exterior no se puede sumar como un cono con eje propio?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 47, p. 34 del cuadernillo. Clave de la hoja EM-M, celda B48. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 46](pregunta-46.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 48 →](pregunta-48.qmd){.question-next}
+:::

@@ -1,0 +1,68 @@
+---
+title: "Pregunta 28 · ECEP Matemática 2024"
+description: "Vaciado de un estanque · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MB tag="00MB" type="pregunta" title="Pregunta 28 · ECEP Matemática 2024"}
+## Pregunta 28
+
+Un estanque de agua que inicialmente contiene 1000 litros de agua, se está vaciando de forma tal que cada media hora expulsa $\frac15$ de su contenido. De acuerdo a lo anterior, ¿cuál de las siguientes expresiones permite representar la cantidad de agua que queda luego de $n$ horas?
+
+::: {.answer-options}
+1. $1000\cdot\left(\frac45\right)^{2n}$
+1. $1000\cdot\left(\frac15\right)^{2n}$
+1. $1000\cdot\left(\frac45\right)^{\frac2n}$
+1. $1000\cdot\left(\frac15\right)^{\frac2n}$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+Después de cada media hora queda $1-\frac15=\frac45$ del contenido anterior. En $n$ horas transcurren $2n$ períodos. Quedan $1000(4/5)^{2n}$ litros.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Tras media hora quedan 800 litros y tras una hora 640. En dos horas quedan $640(4/5)^2=409.6$. Este segundo caso distingue los exponentes $2n$ y $2/n$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Usa la fracción expulsada como factor de permanencia.
+
+- **C:** El exponente disminuye con el tiempo y predice que el agua aumenta.
+
+- **D:** Intercambia la fracción retenida y la expulsada y además invierte el número de períodos.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Vaciado de un estanque.
+- **Habilidad principal:** Modelar cambios sucesivos.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** B.
+- **Lectura relacionada:** [Funciones](../../libro/algebra/funciones.qmd).
+
+B conserva el número correcto de intervalos. Comparar lo expulsado con lo que permanece permite precisar la causa.
+
+¿Por qué probar solo una hora deja dos fórmulas posibles?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 28, p. 20 del cuadernillo. Clave de la hoja EM-M, celda B29. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 27](pregunta-27.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 29 →](pregunta-29.qmd){.question-next}
+:::

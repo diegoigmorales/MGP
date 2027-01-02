@@ -1,0 +1,89 @@
+---
+title: "Pregunta 14 · ECEP Matemática 2024"
+description: "Módulo de un complejo · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LX tag="00LX" type="pregunta" title="Pregunta 14 · ECEP Matemática 2024"}
+## Pregunta 14
+
+En tercero medio se está trabajando con números complejos y una docente les presenta el siguiente problema a las y los estudiantes:
+
+> Determine los $z\in\mathbb C$ de modo que se cumpla la siguiente igualdad:
+>
+> $$|z|=i$$
+
+Luego de 10 minutos, la docente le pide a un estudiante que pase a resolver el problema, él accede y escribe lo siguiente:
+
+> Considerando que $z=a+ib$, con $a,b\in\mathbb R$ se tiene:
+>
+> $$\begin{aligned}|z|=i &\iff \sqrt{a^2+b^2}=i\\
+> &\iff a^2+b^2=i^2\\
+> &\iff a^2+b^2=-1\end{aligned}$$
+>
+> Luego, todos los complejos $z$ cumplen que $a^2+b^2=-1$.
+
+¿Cuál es el error que se puede observar en la solución del ejercicio?
+
+::: {.answer-options}
+1. No concluye correctamente, ya que $a^2+b^2$ no puede ser un número negativo.
+1. No restringe la cantidad subradical antes de usar la raíz.
+1. Usa erradamente la definición de módulo de un número complejo.
+1. Utiliza de manera incorrecta la definición de raíz cuadrada.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: A.**
+
+La definición $\lvert z\rvert=\sqrt{a^2+b^2}$ es correcta para $a,b$ reales. La igualdad $a^2+b^2=-1$ es imposible. Debe concluirse que el conjunto solución es vacío.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+El módulo representa la distancia al origen. Toda distancia pertenece a $[0,\infty)$ y $i$ no es real. Se descarta la igualdad antes de elevar al cuadrado.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** El radicando ya es no negativo por ser suma de cuadrados reales.
+
+- **C:** Es la clave del archivo, pero la sustitución del módulo coincide exactamente con su definición.
+
+- **D:** Elevar ambos miembros al cuadrado permite obtener una condición necesaria imposible. El fallo está en la conclusión.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Módulo de un complejo.
+- **Habilidad principal:** Interpretar una contradicción.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** C.
+
+Elegir C puede indicar que se atribuye a la definición el absurdo que aparece al final de la deducción.
+
+¿Qué significa obtener una suma de cuadrados reales negativa?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+El archivo marca C. MGP concluye A porque el estudiante aplica la definición correcta y luego interpreta una imposibilidad como una afirmación universal.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 14, p. 13 del cuadernillo. Clave de la hoja EM-M, celda B15. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 13](pregunta-13.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 15 →](pregunta-15.qmd){.question-next}
+:::

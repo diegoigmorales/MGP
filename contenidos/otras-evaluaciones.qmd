@@ -1,8 +1,18 @@
 ---
 title: "Otras evaluaciones"
-description: "Esta sección se sumará más adelante."
+description: "Evaluación de Conocimientos Específicos y Pedagógicos."
 toc: false
 number-sections: false
 ---
 
-Por ahora MGP solo tiene preguntas de la [PAES](paes/index.qmd). También puedes consultar los [contenidos escolares](index.qmd) o el [currículo chileno](curriculum/index.qmd).
+## ECEP
+
+[Temarios de Matemática 2026](ecep/temarios/2026/index.qmd)
+
+Consulta los indicadores de [Educación Básica](ecep/temarios/2026/basica.qmd) y [Educación Media](ecep/temarios/2026/media.qmd) por dominio o abre los PDF originales del CPEIP.
+
+[Matemática · Educación Media Científico Humanista 2024](ecep/em-m-2024/index.qmd)
+
+La prueba EM-M(24) reúne 60 preguntas con sus alternativas, figuras y claves. Cada ficha permite consultar la respuesta después de intentar la pregunta.
+
+[Todas las evaluaciones](evaluaciones.qmd) · [Contenidos escolares](index.qmd) · [Currículo chileno](curriculum/index.qmd)

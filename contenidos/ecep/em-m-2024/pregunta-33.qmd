@@ -1,0 +1,78 @@
+---
+title: "Pregunta 33 · ECEP Matemática 2024"
+description: "Intersecciones con el eje horizontal · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MG tag="00MG" type="pregunta" title="Pregunta 33 · ECEP Matemática 2024"}
+## Pregunta 33
+
+Si $a$ es un parámetro real $f:\mathbb R\to\mathbb R$.
+
+¿Cuál de las siguientes expresiones define una función $f$ que tiene dos puntos de intersección con el eje de las abscisas, para cualquier valor de $a$?
+
+::: {.answer-options}
+1. $f(x)=-5ax^2+2ax+2$
+1. $f(x)=2x^2+ax+3$
+1. $f(x)=3x^2-2x+9a$
+1. $f(x)=-ax^2+3x+5a$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: D.**
+
+**Respuesta fundamentada por MGP: Ninguna para todos los valores del parámetro.**
+
+Para $a=0$, A se reduce a 2, B a $2x^2+3$, C a $3x^2-2x$ y D a $3x$. Solo C supera ese primer ensayo, pero para $a=1$ su discriminante es $4-108<0$. Ninguna opción sirve para todo real.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Examinar D en dos casos. Si $a\ne0$, el discriminante $9+20a^2$ es positivo y hay dos raíces. Si $a=0$, desaparece el término cuadrático y solo queda una raíz.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Con $a=0$ se obtiene una constante positiva sin ceros.
+
+- **B:** Su discriminante $a^2-24$ puede ser negativo.
+
+- **C:** Su discriminante $4-108a$ cambia de signo al variar el parámetro.
+
+- **D:** Es la clave del archivo. Para $a=0$ la función pasa a ser lineal y solo tiene un cero.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Intersecciones con el eje horizontal.
+- **Habilidad principal:** Controlar el grado antes de aplicar el discriminante.
+- **Dificultad estimada por MGP:** alta.
+- **Distractor más competitivo:** sin predicción por la ambigüedad de las alternativas.
+- **Lectura relacionada:** [Ecuaciones e inecuaciones](../../libro/algebra/ecuaciones-inecuaciones.qmd).
+
+Comprobar el caso degenerado exige más control que resolver la familia cuadrática genérica.
+
+¿Qué grado tiene la expresión cuando el parámetro se anula?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+El solucionario indica D. Si $a=0$, esa expresión se reduce a $f(x)=3x$ y solo corta el eje de las abscisas en el origen. Para $a\ne0$, el discriminante $9+20a^2$ es positivo. Se conserva el enunciado original, aunque ninguna opción cumple la condición para todo valor real de $a$.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 33, p. 23 del cuadernillo. Clave de la hoja EM-M, celda B34. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 32](pregunta-32.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 34 →](pregunta-34.qmd){.question-next}
+:::

@@ -1,0 +1,68 @@
+---
+title: "Pregunta 1 · ECEP Matemática 2024"
+description: "Ángulos y arcos · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LK tag="00LK" type="pregunta" title="Pregunta 1 · ECEP Matemática 2024"}
+## Pregunta 1
+
+En un tercero medio, un docente planificó algunas clases sobre el contenido de relaciones métricas en la circunferencia, y abordará con sus estudiantes el Objetivo de Aprendizaje: “Resolver problemas de geometría… que involucran relaciones métricas entre ángulos y arcos…, de forma manuscrita y con uso de herramientas tecnológicas”.
+
+Si el docente está planificando la primera clase, ¿cuál de las siguientes actividades le permite abordar este Objetivo de Aprendizaje?
+
+::: {.answer-options}
+1. Usar GeoGebra® para resolver problemas que involucren las relaciones métricas entre ángulos y arcos de una circunferencia.
+1. Usar GeoGebra® para deducir las relaciones métricas entre ángulos y arcos de una circunferencia y resolver problemas utilizando el mismo software.
+1. Entregar las fórmulas que definen las relaciones métricas entre ángulos y arcos de una circunferencia y utilizar GeoGebra® para comprobar los resultados de los ejercicios.
+1. Utilizar GeoGebra® para comprobar los resultados obtenidos al resolver problemas que involucran las relaciones métricas de ángulos y arcos en una circunferencia.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+En una primera clase conviene construir la relación que se va a usar. Con GeoGebra se fija un arco, se desplaza el vértice inscrito por el arco opuesto y se compara su ángulo con el central. B añade la aplicación a problemas.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Diseñar la clase desde la evidencia final. Si el ángulo central mide $110^\circ$, pedir que anticipen $55^\circ$, justifiquen la mitad y verifiquen la predicción al mover el punto. Una medición aislada no demuestra la regla.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Permite resolver, aunque deja implícito cómo se descubre la relación.
+
+- **C:** Entrega la fórmula antes de explorar por qué se cumple.
+
+- **D:** Reserva el software para comprobar una respuesta ya obtenida.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Ángulos y arcos.
+- **Habilidad principal:** Distinguir exploración y comprobación.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** A.
+
+A reproduce literalmente la acción de resolver. B exige atender también al momento de la secuencia didáctica.
+
+¿Qué relación tendría que formular el curso antes de usarla?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 1, p. 2 del cuadernillo. Clave de la hoja EM-M, celda B2. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 2 →](pregunta-02.qmd){.question-next}
+:::

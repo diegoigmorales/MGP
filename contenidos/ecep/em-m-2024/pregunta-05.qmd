@@ -1,0 +1,78 @@
+---
+title: "Pregunta 5 · ECEP Matemática 2024"
+description: "Decimales periódicos · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00LO tag="00LO" type="pregunta" title="Pregunta 5 · ECEP Matemática 2024"}
+## Pregunta 5
+
+Un docente observa que sus estudiantes de primero medio transforman números decimales periódicos a fracción, realizando los siguientes pasos de manera secuencial:
+
+- Paso 1: en el numerador escriben el número y le restan el o los números que están antes del periodo.
+
+- Paso 2: escriben en el denominador un nueve por cada número que está en el periodo.
+
+- Paso 3: simplifican la fracción si es posible.
+
+El docente se propone explicar nuevamente a sus estudiantes la transformación de números decimales periódicos a fracción a fin de que comprendan la estrategia utilizada.
+
+¿Cuál de las siguientes estrategias permite lograr su propósito?
+
+::: {.answer-options}
+1. Entregar nuevamente la definición de un número decimal periódico o semiperiódico y su representación en fracción, utilizando los mismos métodos conocidos por sus estudiantes.
+1. Explicar con un ejemplo de la vida diaria la obtención de un número decimal periódico y su transformación a fracción, con el método de ensayo y error.
+1. Realizar la demostración algebraica de la transformación de un número decimal periódico a fracción.
+1. Enseñar ilustraciones de números decimales periódicos en la vida diaria, dando énfasis e importancia en la transformación de números decimales periódicos a fracción.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+Para $x=0.\overline{37}$ se tiene $100x=37.\overline{37}$. Al restar, $99x=37$. La cancelación de las colas explica los dos nueves y la resta del algoritmo.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Sumar la serie geométrica $37/100+37/100^2+\cdots$. Su razón es $1/100$ y su suma es $37/99$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Repite el procedimiento que el curso ya ejecuta.
+
+- **B:** El ensayo permite encontrar ejemplos sin justificar la regla general.
+
+- **D:** La utilidad cotidiana no explica el origen del denominador.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Enseñanza y evaluación.
+- **Contenido:** Decimales periódicos.
+- **Habilidad principal:** Pasar del algoritmo a su fundamento.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** A.
+- **Lectura relacionada:** [Números racionales](../../libro/numeros/numeros-racionales.qmd).
+
+A reconoce el contenido correcto y puede atraer a quien interpreta una dificultad de comprensión como falta de práctica.
+
+¿Por qué un período de tres cifras requiere multiplicar por 1000?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 5, p. 4 del cuadernillo. Clave de la hoja EM-M, celda B6. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 4](pregunta-04.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 6 →](pregunta-06.qmd){.question-next}
+:::

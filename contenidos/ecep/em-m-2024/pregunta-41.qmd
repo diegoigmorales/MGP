@@ -1,0 +1,74 @@
+---
+title: "Pregunta 41 · ECEP Matemática 2024"
+description: "Valor absoluto · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MO tag="00MO" type="pregunta" title="Pregunta 41 · ECEP Matemática 2024"}
+## Pregunta 41
+
+Al resolver la siguiente inecuación $|x|\le x^2$, ¿qué valores de $x\in\mathbb R$ pertenecen al conjunto solución?
+
+::: {.answer-options}
+1. $x\in\mathbb R$
+1. $x\in[1,+\infty[\ \cup\{0\}$
+1. $x\in{]-\infty,-1]}\cup\{0\}\cup[1,+\infty[$
+1. $x\in{]-\infty,-1]}\cup[1,+\infty[$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: C.**
+
+**Respuesta fundamentada por MGP: C.**
+
+Poner $u=\lvert x\rvert\ge0$. Como $x^2=u^2$, se necesita $u(u-1)\ge0$. Esto ocurre si $u=0$ o $u\ge1$. Por tanto $x=0$, $x\le-1$ o $x\ge1$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Las gráficas de $y=x^2$ e $y=\lvert x\rvert$ se cortan en $-1,0,1$. Entre 0 y 1 la parábola queda debajo de la recta. Por simetría ocurre lo mismo entre $-1$ y 0.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** El valor $x=0.5$ contradice la desigualdad.
+
+- **B:** Descarta números negativos como $-2$, que sí cumplen.
+
+- **D:** Dividir por el valor absoluto sin separar el caso cero elimina una solución.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Valor absoluto.
+- **Habilidad principal:** Preservar soluciones al dividir.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** D.
+- **Lectura relacionada:** [Ecuaciones e inecuaciones](../../libro/algebra/ecuaciones-inecuaciones.qmd).
+
+D conserva los dos intervalos completos. La diferencia depende de comprobar un único punto.
+
+¿Qué ocurre exactamente en el origen?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+Se colocó el 2 como exponente en $x^2$. El original muestra el signo de potencia y el 2 en la línea de texto.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 41, p. 30 del cuadernillo. Clave de la hoja EM-M, celda B42. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 40](pregunta-40.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 42 →](pregunta-42.qmd){.question-next}
+:::

@@ -48,8 +48,18 @@
 
 /* En el celular las opciones se abren dentro del menú principal. */
 @media (max-width: 991.98px) {
+  /* La barra queda fija: si el menú no cabe en la pantalla, se desplaza por dentro. */
+  .navbar .navbar-collapse {
+    max-height: calc(100vh - 4.5rem);
+    overflow-y: auto;
+  }
+
   .navbar .navbar-nav .nav-link {
     min-height: 44px;
+  }
+
+  .navbar .navbar-nav .nav-link:focus-visible {
+    outline-offset: -3px;
   }
 
   .navbar .navbar-nav .dropdown-menu {

@@ -1,6 +1,6 @@
 ---
 title: Ejes y progresión
-description: Cómo se organizan los conocimientos y cómo avanzan de un curso a otro.
+description: Qué se estudia en cada eje, curso por curso, y cómo cambian los ejes de básica a media.
 number-sections: false
 body-classes: mgp-ejes mgp-curriculo
 toc: false
@@ -10,10 +10,12 @@ aliases:
 ---
 
 ::: {.mgp-ir}
-[Números](#números) [Álgebra y funciones](#álgebra-y-funciones) [Geometría](#geometría) [Probabilidad y estadística](#probabilidad-y-estadística) [Por etapa](#por-etapa) [Progresión](#progresion)
+[Números](#números) [Álgebra y funciones](#álgebra-y-funciones) [Geometría](#geometría) [Medición](#medicion) [Probabilidad y estadística](#probabilidad-y-estadística) [3.º y 4.º medio](#tercero-cuarto-medio) [Por etapa](#por-etapa) [Progresión](#progresion)
 :::
 
-De 7.º básico a 2.º medio hay cuatro ejes, los mismos de la PAES. Las descripciones son citas de las [Bases Curriculares de 7.º básico a 2.º medio, pp. 101](fuente:bases-media#page=101) y [102](fuente:bases-media#page=102).
+Un eje reúne los objetivos de un mismo tema. De 1.º a 6.º básico hay cinco, y de 7.º básico a 2.º medio, cuatro, que son los mismos de la PAES. Desde 3.º medio los objetivos se organizan por unidades.
+
+Lo que va bajo el rótulo «Texto oficial», y la definición que sigue a cada título, son citas del Ministerio de Educación. Los resúmenes por curso son de MGP: el texto completo está en [Objetivos por curso](objetivos.qmd), donde lleva cada enlace «OA». Cada fuente indica la página impresa y, entre paréntesis, la del PDF.
 
 ::: {.knowledge-object #tag-0000 tag="0000" type="materia" title="Números"}
 ## Números {.mgp-eje-0}
@@ -21,11 +23,61 @@ De 7.º básico a 2.º medio hay cuatro ejes, los mismos de la PAES. Las descrip
 En este eje, las y los estudiantes trabajan la comprensión de nuevos números y las operaciones entre ellos.
 :::
 
+[Bases de 7.º básico a 2.º medio, p. 99 (PDF, p. 101)](fuente:bases-media#page=101)
+
+De 1.º a 6.º básico se llama **Números y operaciones**:
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+Este eje abarca tanto el desarrollo del concepto de número como la destreza en el cálculo mental y el uso de algoritmos.
+
+[Bases de 1.º a 6.º básico, p. 218 (PDF, p. 220)](fuente:bases-basica#page=220)
+:::
+
+### Números, curso por curso {#numeros-por-curso}
+
+- **1.º básico:** contar hasta $100$; leer, comparar y descomponer números hasta $20$; unidades y decenas; sumar y restar hasta $20$. [OA 1 a 10](objetivos.qmd#oa-primero-basico-1)
+- **2.º básico:** contar hasta $1000$; leer, ordenar y descomponer números hasta $100$; sumar y restar hasta $100$; tablas del 2, del 5 y del 10. [OA 1 a 11](objetivos.qmd#oa-segundo-basico-1)
+- **3.º básico:** números, sumas y restas hasta $1000$; tablas hasta el 10; división; problemas con las cuatro operaciones; fracciones de uso común. [OA 1 a 11](objetivos.qmd#oa-tercero-basico-1)
+- **4.º básico:** números hasta $10\,000$; multiplicar y dividir por un dígito; fracciones y números mixtos; decimales hasta la centésima. [OA 1 a 12](objetivos.qmd#oa-cuarto-basico-1)
+- **5.º básico:** números menores que $1000$ millones; multiplicar por dos dígitos; operaciones combinadas; fracciones propias e impropias; decimales hasta la milésima. [OA 1 a 13](objetivos.qmd#oa-quinto-basico-1)
+- **6.º básico:** factores y múltiplos; razones; porcentajes; sumar y restar fracciones y números mixtos; multiplicar y dividir decimales. [OA 1 a 8](objetivos.qmd#oa-sexto-basico-1)
+- **7.º básico:** sumar y restar números enteros; multiplicar y dividir fracciones y decimales positivos; porcentajes; potencias de base 10. [OA 1 a 5](objetivos.qmd#oa-septimo-basico-1)
+- **8.º básico:** multiplicar y dividir números enteros; multiplicar y dividir números racionales; potencias; raíces cuadradas; variación porcentual. [OA 1 a 5](objetivos.qmd#oa-octavo-basico-1)
+- **1.º medio:** operaciones con números racionales; potencias de base racional y exponente entero. [OA 1 y 2](objetivos.qmd#oa-primero-medio-1)
+- **2.º medio:** operaciones con números reales; relación entre potencias, raíces enésimas y logaritmos. [OA 1 y 2](objetivos.qmd#oa-segundo-medio-1)
+
 [Capítulos de Números](../index.qmd#números) · [Preguntas por eje](../paes/index.qmd)
 
 ## Álgebra y funciones {.mgp-eje-1}
 
 En este eje, se espera que los y las estudiantes comprendan la importancia del lenguaje algebraico para expresarse en matemática y las posibilidades que ese lenguaje les ofrece.
+
+[Bases de 7.º básico a 2.º medio, p. 99 (PDF, p. 101)](fuente:bases-media#page=101)
+
+De 1.º a 6.º básico se llama **Patrones y álgebra**:
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+En este eje se pretende que los estudiantes expliquen y describan relaciones de todo tipo, como parte del estudio de la matemática.
+
+[Bases de 1.º a 6.º básico, p. 219 (PDF, p. 221)](fuente:bases-basica#page=221)
+:::
+
+### Álgebra, curso por curso {#algebra-por-curso}
+
+- **1.º básico:** patrones repetitivos y numéricos hasta $20$; igualdad y desigualdad con una balanza. [OA 11 y 12](objetivos.qmd#oa-primero-basico-11)
+- **2.º básico:** patrones numéricos con elementos faltantes; los símbolos $=$, $>$ y $<$. [OA 12 y 13](objetivos.qmd#oa-segundo-basico-12)
+- **3.º básico:** patrones en tablas del 100; ecuaciones de un paso con un símbolo geométrico. [OA 12 y 13](objetivos.qmd#oa-tercero-basico-12)
+- **4.º básico:** patrones en tablas con una operación; ecuaciones e inecuaciones de un paso. [OA 13 y 14](objetivos.qmd#oa-cuarto-basico-13)
+- **5.º básico:** la regla de una sucesión; problemas con ecuaciones e inecuaciones de un paso. [OA 14 y 15](objetivos.qmd#oa-quinto-basico-14)
+- **6.º básico:** relación entre los valores de una tabla; expresiones con letras; ecuaciones de primer grado. [OA 9 a 11](objetivos.qmd#oa-sexto-basico-9)
+- **7.º básico:** lenguaje algebraico; términos semejantes; proporciones directas e inversas; ecuaciones e inecuaciones lineales. [OA 6 a 9](objetivos.qmd#oa-septimo-basico-6)
+- **8.º básico:** operaciones con expresiones algebraicas; noción de función; ecuaciones e inecuaciones con números racionales; función afín. [OA 6 a 10](objetivos.qmd#oa-octavo-basico-6)
+- **1.º medio:** productos notables; sistemas de ecuaciones lineales; relaciones lineales en dos variables. [OA 3 a 5](objetivos.qmd#oa-primero-medio-3)
+- **2.º medio:** función cuadrática; ecuaciones cuadráticas; inversa de una función; cambio porcentual constante. [OA 3 a 6](objetivos.qmd#oa-segundo-medio-3)
 
 [Capítulos de Álgebra y funciones](../index.qmd#álgebra-y-funciones) · [Preguntas por eje](../paes/index.qmd)
 
@@ -33,52 +85,138 @@ En este eje, se espera que los y las estudiantes comprendan la importancia del l
 
 En este eje, se espera que las y los estudiantes desarrollen sus capacidades espaciales y que entiendan que ellas les permiten comprender el espacio y sus formas.
 
+Bases de 7.º básico a 2.º medio, [p. 99 (PDF, p. 101)](fuente:bases-media#page=101) y [p. 100 (PDF, p. 102)](fuente:bases-media#page=102)
+
+De 1.º a 6.º básico tiene el mismo nombre y otra descripción:
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+En este eje se espera que los estudiantes aprendan a reconocer, visualizar y dibujar figuras, y a describir las características y propiedades de figuras 3D y figuras 2D en situaciones estáticas y dinámicas.
+
+[Bases de 1.º a 6.º básico, p. 219 (PDF, p. 221)](fuente:bases-basica#page=221)
+:::
+
+### Geometría, curso por curso {#geometria-por-curso}
+
+- **1.º básico:** posición de objetos y personas; figuras 3D y 2D del entorno; líneas rectas y curvas. [OA 13 a 15](objetivos.qmd#oa-primero-basico-13)
+- **2.º básico:** derecha e izquierda; construir figuras 2D; construir figuras 3D. [OA 14 a 16](objetivos.qmd#oa-segundo-basico-14)
+- **3.º básico:** localizar en mapas y cuadrículas; redes de figuras 3D; caras, aristas y vértices; figuras trasladadas, reflejadas y rotadas; ángulos. [OA 14 a 18](objetivos.qmd#oa-tercero-basico-14)
+- **4.º básico:** coordenadas informales; vistas de figuras 3D; simetría; traslación, rotación y reflexión; ángulos con transportador. [OA 15 a 19](objetivos.qmd#oa-cuarto-basico-15)
+- **5.º básico:** primer cuadrante del plano cartesiano; lados, aristas y caras paralelos y perpendiculares; congruencia. [OA 16 a 18](objetivos.qmd#oa-quinto-basico-16)
+- **6.º básico:** construir triángulos y ángulos; área de la superficie de cubos y paralelepípedos; teselados; ángulos entre rectas; suma de los ángulos interiores. [OA 12 a 17](objetivos.qmd#oa-sexto-basico-12)
+- **7.º básico:** ángulos de polígonos; círculo; construcciones geométricas; área de triángulos, paralelogramos y trapecios; puntos y vectores en el plano. [OA 10 a 14](objetivos.qmd#oa-septimo-basico-10)
+- **8.º básico:** área y volumen de prismas y cilindros; teorema de Pitágoras; traslaciones, rotaciones y reflexiones, y su composición. [OA 11 a 14](objetivos.qmd#oa-octavo-basico-11)
+- **1.º medio:** sectores y segmentos circulares; cono; homotecia; teorema de Tales; semejanza. [OA 6 a 11](objetivos.qmd#oa-primero-medio-6)
+- **2.º medio:** esfera; seno, coseno y tangente en triángulos rectángulos; composición y proyección de vectores. [OA 7 a 9](objetivos.qmd#oa-segundo-medio-7)
+
 Capítulos en preparación · [Preguntas por eje](../paes/index.qmd)
+
+## Medición {#medicion}
+
+Es un eje propio solo de 1.º a 6.º básico. Desde 7.º, las áreas, los volúmenes y los ángulos pasan a Geometría.
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+Este eje pretende que los estudiantes sean capaces de identificar las características de los objetos y cuantificarlos, para poder compararlos y ordenarlos.
+
+[Bases de 1.º a 6.º básico, p. 219 (PDF, p. 221)](fuente:bases-basica#page=221)
+:::
+
+### Medición, curso por curso {#medicion-por-curso}
+
+- **1.º básico:** duración de eventos; días, meses y fechas; comparar longitudes. [OA 16 a 18](objetivos.qmd#oa-primero-basico-16)
+- **2.º básico:** calendario; horas y medias horas; longitud en centímetros y metros. [OA 17 a 19](objetivos.qmd#oa-segundo-basico-17)
+- **3.º básico:** líneas de tiempo; horas y minutos; perímetro; peso en gramos y kilogramos. [OA 19 a 22](objetivos.qmd#oa-tercero-basico-19)
+- **4.º básico:** relojes de 24 horas; conversiones de tiempo y de longitud; área de cuadrados y rectángulos; volumen con cubos. [OA 20 a 24](objetivos.qmd#oa-cuarto-basico-20)
+- **5.º básico:** longitud en metros, centímetros y milímetros; conversiones entre unidades; rectángulos con perímetro o área dados; área de triángulos, paralelogramos y trapecios. [OA 19 a 22](objetivos.qmd#oa-quinto-basico-19)
+- **6.º básico:** superficie y volumen de cubos y paralelepípedos; medir ángulos; ángulos entre paralelas y en triángulos. [OA 18 a 21](objetivos.qmd#oa-sexto-basico-18)
+
+[Magnitudes, medición y unidades](../libro/numeros/magnitudes-medicion-unidades.qmd)
 
 ## Probabilidad y estadística {.mgp-eje-3}
 
 Este eje responde a la necesidad de que todos los y todas las estudiantes aprendan a realizar análisis, inferencias y obtengan información a partir de datos estadísticos.
 
+[Bases de 7.º básico a 2.º medio, p. 100 (PDF, p. 102)](fuente:bases-media#page=102)
+
+De 1.º a 6.º básico se llama **Datos y probabilidades**:
+
+::: {.mgp-oficial}
+[Texto oficial]{.mgp-oficial-rotulo}
+
+Este eje responde a la necesidad de que todos los estudiantes registren, clasifiquen y lean información dispuesta en tablas y gráficos, y que se inicien en temas relacionados con las probabilidades.
+
+[Bases de 1.º a 6.º básico, p. 219 (PDF, p. 221)](fuente:bases-basica#page=221)
+:::
+
+### Probabilidad y estadística, curso por curso {#probabilidad-por-curso}
+
+- **1.º básico:** recolectar y registrar datos; pictogramas. [OA 19 y 20](objetivos.qmd#oa-primero-basico-19)
+- **2.º básico:** datos de juegos con monedas y dados; pictogramas con escala y gráficos de barra simple. [OA 20 a 22](objetivos.qmd#oa-segundo-basico-20)
+- **3.º básico:** encuestas; juegos aleatorios; gráficos de barra con escala; diagramas de puntos. [OA 23 a 26](objetivos.qmd#oa-tercero-basico-23)
+- **4.º básico:** encuestas y muestras aleatorias; experimentos aleatorios; leer gráficos y comunicar conclusiones. [OA 25 a 27](objetivos.qmd#oa-cuarto-basico-25)
+- **5.º básico:** promedio; posibilidad de un evento; comparar probabilidades; gráficos de línea; tallo y hojas. [OA 23 a 27](objetivos.qmd#oa-quinto-basico-23)
+- **6.º básico:** comparar dos grupos; tendencia al repetir un experimento; gráficos de barra doble y circulares. [OA 22 a 24](objetivos.qmd#oa-sexto-basico-22)
+- **7.º básico:** muestreo; tablas de frecuencias; medidas de tendencia central y rango; probabilidad experimental y teórica. [OA 15 a 19](objetivos.qmd#oa-septimo-basico-15)
+- **8.º básico:** percentiles y cuartiles; evaluar cómo se presentan los datos; principio multiplicativo. [OA 15 a 17](objetivos.qmd#oa-octavo-basico-15)
+- **1.º medio:** tablas de doble entrada y nubes de puntos; comparar poblaciones; reglas aditiva y multiplicativa; azar. [OA 12 a 15](objetivos.qmd#oa-primero-medio-12)
+- **2.º medio:** variables aleatorias finitas; permutaciones y combinatoria; la probabilidad en la sociedad. [OA 10 a 12](objetivos.qmd#oa-segundo-medio-10)
+
 [Capítulos de Probabilidad y estadística](../index.qmd#probabilidad-y-estadística) · [Preguntas por eje](../paes/index.qmd)
 
-## Ejes por etapa {#por-etapa}
+## 3.º y 4.º medio y electivos {#tercero-cuarto-medio}
 
-**1.º a 6.º básico**
+Los programas ya no usan ejes: reparten los objetivos en cuatro unidades. El eje que aparece entre paréntesis es el más cercano, según MGP.
 
-- Números y operaciones
-- Patrones y álgebra
-- Geometría
-- Medición
-- Datos y probabilidades
+### 3.º medio {#unidades-tercero-medio}
 
-[Bases de 1.º a 6.º básico, p. 220](fuente:bases-basica#page=220) · [Programa de 1.º básico, p. 35](fuente:programa-1#page=35)
+- **Unidad 1:** medidas de dispersión y probabilidad condicional (Probabilidad y estadística). [OA 2](objetivos.qmd#oa-tercero-medio-2)
+- **Unidad 2:** funciones exponencial y logarítmica (Álgebra y funciones). [OA 3](objetivos.qmd#oa-tercero-medio-3)
+- **Unidad 3:** ángulos, arcos, cuerdas y secantes en la circunferencia (Geometría). [OA 4](objetivos.qmd#oa-tercero-medio-4)
+- **Unidad 4:** números complejos (Números). [OA 1](objetivos.qmd#oa-tercero-medio-1)
 
-**7.º básico a 2.º medio**
+### 4.º medio {#unidades-cuarto-medio}
 
-> En este ciclo, los conocimientos se organizan en cuatro ejes temáticos: Números, Álgebra y funciones, Geometría y Probabilidad y estadística.
+- **Unidad 1:** modelos binomial y normal (Probabilidad y estadística). [OA 2](objetivos.qmd#oa-cuarto-medio-2)
+- **Unidad 2:** porcentajes, tasas de interés e índices económicos (Números). [OA 1](objetivos.qmd#oa-cuarto-medio-1)
+- **Unidad 3:** funciones potencia y trigonométricas (Álgebra y funciones). [OA 3](objetivos.qmd#oa-cuarto-medio-3)
+- **Unidad 4:** rectas y circunferencias en el plano (Geometría). [OA 4](objetivos.qmd#oa-cuarto-medio-4)
 
-[Bases de 7.º básico a 2.º medio, p. 101](fuente:bases-media#page=101)
+### Electivos {#unidades-electivos}
 
-**3.º y 4.º medio**
+- **[Límites, Derivadas e Integrales](objetivos.qmd#oa-limites-derivadas-integrales)** (Álgebra y funciones): composición e inversa de funciones, límites, derivadas e integrales. OA 1 a 5
+- **[Probabilidades y Estadística Descriptiva e Inferencial](objetivos.qmd#oa-probabilidades-estadistica)** (Probabilidad y estadística): análisis de gráficos, dispersión y correlación, distribuciones binomial y normal, e inferencia. OA 1 a 4
+- **[Pensamiento Computacional y Programación](objetivos.qmd#oa-pensamiento-computacional)** (sin eje equivalente): representar datos, programar algoritmos y crear aplicaciones. OA 1 a 6
+- **[Geometría 3D](objetivos.qmd#oa-geometria-3d)** (Geometría): vectores, rectas y planos en el espacio, cuerpos generados por rotación o traslación, vistas, cortes y perspectiva. OA 1 a 5
 
-Los objetivos se organizan por unidades: [3.º medio](objetivos.qmd#oa-tercero-medio) y [4.º medio](objetivos.qmd#oa-cuarto-medio).
-
-## Progresión entre cursos {#progresion}
-
-El Ministerio muestra en estos anexos cómo avanza cada habilidad y cada eje:
-
-- 1.º a 6.º básico: [habilidades, p. 164](fuente:programa-1#page=164) y [ejes temáticos, p. 168](fuente:programa-1#page=168).
-- 7.º básico a 2.º medio: [habilidades, p. 214](fuente:programa-7#page=214) y [objetivos de aprendizaje temáticos, p. 218](fuente:programa-7#page=218).
+## Cómo cambian los nombres {#por-etapa}
 
 Al pasar de 6.º a 7.º básico, los cinco ejes se convierten en cuatro. Esta correspondencia es una propuesta de MGP:
 
-| 1.º a 6.º básico | Desde 7.º básico |
+| 1.º a 6.º básico | 7.º básico a 2.º medio |
 |---|---|
 | Números y operaciones | Números |
 | Patrones y álgebra | Álgebra y funciones |
 | Geometría | Geometría |
 | Medición | Geometría y otros |
 | Datos y probabilidades | Probabilidad y estadística |
+
+Fuentes de los nombres: Bases de 1.º a 6.º básico, [p. 218 (PDF, p. 220)](fuente:bases-basica#page=220) y [p. 219 (PDF, p. 221)](fuente:bases-basica#page=221); [Bases de 7.º básico a 2.º medio, p. 99 (PDF, p. 101)](fuente:bases-media#page=101).
+
+Desde 3.º medio no hay ejes, sino [unidades](#tercero-cuarto-medio).
+
+## Progresión entre cursos {#progresion}
+
+**En breve (MGP).** Cada eje amplía lo anterior. En Números se pasa de los naturales a los reales, y en 3.º medio, a los complejos. En Álgebra, de los patrones a las funciones. En Geometría, de reconocer figuras a calcular y justificar. En Probabilidad y estadística, de registrar datos a decidir con ellos.
+
+El Ministerio compara los cursos en estos anexos:
+
+- 1.º a 6.º básico: [habilidades, PDF, p. 164](fuente:programa-1#page=164) y [ejes temáticos, PDF, p. 168](fuente:programa-1#page=168).
+- 7.º básico a 2.º medio: [habilidades, PDF, p. 214](fuente:programa-7#page=214) y [objetivos de aprendizaje temáticos, PDF, p. 218](fuente:programa-7#page=218).
+
+La progresión de cada habilidad está en [Habilidades](habilidades.qmd).
 
 <!-- Contenido conservado para el grafo interno, aún no publicado.
 ## Áreas universitarias

@@ -15,13 +15,20 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '8'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Este capítulo conecta tres operaciones que suelen enseñarse por separado. Para el profesor, recuperar sus definiciones permite decidir qué transformaciones son válidas y detectar restricciones que una regla memorizada puede ocultar. Se trabaja en los reales, con conceptos, propiedades y ejemplos breves, sin demostraciones ni series de ejercicios.
 
-## Potencias y exponentes enteros
+## Potencias de exponente entero
+
+[]{#potencias-y-exponentes-enteros}Una potencia comienza como una multiplicación abreviada, pero esa idea no alcanza para explicar $2^0$ ni $2^{-3}$. Esta sección muestra cómo se amplía el significado sin romper las reglas que ya funcionaban. Al profesor le permite justificar cada propiedad contando factores, antes de pedir que se memorice.
+
+### Potencia de exponente natural
+
+Todo parte por contar cuántas veces se repite un factor.
 
 :::: {.knowledge-object #tag-004F tag="004F" type="definicion" title="Potencia de exponente natural"}
 ::: {#def-004F .theorem-style-definition data-environment-tag="004F"}
@@ -42,6 +49,14 @@ Esta interpretación se amplía al definir exponentes no naturales. Los parénte
 (c) $-3^2=-(3\cdot3)=-9$: aquí el signo menos está fuera de la potencia.
 :::
 ::::
+
+**Doblar una hoja.** Cada pliegue duplica las capas de papel: $2$, $4$, $8$, $16$ y, con cinco pliegues, $2^5=32$. La base dice por cuánto se multiplica; el exponente, cuántas veces.
+
+**Error posible.** Calcular $2^5$ como $2\cdot5=10$. El producto $2\cdot5$ abrevia una suma de cinco números $2$; la potencia abrevia su multiplicación.
+
+### Propiedades de las potencias
+
+Si se escriben los factores, las reglas aparecen solas: $a^2\cdot a^3$ tiene dos factores seguidos de otros tres.
 
 :::: {.knowledge-object #tag-004H tag="004H" type="propiedad" title="Propiedades de las potencias" requiere="004F"}
 ::: {#prp-004H .theorem-style-plain data-environment-tag="004H"}
@@ -100,6 +115,15 @@ Las reglas no se trasladan a sumas: en general, $(a+b)^n\ne a^n+b^n$. Cada propi
 :::
 ::::
 
+**Error posible.** Aplicar una regla fuera de su operación.
+
+- $3^2+3^3$ no es $3^5$: vale $9+27=36$, y $3^5=243$.
+- $2^3\cdot5^2$ no es $10^5$: bases y exponentes son distintos, y el resultado es $8\cdot25=200$.
+
+### Exponentes cero y negativos
+
+¿Qué valor conviene dar a $2^0$? El que permita que las reglas anteriores sigan siendo ciertas.
+
 :::: {.knowledge-object #tag-004J tag="004J" type="definicion" title="Exponentes cero y negativos" requiere="004H"}
 ::: {#def-004J .theorem-style-definition data-environment-tag="004J"}
 ## Exponentes cero y negativos
@@ -124,6 +148,18 @@ Así, las reglas de producto y cociente se extienden a exponentes enteros. Un ex
 (c) $(-2)^{-3}=1/(-2)^3=-1/8$; un exponente negativo toma el recíproco y conserva la regla de signos.
 :::
 ::::
+
+**Seguir el patrón.** Cada vez que el exponente baja en uno, el valor se divide por la base:
+
+| $2^3$ | $2^2$ | $2^1$ | $2^0$ | $2^{-1}$ | $2^{-2}$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| $8$ | $4$ | $2$ | $1$ | $1/2$ | $1/4$ |
+
+Con una base fraccionaria, el recíproco intercambia numerador y denominador: $(2/3)^{-2}=(3/2)^2=9/4$.
+
+### Signo de una potencia y paridad
+
+Una base negativa alterna el signo en cada multiplicación. Por eso basta mirar si el exponente es par o impar.
 
 :::: {.knowledge-object #tag-004L tag="004L" type="propiedad" title="Signo de una potencia y paridad" requiere="004F,004J"}
 ::: {#prp-004L .theorem-style-plain data-environment-tag="004L"}
@@ -151,7 +187,19 @@ La paridad pertenece a los enteros: no se clasifica un exponente irracional como
 :::
 ::::
 
+**Decidir el signo sin calcular.** En $(-3)^7(-2)^4$, el primer factor es negativo y el segundo, positivo. El producto es negativo.
+
+**Error posible.** Afirmar que $x^4$ es siempre positivo. Si $x=0$, vale cero; lo correcto es $x^4\ge0$.
+
+**Para cerrar.** Dos preguntas ordenan el trabajo con potencias: ¿cuál es la base?, ¿qué operación une las potencias? Los paréntesis responden la primera; la segunda decide qué regla usar, o si no hay ninguna.
+
 ## Raíces y radicales
+
+La potencia da el resultado a partir de la base; la raíz busca la base. En ese regreso aparecen condiciones de signo que la potencia no mostraba. Esta sección reúne la definición, las reglas para transformar radicales y la comprobación final, que evita aceptar soluciones falsas.
+
+### Raíz real principal
+
+El lado de un cuadrado de área $50$ es un número preciso, aunque su decimal no termine. El radical permite nombrarlo.
 
 :::: {.knowledge-object #tag-004N tag="004N" type="definicion" title="Raíz real principal" requiere="004F"}
 ::: {#def-004N .theorem-style-definition data-environment-tag="004N"}
@@ -172,6 +220,12 @@ Un radical expresa un número, mientras que una ecuación plantea un conjunto de
 (c) $\sqrt[4]{16}=2$, mientras que la ecuación $x^4=16$ tiene soluciones reales $\pm2$.
 :::
 ::::
+
+**Error posible.** Escribir $\sqrt{16}=\pm4$. El símbolo nombra un solo número, $4$. Las dos respuestas pertenecen a la ecuación $x^2=16$, cuyas soluciones son $\sqrt{16}$ y $-\sqrt{16}$.
+
+### Raíz de una potencia y valor absoluto
+
+Elevar al cuadrado borra el signo, y la raíz no puede recuperarlo.
 
 :::: {.knowledge-object #tag-004P tag="004P" type="propiedad" title="Raíz de una potencia y valor absoluto" requiere="004L,004N"}
 ::: {#prp-004P .theorem-style-plain data-environment-tag="004P"}
@@ -213,6 +267,12 @@ No se pueden tratar potencia y raíz como operaciones inversas sin especificar e
 :::
 ::::
 
+**Cuándo hace falta el valor absoluto.** Para todo real $x$, $\sqrt{x^4}=x^2$, porque $x^2$ nunca es negativo. En cambio, $\sqrt{x^6}=|x^3|$, porque $x^3$ sí puede serlo. Si se sabe que $x\ge0$, la segunda expresión es simplemente $x^3$.
+
+### Producto y cociente de radicales
+
+Con las condiciones de signo a la vista se pueden juntar o separar radicales del mismo índice.
+
 :::: {.knowledge-object #tag-004R tag="004R" type="propiedad" title="Producto y cociente de radicales" requiere="004N"}
 ::: {#prp-004R .theorem-style-plain data-environment-tag="004R"}
 ## Producto y cociente de radicales
@@ -249,11 +309,15 @@ Que $ab$ tenga raíz real no asegura que cada factor la tenga.
 :::
 ::::
 
+**Error posible.** Separar $\sqrt{(-4)(-9)}$ en $\sqrt{-4}\cdot\sqrt{-9}$. El producto $(-4)(-9)=36$ tiene raíz real, $6$, pero ninguno de los factores la tiene.
+
+### Simplificación y combinación de radicales
+
+Simplificar es sacar del radical todo lo que se pueda. Solo entonces se ve si dos radicales se pueden sumar.
+
 :::: {.knowledge-object #tag-004T tag="004T" type="tecnica" title="Simplificación y combinación de radicales" requiere="004P,004R"}
 ::: {#concept-004T .editorial-text}
 []{#def-004T}
-
-### Simplificación y combinación de radicales
 
 Se extraen factores que son potencias perfectas del índice y se combinan **radicales semejantes**, con igual parte radical. Extraer potencias de variables requiere conservar las condiciones de signo. No existe una regla general que distribuya una raíz sobre una suma. La forma simplificada debe preservar valor y dominio.
 :::
@@ -269,11 +333,41 @@ Se extraen factores que son potencias perfectas del índice y se combinan **radi
 :::
 ::::
 
+**Una suma que no parecía posible.** Los radicales de $\sqrt{18}+\sqrt{50}$ son distintos, pero $\sqrt{18}=3\sqrt2$ y $\sqrt{50}=5\sqrt2$. La suma es $8\sqrt2$.
+
+**Error posible.** Sumar los radicandos: $\sqrt{18}+\sqrt{50}=\sqrt{68}$. Como $8\sqrt2=\sqrt{128}$, los dos valores no coinciden. Un caso más sencillo también lo muestra: $\sqrt9+\sqrt{16}=7$ y $\sqrt{25}=5$.
+
+### Descomposición prima para simplificar radicales
+
+Cuando el radicando es grande, los factores primos indican qué sale y qué queda.
+
+:::: {.knowledge-object #tag-00H2 tag="00H2" type="tecnica" title="Descomposición prima para simplificar radicales" requiere="00DT,00DL,004P,004R"}
+::: {#concept-00H2 .editorial-text}
+Para un natural positivo $N$ y un índice $n\ge2$, se factoriza $N$ en primos y se divide cada exponente $\alpha$ como $\alpha=nq+r$, con $0\le r<n$. Las potencias $p^{nq}$ salen del radical como $p^q$; los factores $p^r$ permanecen dentro.
+:::
+
+El teorema fundamental de la aritmética asegura que el procedimiento no depende del árbol de factores elegido. Para variables reales se añaden condiciones de signo: una raíz de índice par de una potencia par requiere valor absoluto. Simplificar un radical no significa aproximarlo decimalmente.
+
+::: {#exm-00H2 .theorem-style-remark data-environment-tag="00H3"}
+## Descomposición prima para simplificar radicales
+
+(a) $72=2^3\cdot3^2$ da $\sqrt{72}=2\cdot3\sqrt2=6\sqrt2$.
+
+(b) $432=2^4\cdot3^3$ da $\sqrt[3]{432}=6\sqrt[3]2$.
+
+(c) $\sqrt[4]{162}=\sqrt[4]{2\cdot3^4}=3\sqrt[4]2$, agrupando cuatro factores primos iguales.
+:::
+::::
+
+**Error posible.** Sacar la potencia completa. De $\sqrt{600}=\sqrt{2^3\cdot3\cdot5^2}$ salen un $2$ y un $5$, no $2^2$ y $5^2$. Adentro quedan $2$ y $3$: el resultado es $10\sqrt6$.
+
+### Racionalización de denominadores
+
+Un mismo número puede escribirse con el radical arriba o abajo. La segunda forma dificulta sumar y comparar.
+
 :::: {.knowledge-object #tag-004V tag="004V" type="tecnica" title="Racionalización de denominadores" requiere="004T"}
 ::: {#concept-004V .editorial-text}
 []{#def-004V}
-
-### Racionalización de denominadores
 
 Racionalizar consiste en multiplicar numerador y denominador por una expresión que retire radicales del denominador. Se multiplica por una fracción igual a 1, por lo que el factor utilizado y el denominador original deben ser no nulos. Para binomios se usa el conjugado y $(u+v)(u-v)=u^2-v^2$. La transformación cambia la escritura, pero conserva las restricciones originales.
 :::
@@ -289,7 +383,43 @@ Racionalizar consiste en multiplicar numerador y denominador por una expresión 
 :::
 ::::
 
+**Para qué sirve.** En $\frac1{\sqrt2}+\sqrt2$ no se ven términos semejantes. Al racionalizar queda $\frac{\sqrt2}{2}+\frac{2\sqrt2}{2}=\frac{3\sqrt2}{2}$.
+
+**Error posible.** Multiplicar por el mismo radical cuando el índice no es $2$. En $1/\sqrt[3]2$ falta completar un cubo: se multiplica por $\sqrt[3]4/\sqrt[3]4$ y se obtiene $\sqrt[3]4/2$.
+
+### Radicales y comprobación del dominio
+
+Las reglas anteriores transforman números. En una ecuación hay que cuidar, además, que no aparezcan soluciones nuevas.
+
+:::: {.knowledge-object #tag-00H4 tag="00H4" type="tecnica" title="Radicales y comprobación del dominio" requiere="004N,004P"}
+::: {#concept-00H4 .editorial-text}
+Al transformar una ecuación con radicales se conserva el dominio original y se distingue equivalencia de implicación. Elevar ambos miembros a una potencia par puede introducir soluciones que no satisfacen la ecuación inicial. Toda solución candidata se comprueba en la expresión original.
+:::
+
+Este criterio prepara el capítulo de ecuaciones sin duplicar sus métodos. Un radical principal par es no negativo, así que un miembro igualado a él también debe serlo. Las condiciones suelen excluir candidatos antes de calcular.
+
+::: {#exm-00H4 .theorem-style-remark data-environment-tag="00H5"}
+## Radicales y comprobación del dominio
+
+(a) $\sqrt{x+2}=x$ exige $x\ge0$; los candidatos $2,-1$ de la ecuación cuadrada dejan solo $x=2$.
+
+(b) $\sqrt{5-x}=x-1$ exige $1\le x\le5$; al cuadrar, $x^2-x-4=0$ y solo $(1+\sqrt{17})/2$ cumple el dominio.
+
+(c) $\sqrt{x-3}+1=4$ da $\sqrt{x-3}=3$, luego $x=12$; la sustitución confirma el resultado.
+:::
+::::
+
+**Error posible.** Resolver $\sqrt x=-3$ elevando al cuadrado y responder $x=9$. Al sustituir, $\sqrt9=3$ y no $-3$. La ecuación no tiene solución real, y se puede saber antes de calcular: una raíz cuadrada nunca es negativa.
+
+**Para cerrar.** Con índice par se preguntan dos cosas: si el radicando es no negativo y si el resultado también lo es. Con índice impar no hace falta.
+
 ## Exponentes racionales y reales
+
+Una raíz también se puede escribir como potencia. Esa escritura permite usar una sola familia de reglas, a cambio de vigilar la base. La sección sirve para conectar lo que ya se sabe de radicales con las funciones exponenciales, donde el exponente cambia de manera continua.
+
+### Potencia de exponente racional
+
+Si se quiere que $(9^{1/2})^2$ sea $9^1$, entonces $9^{1/2}$ tiene que ser la raíz cuadrada de $9$.
 
 :::: {.knowledge-object #tag-004X tag="004X" type="definicion" title="Potencia de exponente racional" requiere="004J,004N"}
 ::: {#def-004X .theorem-style-definition data-environment-tag="004X"}
@@ -315,6 +445,14 @@ La definición es independiente de cómo se represente la fracción y conserva l
 :::
 ::::
 
+**Conviene empezar por la raíz.** Para $32^{3/5}$, la raíz quinta de $32$ es $2$ y $2^3=8$. En el otro orden habría que calcular primero $32^3=32\,768$.
+
+**Error posible.** Multiplicar la base por el exponente: $16^{3/4}$ no es $12$.
+
+### Potencia de exponente real
+
+Entre los exponentes racionales quedan los irracionales. Se alcanzan por aproximación.
+
 :::: {.knowledge-object #tag-004Z tag="004Z" type="definicion" title="Potencia de exponente real" requiere="004X"}
 ::: {#def-004Z .theorem-style-definition data-environment-tag="004Z"}
 ## Potencia de exponente real
@@ -335,7 +473,78 @@ Se conservan $a^{x+y}=a^xa^y$ y $(a^x)^y=a^{xy}$. Si $a>1$, la potencia aumenta 
 :::
 ::::
 
-## Logaritmos y propiedades logarítmicas
+**Acercarse a $2^{\sqrt2}$.** Se reemplaza $\sqrt2$ por decimales cada vez más próximos:
+
+| Exponente | $1.4$ | $1.41$ | $1.414$ |
+|:---|:---:|:---:|:---:|
+| Potencia de $2$, aproximada | $2.639$ | $2.657$ | $2.665$ |
+
+Los valores se estabilizan cerca de $2.665$, que aproxima $2^{\sqrt2}$.
+
+**Error posible.** Extender la idea a una base negativa. Entre los exponentes racionales cercanos a $\sqrt2$ hay algunos, como $7/5$, que dan un valor real para base $-4$, y otros, como $3/2$, que no lo dan.
+
+### Leyes de potencias y condiciones de extensión
+
+[]{#ampliaciones-y-conexiones-con-los-capítulos-numéricos}Reunidos todos los exponentes, queda precisar cuándo se puede operar con ellos sin revisar caso por caso.
+
+:::: {.knowledge-object #tag-00H0 tag="00H0" type="propiedad" title="Leyes de potencias y condiciones de extensión" requiere="004J,004X,004Z"}
+::: {#prp-00H0 .theorem-style-plain data-environment-tag="00H0"}
+## Leyes de potencias y condiciones de extensión
+
+Para $a,b>0$ y $r,s\in\mathbb R$:
+
+(a) **Producto y cociente de potencias de igual base**
+
+    $$
+    a^ra^s=a^{r+s},\qquad \frac{a^r}{a^s}=a^{r-s}.
+    $$
+
+(b) **Potencia de una potencia**
+
+    $$
+    (a^r)^s=a^{rs}.
+    $$
+
+(c) **Potencia de un producto y de un cociente**
+
+    $$
+    (ab)^r=a^rb^r,\qquad \left(\frac{a}{b}\right)^r=\frac{a^r}{b^r}.
+    $$
+
+
+Para bases reales no nulas estas leyes se conservan con exponentes enteros; con exponentes racionales y bases negativas deben verificarse existencia y convención de cada expresión.
+:::
+
+Las hipótesis permiten tratar todas las expresiones como reales definidos. Una igualdad válida con exponentes enteros puede fallar al introducir exponentes fraccionarios sobre bases negativas. Antes de transformar se revisan los dominios, no solo los símbolos.
+
+::: {#exm-00H0 .theorem-style-remark data-environment-tag="00H1"}
+## Leyes de potencias y condiciones de extensión
+
+(a) Con base positiva, $(16^{1/2})^{1/2}=16^{1/4}=2$.
+
+(b) $a^{1/2}a^{3/2}=a^2$ para $a>0$; con $a=4$, $2\cdot8=16$.
+
+(c) Para base negativa, $((-1)^2)^{1/2}=1$ pero $(-1)^{2(1/2)}=-1$; se verifica por qué la extensión requiere condiciones sobre la base.
+:::
+::::
+
+**Radicales de distinto índice.** Para $a>0$, el producto $\sqrt a\cdot\sqrt[3]a$ no se puede juntar con las reglas de radicales. Con exponentes sí:
+
+$$
+a^{1/2}\cdot a^{1/3}=a^{5/6}.
+$$
+
+Con $a=64$ se comprueba: $8\cdot4=32$ y $64^{5/6}=2^5=32$.
+
+**Para cerrar.** Con base positiva todas las leyes valen para cualquier exponente real. Con base negativa, lo seguro son los exponentes enteros.
+
+## Logaritmos
+
+[]{#logaritmos-y-propiedades-logarítmicas}La potencia responde cuánto vale $2^3$; el logaritmo responde a qué exponente hay que elevar $2$ para obtener $8$. Leerlo como esa pregunta quita buena parte de su misterio. Aquí se trabaja la definición, las propiedades y el cuidado del dominio al resolver ecuaciones.
+
+### Logaritmo y condiciones de existencia
+
+Conviene traducir cada logaritmo a una potencia antes de usar otra regla.
 
 :::: {.knowledge-object #tag-0051 tag="0051" type="definicion" title="Logaritmo y condiciones de existencia" requiere="004Z"}
 ::: {#def-0051 .theorem-style-definition data-environment-tag="0051"}
@@ -357,6 +566,14 @@ El logaritmo es el exponente que produce el argumento. Se cumple $\log_b1=0$ y $
 (c) $\log_{1/2}8=-3$ porque $(1/2)^{-3}=8$; la base es positiva y distinta de uno.
 :::
 ::::
+
+**Error posible.** Dividir el argumento por la base: $\log_2 8$ no es $8/2=4$. La pregunta es $2^{?}=8$, y la respuesta es $3$.
+
+**¿Dónde existe?** En $\log_{10}(x-3)$ el argumento debe ser positivo, de modo que $x>3$. No basta con que $x$ sea positivo.
+
+### Logaritmo de producto, cociente y potencia
+
+Los logaritmos son exponentes. Por eso heredan sus reglas: al multiplicar potencias de igual base, los exponentes se suman.
 
 :::: {.knowledge-object #tag-0053 tag="0053" type="propiedad" title="Logaritmo de producto, cociente y potencia" requiere="0051"}
 ::: {#prp-0053 .theorem-style-plain data-environment-tag="0053"}
@@ -395,6 +612,12 @@ Las condiciones deben valer para cada logaritmo. Para $x\ne0$, $\ln(x^2)=2\ln|x|
 (c) $\ln(x^3)=3\ln x$ para $x>0$, condición que asegura ambos logaritmos.
 :::
 ::::
+
+**Error posible.** Confundir el logaritmo de un cociente con un cociente de logaritmos. En el inciso (b), $\log_2(32/4)=3$; en cambio, $\frac{\log_2 32}{\log_2 4}=\frac52$.
+
+### Cambio de base e inversión
+
+Una calculadora suele ofrecer solo dos bases. Con ellas se obtienen todas las demás.
 
 :::: {.knowledge-object #tag-0055 tag="0055" type="propiedad" title="Cambio de base e inversión" requiere="0053"}
 ::: {#prp-0055 .theorem-style-plain data-environment-tag="0055"}
@@ -443,13 +666,53 @@ Esta diferencia importa al transformar inecuaciones.
 :::
 ::::
 
+**¿Cuándo se duplica?** Una cantidad crece un $5\,\%$ cada año. Se busca $t$ tal que $1.05^t=2$:
+
+$$
+t=\log_{1.05}2=\frac{\ln2}{\ln1.05}\approx14.2.
+$$
+
+Si el aumento se aplica al final de cada año, hay que esperar $15$ años completos para superar el doble.
+
+**Error posible.** Invertir la división y calcular $\ln2/\ln10$ para $\log_2 10$. Da cerca de $0.3$, pero el valor debe ser mayor que $3$, porque $2^3<10$.
+
+### Logaritmos, dominio y equivalencias
+
+En una ecuación, las propiedades pueden cambiar el dominio sin que se note.
+
+:::: {.knowledge-object #tag-00H6 tag="00H6" type="tecnica" title="Logaritmos, dominio y equivalencias" requiere="0051,0053,0055"}
+::: {#concept-00H6 .editorial-text}
+Para una base $b>0$, $b\ne1$, y un argumento $u>0$, la igualdad $\log_bu=v$ equivale a $u=b^v$. La igualdad de logaritmos con la misma base implica igualdad de sus argumentos positivos.
+:::
+
+Combinar logaritmos puede ocultar condiciones de cada argumento: un producto positivo no garantiza que ambos factores sean positivos. Para desigualdades se conserva o invierte el sentido según que la base sea mayor que 1 o esté entre 0 y 1.
+
+::: {#exm-00H6 .theorem-style-remark data-environment-tag="00H7"}
+## Logaritmos, dominio y equivalencias
+
+(a) $\log_2(x-1)=3$ exige $x>1$ y da $x=9$.
+
+(b) $\log_{1/2}x>2$, con $x>0$, equivale a $x<1/4$; la solución es $(0,1/4)$.
+
+(c) $\ln x+\ln(x-1)=\ln2$ exige $x>1$; $x(x-1)=2$ da $x=2$ tras revisar el dominio.
+:::
+::::
+
+**Error posible.** Perder una solución. La ecuación $\log_2(x^2)=4$ equivale a $x^2=16$ y tiene dos soluciones, $4$ y $-4$. Si se reescribe como $2\log_2x=4$, el dominio se reduce a $x>0$ y queda solo $4$.
+
+**Para cerrar.** Base positiva y distinta de uno, argumento positivo: esas condiciones se anotan antes de transformar y se revisan al final.
+
 ## Estimación y órdenes de magnitud
+
+Una tecla mal pulsada puede cambiar un resultado por un factor de mil. Saber entre qué valores debe estar la respuesta permite notarlo. La sección reúne tres controles: acotar entre potencias conocidas, mirar la potencia de diez y revisar las unidades.
+
+### Estimación mediante cotas
+
+Para estimar una raíz o un logaritmo se buscan dos potencias fáciles, una a cada lado.
 
 :::: {.knowledge-object #tag-0057 tag="0057" type="tecnica" title="Estimación mediante cotas" requiere="004N,004Z,0051"}
 ::: {#concept-0057 .editorial-text}
 []{#def-0057}
-
-### Estimación mediante cotas
 
 Las potencias conocidas permiten acotar raíces y logaritmos. Para raíces pares se comparan números no negativos. Con logaritmos de base mayor que 1 se preserva el orden; con base entre 0 y 1 se invierte. Una aproximación decimal debe distinguirse de una igualdad exacta. Las cotas controlan la plausibilidad de un resultado de calculadora.
 :::
@@ -464,6 +727,14 @@ Las potencias conocidas permiten acotar raíces y logaritmos. Para raíces pares
 (c) Como $3^3<30<4^3$, la raíz cúbica satisface $3<\sqrt[3]{30}<4$.
 :::
 ::::
+
+**Afinar la cota.** Como $50$ está mucho más cerca de $49$ que de $64$, $\sqrt{50}$ debe estar cerca de $7$. Con $7.07^2=49.9849$ y $7.08^2=50.1264$ se obtiene $7.07<\sqrt{50}<7.08$.
+
+**Error posible.** Elegir $7.5$ por ser el punto medio entre $7$ y $8$. Su cuadrado es $56.25$.
+
+### Notación científica y orden de magnitud
+
+Las potencias de diez sirven de cotas para cualquier número positivo. El exponente resume su tamaño.
 
 :::: {.knowledge-object #tag-0059 tag="0059" type="definicion" title="Notación científica y orden de magnitud" requiere="004J,0051"}
 ::: {#def-0059 .theorem-style-definition data-environment-tag="0059"}
@@ -485,113 +756,16 @@ Si se usa la potencia de diez más cercana debe explicitarse, pues el criterio c
 :::
 ::::
 
-## Ampliaciones y conexiones con los capítulos numéricos
+**Sumar con distinto exponente.** Antes de sumar se igualan las potencias de diez: $3\cdot10^4+2\cdot10^3=3\cdot10^4+0.2\cdot10^4=3.2\cdot10^4$.
 
-:::: {.knowledge-object #tag-00H0 tag="00H0" type="propiedad" title="Leyes de potencias y condiciones de extensión" requiere="004J,004X,004Z"}
-::: {#prp-00H0 .theorem-style-plain data-environment-tag="00H0"}
-## Leyes de potencias y condiciones de extensión
+**Error posible.** Sumar coeficientes y exponentes y responder $5\cdot10^7$. Los sumandos son treinta mil y dos mil; la suma no puede llegar a cincuenta millones.
 
-Para $a,b>0$ y $r,s\in\mathbb R$:
+### Exponentes y análisis dimensional
 
-(a) **Producto y cociente de potencias de igual base**
-
-    $$
-    a^ra^s=a^{r+s},\qquad \frac{a^r}{a^s}=a^{r-s}.
-    $$
-
-(b) **Potencia de una potencia**
-
-    $$
-    (a^r)^s=a^{rs}.
-    $$
-
-(c) **Potencia de un producto y de un cociente**
-
-    $$
-    (ab)^r=a^rb^r,\qquad \left(\frac{a}{b}\right)^r=\frac{a^r}{b^r}.
-    $$
-
-
-Para bases reales no nulas estas leyes se conservan con exponentes enteros; con exponentes racionales y bases negativas deben verificarse existencia y convención de cada expresión.
-:::
-
-Las hipótesis permiten tratar todas las expresiones como reales definidos. Una igualdad válida con exponentes enteros puede fallar al introducir exponentes fraccionarios sobre bases negativas. Antes de transformar se revisan los dominios, no solo los símbolos.
-
-::: {#exm-00H0 .theorem-style-remark data-environment-tag="00H1"}
-## Leyes de potencias y condiciones de extensión
-
-(a) Con base positiva, $(16^{1/2})^{1/2}=16^{1/4}=2$.
-
-(b) $a^{1/2}a^{3/2}=a^2$ para $a>0$; con $a=4$, $2\cdot8=16$.
-
-(c) Para base negativa, $((-1)^2)^{1/2}=1$ pero $(-1)^{2(1/2)}=-1$; se verifica por qué la extensión requiere condiciones sobre la base.
-:::
-::::
-
-:::: {.knowledge-object #tag-00H2 tag="00H2" type="tecnica" title="Descomposición prima para simplificar radicales" requiere="00DT,00DL,004P,004R"}
-::: {#concept-00H2 .editorial-text}
-### Descomposición prima para simplificar radicales
-
-Para un natural positivo $N$ y un índice $n\ge2$, se factoriza $N$ en primos y se divide cada exponente $\alpha$ como $\alpha=nq+r$, con $0\le r<n$. Las potencias $p^{nq}$ salen del radical como $p^q$; los factores $p^r$ permanecen dentro.
-:::
-
-El teorema fundamental de la aritmética asegura que el procedimiento no depende del árbol de factores elegido. Para variables reales se añaden condiciones de signo: una raíz de índice par de una potencia par requiere valor absoluto. Simplificar un radical no significa aproximarlo decimalmente.
-
-::: {#exm-00H2 .theorem-style-remark data-environment-tag="00H3"}
-## Descomposición prima para simplificar radicales
-
-(a) $72=2^3\cdot3^2$ da $\sqrt{72}=2\cdot3\sqrt2=6\sqrt2$.
-
-(b) $432=2^4\cdot3^3$ da $\sqrt[3]{432}=6\sqrt[3]2$.
-
-(c) $\sqrt[4]{162}=\sqrt[4]{2\cdot3^4}=3\sqrt[4]2$, agrupando cuatro factores primos iguales.
-:::
-::::
-
-:::: {.knowledge-object #tag-00H4 tag="00H4" type="tecnica" title="Radicales y comprobación del dominio" requiere="004N,004P"}
-::: {#concept-00H4 .editorial-text}
-### Radicales y comprobación del dominio
-
-Al transformar una ecuación con radicales se conserva el dominio original y se distingue equivalencia de implicación. Elevar ambos miembros a una potencia par puede introducir soluciones que no satisfacen la ecuación inicial. Toda solución candidata se comprueba en la expresión original.
-:::
-
-Este criterio prepara el capítulo de ecuaciones sin duplicar sus métodos. Un radical principal par es no negativo, así que un miembro igualado a él también debe serlo. Las condiciones suelen excluir candidatos antes de calcular.
-
-::: {#exm-00H4 .theorem-style-remark data-environment-tag="00H5"}
-## Radicales y comprobación del dominio
-
-(a) $\sqrt{x+2}=x$ exige $x\ge0$; los candidatos $2,-1$ de la ecuación cuadrada dejan solo $x=2$.
-
-(b) $\sqrt{5-x}=x-1$ exige $1\le x\le5$; al cuadrar, $x^2-x-4=0$ y solo $(1+\sqrt{17})/2$ cumple el dominio.
-
-(c) $\sqrt{x-3}+1=4$ da $\sqrt{x-3}=3$, luego $x=12$; la sustitución confirma el resultado.
-:::
-::::
-
-:::: {.knowledge-object #tag-00H6 tag="00H6" type="tecnica" title="Logaritmos, dominio y equivalencias" requiere="0051,0053,0055"}
-::: {#concept-00H6 .editorial-text}
-### Logaritmos, dominio y equivalencias
-
-Para una base $b>0$, $b\ne1$, y un argumento $u>0$, la igualdad $\log_bu=v$ equivale a $u=b^v$. La igualdad de logaritmos con la misma base implica igualdad de sus argumentos positivos.
-:::
-
-Combinar logaritmos puede ocultar condiciones de cada argumento: un producto positivo no garantiza que ambos factores sean positivos. Para desigualdades se conserva o invierte el sentido según que la base sea mayor que 1 o esté entre 0 y 1.
-
-::: {#exm-00H6 .theorem-style-remark data-environment-tag="00H7"}
-## Logaritmos, dominio y equivalencias
-
-(a) $\log_2(x-1)=3$ exige $x>1$ y da $x=9$.
-
-(b) $\log_{1/2}x>2$, con $x>0$, equivale a $x<1/4$; la solución es $(0,1/4)$.
-
-(c) $\ln x+\ln(x-1)=\ln2$ exige $x>1$; $x(x-1)=2$ da $x=2$ tras revisar el dominio.
-:::
-::::
+El último control no mira el tamaño del número, sino su unidad.
 
 :::: {.knowledge-object #tag-00H8 tag="00H8" type="aplicacion" title="Exponentes y análisis dimensional" requiere="00CR,00CV,0053,0059"}
 ::: {#concept-00H8 .editorial-text}
-### Exponentes y análisis dimensional
-
 Una potencia de una cantidad medida eleva también su unidad: $(xu)^n=x^nu^n$ para exponentes enteros positivos. Una raíz de una cantidad no negativa puede interpretarse con una unidad cuya potencia reproduce la unidad del radicando. En un logaritmo de una cantidad física se utiliza un cociente adimensional.
 :::
 
@@ -607,6 +781,12 @@ Estas conexiones permiten comprobar fórmulas de áreas, volúmenes y escalas. E
 (c) En $L=\log_{10}(Q/Q_0)$, si $Q=100Q_0$, el argumento es adimensional y $L=2$.
 :::
 ::::
+
+**Ampliar un objeto.** Si todas las longitudes de una maqueta se triplican, sus áreas se multiplican por $3^2=9$ y su volumen, por $3^3=27$. El exponente coincide con la cantidad de dimensiones que se miden.
+
+**Error posible.** Conservar la unidad al extraer la raíz y responder que el cuadrado de $49\,\mathrm{cm^2}$ tiene un lado de $7\,\mathrm{cm^2}$. Un lado se mide en centímetros.
+
+**Para cerrar.** Un resultado razonable pasa tres pruebas: está entre las cotas, tiene la potencia de diez esperada y lleva la unidad correcta.
 
 ## Conexiones y procedencia
 

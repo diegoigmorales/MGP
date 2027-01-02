@@ -1,0 +1,76 @@
+---
+title: "Pregunta 22 · ECEP Matemática 2024"
+description: "Razones y cuadrados · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00M5 tag="00M5" type="pregunta" title="Pregunta 22 · ECEP Matemática 2024"}
+## Pregunta 22
+
+Sean $a,b,c,d$ constantes reales tales que $\frac ab=\frac cd=\frac23$.
+
+¿Cuál es el valor de la expresión $\frac{a^2+c^2}{b^2+d^2}$?
+
+::: {.answer-options}
+1. $\frac49$
+1. $\frac{16}9$
+1. $\frac89$
+1. $\frac23$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: A.**
+
+**Respuesta fundamentada por MGP: A.**
+
+Como $a=2b/3$ y $c=2d/3$, resulta $a^2+c^2=\frac49(b^2+d^2)$. El denominador es positivo y se cancela.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Escribir $a=2u$, $b=3u$, $c=2v$, $d=3v$. Las sumas de cuadrados son $4(u^2+v^2)$ y $9(u^2+v^2)$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **B:** Elevar al cuadrado la suma de las dos razones introduce productos cruzados.
+
+- **C:** Suma las razones cuadradas como si el cociente de sumas se distribuyera.
+
+- **D:** Conserva la razón original sin elevarla al cuadrado.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Números y operaciones.
+- **Contenido:** Razones y cuadrados.
+- **Habilidad principal:** Reconocer un factor común.
+- **Dificultad estimada por MGP:** baja.
+- **Distractor que se espera más competitivo:** D.
+- **Lectura relacionada:** [Razones y proporcionalidad](../../libro/numeros/razones-proporcionalidad.qmd).
+
+D resulta plausible si se reconoce la proporcionalidad pero se pierde el efecto del grado dos.
+
+¿Qué ocurre con las longitudes al cuadrarlas?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+En el original, los cuatro doses aparecen a la altura de las letras. Se restituyeron como exponentes en el numerador y el denominador. Así, la razón de las sumas de cuadrados es $\frac49$.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 22, p. 18 del cuadernillo. Clave de la hoja EM-M, celda B23. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 21](pregunta-21.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 23 →](pregunta-23.qmd){.question-next}
+:::

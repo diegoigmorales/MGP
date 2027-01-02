@@ -1,34 +1,74 @@
 ---
-title: "Contenidos escolares"
+title: "Contenidos"
 description: "Los capítulos a los que enlazan las preguntas, para recordar una definición, una técnica o una propiedad."
-body-classes: mgp-ejes
+page-layout: full
+body-classes: mgp-portada
 toc: false
 number-sections: false
 ---
 
 ## Números {.mgp-eje-0}
 
-- [Magnitudes, medición y unidades](libro/numeros/magnitudes-medicion-unidades.qmd): magnitudes, unidades, instrumentos, estimación, conversiones, dimensiones y cifras significativas.
-- [Números naturales](libro/numeros/numeros-naturales.qmd): conteo, numeración, operaciones, algoritmos, divisibilidad, primos, MCD y MCM.
-- [Números enteros](libro/numeros/numeros-enteros.qmd): negativos, recta, orden, opuestos, valor absoluto, operaciones y divisibilidad.
-- [Números racionales](libro/numeros/numeros-racionales.qmd): interpretaciones de fracciones, equivalencia, operaciones, decimales y densidad.
-- [Números reales](libro/numeros/numeros-reales.qmd): irracionales, recta, orden, intervalos, densidad, aproximación y cotas.
-- [Razones y proporcionalidad](libro/numeros/razones-proporcionalidad.qmd): razones, tasas, proporciones, modelos directos e inversos, escalas y regla de tres.
-- [Porcentajes](libro/numeros/porcentajes.qmd): interpretaciones, parte y total, aumentos, descuentos, variaciones y puntos porcentuales. Incluye una [pregunta original sobre descuento porcentual](paes/m1/preguntas-originales/porcentajes.qmd).
+- [Magnitudes, medición y unidades](libro/numeros/magnitudes-medicion-unidades.qmd) [13 conceptos]{.mgp-cantidad}
+
+  Magnitudes, unidades, instrumentos, estimación, conversiones, dimensiones y cifras significativas.
+
+- [Números naturales](libro/numeros/numeros-naturales.qmd) [15 conceptos]{.mgp-cantidad}
+
+  Conteo, numeración, operaciones, algoritmos, divisibilidad, primos, MCD y MCM.
+
+- [Números enteros](libro/numeros/numeros-enteros.qmd) [9 conceptos]{.mgp-cantidad}
+
+  Negativos, recta, orden, opuestos, valor absoluto, operaciones y divisibilidad.
+
+- [Números racionales](libro/numeros/numeros-racionales.qmd) [14 conceptos]{.mgp-cantidad}
+
+  Interpretaciones de fracciones, equivalencia, operaciones, decimales y densidad.
+
+- [Números reales](libro/numeros/numeros-reales.qmd) [11 conceptos]{.mgp-cantidad}
+
+  Irracionales, recta, orden, intervalos, densidad, aproximación y cotas.
+
+- [Razones y proporcionalidad](libro/numeros/razones-proporcionalidad.qmd) [16 conceptos]{.mgp-cantidad}
+
+  Razones, tasas, proporciones, modelos directos e inversos, escalas y regla de tres.
+
+- [Porcentajes](libro/numeros/porcentajes.qmd) [11 conceptos]{.mgp-cantidad}
+
+  Parte y total, aumentos, descuentos, variaciones y puntos porcentuales. Incluye una [pregunta original sobre descuento porcentual](paes/m1/preguntas-originales/porcentajes.qmd).
 
 ## Álgebra y funciones {.mgp-eje-1}
 
-- [Potencias, raíces y logaritmos](libro/algebra/potencias-raices-logaritmos.qmd): potencias, radicales, exponentes, logaritmos, dominio, estimación y aplicaciones.
-- [Álgebra elemental](libro/algebra/algebra-elemental.qmd): generalización, variables, expresiones, identidades, productos notables y factorización.
-- [Ecuaciones e inecuaciones](libro/algebra/ecuaciones-inecuaciones.qmd): conjuntos solución, equivalencias, ecuaciones, inecuaciones, sistemas y métodos gráficos.
-- [Sucesiones y series elementales](libro/algebra/sucesiones-series.qmd): patrones, fórmulas, recurrencias, progresiones, sumas y convergencia intuitiva.
-- [Funciones](libro/algebra/funciones.qmd): correspondencia, covariación, dominio, representaciones, familias y modelación.
+- [Potencias, raíces y logaritmos](libro/algebra/potencias-raices-logaritmos.qmd) [21 conceptos]{.mgp-cantidad}
+
+  Potencias, radicales, exponentes, logaritmos, dominio, estimación y aplicaciones.
+
+- [Álgebra elemental](libro/algebra/algebra-elemental.qmd) [21 conceptos]{.mgp-cantidad}
+
+  Generalización, variables, expresiones, identidades, productos notables y factorización.
+
+- [Ecuaciones e inecuaciones](libro/algebra/ecuaciones-inecuaciones.qmd) [24 conceptos]{.mgp-cantidad}
+
+  Conjuntos solución, equivalencias, ecuaciones, inecuaciones, sistemas y métodos gráficos.
+
+- [Sucesiones y series elementales](libro/algebra/sucesiones-series.qmd) [19 conceptos]{.mgp-cantidad}
+
+  Patrones, fórmulas, recurrencias, progresiones, sumas y convergencia intuitiva.
+
+- [Funciones](libro/algebra/funciones.qmd) [26 conceptos]{.mgp-cantidad}
+
+  Correspondencia, covariación, dominio, representaciones, familias y modelación.
 
 ## Geometría {.mgp-eje-2}
 
-Todavía no hay capítulos de geometría.
+- Capítulos de geometría [En preparación]{.mgp-cantidad}
 
 ## Probabilidad y estadística {.mgp-eje-3}
 
-- [Combinatoria y probabilidad](libro/probabilidad/combinatoria-probabilidad.qmd): conteo, probabilidad, condicionalidad, simulación y modelos escolares.
-- [Estadística escolar](libro/estadistica/index.qmd): ciclo estadístico, tablas, gráficos, medidas, variabilidad, asociación y lectura crítica. Incluye un [problema de media ponderada](universitario/estadistica/media-ponderada.qmd).
+- [Combinatoria y probabilidad](libro/probabilidad/combinatoria-probabilidad.qmd) [31 conceptos]{.mgp-cantidad}
+
+  Conteo, probabilidad, condicionalidad, simulación y modelos escolares.
+
+- [Estadística escolar](libro/estadistica/index.qmd) [38 conceptos]{.mgp-cantidad}
+
+  Ciclo estadístico, tablas, gráficos, medidas, variabilidad, asociación y lectura crítica. Incluye un [problema de media ponderada](universitario/estadistica/media-ponderada.qmd).

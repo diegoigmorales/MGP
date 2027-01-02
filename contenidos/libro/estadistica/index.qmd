@@ -19,13 +19,20 @@ execute:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '14'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 La estadística escolar no es solo una colección de fórmulas. Es una manera de formular preguntas sobre fenómenos variables, producir datos pertinentes, analizarlos y comunicar conclusiones que conservan incertidumbre. Este capítulo ofrece una referencia disciplinaria para el profesor: presenta conceptos, propiedades, criterios de selección, ejemplos y observaciones sin incluir demostraciones ni series de ejercicios.
 
-## El ciclo de investigación estadística
+## Preguntas, datos y muestras
+
+[]{#el-ciclo-de-investigación-estadística}Antes de cualquier promedio hay decisiones: qué se quiere saber, a quién se observa y cómo se registra. Esta sección acompaña ese trabajo previo. Sirve al profesor para planificar una investigación de curso y para reconocer desde el comienzo qué se podrá concluir.
+
+### Pregunta estadística
+
+Todo empieza con una pregunta cuya respuesta no sea un único dato.
 
 :::: {.knowledge-object #tag-006L tag="006L" type="definicion" title="Pregunta estadística" pertenece_a="0001"}
 ::: {#def-006L .theorem-style-definition data-environment-tag="006L"}
@@ -49,11 +56,15 @@ Una buena pregunta precisa la población o el fenómeno, las variables relevante
 :::
 ::::
 
+**Mejorar una pregunta.** «¿Duermen bien los estudiantes?» es demasiado vaga. Se puede precisar así: «¿Cuántas horas durmieron anoche los estudiantes de segundo medio de este colegio?». Ahora se sabe a quién preguntar, qué medir y sobre qué momento.
+
+### Ciclo de investigación estadística
+
+[]{#ciclo-estadístico}La pregunta abre un recorrido que conviene planificar completo.
+
 :::: {.knowledge-object #tag-006N tag="006N" type="proceso" title="Ciclo de investigación estadística" requiere="006L" pertenece_a="0001"}
 ::: {#concept-006N .editorial-text}
 []{#def-006N}
-
-### Ciclo estadístico
 
 Una investigación estadística articula, de manera iterativa:
 
@@ -79,7 +90,11 @@ Los resultados pueden obligar a reformular la pregunta o a recoger mejores datos
 :::
 ::::
 
-## Población, unidades y datos
+**Error posible.** Recolectar primero y preguntar después. Si se anotó solo «duerme poco» o «duerme mucho», ya no se pueden calcular horas. La forma de registrar limita el análisis.
+
+### Población, censo y muestra
+
+[]{#población-unidades-y-datos}Después hay que decidir a quiénes se refiere la pregunta y a quiénes se observará.
 
 :::: {.knowledge-object #tag-006P tag="006P" type="definicion" title="Población, censo y muestra" requiere="006L" pertenece_a="0001"}
 ::: {#def-006P .theorem-style-definition data-environment-tag="006P"}
@@ -103,6 +118,12 @@ La población objetivo debe distinguirse de la población accesible. Por ejemplo
 :::
 ::::
 
+**El mismo grupo puede ser una cosa u otra.** Un curso de $35$ estudiantes es la población si la pregunta trata sobre ese curso. Es una muestra si la pregunta trata sobre todo el colegio.
+
+### Unidad estadística, caso, dato y conjunto de datos
+
+Con el grupo definido, falta ordenar la información de cada integrante.
+
 :::: {.knowledge-object #tag-006R tag="006R" type="definicion" title="Unidad estadística, caso, dato y conjunto de datos" requiere="006P" pertenece_a="0001"}
 ::: {#def-006R .theorem-style-definition data-environment-tag="006R"}
 ## Unidad, caso y dato
@@ -124,6 +145,20 @@ Una matriz de datos suele disponer casos en filas y variables en columnas. Los i
 (c) En un registro diario de temperatura, la unidad puede ser un día; las columnas fecha y temperatura describen cada caso.
 :::
 ::::
+
+**Una tabla pequeña.** Datos ficticios:
+
+| Código | Edad (años) | Transporte | Viaje (min) |
+|:---:|:---:|:---:|:---:|
+| 01 | $14$ | Bus | $35$ |
+| 02 | $15$ | Caminata | $12$ |
+| 03 | $14$ | Bus | $28$ |
+
+Cada fila es un caso. Edad, transporte y viaje son variables. El código solo permite distinguir las filas; promediarlo no tiene sentido.
+
+### Variable estadística y sus tipos
+
+Las columnas no son todas iguales, y su tipo decide qué se puede hacer con ellas.
 
 :::: {.knowledge-object #tag-006T tag="006T" type="definicion" title="Variable estadística y sus tipos" requiere="006R" pertenece_a="0001"}
 ::: {#def-006T .theorem-style-definition data-environment-tag="006T"}
@@ -150,6 +185,12 @@ La clasificación depende del significado, no solo de la apariencia. Un código 
 :::
 ::::
 
+**Una prueba rápida.** Ante un número, se pregunta si restar tiene sentido. Entre $160$ y $170$ centímetros hay una diferencia de $10$ centímetros. Entre las camisetas $7$ y $10$ de un equipo no hay «tres unidades» de nada: esos números son nombres.
+
+### Parámetro y estadístico
+
+También conviene distinguir si un resumen describe a todos o solo a quienes se observó.
+
 :::: {.knowledge-object #tag-006V tag="006V" type="definicion" title="Parámetro y estadístico" requiere="006P,006R" pertenece_a="0001"}
 ::: {#def-006V .theorem-style-definition data-environment-tag="006V"}
 ## Parámetro y estadístico
@@ -173,7 +214,11 @@ La notación ayuda a distinguir lo que se desea conocer de lo que efectivamente 
 :::
 ::::
 
-## Producción de datos
+**Uno fijo y otro variable.** La población ficticia $2,4,6,8$ tiene media $5$. La muestra $2,4$ tiene media $3$; la muestra $4,8$, media $6$. El parámetro no cambió. El estadístico depende de quiénes resultaron elegidos.
+
+### Muestreo y representatividad
+
+[]{#producción-de-datos}Como la muestra influye en el resultado, importa mucho cómo se elige.
 
 :::: {.knowledge-object #tag-006X tag="006X" type="definicion" title="Muestreo y representatividad" requiere="006P" pertenece_a="0001"}
 ::: {#def-006X .theorem-style-definition data-environment-tag="006X"}
@@ -203,6 +248,15 @@ Entre los diseños escolares más usuales están:
 :::
 ::::
 
+**Dos diseños con números.**
+
+- *Estratificado proporcional:* un colegio ficticio tiene $300$ estudiantes de básica y $200$ de media. Una muestra de $50$ toma el $10\,\%$ de cada grupo: $30$ y $20$.
+- *Sistemático:* para elegir $80$ de $800$ personas de una lista se avanza de $10$ en $10$. Si el inicio sorteado es $7$, se toman $7,17,27,\ldots,797$.
+
+### Sesgo, error de medición y variación muestral
+
+Aun con un buen diseño, los resultados pueden apartarse de lo que se busca por motivos distintos.
+
 :::: {.knowledge-object #tag-006Z tag="006Z" type="definicion" title="Sesgo, error de medición y variación muestral" requiere="006X" pertenece_a="0001"}
 ::: {#def-006Z .theorem-style-definition data-environment-tag="006Z"}
 ## Fuentes de error
@@ -225,11 +279,15 @@ Un aumento del tamaño muestral reduce usualmente la variación muestral, pero n
 :::
 ::::
 
+**Error posible.** Creer que basta con reunir más datos. Si una balanza marca siempre $2\,\mathrm{g}$ de más, el promedio de mil pesadas conserva esos $2\,\mathrm{g}$. Repetir reduce las variaciones al azar, no un error que siempre apunta hacia el mismo lado.
+
+### Recolección, codificación y depuración de datos
+
+[]{#recolección-y-calidad-de-datos}Parte de esos problemas se evita al redactar el instrumento y al revisar las respuestas.
+
 :::: {.knowledge-object #tag-0071 tag="0071" type="tecnica" title="Recolección, codificación y depuración de datos" requiere="006R,006T,006Z" pertenece_a="0001"}
 ::: {#concept-0071 .editorial-text}
 []{#def-0071}
-
-### Recolección y calidad de datos
 
 Antes de recolectar conviene definir operacionalmente cada variable, sus unidades, categorías admisibles y reglas para datos ausentes. Una encuesta debe evitar preguntas dobles, términos ambiguos, alternativas que se superponen y formulaciones que sugieren una respuesta.
 
@@ -247,7 +305,23 @@ La depuración identifica duplicados, valores imposibles, unidades incompatibles
 :::
 ::::
 
-## Tablas de frecuencias
+**Corregir una encuesta.**
+
+| Pregunta original | Problema | Una versión mejor |
+|:---|:---|:---|
+| ¿El casino es rápido y barato? | Pregunta dos cosas | Una pregunta para el tiempo y otra para el precio |
+| ¿Cuántas horas estudias: 0 a 2, 2 a 4? | El $2$ está en dos opciones | Menos de 2; de 2 a menos de 4; 4 o más |
+| ¿Te gusta el excelente taller nuevo? | Sugiere la respuesta | ¿Cómo evalúas el taller? |
+
+**Para cerrar.** La calidad de una conclusión se decide en buena parte antes de calcular. Conviene guardar por escrito la pregunta, el grupo observado y la forma de elegirlo.
+
+## Tablas y gráficos
+
+[]{#tablas-de-frecuencias}Una lista de datos sueltos dice poco. Ordenarlos permite ver qué se repite, cómo se reparte y qué cambia. Esta sección va de las tablas a los gráficos, con atención a lo que cada representación muestra y a lo que puede esconder.
+
+### Frecuencias absoluta, relativa y acumulada
+
+El orden más simple consiste en contar cuántas veces aparece cada valor.
 
 :::: {.knowledge-object #tag-0073 tag="0073" type="definicion" title="Frecuencias absoluta, relativa y acumulada" requiere="006T" pertenece_a="0001"}
 ::: {#def-0073 .theorem-style-definition data-environment-tag="0073"}
@@ -285,6 +359,18 @@ knitr::kable(tabla, digits = 2,
              caption = "Ejemplo de tabla de frecuencias generado con R.")
 ```
 
+**Leer la tabla.** Son datos ficticios de $20$ personas.
+
+- «¿Cuántas dedican exactamente dos horas?»: $8$, la frecuencia absoluta.
+- «¿Qué parte del grupo es?»: $\frac8{20}=40\,\%$, la relativa.
+- «¿Cuántas dedican dos horas o menos?»: $2+5+8=15$, la acumulada.
+
+**Error posible.** Responder la tercera pregunta con $8$. La expresión «o menos» pide acumular.
+
+### Datos agrupados en intervalos
+
+Si casi no hay valores repetidos, conviene reunirlos en tramos.
+
 :::: {.knowledge-object #tag-0075 tag="0075" type="definicion" title="Datos agrupados en intervalos" requiere="0073" pertenece_a="0001"}
 ::: {#def-0075 .theorem-style-definition data-environment-tag="0075"}
 ## Agrupación en intervalos
@@ -306,6 +392,12 @@ La notación $[a,b)$ incluye $a$ y excluye $b$, evitando ambigüedad en los lím
 (c) Para clases $[0,5)$ y $[5,10)$, el valor $5$ se cuenta solo en la segunda; los intervalos no se superponen.
 :::
 ::::
+
+**Cuánto se pierde.** Los datos $11,12,19$ están en $[10,20)$. Su media es $\frac{42}3=14$. Si solo se conoce el intervalo, se usa la marca $15$ para los tres y la media estimada es $15$. La diferencia es el precio de agrupar.
+
+### Tabla de doble entrada
+
+Hasta aquí había una sola variable. Para cruzar dos, se usan filas y columnas.
 
 :::: {.knowledge-object #tag-0077 tag="0077" type="definicion" title="Tabla de doble entrada" requiere="006T,0073" pertenece_a="0001"}
 ::: {#def-0077 .theorem-style-definition data-environment-tag="0077"}
@@ -329,13 +421,23 @@ Comparar solo recuentos puede ser engañoso cuando los tamaños de los grupos di
 :::
 ::::
 
-## Representaciones gráficas
+**La tabla completa.** Los datos ficticios del ejemplo anterior se ven así:
+
+| | Usa bus | No usa bus | Total |
+|:---|:---:|:---:|:---:|
+| Curso A | $12$ | $8$ | $20$ |
+| Curso B | $9$ | $21$ | $30$ |
+| Total | $21$ | $29$ | $50$ |
+
+Los totales permiten revisar las cuentas: las filas y las columnas deben llegar al mismo $50$.
+
+### Selección de una representación gráfica
+
+[]{#representaciones-gráficas}[]{#elegir-un-gráfico}Una tabla da valores precisos; un gráfico muestra de un vistazo la forma general. La pregunta ayuda a elegir cuál conviene.
 
 :::: {.knowledge-object #tag-0079 tag="0079" type="criterio" title="Selección de una representación gráfica" requiere="006T,0073" pertenece_a="0001"}
 ::: {#concept-0079 .editorial-text}
 []{#def-0079}
-
-### Elegir un gráfico
 
 La selección depende del tipo de variable y del propósito:
 
@@ -360,6 +462,12 @@ Todo gráfico debe incluir título informativo, variables, unidades, escala, fue
 (c) Para seguir la temperatura media mensual durante un año se usa un gráfico de líneas en orden temporal.
 :::
 ::::
+
+**Error posible.** Usar sectores cuando cada persona podía marcar varias respuestas. Si el $70\,\%$ escucha música y el $60\,\%$ ve videos, los porcentajes suman más de $100\,\%$ y no son partes de un mismo círculo. Ahí corresponden barras.
+
+### Gráficos de barras, sectores y pictogramas
+
+Para categorías hay tres opciones frecuentes, cada una con su propio cuidado.
 
 :::: {.knowledge-object #tag-007B tag="007B" type="definicion" title="Gráficos de barras, sectores y pictogramas" requiere="0079" pertenece_a="0001"}
 ::: {#def-007B .theorem-style-definition data-environment-tag="007B"}
@@ -395,6 +503,19 @@ barplot(transporte, col = "steelblue", border = NA,
         ylab = "Frecuencia", xlab = "Medio de transporte", ylim = c(0, 16))
 ```
 
+**De barras a sectores.** Cada estudiante de la figura ocupa $360^\circ/40=9^\circ$. Entonces los ángulos son:
+
+- bus, $15\cdot9^\circ=135^\circ$;
+- caminata, $10\cdot9^\circ=90^\circ$;
+- bicicleta, $8\cdot9^\circ=72^\circ$;
+- auto, $7\cdot9^\circ=63^\circ$.
+
+Suman $360^\circ$, como debe ser.
+
+### Gráfico de líneas
+
+Si el eje horizontal es el tiempo, lo que interesa es la evolución.
+
 :::: {.knowledge-object #tag-007D tag="007D" type="definicion" title="Gráfico de líneas" requiere="0079" pertenece_a="0001"}
 ::: {#def-007D .theorem-style-definition data-environment-tag="007D"}
 ## Gráfico de líneas
@@ -414,6 +535,12 @@ Unir puntos sugiere continuidad o una evolución entre ellos; no debe hacerse si
 (c) Cuando entre dos mediciones pasan tres horas y entre otras una, las posiciones temporales se separan proporcionalmente a esos intervalos.
 :::
 ::::
+
+**El valor y el cambio.** Una biblioteca ficticia prestó $20$, $26$, $28$ y $27$ libros en cuatro semanas. El valor más alto está en la tercera. El mayor aumento ocurrió antes, entre la primera y la segunda: $6$ libros. Son dos preguntas distintas sobre la misma línea.
+
+### Histograma, polígono de frecuencias y ojiva
+
+Las medidas agrupadas en tramos necesitan otra familia de gráficos.
 
 :::: {.knowledge-object #tag-007F tag="007F" type="definicion" title="Histograma, polígono de frecuencias y ojiva" requiere="0075,0079" pertenece_a="0001"}
 ::: {#def-007F .theorem-style-definition data-environment-tag="007F"}
@@ -437,6 +564,12 @@ La ojiva permite estimar medianas, cuantiles y proporciones bajo un valor.
 :::
 ::::
 
+**Cuando los tramos no miden lo mismo.** Hay $10$ datos en $[0,10)$ y $12$ en $[10,30)$. Las alturas del histograma son $\frac{10}{10}=1$ y $\frac{12}{20}=0.6$ datos por unidad. Usar $10$ y $12$ como alturas daría al segundo rectángulo más del doble del área del primero, aunque tiene casi la misma cantidad de datos.
+
+### Diagrama de puntos y diagrama de tallo y hojas
+
+Con pocos datos no hace falta agrupar: se pueden mostrar todos.
+
 :::: {.knowledge-object #tag-007H tag="007H" type="definicion" title="Diagrama de puntos y diagrama de tallo y hojas" requiere="0079" pertenece_a="0001"}
 ::: {#def-007H .theorem-style-definition data-environment-tag="007H"}
 ## Puntos y tallo y hojas
@@ -458,7 +591,26 @@ Ambos preservan valores individuales y hacen visibles agrupamientos, vacíos, si
 :::
 ::::
 
-## Medidas de centro
+**Construir uno.** Los datos ficticios $12,15,21,21,24,43$ quedan así:
+
+| Tallo | Hojas |
+|:---:|:---|
+| $1$ | $2\;5$ |
+| $2$ | $1\;1\;4$ |
+| $3$ | |
+| $4$ | $3$ |
+
+**Error posible.** Escribir una sola vez la hoja $1$ o quitar el tallo $3$. Cada dato lleva su hoja, aunque se repita, y el tallo vacío muestra que hay una separación.
+
+**Para cerrar.** Un gráfico está bien elegido si permite responder la pregunta sin hacer cálculos difíciles y sin provocar una impresión falsa.
+
+## Medidas de centro y posición
+
+[]{#medidas-de-centro}Resumir muchos datos en pocos números obliga a decidir qué conservar. La media reparte, la mediana ubica la mitad y la moda señala lo más frecuente. Los cuantiles completan el cuadro al indicar lugares dentro del grupo. La sección ayuda a elegir y a interpretar, además de calcular.
+
+### Media aritmética
+
+La idea de repartir en partes iguales es una buena entrada.
 
 :::: {.knowledge-object #tag-007J tag="007J" type="definicion" title="Media aritmética" requiere="006R" pertenece_a="0001"}
 ::: {#def-007J .theorem-style-definition data-environment-tag="007J"}
@@ -482,6 +634,12 @@ La media es el punto de equilibrio de los datos y utiliza todos sus valores. Por
 :::
 ::::
 
+**Repartir libros.** Tres personas tienen $2$, $5$ y $8$ libros. Si los juntan y los reparten por igual, cada una recibe $\frac{15}3=5$. La persona que tenía $8$ entrega tres, y justo esos tres le faltaban a la que tenía $2$.
+
+### Media ponderada
+
+A veces no todos los valores deben influir lo mismo.
+
 :::: {.knowledge-object #tag-007L tag="007L" type="definicion" title="Media ponderada" requiere="007J" pertenece_a="0001"}
 ::: {#def-007L .theorem-style-definition data-environment-tag="007L"}
 ## Media ponderada
@@ -502,6 +660,18 @@ Si los pesos ya son proporciones que suman 1, el denominador se omite. Las frecu
 (c) Para valores $1,2,3$ con frecuencias $2,1,2$, la media es $(1\cdot2+2\cdot1+3\cdot2)/5=2$.
 :::
 ::::
+
+**La nota que falta.** Una estudiante lleva un $5.0$ que vale el $40\,\%$. El examen vale el $60\,\%$ y quiere terminar con $5.6$:
+
+$$
+0.4\cdot5+0.6x=5.6,\qquad x=\frac{3.6}{0.6}=6.
+$$
+
+Necesita un $6.0$ en el examen.
+
+### Mediana
+
+Otra manera de buscar el centro es mirar quién queda en la mitad.
 
 :::: {.knowledge-object #tag-007N tag="007N" type="definicion" title="Mediana" requiere="006R" pertenece_a="0001"}
 ::: {#def-007N .theorem-style-definition data-environment-tag="007N"}
@@ -524,14 +694,22 @@ Es resistente a valores extremos. Para datos agrupados en intervalos solo puede 
 :::
 ::::
 
+**Desde una tabla de frecuencias.** En la tabla de horas semanales hay $20$ datos, así que interesan los lugares $10$ y $11$. Las frecuencias acumuladas son $2$, $7$ y $15$: ambos lugares caen en el valor $2$. La mediana es $2$ horas.
+
+**Error posible.** Tomar el dato del medio sin ordenar. En $7,2,9,4,3$ el del medio es $9$; al ordenar, $2,3,4,7,9$, la mediana resulta $4$.
+
+### Moda
+
+La tercera medida no pide ordenar ni sumar, solo contar.
+
 :::: {.knowledge-object #tag-007P tag="007P" type="definicion" title="Moda" requiere="0073" pertenece_a="0001"}
 ::: {#def-007P .theorem-style-definition data-environment-tag="007P"}
 ## Moda
 
-La **moda** es cualquier valor o categoría que alcanza la frecuencia máxima en un conjunto de datos. Puede haber más de una moda.
+La **moda** es cualquier valor o categoría que alcanza la frecuencia máxima en un conjunto de datos. Puede haber más de una moda. Si hay dos o más valores distintos y todos tienen la misma frecuencia, se dice que el conjunto **no tiene moda**.
 :::
 
-Una distribución puede ser amodal, unimodal o multimodal. Para datos agrupados se habla con seguridad de **intervalo modal**; no se conoce la moda exacta sin información adicional.
+Según eso, una distribución puede ser amodal, unimodal o multimodal. El caso sin moda es una convención: algunos textos consideran que entonces todos los valores son modas. Para datos agrupados se habla con seguridad de **intervalo modal**; no se conoce la moda exacta sin información adicional.
 
 Es la única medida de centro aplicable directamente a variables nominales, aunque «centro» debe entenderse aquí como categoría más frecuente.
 
@@ -542,15 +720,19 @@ Es la única medida de centro aplicable directamente a variables nominales, aunq
 
 (b) En $1,1,2,2,3$, las modas son $1$ y $2$, ambas con frecuencia máxima dos.
 
-(c) En $4,5,6$, todos los valores tienen igual frecuencia; se declara la convención adoptada para describir la ausencia de una moda destacada.
+(c) En $4,5,6$, todos los valores tienen frecuencia uno: el conjunto no tiene moda.
 :::
 ::::
+
+**Error posible.** Dar la frecuencia en lugar del valor. En la tabla de horas semanales, la moda es $2$ horas. El número $8$ indica cuántas personas dieron esa respuesta.
+
+### Selección e interpretación de medidas de centro
+
+[]{#elegir-una-medida-de-centro}Con las tres medidas disponibles, la decisión depende de los datos y de la pregunta.
 
 :::: {.knowledge-object #tag-007R tag="007R" type="criterio" title="Selección e interpretación de medidas de centro" requiere="007J,007N,007P" pertenece_a="0001"}
 ::: {#concept-007R .editorial-text}
 []{#def-007R}
-
-### Elegir una medida de centro
 
 La media es útil en distribuciones aproximadamente simétricas y cuando interesan balances o totales; la mediana representa mejor un valor típico en distribuciones muy asimétricas o con extremos; la moda identifica la categoría más frecuente. Conviene informar más de una medida cuando revelan aspectos distintos.
 
@@ -568,7 +750,17 @@ El centro nunca describe por sí solo una distribución: conjuntos con igual med
 :::
 ::::
 
-## Posición y diagramas de caja
+**Las tres en la misma tabla.** En las horas semanales, la moda y la mediana son $2$. La media es
+
+$$
+\frac{0\cdot2+1\cdot5+2\cdot8+3\cdot4+4\cdot1}{20}=\frac{37}{20}=1.85.
+$$
+
+Están cerca, y cualquiera describe razonablemente al grupo. Si la pregunta fuera cuántas horas suma el grupo completo, solo la media permitiría recuperarlo: $20\cdot1.85=37$.
+
+### Cuantiles, cuartiles, deciles y percentiles
+
+[]{#posición-y-diagramas-de-caja}La mediana separa en dos mitades. La misma idea sirve para marcar otros lugares.
 
 :::: {.knowledge-object #tag-007T tag="007T" type="definicion" title="Cuantiles, cuartiles, deciles y percentiles" requiere="007N" pertenece_a="0001"}
 ::: {#def-007T .theorem-style-definition data-environment-tag="007T"}
@@ -593,6 +785,17 @@ Decir que un valor está en el percentil 80 significa, según la convención ado
 (c) Si un puntaje se sitúa aproximadamente en el percentil $80$, cerca del $80\,\%$ de las observaciones queda en o por debajo de él, según la convención de cálculo.
 :::
 ::::
+
+**Dos convenciones, dos respuestas.** Para $1,3,5,7,9,11,13,15$ la mediana es $8$.
+
+- Si cada cuartil es la mediana de una mitad, $Q_1=4$ y $Q_3=12$.
+- Con interpolación lineal tipo 7, $Q_1=4.5$ y $Q_3=11.5$.
+
+Ninguna cuenta está mala. Por eso una calculadora y un texto escolar pueden no coincidir.
+
+### Diagrama de caja
+
+Cinco de esos lugares bastan para dibujar un resumen.
 
 :::: {.knowledge-object #tag-007V tag="007V" type="representacion" title="Diagrama de caja" requiere="007T" pertenece_a="0001"}
 ::: {#def-007V .theorem-style-definition data-environment-tag="007V"}
@@ -638,7 +841,19 @@ dibujar_caja(resumen_a, 1, "#7db7d8")
 dibujar_caja(resumen_b, 2, "#efb366")
 ```
 
-## Medidas de dispersión y variabilidad
+**Leer la figura.** Las medianas son casi iguales: $63$ en el curso A y $64$ en el B. La caja de A va de $59$ a $68.5$ y la de B, de $57$ a $77$. El centro es parecido, pero los puntajes de B están más repartidos.
+
+**Error posible.** Pensar que el tramo más largo contiene más estudiantes. Cada uno de los cuatro tramos reúne cerca de la cuarta parte de los datos. Uno largo indica que están más separados.
+
+**Para cerrar.** Un centro se informa con su significado: «en promedio», «la mitad obtuvo a lo más» o «la respuesta más frecuente fue». Así se evita leer un número como si describiera a todos.
+
+## Dispersión y variabilidad
+
+[]{#medidas-de-dispersión-y-variabilidad}Dos grupos pueden tener el mismo promedio y ser muy distintos. Esta sección muestra cómo medir cuánto se separan los datos y qué significa esa separación. Le permite al profesor explicar la desviación estándar paso a paso, en lugar de presentarla como una tecla de la calculadora.
+
+### Rango y rango intercuartílico
+
+Las medidas más directas son distancias entre dos posiciones.
 
 :::: {.knowledge-object #tag-007X tag="007X" type="definicion" title="Rango y rango intercuartílico" requiere="007T" pertenece_a="0001"}
 ::: {#def-007X .theorem-style-definition data-environment-tag="007X"}
@@ -660,6 +875,12 @@ El rango usa solo los extremos y es muy sensible a ellos. El RIC mide la amplitu
 (c) En $1,2,3,4,100$, el rango es $99$; los cuartiles tipo 7 son $2,4$ y el RIC es $2$, menos afectado por el extremo.
 :::
 ::::
+
+**Igual rango, distinto reparto.** Los conjuntos $0,5,5,5,10$ y $0,0,5,10,10$ tienen rango $10$. Con cuartiles tipo 7, el RIC del primero es $5-5=0$ y el del segundo, $10-0=10$. En uno, los datos se concentran en el centro; en el otro, en los extremos.
+
+### Desviación respecto de la media
+
+Para usar todos los datos se mide cuánto se aparta cada uno del centro.
 
 :::: {.knowledge-object #tag-007Z tag="007Z" type="definicion" title="Desviación respecto de la media" requiere="007J" pertenece_a="0001"}
 ::: {#def-007Z .theorem-style-definition data-environment-tag="007Z"}
@@ -684,6 +905,12 @@ Por ello la dispersión no se mide sumándolas sin más. La desviación media us
 (c) Para $3,3,3$, todas las desviaciones respecto de la media son cero: no hay dispersión.
 :::
 ::::
+
+**La desviación que falta.** Cuatro datos tienen desviaciones $-3$, $1$, $4$ y una desconocida. Como deben sumar cero, la última es $-2$. Esta propiedad también sirve para revisar si la media está bien calculada.
+
+### Varianza y desviación estándar
+
+Como las desviaciones se cancelan, se elevan al cuadrado antes de promediarlas.
 
 :::: {.knowledge-object #tag-0081 tag="0081" type="definicion" title="Varianza y desviación estándar" requiere="007Z" pertenece_a="0001"}
 ::: {#def-0081 .theorem-style-definition data-environment-tag="0081"}
@@ -710,6 +937,25 @@ La varianza queda en unidades al cuadrado; la desviación estándar recupera las
 :::
 ::::
 
+**Paso a paso.** Para $3,5,7,9$ la media es $6$:
+
+| Dato | Desviación | Cuadrado |
+|:---:|:---:|:---:|
+| $3$ | $-3$ | $9$ |
+| $5$ | $-1$ | $1$ |
+| $7$ | $1$ | $1$ |
+| $9$ | $3$ | $9$ |
+| Suma | $0$ | $20$ |
+
+- Si son toda la población, la varianza es $\frac{20}4=5$ y la desviación estándar, $\sqrt5\approx2.24$.
+- Si son una muestra para estimar, $\frac{20}3\approx6.67$ y la desviación estándar es cerca de $2.58$.
+
+**Error posible.** Olvidar la raíz al final. Si los datos están en centímetros, $5$ está en centímetros cuadrados y no se puede comparar con la media.
+
+### Coeficiente de variación
+
+Una desviación de $5$ puede ser grande o pequeña. Depende del tamaño de lo que se mide.
+
 :::: {.knowledge-object #tag-0083 tag="0083" type="definicion" title="Coeficiente de variación" requiere="007J,0081" pertenece_a="0001"}
 ::: {#def-0083 .theorem-style-definition data-environment-tag="0083"}
 ## Coeficiente de variación
@@ -731,6 +977,12 @@ Permite comparar dispersión relativa entre conjuntos con medias o unidades dife
 (c) Para medias positivas de $20,40$ y desviación $4$ en ambos grupos, los CV son $20\,\%$ y $10\,\%$.
 :::
 ::::
+
+**Comparar medidas distintas.** En un grupo ficticio, la estatura tiene media $170\,\mathrm{cm}$ y desviación $6.8\,\mathrm{cm}$. La masa tiene media $60\,\mathrm{kg}$ y desviación $6\,\mathrm{kg}$. Los coeficientes son $4\,\%$ y $10\,\%$: en términos relativos, la masa varía más.
+
+### Efecto de transformaciones sobre centro y dispersión
+
+Cambiar de unidad o sumar puntos a todos modifica algunas medidas y deja otras iguales.
 
 :::: {.knowledge-object #tag-0085 tag="0085" type="propiedad" title="Efecto de transformaciones sobre centro y dispersión" requiere="007J,007N,007X,0081" pertenece_a="0001"}
 ::: {#prp-0085 .theorem-style-plain data-environment-tag="0085"}
@@ -760,6 +1012,14 @@ Estas propiedades permiten anticipar efectos sin recalcular todos los datos.
 :::
 ::::
 
+**De centímetros a metros.** Cada dato se multiplica por $0.01$. Una desviación estándar de $6\,\mathrm{cm}$ pasa a $0.06\,\mathrm{m}$. La varianza, de $36\,\mathrm{cm}^2$, se multiplica por $0.01^2$ y queda en $0.0036\,\mathrm{m}^2$.
+
+**Error posible.** Creer que sumar $5$ puntos a todos hace más parejo al curso. El promedio sube, pero las distancias entre estudiantes son las mismas.
+
+### Variabilidad estadística
+
+Las medidas anteriores dicen cuánto varían los datos. Queda preguntar por qué varían.
+
 :::: {.knowledge-object #tag-0087 tag="0087" type="definicion" title="Variabilidad estadística" requiere="006N,006Z,007X,0081" pertenece_a="0001"}
 ::: {#def-0087 .theorem-style-definition data-environment-tag="0087"}
 ## Variabilidad
@@ -782,7 +1042,22 @@ Describir variabilidad exige atender a magnitud, forma, fuentes y contexto. Dos 
 :::
 ::::
 
-## Asociación entre variables
+**Una medida, varias fuentes.** El tiempo de viaje al colegio cambia:
+
+- entre personas, porque viven a distancias distintas;
+- entre días, por el tránsito o el clima;
+- al medir, si alguien redondea a los cinco minutos;
+- entre muestras, según a quiénes se pregunta.
+
+**Para cerrar.** Junto a cada promedio conviene informar una medida de dispersión. Sin ella no se sabe si el grupo es parejo o muy diverso.
+
+## Relaciones, comparaciones y conclusiones
+
+[]{#asociación-entre-variables}Las preguntas más interesantes suelen comparar grupos o buscar relaciones. También son las que más invitan a concluir de más. Esta sección reúne herramientas para mirar dos variables y criterios para comunicar con honestidad lo que los datos permiten decir.
+
+### Datos bivariados y diagrama de dispersión
+
+Cuando cada caso tiene dos medidas, se puede dibujar como un punto.
 
 :::: {.knowledge-object #tag-0089 tag="0089" type="definicion" title="Datos bivariados y diagrama de dispersión" requiere="006T,0079" pertenece_a="0001"}
 ::: {#def-0089 .theorem-style-definition data-environment-tag="0089"}
@@ -819,6 +1094,14 @@ plot(horas, puntaje, pch = 19, col = "#276b8e",
 abline(lm(puntaje ~ horas), col = "firebrick", lwd = 2)
 ```
 
+**Hasta dónde vale la recta.** Los datos de la figura van de $0.5$ a $6$ horas. Prolongar la recta hasta $20$ horas supone que la tendencia sigue igual, y eso no se observó.
+
+**Error posible.** Unir los puntos en el orden en que aparecen, como en un gráfico de líneas. Cada punto es una persona distinta, no un momento de una misma historia.
+
+### Asociación y correlación lineal
+
+La nube de puntos sugiere una tendencia; la correlación resume una parte de ella.
+
 :::: {.knowledge-object #tag-008B tag="008B" type="definicion" title="Asociación y correlación lineal" requiere="0089" pertenece_a="0001"}
 ::: {#def-008B .theorem-style-definition data-environment-tag="008B"}
 ## Asociación y correlación
@@ -841,11 +1124,15 @@ Un valor cercano a 0 no descarta una relación no lineal, y un valor extremo pue
 :::
 ::::
 
+**Error posible.** Confundir correlación con inclinación. Los puntos $(1,1),(2,1.1),(3,1.2)$ están sobre una recta que apenas sube, y aun así $r=1$. La correlación mide qué tan alineados están, no cuánto aumenta $y$.
+
+### Asociación en tablas de doble entrada
+
+[]{#asociación-entre-variables-categóricas}Si las variables son categorías no hay nube de puntos. En ese caso se comparan porcentajes.
+
 :::: {.knowledge-object #tag-008D tag="008D" type="criterio" title="Asociación en tablas de doble entrada" requiere="0077" pertenece_a="0001"}
 ::: {#concept-008D .editorial-text}
 []{#def-008D}
-
-### Asociación entre variables categóricas
 
 En una tabla de doble entrada se estudia asociación comparando distribuciones condicionadas. Si los porcentajes por fila son aproximadamente iguales entre filas, no se observa una asociación importante con la variable de fila. Los porcentajes deben calcularse respecto del grupo condicionado, no respecto del total general, salvo que esa sea la pregunta.
 :::
@@ -861,13 +1148,15 @@ En una tabla de doble entrada se estudia asociación comparando distribuciones c
 :::
 ::::
 
-## Interpretación crítica
+**El recuento puede engañar.** En un ejemplo ficticio, participan en talleres $15$ de $30$ estudiantes de un curso y $20$ de $80$ de otro nivel. El segundo grupo tiene más participantes, pero una proporción menor: $25\,\%$ frente a $50\,\%$.
+
+### Comparación de distribuciones
+
+[]{#interpretación-crítica}[]{#comparar-distribuciones}Comparar dos grupos exige mirar más que sus promedios.
 
 :::: {.knowledge-object #tag-008F tag="008F" type="criterio" title="Comparación de distribuciones" requiere="0079,007R,007X,0087" pertenece_a="0001"}
 ::: {#concept-008F .editorial-text}
 []{#def-008F}
-
-### Comparar distribuciones
 
 Una comparación completa considera, según sea pertinente:
 
@@ -892,11 +1181,15 @@ Las medidas y gráficos deben referirse a los mismos aspectos. Comparar solo med
 :::
 ::::
 
+**Una comparación escrita.** Con los dos cursos ficticios de los diagramas de caja: «Las medianas son semejantes, $63$ y $64$ puntos. El curso B es más diverso: sus puntajes van de $40$ a $95$, mientras que los de A van de $52$ a $76$. En B están el puntaje más alto y también el más bajo». Cada frase responde a un aspecto distinto.
+
+### Gráficos engañosos y denominadores
+
+[]{#gráficos-y-cifras-engañosas}Una comparación correcta todavía puede presentarse de manera confusa.
+
 :::: {.knowledge-object #tag-008H tag="008H" type="observacion" title="Gráficos engañosos y denominadores" requiere="0079" pertenece_a="0001"}
 ::: {#concept-008H .editorial-text}
 []{#def-008H}
-
-### Gráficos y cifras engañosas
 
 Una lectura crítica revisa si el eje está truncado, si los intervalos tienen amplitudes desiguales, si se usan áreas o volúmenes para representar magnitudes lineales, si faltan categorías, si se mezclan recuentos con porcentajes o si cambió el denominador entre comparaciones.
 
@@ -914,11 +1207,15 @@ Truncar un eje no es siempre incorrecto, pero puede exagerar diferencias y debe 
 :::
 ::::
 
+**Dos titulares para el mismo cambio.** Una proporción pasa de $20\,\%$ a $25\,\%$. «Subió $5$ puntos porcentuales» y «aumentó un $25\,\%$» son ciertos, porque $\frac{5}{20}=0.25$. Decir solo «subió un $5\,\%$» es incorrecto.
+
+### Asociación, causalidad y variables de confusión
+
+[]{#asociación-no-implica-causalidad}El salto más tentador es pasar de «ocurren juntas» a «una produce la otra».
+
 :::: {.knowledge-object #tag-008J tag="008J" type="observacion" title="Asociación, causalidad y variables de confusión" requiere="008B" pertenece_a="0001"}
 ::: {#concept-008J .editorial-text}
 []{#def-008J}
-
-### Asociación no implica causalidad
 
 Una asociación observada no basta para concluir que una variable causa la otra. Puede existir causalidad inversa, una variable de confusión, sesgo de selección, coincidencia o una combinación de mecanismos. Las afirmaciones causales requieren un diseño y supuestos que permitan descartar explicaciones alternativas, no solo una correlación alta.
 :::
@@ -934,11 +1231,15 @@ Una asociación observada no basta para concluir que una variable causa la otra.
 :::
 ::::
 
+**Zapatos y lectura.** Si se reúnen estudiantes de primero a sexto básico, es esperable que quienes calzan un número mayor lean mejor. Nadie diría que el zapato enseña a leer. La edad influye en ambas cosas. Una forma de revisarlo es comparar solo a estudiantes de la misma edad.
+
+### Comunicación de conclusiones estadísticas
+
+[]{#comunicar-una-conclusión}Al final, hay que escribir lo que se encontró sin prometer más de lo que se sabe.
+
 :::: {.knowledge-object #tag-008L tag="008L" type="criterio" title="Comunicación de conclusiones estadísticas" requiere="006N,006Z,008F,008H" pertenece_a="0001"}
 ::: {#concept-008L .editorial-text}
 []{#def-008L}
-
-### Comunicar una conclusión
 
 Una conclusión estadística adecuada responde la pregunta original, usa medidas o patrones como evidencia, conserva las unidades y limita su alcance a la población y periodo justificados. Debe distinguir resultado de interpretación, reconocer incertidumbre, advertir sesgos posibles y evitar lenguaje causal no respaldado.
 
@@ -956,11 +1257,18 @@ Expresiones como «en esta muestra», «los datos sugieren» o «bajo estos supu
 :::
 ::::
 
+**Ajustar una frase.**
+
+- *Dice demasiado:* «Los jóvenes prefieren el bus porque es más cómodo».
+- *Dice lo que se sabe:* «En una muestra ficticia de $40$ estudiantes de un colegio, $24$ prefieren el bus. La encuesta no preguntó los motivos».
+
+### Ética y procedencia de los datos
+
+[]{#ética-de-datos}Detrás de los datos puede haber personas, y eso agrega responsabilidades durante todo el trabajo.
+
 :::: {.knowledge-object #tag-008N tag="008N" type="observacion" title="Ética y procedencia de los datos" requiere="006N,0071,008L" pertenece_a="0001"}
 ::: {#concept-008N .editorial-text}
 []{#def-008N}
-
-### Ética de datos
 
 Recolectar y comunicar datos implica responsabilidades: consentimiento cuando corresponda, minimización de datos personales, anonimización, resguardo, documentación de transformaciones, atribución de la fuente y cuidado con grupos pequeños que puedan ser reidentificados.
 
@@ -977,6 +1285,10 @@ Eliminar observaciones, cambiar categorías o escoger solo el gráfico favorable
 (c) Al reutilizar una base, se registra quién la produjo, cuándo y bajo qué condiciones de acceso, para permitir revisar su procedencia.
 :::
 ::::
+
+**Error posible.** Creer que basta con borrar los nombres. El curso, la comuna y la fecha de nacimiento, juntos, pueden señalar a una sola persona. Antes de publicar se pregunta si cada columna es necesaria.
+
+**Para cerrar.** Una conclusión responsable puede responder cuatro preguntas: ¿quiénes?, ¿cuántos?, ¿cómo se obtuvo? y ¿qué no se puede afirmar?
 
 ## Referencias de elaboración
 

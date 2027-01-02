@@ -1,0 +1,68 @@
+---
+title: "Pregunta 30 · ECEP Matemática 2024"
+description: "Evaluación de la inversa · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MD tag="00MD" type="pregunta" title="Pregunta 30 · ECEP Matemática 2024"}
+## Pregunta 30
+
+Sea $f$ una función real. Si se sabe que $f(4x-2)=2x+1$, ¿cuál es el valor de $f^{-1}(2)$?
+
+::: {.answer-options}
+1. $-0.5$
+1. $0$
+1. $0.5$
+1. $1.5$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+Buscar $f^{-1}(2)$ equivale a hallar la entrada cuya salida es 2. Resolver $2x+1=2$ da $x=0.5$. La entrada es $4(0.5)-2=0$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Poner $u=4x-2$. Se obtiene $f(u)=u/2+2$ y, al invertir, $f^{-1}(y)=2y-4$. Para $y=2$ resulta 0.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** El parámetro $-0.5$ produciría salida 0.
+
+- **C:** Devuelve el parámetro auxiliar sin evaluar la entrada $4x-2$.
+
+- **D:** El parámetro $1.5$ produciría salida 4. Tampoco es la entrada buscada.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Evaluación de la inversa.
+- **Habilidad principal:** Distinguir parámetro y argumento.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** C.
+- **Lectura relacionada:** [Ecuaciones e inecuaciones](../../libro/algebra/ecuaciones-inecuaciones.qmd).
+
+C es un resultado intermedio exacto. Pedir una sustitución permite distinguir el cálculo parcial de la respuesta final.
+
+¿Qué número queda dentro del paréntesis de $f$?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 30, p. 21 del cuadernillo. Clave de la hoja EM-M, celda B31. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 29](pregunta-29.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 31 →](pregunta-31.qmd){.question-next}
+:::

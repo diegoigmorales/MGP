@@ -15,13 +15,20 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '3'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Los enteros amplían los naturales incorporando el cero y los negativos para expresar diferencias y cantidades orientadas. El capítulo distingue el signo de un número del signo de una operación, conecta modelos con reglas operatorias y explicita qué operaciones permanecen dentro del conjunto. La construcción formal de los enteros se reserva para Sistemas numéricos, en la parte universitaria.
 
-## Incorporación del cero y de los negativos
+## El conjunto ℤ y su orden {#conjunto-y-orden}
+
+[]{#incorporación-del-cero-y-de-los-negativos}Esta sección reúne lo que conviene tener claro antes de operar: qué números forman $\mathbb Z$, cómo se ubican en la recta y cómo se comparan. Sirve para preparar las primeras clases sobre negativos y para reconocer si una dificultad está en el signo, en el orden o en la distancia a cero.
+
+### Qué son los números enteros
+
+Los naturales permiten contar, pero no alcanzan para expresar una deuda o un nivel bajo cero. El primer paso es ampliar el conjunto.
 
 :::: {.knowledge-object #tag-00DZ tag="00DZ" type="definicion" title="Números enteros" requiere="00D5,00DD"}
 ::: {#def-00DZ .theorem-style-definition data-environment-tag="00DZ"}
@@ -45,6 +52,10 @@ Una orientación o un nivel de referencia da sentido a los signos en un modelo: 
 :::
 ::::
 
+### Recta numérica y orden de enteros
+
+Ya se sabe qué números hay; falta decidir cuál de dos es mayor. La recta lo muestra, también entre negativos.
+
 :::: {.knowledge-object #tag-00E1 tag="00E1" type="definicion" title="Recta numérica y orden de enteros" requiere="00DZ"}
 ::: {#def-00E1 .theorem-style-definition data-environment-tag="00E1"}
 ## Recta numérica y orden de enteros
@@ -64,6 +75,16 @@ La magnitud del valor absoluto y el orden del número responden preguntas difere
 (c) Una temperatura de $-1\,{}^\circ\mathrm{C}$ es mayor que una de $-6\,{}^\circ\mathrm{C}$ porque $-1$ está más a la derecha.
 :::
 ::::
+
+**Representar en la recta.** Para ubicar $-4$, $-1$, $0$ y $3$ se marcan primero el cero y una unidad. Desde el cero, $3$ queda tres unidades a la derecha; $-1$, una a la izquierda, y $-4$, cuatro a la izquierda. De izquierda a derecha se lee $-4<-1<0<3$.
+
+![Los enteros $-4$, $-1$, $0$ y $3$ en la recta numérica.](figuras/recta-enteros.svg){fig-alt="Recta numérica con los enteros de menos 5 a 5. Están marcados menos 4, menos 1, 0 y 3, de izquierda a derecha." width=620}
+
+**Error posible.** Creer que $-7>-3$ porque $7>3$. Conviene preguntar cuál de los dos puntos está más a la izquierda.
+
+### Opuesto y valor absoluto
+
+Dos enteros distintos pueden estar a la misma distancia del cero, como $-3$ y $3$. Esa simetría lleva al opuesto y al valor absoluto.
 
 :::: {.knowledge-object #tag-00E3 tag="00E3" type="definicion" title="Opuesto y valor absoluto" requiere="00E1"}
 ::: {#def-00E3 .theorem-style-definition data-environment-tag="00E3"}
@@ -89,12 +110,20 @@ El signo menos puede expresar un opuesto o una sustracción. La expresión $-a$ 
 :::
 ::::
 
-## Adición y sustracción
+**Error posible.** Leer $-a$ como si siempre fuera un número negativo. Si $a=-5$, entonces $-a=5$. En el valor absoluto, preguntar por una distancia orienta mejor que la regla «quitar el signo», que no explica por qué $|a|=-a$ cuando $a<0$.
+
+**Para cerrar.** El orden compara posiciones y el valor absoluto mide distancias al cero. Por eso $-7<-3$ y, a la vez, $|-7|>|-3|$.
+
+## Operaciones con enteros
+
+Esta sección muestra cómo se opera con signos y por qué funcionan las reglas. Primero se suma y se resta con desplazamientos en la recta; después se multiplica y se divide; al final se reúnen las propiedades que ordenan un cálculo. Sirve para enseñar cada regla con un motivo y para ubicar en qué paso aparece un error.
+
+### Adición de enteros
+
+[]{#adición-y-sustracción}Sumar es partir de un número y desplazarse: hacia la derecha si el segundo sumando es positivo y hacia la izquierda si es negativo.
 
 :::: {.knowledge-object #tag-00E5 tag="00E5" type="tecnica" title="Adición de enteros" requiere="00E3"}
 ::: {#concept-00E5 .editorial-text}
-### Adición de enteros
-
 Para sumar enteros:
 
 (a) Con el mismo signo se suman los valores absolutos y se conserva el signo.
@@ -114,6 +143,14 @@ Las reglas se conectan con desplazamientos y cancelación de pares opuestos. En 
 (c) Un saldo de $8$ y una deuda de $8$ se compensan: $8+(-8)=0$.
 :::
 ::::
+
+**En la recta.** Para $-2+5$ se parte en $-2$ y se avanzan cinco unidades a la derecha: se pasa por $0$ y se llega a $3$. Para $-2+(-5)$ se avanzan cinco a la izquierda y se llega a $-7$.
+
+**Error posible.** Sumar los valores absolutos aunque los signos sean distintos y obtener $-8+5=-13$. Estimar antes ayuda a detectarlo: al avanzar a la derecha desde $-8$, el resultado tiene que ser mayor que $-8$.
+
+### Sustracción como adición del opuesto
+
+La resta no necesita reglas nuevas: se transforma en una suma y se usa lo anterior.
 
 :::: {.knowledge-object #tag-00E7 tag="00E7" type="propiedad" title="Sustracción como adición del opuesto" requiere="00E5"}
 ::: {#prp-00E7 .theorem-style-plain data-environment-tag="00E7"}
@@ -137,7 +174,11 @@ Se mantiene el significado de diferencia o cambio necesario para pasar de un val
 :::
 ::::
 
-## Multiplicación, división y regla de signos
+**Error posible.** Cambiar el signo del primer número en vez del segundo. En $-3-5$ se mantiene $-3$ y se suma el opuesto de $5$: $-3+(-5)=-8$. Se comprueba con la suma: $-8+5=-3$.
+
+### Producto y regla de signos
+
+[]{#multiplicación-división-y-regla-de-signos}Con la suma y el opuesto definidos, la regla de signos deja de ser un acuerdo arbitrario: es lo que se necesita para conservar la distributividad.
 
 :::: {.knowledge-object #tag-00E9 tag="00E9" type="propiedad" title="Producto y regla de signos" requiere="00E7,00DH"}
 ::: {#prp-00E9 .theorem-style-plain data-environment-tag="00E9"}
@@ -185,6 +226,20 @@ La regla preserva la distributividad: como $b+(-b)=0$, se tiene $ab+a(-b)=0$. Ap
 :::
 ::::
 
+**Una secuencia para observar.** Al disminuir de uno en uno el primer factor, el producto por $-4$ aumenta cuatro unidades cada vez:
+
+$$
+2(-4)=-8,\quad 1(-4)=-4,\quad 0(-4)=0,\quad (-1)(-4)=4.
+$$
+
+La secuencia sugiere la regla; la distributividad la justifica.
+
+**Error posible.** Aplicar la regla de signos a una suma y obtener $-4+(-3)=7$. El producto $(-4)(-3)$ es $12$; la suma $-4+(-3)$ es $-7$.
+
+### División exacta y exclusión del cero
+
+Dividir es buscar el factor que falta. Por eso el signo del cociente se deduce del signo del producto.
+
 :::: {.knowledge-object #tag-00EB tag="00EB" type="definicion" title="División exacta y exclusión del cero" requiere="00E9"}
 ::: {#def-00EB .theorem-style-definition data-environment-tag="00EB"}
 ## División exacta y exclusión del cero
@@ -204,6 +259,12 @@ Los enteros no son cerrados para la división: un cociente puede ser racional si
 (c) $0/7=0$ es una división exacta en enteros. En cambio, $5/2$ no es entero y una división por cero no está definida.
 :::
 ::::
+
+**Error posible.** Tratar $0/7$ y $7/0$ como si fueran lo mismo. El primero es $0$, porque $7\cdot0=0$. El segundo no está definido, porque ningún número multiplicado por $0$ da $7$.
+
+### Estructura de las operaciones y orden
+
+Las operaciones ya están definidas. Estas propiedades indican qué transformaciones se pueden hacer y qué ocurre con el orden.
 
 :::: {.knowledge-object #tag-00ED tag="00ED" type="propiedad" title="Estructura de las operaciones y orden" requiere="00E9,00E1"}
 ::: {#prp-00ED .theorem-style-plain data-environment-tag="00ED"}
@@ -276,7 +337,23 @@ Las transformaciones del orden requieren atender al signo del factor. En una exp
 :::
 ::::
 
-## Divisibilidad en los enteros
+**Prioridad de operaciones.** En una expresión sin potencias se resuelven primero los paréntesis; después, las multiplicaciones y divisiones, de izquierda a derecha, y al final, las sumas y restas, también de izquierda a derecha. Por ejemplo, en $-2-3\cdot(4-6)$:
+
+1. El paréntesis da $4-6=-2$, y queda $-2-3\cdot(-2)$.
+2. El producto $3\cdot(-2)$ es $-6$, y queda $-2-(-6)$.
+3. Restar $-6$ es sumar $6$: $-2+6=4$.
+
+**Error posible.** Calcular primero $-2-3=-5$ y obtener $-5\cdot(-2)=10$. La multiplicación va antes que la resta.
+
+**Para cerrar.** Restar es sumar el opuesto y dividir es buscar un factor. Al revisar un cálculo ayudan tres preguntas: qué operación va primero, qué signo tendrá el resultado y si su tamaño es razonable.
+
+## Múltiplos y divisores enteros
+
+[]{#divisibilidad-en-los-enteros}Esta sección extiende a los enteros lo que se sabe de múltiplos y divisores naturales. Cambian tres cosas: aparecen divisores negativos, el cero pasa a ser múltiplo y la paridad alcanza a los negativos. Sirve para responder dudas que pueden surgir en clase, como si el cero es par o si $-7$ es impar.
+
+### Divisores enteros y paridad
+
+El punto de partida es la misma igualdad de los naturales, $n=dk$, ahora con $k$ entero.
 
 :::: {.knowledge-object #tag-00EF tag="00EF" type="definicion" title="Divisores enteros y paridad" requiere="00DN,00DZ"}
 ::: {#def-00EF .theorem-style-definition data-environment-tag="00EF"}
@@ -297,6 +374,25 @@ Cambiar el signo de un divisor no cambia la divisibilidad. El cero es múltiplo 
 (c) $12\mid0$ porque $0=12\cdot0$; los múltiplos enteros de $12$ también incluyen $-24,-12,12,24$.
 :::
 ::::
+
+**Divisores con signo.** Si $n=dk$, también $n=(-d)(-k)$. Por eso los divisores enteros de un número no nulo vienen en pares opuestos. Los de $6$ son $\pm1,\pm2,\pm3,\pm6$: sus cuatro divisores naturales y los opuestos.
+
+### El cero como múltiplo y como divisor
+
+El cero cumple un papel distinto a cada lado de la igualdad. Es múltiplo de todo entero no nulo; por ejemplo, $0=5\cdot0$. En cambio, la definición usada aquí exige un divisor distinto de cero, así que $0$ no es divisor de ningún número.
+
+**Error posible.** Concluir que $0$ no es múltiplo de $5$ porque «no hay nada que repartir». Basta volver a la definición y encontrar el factor: $k=0$.
+
+### Paridad a ambos lados del cero
+
+Al avanzar de uno en uno por la recta, pares e impares se alternan, también a la izquierda del cero. Un entero y su opuesto tienen la misma paridad:
+
+- Si $n=2k$, entonces $-n=2(-k)$.
+- Si $n=2k+1$, entonces $-n=2(-k-1)+1$.
+
+**Error posible.** Escribir $-7=2(-3)+1$. Como $2(-3)+1=-5$, el factor correcto es $k=-4$: $2(-4)+1=-7$.
+
+**Para cerrar.** La divisibilidad en $\mathbb Z$ se decide con una igualdad y no con el signo: hay que encontrar un entero $k$ que cumpla $n=dk$, con $d\ne0$.
 
 ## Conexiones y procedencia
 

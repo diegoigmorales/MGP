@@ -1,0 +1,87 @@
+---
+title: "Pregunta 53 · ECEP Matemática 2024"
+description: "Cuartiles · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00N0 tag="00N0" type="pregunta" title="Pregunta 53 · ECEP Matemática 2024"}
+## Pregunta 53
+
+En un estudio se recolectaron datos de las pensiones de los adultos mayores jubilados en dos países, A y B. En la siguiente tabla, se muestran los cuartiles de las pensiones:
+
+**Pensiones**
+
+| Cuartiles | Jubilados clase media país A. | Jubilados clase media país B. |
+|:---|---:|---:|
+| Primer cuartil | \$56 000 | \$60 000 |
+| Segundo cuartil | \$80 000 | \$72 000 |
+| Tercer cuartil | \$130 000 | \$150 000 |
+| Cuarto cuartil | \$250 000 | \$220 000 |
+
+De acuerdo con los datos de la tabla, ¿cuál de las siguientes afirmaciones es **verdadera**?
+
+::: {.answer-options}
+1. Entre ambos países, lo mínimo que puede ganar un jubilado es \$56 000.
+1. Al menos un 25 % de los encuestados gana más de \$130 000.
+1. En ambos países, el máximo de jubilación es de \$250 000.
+1. Al menos el 50 % de los encuestados gana menos de \$72 000.
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: Ninguna se deduce sin condiciones adicionales.**
+
+Los terceros cuartiles son 130 mil y 150 mil. En ambos países al menos un cuarto alcanza **o supera** 130 mil. Para afirmar que lo supera estrictamente habría que controlar los empates. B expresa la intención del ejercicio con esa salvedad.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Imaginar 100 personas por país. En A, si los puestos 71 a 85 reciben 130 mil, solo 15 lo superan. En B, los puestos 71 a 100 pueden superar 130 mil con los puestos 75 y 76 en 150 mil. Son 45 de 200, menos de un cuarto, sin cambiar los cuartiles indicados.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Un primer cuartil no identifica el mínimo.
+
+- **B:** Es la clave del archivo. La expresión «más de» excluye empates en el umbral y exige información que la tabla no da.
+
+- **C:** La tabla indica máximos distintos, 250 mil y 220 mil.
+
+- **D:** La mediana de A es 80 mil. La de B tampoco garantiza que la mitad esté estrictamente por debajo de 72 mil.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Probabilidad y estadística.
+- **Contenido:** Cuartiles.
+- **Habilidad principal:** Interpretar desigualdades en cuantiles.
+- **Dificultad estimada por MGP:** alta.
+- **Distractor más competitivo:** sin predicción por la ambigüedad de las alternativas.
+- **Lectura relacionada:** [Estadística escolar](../../libro/estadistica/index.qmd).
+
+Los empates y el uso de una desigualdad estricta afectan la interpretación de la respuesta.
+
+¿Cómo se modifica la conclusión si varias pensiones coinciden con el tercer cuartil?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+::: {.callout-warning collapse="true"}
+### Nota editorial de MGP
+
+El tercer cuartil del país A es $\$130\,000$. Si hay empates en ese valor, no se garantiza que al menos un cuarto del conjunto lo supere estrictamente. Se conservan «más de» y la clave B.
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 53, p. 39 del cuadernillo. Clave de la hoja EM-M, celda B54. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 52](pregunta-52.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 54 →](pregunta-54.qmd){.question-next}
+:::

@@ -1,0 +1,68 @@
+---
+title: "Pregunta 29 · ECEP Matemática 2024"
+description: "Asíntotas de la inversa · Educación Media Científico Humanista"
+---
+
+:::: {.knowledge-object #tag-00MC tag="00MC" type="pregunta" title="Pregunta 29 · ECEP Matemática 2024"}
+## Pregunta 29
+
+¿Cuál de las siguientes expresiones representa las asíntotas de la gráfica de la función inversa de $f(x)=\frac1{x-1}$?
+
+::: {.answer-options}
+1. $x=1\text{ e }y=0$
+1. $x=0\text{ e }y=1$
+1. $x=1\text{ e }y=1$
+1. $x=0\text{ e }y=0$
+:::
+
+::: {.callout-note collapse="true"}
+### Clave y resolución principal
+
+**Clave del solucionario: B.**
+
+**Respuesta fundamentada por MGP: B.**
+
+Despejar $x$ en $y=1/(x-1)$ da $x=1+1/y$. Así $f^{-1}(x)=1+1/x$. Hay una asíntota vertical en $x=0$ y una horizontal en $y=1$.
+:::
+
+::: {.callout-tip collapse="true"}
+### Método alternativo
+
+Reflejar la gráfica original respecto de $y=x$. La vertical $x=1$ se vuelve $y=1$ y la horizontal $y=0$ se vuelve $x=0$.
+:::
+
+::: {.callout-warning collapse="true"}
+### Análisis de distractores
+
+- **A:** Conserva las dos asíntotas de la función original.
+
+- **C:** Cambia únicamente la horizontal.
+
+- **D:** Cambia únicamente la vertical.
+:::
+
+::: {.callout-note collapse="true"}
+### Análisis profesional y lectura IRT
+
+- **Eje:** Álgebra y funciones.
+- **Contenido:** Asíntotas de la inversa.
+- **Habilidad principal:** Interpretar la inversión como intercambio de coordenadas.
+- **Dificultad estimada por MGP:** media.
+- **Distractor que se espera más competitivo:** A.
+- **Lectura relacionada:** [Funciones](../../libro/algebra/funciones.qmd).
+
+A puede atraer a quien identifica correctamente ambas asíntotas antes de invertir.
+
+¿Dónde queda la recta horizontal al reflejarla?
+
+[Cómo interpretar estas estimaciones](index.qmd#lectura-irt)
+:::
+
+**Fuente.** Ministerio de Educación de Chile. *Instrumento de Conocimientos Específicos y Pedagógicos de Matemática, Educación Media Científico Humanista*, 2024, EM-M(24), pregunta 29, p. 21 del cuadernillo. Clave de la hoja EM-M, celda B30. [Fuentes y criterios de transcripción](index.qmd#fuentes).
+::::
+
+::: {.question-nav}
+[← Pregunta 28](pregunta-28.qmd){.question-previous}
+[Todas las preguntas](index.qmd){.question-index}
+[Pregunta 30 →](pregunta-30.qmd){.question-next}
+:::

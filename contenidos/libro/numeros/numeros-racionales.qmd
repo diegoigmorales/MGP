@@ -15,13 +15,20 @@ format:
 number-sections: true
 number-depth: 6
 mgp-number-prefix: '4'
+body-classes: mgp-por-tema
 ---
 
 ## Propósito y alcance
 
 Una fracción puede expresar parte de una unidad, una medida, una razón, un cociente o un operador. Se conectan estos significados sin confundir el número racional con una sola escritura. Se explican equivalencia, simplificación y operaciones, con especial atención a la unidad de referencia y al orden. La construcción formal mediante clases de equivalencia se reserva para Sistemas numéricos.
 
-## Fracciones y significados
+## Las fracciones y sus significados
+
+[]{#fracciones-y-significados}La escritura $3/4$ puede hablar de una pizza, de un reparto, de un punto en la recta o de una razón. Muchas dificultades nacen de pasar de un significado a otro sin avisar. Esta sección los distingue y fija la pregunta que conviene repetir en clase: tres cuartos, ¿de qué?
+
+### Número racional y representación fraccionaria
+
+Primero se separa el número de la manera de escribirlo.
 
 :::: {.knowledge-object #tag-00EH tag="00EH" type="definicion" title="Número racional y representación fraccionaria" requiere="00DZ"}
 ::: {#def-00EH .theorem-style-definition data-environment-tag="00EH"}
@@ -45,10 +52,14 @@ Una fracción es una representación, no una pareja de números que se opera sie
 :::
 ::::
 
-:::: {.knowledge-object #tag-00EJ tag="00EJ" type="observacion" title="Parte-todo, medida, cociente, razón y operador" requiere="00EH,00CH"}
-::: {#concept-00EJ .editorial-text}
+**Error posible.** Pensar que $6/8$ es mayor que $3/4$ porque $6>3$ y $8>4$. Es leer la fracción como dos números sueltos. Al ubicarlas en la recta, ambas caen en el mismo punto.
+
 ### Parte-todo, medida, cociente, razón y operador
 
+Un mismo racional responde preguntas de distinto tipo. Reconocer cuál se está usando orienta la representación que conviene dibujar.
+
+:::: {.knowledge-object #tag-00EJ tag="00EJ" type="observacion" title="Parte-todo, medida, cociente, razón y operador" requiere="00EH,00CH"}
+::: {#concept-00EJ .editorial-text}
 La escritura $a/b$, con denominador positivo, admite varios significados:
 
 (a) **Parte-todo:** $a$ partes de tamaño $1/b$ de una unidad subdividida en partes iguales.
@@ -71,10 +82,16 @@ El modelo parte-todo con una sola figura explica directamente fracciones entre 0
 :::
 ::::
 
-:::: {.knowledge-object #tag-00EL tag="00EL" type="tecnica" title="Unidad fraccionaria y fracciones mayores que uno" requiere="00EJ,00DL"}
-::: {#concept-00EL .editorial-text}
+**Parte-parte o parte-todo.** Un jugo se prepara con $2$ vasos de concentrado por cada $3$ de agua. La razón entre concentrado y agua es $2/3$, pero el concentrado ocupa $2/5$ de la mezcla, porque en total hay cinco vasos.
+
+**Error posible.** Concluir que dos tercios del jugo son concentrado. Conviene pedir que se nombre el total antes de escribir la fracción.
+
 ### Unidad fraccionaria y fracciones mayores que uno
 
+Si se cuentan cuartos como se cuentan objetos, nada obliga a detenerse en cuatro.
+
+:::: {.knowledge-object #tag-00EL tag="00EL" type="tecnica" title="Unidad fraccionaria y fracciones mayores que uno" requiere="00EJ,00DL"}
+::: {#concept-00EL .editorial-text}
 Para $b\in\mathbb N$, la **unidad fraccionaria** $1/b$ es una de las $b$ partes iguales de una unidad. Si $a\in\mathbb N_0$ y $a=qb+r$, con $0\le r<b$, entonces
 $$\frac ab=q+\frac rb.$$
 El cociente $q$ cuenta las unidades completas y $r/b$ la parte restante.
@@ -93,7 +110,19 @@ La unidad debe permanecer estable entre representaciones. Un denominador mayor p
 :::
 ::::
 
-## Equivalencia, simplificación y denominadores comunes
+**De número mixto a fracción.** Tres unidades y dos quintos son $15$ quintos más $2$ quintos: $3+2/5=17/5$. Contar unidades fraccionarias evita memorizar «multiplicar y sumar» sin saber qué se cuenta.
+
+**Error posible.** Cambiar la unidad a mitad del problema. Si dos pizzas se cortan en $8$ trozos cada una y se comen $11$, se comió $11/8$ de pizza. La respuesta $11/16$ solo es correcta si la unidad son las dos pizzas juntas.
+
+**Para cerrar.** Antes de operar conviene tener dos cosas a la vista: cuál es la unidad y en cuántas partes iguales se dividió.
+
+## Equivalencia y orden
+
+[]{#equivalencia-simplificación-y-denominadores-comunes}Para decidir si dos fracciones son iguales, o cuál es mayor, hace falta mirarlas con una misma partición. Aquí se construye esa herramienta, desde las tiras de papel hasta el denominador común. Sirve, además, para detectar si un error al sumar viene en realidad de la equivalencia.
+
+### Equivalencia de fracciones
+
+Partir cada trozo en dos duplica la cantidad de trozos, pero no agrega nada a la cantidad.
 
 ![Fracciones equivalentes: tres cuartos y seis octavos de una misma unidad.](figuras/fracciones-equivalentes.svg){fig-alt="Dos tiras iguales: tres de cuatro partes y seis de ocho partes están coloreadas y ocupan la misma longitud."}
 
@@ -135,6 +164,12 @@ Amplificar o simplificar modifica la partición, no la cantidad. Solo se cancela
 :::
 ::::
 
+**Error posible.** Sumar el mismo número arriba y abajo: pasar de $3/4$ a $5/6$. Los productos cruzados lo descartan, porque $3\cdot6=18$ y $4\cdot5=20$. Lo que conserva el valor es multiplicar o dividir ambos términos por un mismo número no nulo.
+
+### Fracción irreducible y simplificación mediante MCD
+
+Entre todas las fracciones equivalentes hay una con los números más pequeños posibles y denominador positivo.
+
 :::: {.knowledge-object #tag-00EP tag="00EP" type="definicion" title="Fracción irreducible y simplificación mediante MCD" requiere="00EN,00DV"}
 ::: {#def-00EP .theorem-style-definition data-environment-tag="00EP"}
 ## Fracción irreducible y simplificación mediante MCD
@@ -155,10 +190,22 @@ Se utiliza el MCD sobre valores positivos como se definió en naturales; el caso
 :::
 ::::
 
-:::: {.knowledge-object #tag-00ER tag="00ER" type="tecnica" title="Denominadores comunes y MCM" requiere="00EN,00DX"}
-::: {#concept-00ER .editorial-text}
+**De una vez o por pasos.** Para $84/126$ se puede dividir por $2$, después por $3$ y después por $7$:
+
+$$
+\frac{84}{126}=\frac{42}{63}=\frac{14}{21}=\frac23.
+$$
+
+También se puede dividir una sola vez por $\operatorname{MCD}(84,126)=42=2\cdot3\cdot7$. El segundo camino es más corto; el primero no exige conocer el MCD.
+
+**Error posible.** Detenerse en $14/21$ porque ya no hay números pares. Falta revisar el factor $7$.
+
 ### Denominadores comunes y MCM
 
+Simplificar reduce los términos. Para comparar o sumar suele convenir lo contrario: ampliar hasta que las partes tengan el mismo tamaño.
+
+:::: {.knowledge-object #tag-00ER tag="00ER" type="tecnica" title="Denominadores comunes y MCM" requiere="00EN,00DX"}
+::: {#concept-00ER .editorial-text}
 Sean $a/b,c/d\in\mathbb Q$, con $b,d>0$. Si $L$ es un múltiplo común positivo de $b$ y $d$,
 $$\frac ab=\frac{a(L/b)}L,\qquad\frac cd=\frac{c(L/d)}L.$$
 El menor denominador común positivo es $\operatorname{MCM}(b,d)$.
@@ -177,7 +224,13 @@ El denominador común convierte las cantidades en unidades fraccionarias del mis
 :::
 ::::
 
-## Orden y operaciones
+**Cualquier múltiplo común sirve.** Para $5/12$ y $7/18$ también se puede usar $12\cdot18=216$, y se obtienen $90/216$ y $84/216$. El MCM no es una obligación: evita números grandes.
+
+**Error posible.** Cambiar solo el denominador y escribir $5/12=5/36$. Si cada parte se divide en tres, también se triplica la cantidad de partes: $15/36$.
+
+### Comparación y orden de racionales
+
+[]{#orden-y-operaciones}Con partes del mismo tamaño, comparar fracciones es comparar cuántas partes hay.
 
 :::: {.knowledge-object #tag-00ET tag="00ET" type="propiedad" title="Comparación y orden de racionales" requiere="00ER,00E1"}
 ::: {#prp-00ET .theorem-style-plain data-environment-tag="00ET"}
@@ -217,6 +270,20 @@ Antes de comparar se normaliza el signo de los denominadores. También pueden ut
 :::
 ::::
 
+**Mirar lo que falta.** Para comparar $6/7$ y $8/9$ no hace falta un denominador común. A la primera le falta $1/7$ para completar la unidad y a la segunda, $1/9$. Como $1/9<1/7$, a $8/9$ le falta menos y es la mayor.
+
+**Error posible.** Ordenar $1/8>1/5$ porque $8>5$. Entre más partes se hace una unidad, más pequeña es cada una.
+
+**Para cerrar.** No siempre conviene el mismo método: los productos cruzados sirven para todas las fracciones de denominador positivo; comparar con $1/2$ o con $1$ suele ser más rápido y deja ver el tamaño del número.
+
+## Operaciones con fracciones
+
+Sumar y multiplicar fracciones siguen reglas distintas porque responden preguntas distintas. En una suma se reúnen partes de la misma unidad; en un producto se toma una fracción de otra cantidad. Tener presente esa diferencia ayuda a explicar por qué el denominador común hace falta en un caso y no en el otro.
+
+### Adición y sustracción de fracciones
+
+Tres octavos y dos octavos son cinco octavos, como tres manzanas y dos manzanas son cinco manzanas. Si las partes no son iguales, primero se igualan.
+
 :::: {.knowledge-object #tag-00EV tag="00EV" type="propiedad" title="Adición y sustracción de fracciones" requiere="00ER"}
 ::: {#prp-00EV .theorem-style-plain data-environment-tag="00EV"}
 ## Adición y sustracción de fracciones
@@ -238,6 +305,14 @@ Se suman o restan cantidades expresadas en una misma unidad fraccionaria. Sumar 
 (c) Si se consumen $3/8$ y luego $1/4$ de una reserva inicial, se consume $3/8+2/8=5/8$ y queda $3/8$.
 :::
 ::::
+
+**Estimar antes de sumar.** En $7/8+11/12$ los dos sumandos están cerca de $1$, así que el resultado debe estar cerca de $2$. En efecto, $21/24+22/24=43/24$.
+
+**Error posible.** Sumar numeradores y denominadores: $7/8+11/12=18/20$. El resultado es menor que $11/12$, uno de los sumandos positivos, y eso no puede ocurrir.
+
+### Producto de racionales
+
+Multiplicar por una fracción equivale a tomar esa parte de una cantidad. Aquí la unidad del segundo cálculo puede ser el resultado del primero.
 
 :::: {.knowledge-object #tag-00EX tag="00EX" type="propiedad" title="Producto de racionales" requiere="00EJ,00EN"}
 ::: {#prp-00EX .theorem-style-plain data-environment-tag="00EX"}
@@ -261,6 +336,14 @@ El operador «una fracción de una cantidad» explica por qué multiplicar por u
 :::
 ::::
 
+**Simplificar antes de multiplicar.** En $(14/15)(25/21)$ hay factores comunes cruzados: $14$ y $21$ comparten $7$; $25$ y $15$ comparten $5$. Queda $(2/3)(5/3)=10/9$, sin pasar por $350/315$.
+
+**Error posible.** Sumar fracciones que se refieren a unidades distintas. Si se gasta $1/3$ del dinero y luego $1/2$ *de lo que queda*, el segundo gasto es $(1/2)(2/3)=1/3$ del dinero inicial. En total se gastó $2/3$, no $1/3+1/2=5/6$.
+
+### Recíproco y división de racionales
+
+Dividir pregunta cuántas veces cabe una cantidad en otra. El producto permite responderlo sin inventar una regla nueva.
+
 :::: {.knowledge-object #tag-00EZ tag="00EZ" type="definicion" title="Recíproco y división de racionales" requiere="00EX,00EB"}
 ::: {#def-00EZ .theorem-style-definition data-environment-tag="00EZ"}
 ## Recíproco y división de racionales
@@ -283,7 +366,25 @@ El cociente responde cuántas veces una cantidad cabe en otra, o cuál es un fac
 :::
 ::::
 
-## Decimales y relación con la factorización prima
+**Qué significa la parte fraccionaria.** Con $5/2$ litros se llenan jarros de $3/4$ de litro. El cálculo da
+
+$$
+\frac52\div\frac34=\frac52\cdot\frac43=\frac{10}{3}=3+\frac13.
+$$
+
+Se llenan tres jarros y queda un tercio *de jarro*, que equivale a $(1/3)(3/4)=1/4$ de litro.
+
+**Error posible.** Decir que sobra $1/3$ de litro. El cociente cuenta jarros, no litros.
+
+**Para cerrar.** Dos controles detectan muchos errores: estimar el resultado y preguntar en qué unidad está. El producto de una cantidad positiva por un factor entre $0$ y $1$ la reduce; la división por ese factor la aumenta.
+
+## Decimales y densidad
+
+[]{#decimales-y-relación-con-la-factorización-prima}Las fracciones y los decimales son dos escrituras de los mismos números. Esta sección explica cuándo un decimal termina, cómo volver a la fracción y por qué siempre queda espacio entre dos racionales. Ayuda a responder preguntas como «¿cuál viene después de $0.3$?».
+
+### Decimales finitos y periódicos
+
+Al dividir el numerador por el denominador solo pueden pasar dos cosas.
 
 :::: {.knowledge-object #tag-00F1 tag="00F1" type="propiedad" title="Decimales finitos y periódicos" requiere="00DL,00EH"}
 ::: {#prp-00F1 .theorem-style-plain data-environment-tag="00F1"}
@@ -304,6 +405,18 @@ El denominador fija un número finito de posibles restos; si la división no ter
 (c) Para $x=0.\overline{27}$, $100x-x=27$, de donde $x=27/99=3/11$.
 :::
 ::::
+
+**Con una parte que no se repite.** Sea $x=0.58\overline3$. Se eligen dos múltiplos de $x$ con la misma parte periódica, $100x=58.\overline3$ y $1000x=583.\overline3$. Al restarlos, $900x=525$ y
+
+$$
+x=\frac{525}{900}=\frac7{12}.
+$$
+
+**Error posible.** Creer que $0.\overline9$ es un poco menor que $1$. Con el mismo método, si $x=0.\overline9$, entonces $10x-x=9$ y $x=1$: son dos escrituras del mismo número.
+
+### Criterio para una expansión decimal finita
+
+La división no es la única forma de saber si un decimal termina: el denominador ya lo anuncia.
 
 :::: {.knowledge-object #tag-00F3 tag="00F3" type="teorema" title="Criterio para una expansión decimal finita" requiere="00EP,00DT,00F1"}
 ::: {#thm-00F3 .theorem-style-plain data-environment-tag="00F3"}
@@ -327,10 +440,14 @@ Una escritura finita equivale a un denominador que divide alguna potencia de 10;
 :::
 ::::
 
-:::: {.knowledge-object #tag-00F5 tag="00F5" type="tecnica" title="Valor posicional y cálculo con decimales" requiere="00D9,00EX,00EZ"}
-::: {#concept-00F5 .editorial-text}
+**Cuántas cifras tendrá.** Si la fracción es irreducible y su denominador es $2^m5^n$, la cantidad de decimales es el mayor de los dos exponentes. Por ejemplo, $3/500$ tiene denominador $2^2\cdot5^3$. Basta ampliar por $2$ para igualar los exponentes: $3/500=6/1000=0.006$, con tres decimales.
+
 ### Valor posicional y cálculo con decimales
 
+Los decimales finitos prolongan el sistema posicional hacia la derecha del punto. Por eso se calculan con las mismas ideas que los naturales.
+
+:::: {.knowledge-object #tag-00F5 tag="00F5" type="tecnica" title="Valor posicional y cálculo con decimales" requiere="00D9,00EX,00EZ"}
+::: {#concept-00F5 .editorial-text}
 La **escritura decimal finita** de un número no negativo tiene la forma
 $$x=a_0+\frac{a_1}{10}+\cdots+\frac{a_k}{10^k},$$
 donde $a_0\in\mathbb N_0$ y $a_1,\ldots,a_k\in\{0,\ldots,9\}$. Las posiciones a la derecha del punto representan décimos, centésimos, milésimos y sucesivas potencias negativas de diez. Para un número negativo, se antepone el signo menos a la escritura de su valor absoluto.
@@ -349,7 +466,13 @@ Añadir ceros a la derecha de la parte decimal no cambia el valor. Para dividir 
 :::
 ::::
 
-## Densidad y representaciones
+**Ubicar el punto con una estimación.** Para $4.8\cdot2.1$ se calcula $48\cdot21=1008$. Como el producto debe estar cerca de $5\cdot2=10$, el resultado es $10.08$.
+
+**Error posible.** Responder $0.3\cdot0.2=0.6$. En fracciones es $(3/10)(2/10)=6/100=0.06$: décimos por décimos dan centésimos.
+
+### Densidad de los racionales
+
+[]{#densidad-y-representaciones}Agregar decimales permite afinar cada vez más una medida. Esa posibilidad no se agota nunca.
 
 :::: {.knowledge-object #tag-00F7 tag="00F7" type="propiedad" title="Densidad de los racionales" requiere="00EV,00ET"}
 ::: {#prp-00F7 .theorem-style-plain data-environment-tag="00F7"}
@@ -372,6 +495,10 @@ La propiedad contrasta con los enteros, donde cada número tiene un sucesor. Una
 (c) Entre $0.2$ y $0.21$ está $0.205$, pues $0.2<0.205<0.21$.
 :::
 ::::
+
+**Error posible.** Afirmar que entre $2/5$ y $3/5$ no hay fracciones porque entre $2$ y $3$ no hay otro entero. Al ampliar por $10$ quedan $20/50$ y $30/50$, y aparecen $21/50,22/50,\ldots,29/50$. Con denominadores mayores aparecen todavía más.
+
+**Para cerrar.** La pregunta «¿cuál viene después de $0.3$?» no tiene respuesta entre los racionales. Sí la tiene si se fija una cantidad de decimales: con dos, sigue $0.31$.
 
 ## Conexiones y procedencia
 
